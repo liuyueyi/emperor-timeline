@@ -1,0 +1,226 @@
+[
+  {
+    "id": "dynasty:xia",
+    "scope": "xia",
+    "origin": "data/index/year-map.json#/nodes/0",
+    "sourceId": "xia",
+    "raw": {
+      "n": "xia",
+      "l": "夏",
+      "f": -2070,
+      "t": -1600
+    },
+    "title": "夏",
+    "sourceIds": [],
+    "year": -2070,
+    "endYear": -1600
+  },
+  {
+    "id": "dynasty:shang",
+    "scope": "shang",
+    "origin": "data/index/year-map.json#/nodes/1",
+    "sourceId": "shang",
+    "raw": {
+      "n": "shang",
+      "l": "商",
+      "f": -1600,
+      "t": -1046
+    },
+    "title": "商",
+    "sourceIds": [],
+    "year": -1600,
+    "endYear": -1046
+  },
+  {
+    "id": "dynasty:zhou",
+    "scope": "zhou",
+    "origin": "data/index/year-map.json#/nodes/2",
+    "sourceId": "zhou",
+    "raw": {
+      "n": "zhou",
+      "l": "周",
+      "f": -1046,
+      "t": -256
+    },
+    "title": "周",
+    "sourceIds": [],
+    "year": -1046,
+    "endYear": -256
+  },
+  {
+    "id": "dynasty:qin",
+    "scope": "qin",
+    "origin": "data/index/year-map.json#/nodes/3",
+    "sourceId": "qin",
+    "raw": {
+      "n": "qin",
+      "l": "秦",
+      "f": -221,
+      "t": -207
+    },
+    "title": "秦",
+    "sourceIds": [],
+    "year": -221,
+    "endYear": -207
+  },
+  {
+    "id": "dynasty:han",
+    "scope": "han",
+    "origin": "data/index/year-map.json#/nodes/4",
+    "sourceId": "han",
+    "raw": {
+      "n": "han",
+      "l": "汉",
+      "f": -202,
+      "t": 220
+    },
+    "title": "汉",
+    "sourceIds": [],
+    "year": -202,
+    "endYear": 220
+  },
+  {
+    "id": "dynasty:sanguo",
+    "scope": "sanguo",
+    "origin": "data/index/year-map.json#/nodes/5",
+    "sourceId": "sanguo",
+    "raw": {
+      "n": "sanguo",
+      "l": "三国",
+      "f": 220,
+      "t": 280
+    },
+    "title": "三国",
+    "sourceIds": [],
+    "year": 220,
+    "endYear": 280
+  },
+  {
+    "id": "dynasty:jin",
+    "scope": "jin",
+    "origin": "data/index/year-map.json#/nodes/6",
+    "sourceId": "jin",
+    "raw": {
+      "n": "jin",
+      "l": "晋",
+      "f": 265,
+      "t": 420
+    },
+    "title": "晋",
+    "sourceIds": [],
+    "year": 265,
+    "endYear": 420
+  },
+  {
+    "id": "dynasty:sui",
+    "scope": "sui",
+    "origin": "data/index/year-map.json#/nodes/7",
+    "sourceId": "sui",
+    "raw": {
+      "n": "sui",
+      "l": "隋",
+      "f": 581,
+      "t": 618
+    },
+    "title": "隋",
+    "sourceIds": [],
+    "year": 581,
+    "endYear": 618
+  },
+  {
+    "id": "dynasty:tang",
+    "scope": "tang",
+    "origin": "data/index/year-map.json#/nodes/8",
+    "sourceId": "tang",
+    "raw": {
+      "n": "tang",
+      "l": "唐",
+      "f": 618,
+      "t": 907
+    },
+    "title": "唐",
+    "sourceIds": [],
+    "year": 618,
+    "endYear": 907
+  },
+  {
+    "id": "dynasty:wudai",
+    "scope": "wudai",
+    "origin": "data/index/year-map.json#/nodes/9",
+    "sourceId": "wudai",
+    "raw": {
+      "n": "wudai",
+      "l": "五代",
+      "f": 907,
+      "t": 960
+    },
+    "title": "五代",
+    "sourceIds": [],
+    "year": 907,
+    "endYear": 960
+  },
+  {
+    "id": "dynasty:song",
+    "scope": "song",
+    "origin": "data/index/year-map.json#/nodes/10",
+    "sourceId": "song",
+    "raw": {
+      "n": "song",
+      "l": "宋",
+      "f": 960,
+      "t": 1279
+    },
+    "title": "宋",
+    "sourceIds": [],
+    "year": 960,
+    "endYear": 1279
+  },
+  {
+    "id": "dynasty:yuan",
+    "scope": "yuan",
+    "origin": "data/index/year-map.json#/nodes/11",
+    "sourceId": "yuan",
+    "raw": {
+      "n": "yuan",
+      "l": "元",
+      "f": 1271,
+      "t": 1368
+    },
+    "title": "元",
+    "sourceIds": [],
+    "year": 1271,
+    "endYear": 1368
+  },
+  {
+    "id": "dynasty:ming",
+    "scope": "ming",
+    "origin": "data/index/year-map.json#/nodes/12",
+    "sourceId": "ming",
+    "raw": {
+      "n": "ming",
+      "l": "明",
+      "f": 1368,
+      "t": 1644
+    },
+    "title": "明",
+    "sourceIds": [],
+    "year": 1368,
+    "endYear": 1644
+  },
+  {
+    "id": "dynasty:qing",
+    "scope": "qing",
+    "origin": "data/index/year-map.json#/nodes/13",
+    "sourceId": "qing",
+    "raw": {
+      "n": "qing",
+      "l": "清",
+      "f": 1644,
+      "t": 1912
+    },
+    "title": "清",
+    "sourceIds": [],
+    "year": 1644,
+    "endYear": 1912
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+.atlas/
+.audit/
+.snapshot.tar
+.probe.cjs
+.tree.json
+data/candidates/
+
+public/scroll.json
+dist/

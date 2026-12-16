@@ -1,0 +1,2499 @@
+[
+  {
+    "id": "citation:据谭其骧《中国历史地图集·西汉时期》疆域轮廓与州郡界手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/han.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·西汉时期》疆域轮廓与州郡界手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·西汉时期》疆域轮廓与州郡界手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据《明史·地理志》与谭其骧《中国历史地图集·明时期》示意简化",
+    "scope": "shared",
+    "origin": "data/boundaries/ming-1407.geojson#/meta/source",
+    "raw": {
+      "title": "据《明史·地理志》与谭其骧《中国历史地图集·明时期》示意简化"
+    },
+    "title": "据《明史·地理志》与谭其骧《中国历史地图集·明时期》示意简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·明时期·布政使司》轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/ming.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·明时期·布政使司》轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·明时期·布政使司》轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·宋时期》南宋疆域轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/nansong.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·宋时期》南宋疆域轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·宋时期》南宋疆域轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·秦时期》疆域轮廓与郡界手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/qin.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·秦时期》疆域轮廓与郡界手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·秦时期》疆域轮廓与郡界手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·清时期·嘉庆二十五年》疆域轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/qing.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·清时期·嘉庆二十五年》疆域轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·清时期·嘉庆二十五年》疆域轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·三国时期》疆域轮廓与三方分界手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/sanguo.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·三国时期》疆域轮廓与三方分界手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·三国时期》疆域轮廓与三方分界手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·宋时期》疆域轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/song.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·宋时期》疆域轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·宋时期》疆域轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·隋时期》疆域轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/sui.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·隋时期》疆域轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·隋时期》疆域轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·唐时期》与《旧唐书·地理志》示意简化",
+    "scope": "shared",
+    "origin": "data/boundaries/tang-640.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·唐时期》与《旧唐书·地理志》示意简化"
+    },
+    "title": "据谭其骧《中国历史地图集·唐时期》与《旧唐书·地理志》示意简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·唐时期》疆域轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/tang-669.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·唐时期》疆域轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·唐时期》疆域轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·五代十国时期》疆域轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/wudai.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·五代十国时期》疆域轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·五代十国时期》疆域轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:据谭其骧《中国历史地图集·元时期》疆域轮廓手工简化",
+    "scope": "shared",
+    "origin": "data/boundaries/yuan.geojson#/meta/source",
+    "raw": {
+      "title": "据谭其骧《中国历史地图集·元时期》疆域轮廓手工简化"
+    },
+    "title": "据谭其骧《中国历史地图集·元时期》疆域轮廓手工简化",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·光武帝纪》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《后汉书·光武帝纪》"
+    },
+    "title": "《后汉书·光武帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·章帝纪》；《后汉书·儒林传》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《后汉书·章帝纪》；《后汉书·儒林传》"
+    },
+    "title": "《后汉书·章帝纪》；《后汉书·儒林传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·窦融传》（附窦宪）",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《后汉书·窦融传》（附窦宪）"
+    },
+    "title": "《后汉书·窦融传》（附窦宪）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·班超传》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《后汉书·班超传》"
+    },
+    "title": "《后汉书·班超传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·蔡伦传》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《后汉书·蔡伦传》"
+    },
+    "title": "《后汉书·蔡伦传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·党锢列传》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/7/source",
+    "raw": {
+      "title": "《后汉书·党锢列传》"
+    },
+    "title": "《后汉书·党锢列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·皇甫嵩传》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《后汉书·皇甫嵩传》"
+    },
+    "title": "《后汉书·皇甫嵩传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·董卓传》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《后汉书·董卓传》"
+    },
+    "title": "《后汉书·董卓传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·魏书·武帝纪》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《三国志·魏书·武帝纪》"
+    },
+    "title": "《三国志·魏书·武帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·吴书·周瑜传》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《三国志·吴书·周瑜传》"
+    },
+    "title": "《三国志·吴书·周瑜传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·魏书·文帝纪》",
+    "scope": "shared",
+    "origin": "data/donghan/map-events.json#/events/12/source",
+    "raw": {
+      "title": "《三国志·魏书·文帝纪》"
+    },
+    "title": "《三国志·魏书·文帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·太祖本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《明史·太祖本纪》"
+    },
+    "title": "《明史·太祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·食货志》（洪武徙民）",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/1/source",
+    "raw": {
+      "title": "《明史·食货志》（洪武徙民）"
+    },
+    "title": "《明史·食货志》（洪武徙民）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·成祖本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《明史·成祖本纪》"
+    },
+    "title": "《明史·成祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·宣宗本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《明史·宣宗本纪》"
+    },
+    "title": "《明史·宣宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·英宗本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《明史·英宗本纪》"
+    },
+    "title": "《明史·英宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·于谦传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《明史·于谦传》"
+    },
+    "title": "《明史·于谦传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·宪宗本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/7/source",
+    "raw": {
+      "title": "《明史·宪宗本纪》"
+    },
+    "title": "《明史·宪宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·武宗本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《明史·武宗本纪》"
+    },
+    "title": "《明史·武宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·鞑靼传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《明史·鞑靼传》"
+    },
+    "title": "《明史·鞑靼传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·戚继光传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《明史·戚继光传》"
+    },
+    "title": "《明史·戚继光传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·张居正传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《明史·张居正传》"
+    },
+    "title": "《明史·张居正传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·朝鲜传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/12/source",
+    "raw": {
+      "title": "《明史·朝鲜传》"
+    },
+    "title": "《明史·朝鲜传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·杨镐传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/13/source",
+    "raw": {
+      "title": "《明史·杨镐传》"
+    },
+    "title": "《明史·杨镐传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·魏忠贤传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/14/source",
+    "raw": {
+      "title": "《明史·魏忠贤传》"
+    },
+    "title": "《明史·魏忠贤传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·袁崇焕传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/15/source",
+    "raw": {
+      "title": "《明史·袁崇焕传》"
+    },
+    "title": "《明史·袁崇焕传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·世祖本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/16/source",
+    "raw": {
+      "title": "《清史稿·世祖本纪》"
+    },
+    "title": "《清史稿·世祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·庄烈帝本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/17/source",
+    "raw": {
+      "title": "《明史·庄烈帝本纪》"
+    },
+    "title": "《明史·庄烈帝本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·徐达传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/19/source",
+    "raw": {
+      "title": "《明史·徐达传》"
+    },
+    "title": "《明史·徐达传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·蓝玉传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/20/source",
+    "raw": {
+      "title": "《明史·蓝玉传》"
+    },
+    "title": "《明史·蓝玉传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·胡惟庸传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/21/source",
+    "raw": {
+      "title": "《明史·胡惟庸传》"
+    },
+    "title": "《明史·胡惟庸传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·王守仁传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/22/source",
+    "raw": {
+      "title": "《明史·王守仁传》"
+    },
+    "title": "《明史·王守仁传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·世宗本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/24/source",
+    "raw": {
+      "title": "《明史·世宗本纪》"
+    },
+    "title": "《明史·世宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·后妃传》（世宗方皇后）",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/25/source",
+    "raw": {
+      "title": "《明史·后妃传》（世宗方皇后）"
+    },
+    "title": "《明史·后妃传》（世宗方皇后）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·日本传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/26/source",
+    "raw": {
+      "title": "《明史·日本传》"
+    },
+    "title": "《明史·日本传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·魏学曾传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/27/source",
+    "raw": {
+      "title": "《明史·魏学曾传》"
+    },
+    "title": "《明史·魏学曾传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·李化龙传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/28/source",
+    "raw": {
+      "title": "《明史·李化龙传》"
+    },
+    "title": "《明史·李化龙传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·太祖本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/29/source",
+    "raw": {
+      "title": "《清史稿·太祖本纪》"
+    },
+    "title": "《清史稿·太祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·孔有德传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/31/source",
+    "raw": {
+      "title": "《清史稿·孔有德传》"
+    },
+    "title": "《清史稿·孔有德传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·张献忠传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/32/source",
+    "raw": {
+      "title": "《明史·张献忠传》"
+    },
+    "title": "《明史·张献忠传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·史可法传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/33/source",
+    "raw": {
+      "title": "《明史·史可法传》"
+    },
+    "title": "《明史·史可法传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:正史无专条；见《小腆纪年附考》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/34/source",
+    "raw": {
+      "title": "正史无专条；见《小腆纪年附考》"
+    },
+    "title": "正史无专条；见《小腆纪年附考》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·食货志》（月港开海）",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/35/source",
+    "raw": {
+      "title": "《明史·食货志》（月港开海）"
+    },
+    "title": "《明史·食货志》（月港开海）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·解缙传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/36/source",
+    "raw": {
+      "title": "《明史·解缙传》"
+    },
+    "title": "《明史·解缙传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·卫青传》（附唐赛儿）",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/37/source",
+    "raw": {
+      "title": "《明史·卫青传》（附唐赛儿）"
+    },
+    "title": "《明史·卫青传》（附唐赛儿）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·地理志》（奴儿干都司）",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/38/source",
+    "raw": {
+      "title": "《明史·地理志》（奴儿干都司）"
+    },
+    "title": "《明史·地理志》（奴儿干都司）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·郑和传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/39/source",
+    "raw": {
+      "title": "《明史·郑和传》"
+    },
+    "title": "《明史·郑和传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·曹吉祥传》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/40/source",
+    "raw": {
+      "title": "《明史·曹吉祥传》"
+    },
+    "title": "《明史·曹吉祥传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·孝宗本纪》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/41/source",
+    "raw": {
+      "title": "《明史·孝宗本纪》"
+    },
+    "title": "《明史·孝宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《明史·河渠志》",
+    "scope": "shared",
+    "origin": "data/events/map-events.json#/events/42/source",
+    "raw": {
+      "title": "《明史·河渠志》"
+    },
+    "title": "《明史·河渠志》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·武帝纪》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《晋书·武帝纪》"
+    },
+    "title": "《晋书·武帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·后妃传》（惠贾皇后）",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《晋书·后妃传》（惠贾皇后）"
+    },
+    "title": "《晋书·后妃传》（惠贾皇后）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·愍怀太子传》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《晋书·愍怀太子传》"
+    },
+    "title": "《晋书·愍怀太子传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·刘元海载记》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《晋书·刘元海载记》"
+    },
+    "title": "《晋书·刘元海载记》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·怀帝纪》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《晋书·怀帝纪》"
+    },
+    "title": "《晋书·怀帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·愍帝纪》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《晋书·愍帝纪》"
+    },
+    "title": "《晋书·愍帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·元帝纪》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/7/source",
+    "raw": {
+      "title": "《晋书·元帝纪》"
+    },
+    "title": "《晋书·元帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·王敦传》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《晋书·王敦传》"
+    },
+    "title": "《晋书·王敦传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·苏峻传》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《晋书·苏峻传》"
+    },
+    "title": "《晋书·苏峻传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·桓温传》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《晋书·桓温传》"
+    },
+    "title": "《晋书·桓温传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·谢玄传》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/13/source",
+    "raw": {
+      "title": "《晋书·谢玄传》"
+    },
+    "title": "《晋书·谢玄传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·孙恩传》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/14/source",
+    "raw": {
+      "title": "《晋书·孙恩传》"
+    },
+    "title": "《晋书·孙恩传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·桓玄传》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/15/source",
+    "raw": {
+      "title": "《晋书·桓玄传》"
+    },
+    "title": "《晋书·桓玄传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋书·武帝纪》",
+    "scope": "shared",
+    "origin": "data/jin/map-events.json#/events/16/source",
+    "raw": {
+      "title": "《宋书·武帝纪》"
+    },
+    "title": "《宋书·武帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·秦始皇本纪》",
+    "scope": "shared",
+    "origin": "data/qin/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《史记·秦始皇本纪》"
+    },
+    "title": "《史记·秦始皇本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·秦始皇本纪》；《史记·李斯列传》",
+    "scope": "shared",
+    "origin": "data/qin/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《史记·秦始皇本纪》；《史记·李斯列传》"
+    },
+    "title": "《史记·秦始皇本纪》；《史记·李斯列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·陈涉世家》",
+    "scope": "shared",
+    "origin": "data/qin/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《史记·陈涉世家》"
+    },
+    "title": "《史记·陈涉世家》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·项羽本纪》",
+    "scope": "shared",
+    "origin": "data/qin/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《史记·项羽本纪》"
+    },
+    "title": "《史记·项羽本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·太宗本纪》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《清史稿·太宗本纪》"
+    },
+    "title": "《清史稿·太宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·多铎传》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《清史稿·多铎传》"
+    },
+    "title": "《清史稿·多铎传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:正史无专条；见《嘉定屠城纪略》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/7/source",
+    "raw": {
+      "title": "正史无专条；见《嘉定屠城纪略》"
+    },
+    "title": "正史无专条；见《嘉定屠城纪略》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·圣祖本纪》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《清史稿·圣祖本纪》"
+    },
+    "title": "《清史稿·圣祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·施琅传》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《清史稿·施琅传》"
+    },
+    "title": "《清史稿·施琅传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·食货志》（摊丁入亩）",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/12/source",
+    "raw": {
+      "title": "《清史稿·食货志》（摊丁入亩）"
+    },
+    "title": "《清史稿·食货志》（摊丁入亩）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·高宗本纪》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/13/source",
+    "raw": {
+      "title": "《清史稿·高宗本纪》"
+    },
+    "title": "《清史稿·高宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·福康安传》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/14/source",
+    "raw": {
+      "title": "《清史稿·福康安传》"
+    },
+    "title": "《清史稿·福康安传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·宣宗本纪》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/15/source",
+    "raw": {
+      "title": "《清史稿·宣宗本纪》"
+    },
+    "title": "《清史稿·宣宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·文宗本纪》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/16/source",
+    "raw": {
+      "title": "《清史稿·文宗本纪》"
+    },
+    "title": "《清史稿·文宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·德宗本纪》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/18/source",
+    "raw": {
+      "title": "《清史稿·德宗本纪》"
+    },
+    "title": "《清史稿·德宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·宣统皇帝本纪》",
+    "scope": "shared",
+    "origin": "data/qing/map-events.json#/events/21/source",
+    "raw": {
+      "title": "《清史稿·宣统皇帝本纪》"
+    },
+    "title": "《清史稿·宣统皇帝本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清实录·康熙朝》",
+    "scope": "shared",
+    "origin": "data/qing/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《清实录·康熙朝》"
+    },
+    "title": "《清实录·康熙朝》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清史稿·世宗本纪》",
+    "scope": "shared",
+    "origin": "data/qing/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《清史稿·世宗本纪》"
+    },
+    "title": "《清史稿·世宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清实录·雍正朝》",
+    "scope": "shared",
+    "origin": "data/qing/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《清实录·雍正朝》"
+    },
+    "title": "《清实录·雍正朝》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《清实录·顺治朝》",
+    "scope": "shared",
+    "origin": "data/qing/cases.json#/cases/2/sources",
+    "raw": {
+      "title": "《清实录·顺治朝》"
+    },
+    "title": "《清实录·顺治朝》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《崇陵地宫发掘报告》",
+    "scope": "shared",
+    "origin": "data/qing/cases.json#/cases/3/sources",
+    "raw": {
+      "title": "《崇陵地宫发掘报告》"
+    },
+    "title": "《崇陵地宫发掘报告》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·蜀书·先主传》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/1/source",
+    "raw": {
+      "title": "《三国志·蜀书·先主传》"
+    },
+    "title": "《三国志·蜀书·先主传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·吴书·陆逊传》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《三国志·吴书·陆逊传》"
+    },
+    "title": "《三国志·吴书·陆逊传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·蜀书·诸葛亮传》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《三国志·蜀书·诸葛亮传》"
+    },
+    "title": "《三国志·蜀书·诸葛亮传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·吴书·吴主传》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/7/source",
+    "raw": {
+      "title": "《三国志·吴书·吴主传》"
+    },
+    "title": "《三国志·吴书·吴主传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《晋书·宣帝纪》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《晋书·宣帝纪》"
+    },
+    "title": "《晋书·宣帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·魏书·诸葛诞传》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《三国志·魏书·诸葛诞传》"
+    },
+    "title": "《三国志·魏书·诸葛诞传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·魏书·三少帝纪》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《三国志·魏书·三少帝纪》"
+    },
+    "title": "《三国志·魏书·三少帝纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《三国志·魏书·邓艾传》",
+    "scope": "shared",
+    "origin": "data/sanguo/map-events.json#/events/12/source",
+    "raw": {
+      "title": "《三国志·魏书·邓艾传》"
+    },
+    "title": "《三国志·魏书·邓艾传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·殷本纪》",
+    "scope": "shared",
+    "origin": "data/shang/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《史记·殷本纪》"
+    },
+    "title": "《史记·殷本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:殷墟甲骨卜辞（《甲骨文合集》）",
+    "scope": "shared",
+    "origin": "data/shang/map-events.json#/events/7/source",
+    "raw": {
+      "title": "殷墟甲骨卜辞（《甲骨文合集》）"
+    },
+    "title": "殷墟甲骨卜辞（《甲骨文合集》）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·周本纪》",
+    "scope": "shared",
+    "origin": "data/shang/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《史记·周本纪》"
+    },
+    "title": "《史记·周本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·太祖本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《宋史·太祖本纪》"
+    },
+    "title": "《宋史·太祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·杨业传》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/1/source",
+    "raw": {
+      "title": "《宋史·杨业传》"
+    },
+    "title": "《宋史·杨业传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·真宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《宋史·真宗本纪》"
+    },
+    "title": "《宋史·真宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·王安石传》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《宋史·王安石传》"
+    },
+    "title": "《宋史·王安石传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·钦宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《宋史·钦宗本纪》"
+    },
+    "title": "《宋史·钦宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·高宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《宋史·高宗本纪》"
+    },
+    "title": "《宋史·高宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·岳飞传》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《宋史·岳飞传》"
+    },
+    "title": "《宋史·岳飞传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·孝宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《宋史·孝宗本纪》"
+    },
+    "title": "《宋史·孝宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·宁宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《宋史·宁宗本纪》"
+    },
+    "title": "《宋史·宁宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·理宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《宋史·理宗本纪》"
+    },
+    "title": "《宋史·理宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·度宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《宋史·度宗本纪》"
+    },
+    "title": "《宋史·度宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·陆秀夫传》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/12/source",
+    "raw": {
+      "title": "《宋史·陆秀夫传》"
+    },
+    "title": "《宋史·陆秀夫传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·文天祥传》",
+    "scope": "shared",
+    "origin": "data/song/map-events.json#/events/13/source",
+    "raw": {
+      "title": "《宋史·文天祥传》"
+    },
+    "title": "《宋史·文天祥传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·苏轼传》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《宋史·苏轼传》"
+    },
+    "title": "《宋史·苏轼传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《续资治通鉴长编》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《续资治通鉴长编》"
+    },
+    "title": "《续资治通鉴长编》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·英宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《宋史·英宗本纪》"
+    },
+    "title": "《宋史·英宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·徽宗本纪》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/2/sources",
+    "raw": {
+      "title": "《宋史·徽宗本纪》"
+    },
+    "title": "《宋史·徽宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·蔡京传》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/2/sources",
+    "raw": {
+      "title": "《宋史·蔡京传》"
+    },
+    "title": "《宋史·蔡京传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《建炎以来系年要录》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/3/sources",
+    "raw": {
+      "title": "《建炎以来系年要录》"
+    },
+    "title": "《建炎以来系年要录》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·瀛国公本纪》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/5/sources",
+    "raw": {
+      "title": "《宋史·瀛国公本纪》"
+    },
+    "title": "《宋史·瀛国公本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《指南录后序》",
+    "scope": "shared",
+    "origin": "data/song/cases.json#/cases/6/sources",
+    "raw": {
+      "title": "《指南录后序》"
+    },
+    "title": "《指南录后序》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《隋书·高祖本纪》",
+    "scope": "shared",
+    "origin": "data/sui/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《隋书·高祖本纪》"
+    },
+    "title": "《隋书·高祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《隋书·炀帝本纪》",
+    "scope": "shared",
+    "origin": "data/sui/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《隋书·炀帝本纪》"
+    },
+    "title": "《隋书·炀帝本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《隋书·李密传》",
+    "scope": "shared",
+    "origin": "data/sui/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《隋书·李密传》"
+    },
+    "title": "《隋书·李密传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·窦建德传》",
+    "scope": "shared",
+    "origin": "data/sui/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《旧唐书·窦建德传》"
+    },
+    "title": "《旧唐书·窦建德传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《隋书·杨玄感传》",
+    "scope": "shared",
+    "origin": "data/sui/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《隋书·杨玄感传》"
+    },
+    "title": "《隋书·杨玄感传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书》",
+    "scope": "shared",
+    "origin": "data/tang/emperors/ruizong.json#/funFacts/0/sources",
+    "raw": {
+      "title": "《旧唐书》"
+    },
+    "title": "《旧唐书》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《资治通鉴》",
+    "scope": "shared",
+    "origin": "data/tang/emperors/ruizong.json#/funFacts/1/sources",
+    "raw": {
+      "title": "《资治通鉴》"
+    },
+    "title": "《资治通鉴》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·肃宗纪》",
+    "scope": "shared",
+    "origin": "data/tang/emperors/suzong.json#/funFacts/1/sources",
+    "raw": {
+      "title": "《旧唐书·肃宗纪》"
+    },
+    "title": "《旧唐书·肃宗纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·杨炎传》",
+    "scope": "shared",
+    "origin": "data/tang/emperors/deizong.json#/funFacts/0/sources",
+    "raw": {
+      "title": "《旧唐书·杨炎传》"
+    },
+    "title": "《旧唐书·杨炎传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《新唐书·食货志》",
+    "scope": "shared",
+    "origin": "data/tang/emperors/deizong.json#/funFacts/0/sources",
+    "raw": {
+      "title": "《新唐书·食货志》"
+    },
+    "title": "《新唐书·食货志》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·宪宗纪》",
+    "scope": "shared",
+    "origin": "data/tang/emperors/xianzong.json#/funFacts/1/sources",
+    "raw": {
+      "title": "《旧唐书·宪宗纪》"
+    },
+    "title": "《旧唐书·宪宗纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《新唐书》",
+    "scope": "shared",
+    "origin": "data/tang/emperors/wuzong.json#/funFacts/1/sources",
+    "raw": {
+      "title": "《新唐书》"
+    },
+    "title": "《新唐书》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·高祖本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《旧唐书·高祖本纪》"
+    },
+    "title": "《旧唐书·高祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·太宗本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《旧唐书·太宗本纪》"
+    },
+    "title": "《旧唐书·太宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·突厥传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《旧唐书·突厥传》"
+    },
+    "title": "《旧唐书·突厥传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·西戎传》（高昌）",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《旧唐书·西戎传》（高昌）"
+    },
+    "title": "《旧唐书·西戎传》（高昌）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·东夷传》（高丽）",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/7/source",
+    "raw": {
+      "title": "《旧唐书·东夷传》（高丽）"
+    },
+    "title": "《旧唐书·东夷传》（高丽）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·则天皇后本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《旧唐书·则天皇后本纪》"
+    },
+    "title": "《旧唐书·则天皇后本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·玄宗本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《旧唐书·玄宗本纪》"
+    },
+    "title": "《旧唐书·玄宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《新唐书·高仙芝传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/13/source",
+    "raw": {
+      "title": "《新唐书·高仙芝传》"
+    },
+    "title": "《新唐书·高仙芝传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·安禄山传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/14/source",
+    "raw": {
+      "title": "《旧唐书·安禄山传》"
+    },
+    "title": "《旧唐书·安禄山传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·张巡传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/16/source",
+    "raw": {
+      "title": "《旧唐书·张巡传》"
+    },
+    "title": "《旧唐书·张巡传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·郭子仪传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/17/source",
+    "raw": {
+      "title": "《旧唐书·郭子仪传》"
+    },
+    "title": "《旧唐书·郭子仪传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·代宗本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/18/source",
+    "raw": {
+      "title": "《旧唐书·代宗本纪》"
+    },
+    "title": "《旧唐书·代宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·德宗本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/19/source",
+    "raw": {
+      "title": "《旧唐书·德宗本纪》"
+    },
+    "title": "《旧唐书·德宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·顺宗本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/20/source",
+    "raw": {
+      "title": "《旧唐书·顺宗本纪》"
+    },
+    "title": "《旧唐书·顺宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·李愬传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/21/source",
+    "raw": {
+      "title": "《旧唐书·李愬传》"
+    },
+    "title": "《旧唐书·李愬传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·文宗本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/22/source",
+    "raw": {
+      "title": "《旧唐书·文宗本纪》"
+    },
+    "title": "《旧唐书·文宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·黄巢传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/23/source",
+    "raw": {
+      "title": "《旧唐书·黄巢传》"
+    },
+    "title": "《旧唐书·黄巢传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·李振传》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/26/source",
+    "raw": {
+      "title": "《旧五代史·李振传》"
+    },
+    "title": "《旧五代史·李振传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·哀帝本纪》",
+    "scope": "shared",
+    "origin": "data/tang/map-events.json#/events/27/source",
+    "raw": {
+      "title": "《旧唐书·哀帝本纪》"
+    },
+    "title": "《旧唐书·哀帝本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《资治通鉴·唐纪七》",
+    "scope": "shared",
+    "origin": "data/tang/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《资治通鉴·唐纪七》"
+    },
+    "title": "《资治通鉴·唐纪七》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·来俊臣传》",
+    "scope": "shared",
+    "origin": "data/tang/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《旧唐书·来俊臣传》"
+    },
+    "title": "《旧唐书·来俊臣传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《资治通鉴·唐纪》",
+    "scope": "shared",
+    "origin": "data/tang/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《资治通鉴·唐纪》"
+    },
+    "title": "《资治通鉴·唐纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·王叔文传》",
+    "scope": "shared",
+    "origin": "data/tang/cases.json#/cases/2/sources",
+    "raw": {
+      "title": "《旧唐书·王叔文传》"
+    },
+    "title": "《旧唐书·王叔文传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧唐书·李德裕传》",
+    "scope": "shared",
+    "origin": "data/tang/cases.json#/cases/3/sources",
+    "raw": {
+      "title": "《旧唐书·李德裕传》"
+    },
+    "title": "《旧唐书·李德裕传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·梁太祖本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《旧五代史·梁太祖本纪》"
+    },
+    "title": "《旧五代史·梁太祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·唐庄宗本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/1/source",
+    "raw": {
+      "title": "《旧五代史·唐庄宗本纪》"
+    },
+    "title": "《旧五代史·唐庄宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·晋高祖本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《旧五代史·晋高祖本纪》"
+    },
+    "title": "《旧五代史·晋高祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·汉高祖本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《旧五代史·汉高祖本纪》"
+    },
+    "title": "《旧五代史·汉高祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·周太祖本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《旧五代史·周太祖本纪》"
+    },
+    "title": "《旧五代史·周太祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·周世宗本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《旧五代史·周世宗本纪》"
+    },
+    "title": "《旧五代史·周世宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·世袭列传》（钱镠）",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《旧五代史·世袭列传》（钱镠）"
+    },
+    "title": "《旧五代史·世袭列传》（钱镠）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《新五代史·南唐世家》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《新五代史·南唐世家》"
+    },
+    "title": "《新五代史·南唐世家》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《新五代史·前蜀世家》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《新五代史·前蜀世家》"
+    },
+    "title": "《新五代史·前蜀世家》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《新五代史·东汉世家》",
+    "scope": "shared",
+    "origin": "data/wudai/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《新五代史·东汉世家》"
+    },
+    "title": "《新五代史·东汉世家》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·晋书·高祖本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《旧五代史·晋书·高祖本纪》"
+    },
+    "title": "《旧五代史·晋书·高祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《资治通鉴·后晋纪》",
+    "scope": "shared",
+    "origin": "data/wudai/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《资治通鉴·后晋纪》"
+    },
+    "title": "《资治通鉴·后晋纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《旧五代史·周书·世宗本纪》",
+    "scope": "shared",
+    "origin": "data/wudai/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《旧五代史·周书·世宗本纪》"
+    },
+    "title": "《旧五代史·周书·世宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《资治通鉴·后周纪》",
+    "scope": "shared",
+    "origin": "data/wudai/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《资治通鉴·后周纪》"
+    },
+    "title": "《资治通鉴·后周纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《宋史·西蜀孟氏世家》",
+    "scope": "shared",
+    "origin": "data/wudai/cases.json#/cases/2/sources",
+    "raw": {
+      "title": "《宋史·西蜀孟氏世家》"
+    },
+    "title": "《宋史·西蜀孟氏世家》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《十国春秋·后蜀妃传》",
+    "scope": "shared",
+    "origin": "data/wudai/cases.json#/cases/2/sources",
+    "raw": {
+      "title": "《十国春秋·后蜀妃传》"
+    },
+    "title": "《十国春秋·后蜀妃传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·夏本纪》；《尚书·禹贡》",
+    "scope": "shared",
+    "origin": "data/xia/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《史记·夏本纪》；《尚书·禹贡》"
+    },
+    "title": "《史记·夏本纪》；《尚书·禹贡》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·哀公七年》",
+    "scope": "shared",
+    "origin": "data/xia/map-events.json#/events/1/source",
+    "raw": {
+      "title": "《左传·哀公七年》"
+    },
+    "title": "《左传·哀公七年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·昭公四年》",
+    "scope": "shared",
+    "origin": "data/xia/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《左传·昭公四年》"
+    },
+    "title": "《左传·昭公四年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·夏本纪》；《尚书·五子之歌》",
+    "scope": "shared",
+    "origin": "data/xia/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《史记·夏本纪》；《尚书·五子之歌》"
+    },
+    "title": "《史记·夏本纪》；《尚书·五子之歌》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·襄公四年》",
+    "scope": "shared",
+    "origin": "data/xia/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《左传·襄公四年》"
+    },
+    "title": "《左传·襄公四年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·哀公元年》",
+    "scope": "shared",
+    "origin": "data/xia/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《左传·哀公元年》"
+    },
+    "title": "《左传·哀公元年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·殷本纪》（成汤伐桀）",
+    "scope": "shared",
+    "origin": "data/xia/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《史记·殷本纪》（成汤伐桀）"
+    },
+    "title": "《史记·殷本纪》（成汤伐桀）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·匈奴列传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/1/source",
+    "raw": {
+      "title": "《史记·匈奴列传》"
+    },
+    "title": "《史记·匈奴列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·吕太后本纪》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《史记·吕太后本纪》"
+    },
+    "title": "《史记·吕太后本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·吴王濞列传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《史记·吴王濞列传》"
+    },
+    "title": "《史记·吴王濞列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·大宛列传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《史记·大宛列传》"
+    },
+    "title": "《史记·大宛列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·卫将军骠骑列传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《史记·卫将军骠骑列传》"
+    },
+    "title": "《史记·卫将军骠骑列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《汉书·江充传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/6/source",
+    "raw": {
+      "title": "《汉书·江充传》"
+    },
+    "title": "《汉书·江充传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《汉书·匈奴传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/7/source",
+    "raw": {
+      "title": "《汉书·匈奴传》"
+    },
+    "title": "《汉书·匈奴传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《汉书·陈汤传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/8/source",
+    "raw": {
+      "title": "《汉书·陈汤传》"
+    },
+    "title": "《汉书·陈汤传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《汉书·匈奴传》；《后汉书·南匈奴列传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《汉书·匈奴传》；《后汉书·南匈奴列传》"
+    },
+    "title": "《汉书·匈奴传》；《后汉书·南匈奴列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《汉书·王莽传》",
+    "scope": "shared",
+    "origin": "data/xihan/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《汉书·王莽传》"
+    },
+    "title": "《汉书·王莽传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《汉书·食货志》",
+    "scope": "shared",
+    "origin": "data/xin/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《汉书·食货志》"
+    },
+    "title": "《汉书·食货志》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《后汉书·刘玄传》",
+    "scope": "shared",
+    "origin": "data/xin/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《后汉书·刘玄传》"
+    },
+    "title": "《后汉书·刘玄传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:hanshu",
+    "scope": "shared",
+    "origin": "data/xin/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "hanshu"
+    },
+    "title": "hanshu",
+    "sourceIds": [],
+    "unresolved": true
+  },
+  {
+    "id": "citation:《元史·太祖本纪》",
+    "scope": "shared",
+    "origin": "data/yuan/map-events.json#/events/0/source",
+    "raw": {
+      "title": "《元史·太祖本纪》"
+    },
+    "title": "《元史·太祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·太宗本纪》",
+    "scope": "shared",
+    "origin": "data/yuan/map-events.json#/events/3/source",
+    "raw": {
+      "title": "《元史·太宗本纪》"
+    },
+    "title": "《元史·太宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·宪宗本纪》",
+    "scope": "shared",
+    "origin": "data/yuan/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《元史·宪宗本纪》"
+    },
+    "title": "《元史·宪宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·世祖本纪》",
+    "scope": "shared",
+    "origin": "data/yuan/map-events.json#/events/7/source",
+    "raw": {
+      "title": "《元史·世祖本纪》"
+    },
+    "title": "《元史·世祖本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:正史无专条；见《马可·波罗行纪》",
+    "scope": "shared",
+    "origin": "data/yuan/map-events.json#/events/10/source",
+    "raw": {
+      "title": "正史无专条；见《马可·波罗行纪》"
+    },
+    "title": "正史无专条；见《马可·波罗行纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·顺帝本纪》",
+    "scope": "shared",
+    "origin": "data/yuan/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《元史·顺帝本纪》"
+    },
+    "title": "《元史·顺帝本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·英宗本纪》",
+    "scope": "shared",
+    "origin": "data/yuan/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《元史·英宗本纪》"
+    },
+    "title": "《元史·英宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·铁失传》",
+    "scope": "shared",
+    "origin": "data/yuan/cases.json#/cases/0/sources",
+    "raw": {
+      "title": "《元史·铁失传》"
+    },
+    "title": "《元史·铁失传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·明宗本纪》",
+    "scope": "shared",
+    "origin": "data/yuan/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《元史·明宗本纪》"
+    },
+    "title": "《元史·明宗本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·燕帖木儿传》",
+    "scope": "shared",
+    "origin": "data/yuan/cases.json#/cases/1/sources",
+    "raw": {
+      "title": "《元史·燕帖木儿传》"
+    },
+    "title": "《元史·燕帖木儿传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《元史·脱脱传》",
+    "scope": "shared",
+    "origin": "data/yuan/cases.json#/cases/2/sources",
+    "raw": {
+      "title": "《元史·脱脱传》"
+    },
+    "title": "《元史·脱脱传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·鲁周公世家》；《尚书·大诰》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/1/source",
+    "raw": {
+      "title": "《史记·鲁周公世家》；《尚书·大诰》"
+    },
+    "title": "《史记·鲁周公世家》；《尚书·大诰》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《尚书·洛诰》；《史记·周本纪》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/2/source",
+    "raw": {
+      "title": "《尚书·洛诰》；《史记·周本纪》"
+    },
+    "title": "《尚书·洛诰》；《史记·周本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《穆天子传》；《史记·周本纪》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/4/source",
+    "raw": {
+      "title": "《穆天子传》；《史记·周本纪》"
+    },
+    "title": "《穆天子传》；《史记·周本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《竹书纪年》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/5/source",
+    "raw": {
+      "title": "《竹书纪年》"
+    },
+    "title": "《竹书纪年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·桓公五年》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/9/source",
+    "raw": {
+      "title": "《左传·桓公五年》"
+    },
+    "title": "《左传·桓公五年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·僖公九年》；《史记·齐太公世家》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/10/source",
+    "raw": {
+      "title": "《左传·僖公九年》；《史记·齐太公世家》"
+    },
+    "title": "《左传·僖公九年》；《史记·齐太公世家》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·僖公二十八年》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/11/source",
+    "raw": {
+      "title": "《左传·僖公二十八年》"
+    },
+    "title": "《左传·僖公二十八年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·宣公十二年》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/12/source",
+    "raw": {
+      "title": "《左传·宣公十二年》"
+    },
+    "title": "《左传·宣公十二年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《左传·襄公二十七年》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/13/source",
+    "raw": {
+      "title": "《左传·襄公二十七年》"
+    },
+    "title": "《左传·襄公二十七年》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《资治通鉴·周纪一》；《史记·周本纪》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/14/source",
+    "raw": {
+      "title": "《资治通鉴·周纪一》；《史记·周本纪》"
+    },
+    "title": "《资治通鉴·周纪一》；《史记·周本纪》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·商君列传》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/15/source",
+    "raw": {
+      "title": "《史记·商君列传》"
+    },
+    "title": "《史记·商君列传》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·魏世家》；《史记·田敬仲完世家》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/16/source",
+    "raw": {
+      "title": "《史记·魏世家》；《史记·田敬仲完世家》"
+    },
+    "title": "《史记·魏世家》；《史记·田敬仲完世家》",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《资治通鉴·周纪一》（开篇）",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/17/source",
+    "raw": {
+      "title": "《资治通鉴·周纪一》（开篇）"
+    },
+    "title": "《资治通鉴·周纪一》（开篇）",
+    "sourceIds": [],
+    "unresolved": false
+  },
+  {
+    "id": "citation:《史记·白起王翦列传》",
+    "scope": "shared",
+    "origin": "data/zhou/map-events.json#/events/18/source",
+    "raw": {
+      "title": "《史记·白起王翦列传》"
+    },
+    "title": "《史记·白起王翦列传》",
+    "sourceIds": [],
+    "unresolved": false
+  }
+]

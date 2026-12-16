@@ -1,0 +1,5068 @@
+[
+  {
+    "id": "case:donghan-case-danggu",
+    "scope": "donghan",
+    "origin": "data/donghan/cases.json#/cases/0",
+    "sourceId": "donghan-case-danggu",
+    "raw": {
+      "id": "donghan-case-danggu",
+      "name": "党锢之祸",
+      "category": "politics",
+      "date": "166-184",
+      "summary": "士大夫清议与宦官权力的正面对撞，两次党锢把东汉的统治基础耗尽。",
+      "nameOrigin": "宦官诬告党人「共为部党」，朝廷遂禁锢其终身，史称党锢。",
+      "background": "桓帝时宦官单超等以诛梁冀功封侯，子弟布满州郡。李膺为司隶校尉，诛张让之弟，宦官反诉其结党。太学生三万余人以清议相呼应，「三君」「八俊」之目盛行。",
+      "people": [
+        {
+          "name": "李膺",
+          "role": "司隶校尉",
+          "note": "党人领袖，诛张朔，下狱死。"
+        },
+        {
+          "name": "陈蕃",
+          "role": "太傅",
+          "note": "与窦武谋诛宦官，事败被杀。"
+        },
+        {
+          "name": "张让",
+          "role": "中常侍",
+          "note": "十常侍之首，灵帝称「我父」。"
+        }
+      ],
+      "process": "166年，宦官教张成弟子牢修上书，诬李膺等「交结诸郡生徒，共为部党」。桓帝下诏逮捕，狱辞连及二百余人。窦武上疏请赦，乃赦归乡里，禁锢终身。184年黄巾起，灵帝恐党人与黄巾合，乃大赦党人；但此前灵帝已兴第二次党锢，更酷。",
+      "result": "党人领袖或死或废，清议被压制；士大夫与皇权、宦官的裂痕不可弥合。",
+      "impact": "东汉的统治基础瓦解；黄巾起后地方坐大，群雄割据。",
+      "sources": [
+        "houhanshu"
+      ],
+      "openQuestions": [
+        {
+          "question": "党人是「清流」，还是另一批朋党？",
+          "context": "党人互相标榜、品评人物，形成舆论集团；宦官以此指控其结党。",
+          "viewpoints": [
+            "清流：他们反对的是宦官干政，主张察举清正，代表士大夫的公共性。",
+            "也是朋党：品题、标榜、互相援引，本身就构成政治集团，宦官的正名并非全无根据。"
+          ]
+        }
+      ]
+    },
+    "title": "党锢之祸",
+    "description": "士大夫清议与宦官权力的正面对撞，两次党锢把东汉的统治基础耗尽。",
+    "sourceIds": [
+      "source:houhanshu"
+    ],
+    "rawDate": "166-184",
+    "year": 166,
+    "endYear": 184,
+    "dynastyId": "dynasty:han",
+    "personIds": [
+      "person:donghan-p-liying"
+    ],
+    "eventIds": [
+      "event:donghan-event-danggu"
+    ],
+    "openQuestions": [
+      {
+        "question": "党人是「清流」，还是另一批朋党？",
+        "context": "党人互相标榜、品评人物，形成舆论集团；宦官以此指控其结党。",
+        "viewpoints": [
+          "清流：他们反对的是宦官干政，主张察举清正，代表士大夫的公共性。",
+          "也是朋党：品题、标榜、互相援引，本身就构成政治集团，宦官的正名并非全无根据。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:donghan-case-huangjin",
+    "scope": "donghan",
+    "origin": "data/donghan/cases.json#/cases/1",
+    "sourceId": "donghan-case-huangjin",
+    "raw": {
+      "id": "donghan-case-huangjin",
+      "name": "黄巾起义",
+      "category": "revolt",
+      "date": "184",
+      "summary": "太平道以宗教组织动员流民，八州同日举事，东汉由此进入军阀时代。",
+      "nameOrigin": "起义者头裹黄巾，以应「黄天当立」之谶，故称黄巾。",
+      "background": "灵帝卖官、党锢、水旱瘟疫交叠，流民遍地。张角以符水治病传太平道，十余年徒众数十万，分三十六方。",
+      "people": [
+        {
+          "name": "张角",
+          "role": "太平道首领",
+          "note": "自称「大贤良师」，以符水治病聚众。"
+        },
+        {
+          "name": "皇甫嵩",
+          "role": "左中郎将",
+          "note": "破颍川波才、广宗张梁，剖棺戮张角尸。"
+        },
+        {
+          "name": "曹操",
+          "role": "骑都尉",
+          "note": "与皇甫嵩合破颍川黄巾。"
+        }
+      ],
+      "process": "张角原定甲子日（184年）举事，弟子唐周告密，提前起兵。起义者燔官府、劫乡里，八州响应。汉以皇甫嵩、朱儁、卢植三路讨之，又解党锢、出宫中藏钱、发州郡兵。皇甫嵩长社火攻破波才，广宗破张梁，曲阳破张宝。",
+      "result": "黄巾主力数月而败，但余部与流民继续起事；州牧、郡守拥兵自重。",
+      "impact": "东汉中央失去对地方的控制，群雄割据由此开始；「苍天已死」成为后世改朝换代的经典口号。",
+      "sources": [
+        "houhanshu"
+      ],
+      "openQuestions": [
+        {
+          "question": "黄巾是宗教叛乱，还是社会崩溃的产物？",
+          "context": "起义有明确的宗教组织与末世论，但背景是卖官、党锢、瘟疫、赋役的总危机。",
+          "viewpoints": [
+            "宗教动员是形式：太平道的符水治病与三十六方组织，提供了跨地域的动员网络。",
+            "社会崩溃是根本：没有流民与疫病，宗教组织不可能在十余年间聚集数十万人。"
+          ]
+        }
+      ]
+    },
+    "title": "黄巾起义",
+    "description": "太平道以宗教组织动员流民，八州同日举事，东汉由此进入军阀时代。",
+    "sourceIds": [
+      "source:houhanshu"
+    ],
+    "rawDate": "184",
+    "year": 184,
+    "dynastyId": "dynasty:han",
+    "personIds": [
+      "person:donghan-p-caocao"
+    ],
+    "eventIds": [
+      "event:donghan-event-huangjin"
+    ],
+    "openQuestions": [
+      {
+        "question": "黄巾是宗教叛乱，还是社会崩溃的产物？",
+        "context": "起义有明确的宗教组织与末世论，但背景是卖官、党锢、瘟疫、赋役的总危机。",
+        "viewpoints": [
+          "宗教动员是形式：太平道的符水治病与三十六方组织，提供了跨地域的动员网络。",
+          "社会崩溃是根本：没有流民与疫病，宗教组织不可能在十余年间聚集数十万人。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-kongyin",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/0",
+    "sourceId": "ming-case-kongyin",
+    "raw": {
+      "id": "ming-case-kongyin",
+      "name": "空印案",
+      "category": "mingchu-siduan",
+      "date": "1376",
+      "summary": "地方官带空白文书进京核对账目，朱元璋认为作弊，严惩了一批官员。",
+      "nameOrigin": "官员进京核对钱粮账目，怕来回奔波，习惯带着盖好官印的空白文书，随时填改数字——'空印'指的就是这种空白文书，此案因此得名。",
+      "background": "明朝初年，地方官每年要进京向户部核对钱粮账目。来回路途遥远，官员们为图方便，带着盖好官印的空白文书，数字填错了随时可以改。这本来是多年的老规矩。",
+      "people": [
+        {
+          "name": "朱元璋",
+          "role": "皇帝",
+          "note": "他认为空印文书是上下串通作弊，下令严惩。"
+        },
+        {
+          "name": "地方掌印官",
+          "role": "受害者",
+          "note": "掌管官印的官员大多被处死，不少清廉官员也被牵连。"
+        }
+      ],
+      "process": "朱元璋得知地方官用空白文书进京后勃然大怒，认为这是给贪污留后门、上下勾结。他下令严查，凡涉及空印的掌印官员大多处死，连一些被冤枉的清官也没能幸免。",
+      "result": "大批官员被杀，朝野震动。空印本是多年惯例，却在这位严苛的皇帝手下成了杀身之祸。",
+      "impact": "官员人人自危，朱元璋用重典整肃吏治的作风让人胆寒；也留下一个教训：习以为常的'惯例'，在严苛的皇帝眼里可能就是重罪。",
+      "openQuestions": [
+        {
+          "question": "空印文书是多年的老规矩，可朱元璋偏要当成大罪来杀——你觉得这是'矫枉过正'，还是朱元璋自有他的道理？",
+          "context": "官员们觉得这只是图方便，朱元璋却认为这是给贪污留后门。",
+          "viewpoints": [
+            "有人说冤枉：图个方便而已，不算犯罪，杀了那么多人太重。",
+            "有人说有道理：空白文书可以随便填数字，确实是贪污的大漏洞，必须堵住。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingtaizu"
+      ]
+    },
+    "title": "空印案",
+    "description": "地方官带空白文书进京核对账目，朱元璋认为作弊，严惩了一批官员。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingtaizu"
+    ],
+    "rawDate": "1376",
+    "year": 1376,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-taizu"
+    ],
+    "eventIds": [
+      "event:ming-event-kongyin-an"
+    ],
+    "openQuestions": [
+      {
+        "question": "空印文书是多年的老规矩，可朱元璋偏要当成大罪来杀——你觉得这是'矫枉过正'，还是朱元璋自有他的道理？",
+        "context": "官员们觉得这只是图方便，朱元璋却认为这是给贪污留后门。",
+        "viewpoints": [
+          "有人说冤枉：图个方便而已，不算犯罪，杀了那么多人太重。",
+          "有人说有道理：空白文书可以随便填数字，确实是贪污的大漏洞，必须堵住。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-hu-weiyong",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/1",
+    "sourceId": "ming-case-hu-weiyong",
+    "raw": {
+      "id": "ming-case-hu-weiyong",
+      "name": "胡惟庸案",
+      "category": "mingchu-siduan",
+      "date": "1380",
+      "summary": "朱元璋以谋反罪处死丞相胡惟庸，借此废除丞相，株连三万余人。",
+      "nameOrigin": "以当事人胡惟庸（当时的丞相）的名字命名——他被指控谋反，此案因此叫'胡惟庸案'。",
+      "background": "朱元璋觉得丞相分权，对胡惟庸这样独揽大权的宰相早就不满。1380年，胡惟庸被指控谋反，正好给了朱元璋一个动手的由头。",
+      "people": [
+        {
+          "name": "朱元璋",
+          "role": "皇帝",
+          "note": "借这个案子处死胡惟庸，并顺势废掉丞相制度。"
+        },
+        {
+          "name": "胡惟庸",
+          "role": "被告·原丞相",
+          "note": "被指控谋反，处死，家族受牵连。"
+        },
+        {
+          "name": "李善长",
+          "role": "牵连者·开国功臣",
+          "note": "案发多年后仍被牵连，最终被处死。"
+        }
+      ],
+      "process": "1380年胡惟庸被指控谋反，朱元璋将他处死。此后多年，朱元璋不断深挖'胡党'，牵连致死者多达三万余人，连开国功臣李善长也被牵扯进来。",
+      "result": "丞相制度从此消失，六部直接向皇帝汇报，皇帝独揽大权。此案前后株连三万多人，是明初四大案之首。",
+      "impact": "存在一千多年的丞相制度在明朝终结，皇权空前集中；但也株连无数，朝野上下人人自危。",
+      "openQuestions": [
+        {
+          "question": "胡惟庸案杀了几万人——你觉得这真是在抓谋反，还是朱元璋早就想废掉丞相、借这个案子动手？",
+          "context": "朱元璋对丞相分权早就不满，胡惟庸正好给了他一个借口。",
+          "viewpoints": [
+            "有人说借题发挥：废丞相是他早就想做的事，胡惟庸案只是导火索。",
+            "有人说真有谋反：胡惟庸结党营私、势力太大，确实威胁到皇权。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingtaizu"
+      ]
+    },
+    "title": "胡惟庸案",
+    "description": "朱元璋以谋反罪处死丞相胡惟庸，借此废除丞相，株连三万余人。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingtaizu"
+    ],
+    "rawDate": "1380",
+    "year": 1380,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-taizu"
+    ],
+    "eventIds": [
+      "event:ming-event-hu-weiyong"
+    ],
+    "openQuestions": [
+      {
+        "question": "胡惟庸案杀了几万人——你觉得这真是在抓谋反，还是朱元璋早就想废掉丞相、借这个案子动手？",
+        "context": "朱元璋对丞相分权早就不满，胡惟庸正好给了他一个借口。",
+        "viewpoints": [
+          "有人说借题发挥：废丞相是他早就想做的事，胡惟庸案只是导火索。",
+          "有人说真有谋反：胡惟庸结党营私、势力太大，确实威胁到皇权。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-guohuan",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/2",
+    "sourceId": "ming-case-guohuan",
+    "raw": {
+      "id": "ming-case-guohuan",
+      "name": "郭桓案",
+      "category": "mingchu-siduan",
+      "date": "1385",
+      "summary": "户部侍郎郭桓贪污官粮被揭发，朱元璋严查，牵连数万官员。",
+      "nameOrigin": "以主犯郭桓（户部侍郎）的名字命名——他是这桩惊天贪污案的核心人物。",
+      "background": "明朝初年国库粮仓屡屡被查出不实。1385年，户部侍郎郭桓被揭发贪污官粮，数额巨大。",
+      "people": [
+        {
+          "name": "朱元璋",
+          "role": "皇帝",
+          "note": "雷霆大怒，下令深挖到底，牵连数万人。"
+        },
+        {
+          "name": "郭桓",
+          "role": "主犯·户部侍郎",
+          "note": "贪污官粮，被处死。"
+        }
+      ],
+      "process": "一查下去，发现从中央六部到地方州府，很多官员都参与了分赃，涉案赃粮数以百万石计。朱元璋下令严惩，牵连进案的官员数以万计，许多人家破人亡。",
+      "result": "追回了大量赃粮，也让天下官员胆战心惊；但办案牵连太广，误伤了不少人，朱元璋自己后来也觉得杀过了头。",
+      "impact": "与空印案、胡惟庸案、蓝玉案并称'明初四大案'，是朱元璋用重典打击贪腐、肃清官场的一次大清洗。",
+      "openQuestions": [
+        {
+          "question": "郭桓案一查就是几万人——你觉得查贪官该'查一个办一个'，还是'顺藤摸瓜一锅端'？",
+          "context": "朱元璋选择深挖到底，结果牵连了几万人。",
+          "viewpoints": [
+            "有人说该深挖：贪污都是连成串的，只办一个，其他人还会继续贪。",
+            "有人说会误伤：一锅端牵连太广，难免冤枉好人，办案也该有边界。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingtaizu"
+      ]
+    },
+    "title": "郭桓案",
+    "description": "户部侍郎郭桓贪污官粮被揭发，朱元璋严查，牵连数万官员。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingtaizu"
+    ],
+    "rawDate": "1385",
+    "year": 1385,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-taizu"
+    ],
+    "eventIds": [
+      "event:ming-event-guohuan-an"
+    ],
+    "openQuestions": [
+      {
+        "question": "郭桓案一查就是几万人——你觉得查贪官该'查一个办一个'，还是'顺藤摸瓜一锅端'？",
+        "context": "朱元璋选择深挖到底，结果牵连了几万人。",
+        "viewpoints": [
+          "有人说该深挖：贪污都是连成串的，只办一个，其他人还会继续贪。",
+          "有人说会误伤：一锅端牵连太广，难免冤枉好人，办案也该有边界。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-lanyu",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/3",
+    "sourceId": "ming-case-lanyu",
+    "raw": {
+      "id": "ming-case-lanyu",
+      "name": "蓝玉案",
+      "category": "mingchu-siduan",
+      "date": "1393",
+      "summary": "开国大将蓝玉被指控谋反，朱元璋处死他并株连上万名功臣。",
+      "nameOrigin": "以当事人蓝玉（开国名将、凉国公）的名字命名——他被指控谋反，此案因此叫'蓝玉案'。",
+      "background": "太子朱标早逝，皇位要传给年幼的皇太孙朱允炆。开国老将手握重兵、居功自傲，朱元璋担心小皇帝压不住他们。",
+      "people": [
+        {
+          "name": "朱元璋",
+          "role": "皇帝",
+          "note": "处死蓝玉，借机大清洗，为皇太孙扫清障碍。"
+        },
+        {
+          "name": "蓝玉",
+          "role": "被告·开国名将",
+          "note": "捕鱼儿海大破北元的猛将，居功自傲，被指控谋反。"
+        },
+        {
+          "name": "朱标",
+          "role": "背景人物·已故太子",
+          "note": "蓝玉案发生时他已去世，皇位要传给其子朱允炆。"
+        }
+      ],
+      "process": "1393年，蓝玉被指控谋反，朱元璋把他处死，并借机展开大清洗，牵连株连的功臣、官员多达一万五千人，开国老将几乎被一网打尽。",
+      "result": "开国功臣几乎被清理一空，明朝立国时的武将人才损失殆尽。",
+      "impact": "皇太孙的皇位更稳了，但也让朝堂再无人气；与空印、胡惟庸、郭桓三案并称'明初四大案'。",
+      "openQuestions": [
+        {
+          "question": "太子朱标死后，朱元璋接连大杀功臣——你觉得他是真怕谋反，还是为年幼的皇太孙扫清障碍？",
+          "context": "蓝玉案发生时，太子已死，皇位要传给十几岁的皇太孙。",
+          "viewpoints": [
+            "有人说为皇孙铺路：老臣威望太高，小皇帝压不住，不如除掉。",
+            "有人说功劳太高难免招祸：武将居功自傲，自己也不懂收敛。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingtaizu"
+      ]
+    },
+    "title": "蓝玉案",
+    "description": "开国大将蓝玉被指控谋反，朱元璋处死他并株连上万名功臣。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingtaizu"
+    ],
+    "rawDate": "1393",
+    "year": 1393,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-taizu",
+      "person:ming-person-zhu-biao"
+    ],
+    "eventIds": [
+      "event:ming-event-lanyu-an"
+    ],
+    "openQuestions": [
+      {
+        "question": "太子朱标死后，朱元璋接连大杀功臣——你觉得他是真怕谋反，还是为年幼的皇太孙扫清障碍？",
+        "context": "蓝玉案发生时，太子已死，皇位要传给十几岁的皇太孙。",
+        "viewpoints": [
+          "有人说为皇孙铺路：老臣威望太高，小皇帝压不住，不如除掉。",
+          "有人说功劳太高难免招祸：武将居功自傲，自己也不懂收敛。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-tingji",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/4",
+    "sourceId": "ming-case-tingji",
+    "raw": {
+      "id": "ming-case-tingji",
+      "name": "梃击案",
+      "category": "minggong-sandaan",
+      "date": "1615",
+      "summary": "有人持木棍闯进太子宫殿，朝堂大哗，'明宫三大案'第一案。",
+      "nameOrigin": "'梃'在古汉语里就是木棍——张差手持木棍闯入太子宫殿，此案因此叫'梃击案'。",
+      "background": "万历帝宠爱郑贵妃，想立她儿子为太子，却拗不过大臣，只能立长子朱常洛。这就是僵持了十五年的'国本之争'，太子之位一直不稳。",
+      "people": [
+        {
+          "name": "朱常洛",
+          "role": "受害者·太子",
+          "note": "被行凶者闯入宫殿，差点被害，此后更不受父皇待见。"
+        },
+        {
+          "name": "郑贵妃",
+          "role": "被怀疑者·万历宠妃",
+          "note": "最想换太子的人，被怀疑指使，但始终没被证实。"
+        },
+        {
+          "name": "张差",
+          "role": "行凶者",
+          "note": "持木棍闯宫，供词忽疯忽醒，后被草草处死。"
+        },
+        {
+          "name": "王之寀",
+          "role": "主审官",
+          "note": "查出张差供词牵连郑贵妃宫人，让案情大白于朝堂。"
+        }
+      ],
+      "process": "1615年，张差手持木棍闯进太子朱常洛住的慈庆宫，打伤守门太监后被擒。审讯时他一会儿说自己是疯子，一会儿说受小人指使。主审官王之寀查出他供词提到郑贵妃的宫人庞、刘二人，暗示郑贵妃指使，朝堂顿时炸锅。",
+      "result": "郑贵妃吓得向万历哭诉，万历出面只把张差当作疯癫草草处死，案子不了了之，真相再无人追究。",
+      "impact": "太子之争彻底摆上台面，'明宫三大案'由此开始，党争更加激烈，为红丸案、移宫案埋下伏笔。",
+      "openQuestions": [
+        {
+          "question": "张差到底有没有人指使？郑贵妃是主谋、有人借题发挥，还是他真是个疯子？",
+          "context": "张差供词忽疯忽不疯，牵扯到郑贵妃，却很快被处死灭口。",
+          "viewpoints": [
+            "有人说郑贵妃脱不了干系：她最恨太子，宫里也确实有她的人牵连其中。",
+            "有人说是党争工具：案子成了东林党和反对派互相攻击的借口，真相反而没人关心。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "梃击案",
+    "description": "有人持木棍闯进太子宫殿，朝堂大哗，'明宫三大案'第一案。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "rawDate": "1615",
+    "year": 1615,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-guangzong",
+      "person:ming-person-zheng-gueifei",
+      "person:ming-person-zhang-cha",
+      "person:ming-person-wang-zhicao"
+    ],
+    "eventIds": [
+      "event:ming-event-tingji-an"
+    ],
+    "openQuestions": [
+      {
+        "question": "张差到底有没有人指使？郑贵妃是主谋、有人借题发挥，还是他真是个疯子？",
+        "context": "张差供词忽疯忽不疯，牵扯到郑贵妃，却很快被处死灭口。",
+        "viewpoints": [
+          "有人说郑贵妃脱不了干系：她最恨太子，宫里也确实有她的人牵连其中。",
+          "有人说是党争工具：案子成了东林党和反对派互相攻击的借口，真相反而没人关心。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-hongwan",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/5",
+    "sourceId": "ming-case-hongwan",
+    "raw": {
+      "id": "ming-case-hongwan",
+      "name": "红丸案",
+      "category": "minggong-sandaan",
+      "date": "1620",
+      "summary": "光宗吃下'红丸'几天后驾崩，在位仅一个月，'明宫三大案'之一。",
+      "nameOrigin": "光宗病中服下的是红色药丸——'红丸'指的就是这种红色丹药，此案因此得名。",
+      "background": "光宗朱常洛苦等十九年终于即位，却因纵欲过度病倒。此时'国本之争'余波未平，朝中各派都在观望。",
+      "people": [
+        {
+          "name": "朱常洛",
+          "role": "皇帝·受害者",
+          "note": "病中服下红丸，几天后驾崩，在位仅29天。"
+        },
+        {
+          "name": "李可灼",
+          "role": "献药者·鸿胪寺丞",
+          "note": "进献红丸，成为争议焦点。"
+        },
+        {
+          "name": "郑贵妃",
+          "role": "被怀疑者",
+          "note": "她送的宫女服侍光宗，有人怀疑她动了手脚。"
+        }
+      ],
+      "process": "1620年，光宗即位后不久病重。鸿胪寺丞李可灼进献红色药丸，光宗服下后有所好转，再服一颗却一命呜呼。朝臣为红丸是补药还是毒药吵成一团，追责何人始终没有定论。",
+      "result": "光宗暴亡，红丸的真相成为悬案，牵扯的官员有的被贬有的被杀，但没人能说清。",
+      "impact": "刚继位就暴亡，朝廷震动，成为'明宫三大案'之一，党争更烈，也为移宫案和天启朝的政治乱局埋下伏笔。",
+      "openQuestions": [
+        {
+          "question": "吃几颗药人就没了——你觉得这是意外、中毒，还是有人故意害他？",
+          "context": "光宗病重时吃红丸暴毙，查不出真相。",
+          "viewpoints": [
+            "有人说药有问题：红丸是烈性药，重病之人吃了要命。",
+            "有人说有人害他：他挡了很多人的路，死得这么巧，背后有阴谋。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "红丸案",
+    "description": "光宗吃下'红丸'几天后驾崩，在位仅一个月，'明宫三大案'之一。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "rawDate": "1620",
+    "year": 1620,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-guangzong",
+      "person:ming-person-zheng-gueifei"
+    ],
+    "eventIds": [
+      "event:ming-event-hongwan-an"
+    ],
+    "openQuestions": [
+      {
+        "question": "吃几颗药人就没了——你觉得这是意外、中毒，还是有人故意害他？",
+        "context": "光宗病重时吃红丸暴毙，查不出真相。",
+        "viewpoints": [
+          "有人说药有问题：红丸是烈性药，重病之人吃了要命。",
+          "有人说有人害他：他挡了很多人的路，死得这么巧，背后有阴谋。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-yigong",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/6",
+    "sourceId": "ming-case-yigong",
+    "raw": {
+      "id": "ming-case-yigong",
+      "name": "移宫案",
+      "category": "minggong-sandaan",
+      "date": "1620",
+      "summary": "光宗死后，宠妃李选侍赖在乾清宫不肯走，被大臣逼着搬出。",
+      "nameOrigin": "'移宫'就是搬出宫殿——李选侍赖在乾清宫不肯走，大臣逼她'移宫'（搬走），此案因此得名。",
+      "background": "1620年光宗暴亡，年仅十五岁的太子朱由校即将即位。光宗的宠妃李选侍借口照顾小皇帝，赖在乾清宫不肯搬走，想挟持皇帝、把持朝政。",
+      "people": [
+        {
+          "name": "李选侍",
+          "role": "主角·光宗宠妃",
+          "note": "赖在乾清宫想挟持小皇帝，最终被迫搬出。"
+        },
+        {
+          "name": "朱由校",
+          "role": "新皇帝·熹宗",
+          "note": "差点被李选侍挟持，登基后被大臣们护住。"
+        },
+        {
+          "name": "杨涟、左光斗",
+          "role": "东林党大臣",
+          "note": "坚持'天子不能住进妃子的宫殿'，逼李选侍搬走。"
+        }
+      ],
+      "process": "杨涟、左光斗等大臣据理力争，坚持皇帝不能住进妃子的宫殿。李选侍被迫搬出乾清宫，小皇帝顺利亲政。",
+      "result": "李选侍搬出宫，熹宗顺利即位。但后来有人借机攻击大臣逼'移宫'太狠，成了党争的把柄。",
+      "impact": "与梃击案、红丸案并称'明宫三大案'。三案接连发生，明末党争愈演愈烈，为天启朝阉党专权埋下伏笔。",
+      "openQuestions": [
+        {
+          "question": "李选侍只是想照顾小皇帝，大臣却非要把她赶出宫——你觉得是'防患于未然'，还是'欺人太甚'？",
+          "context": "一个妃子想留在宫里，一群大臣坚决不许，吵得不可开交。",
+          "viewpoints": [
+            "有人说该赶：她想挟持皇帝干政，必须把她挡在权力之外。",
+            "有人说太绝：她毕竟是小皇帝的养母，硬逼她走，显得大臣太霸道。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "移宫案",
+    "description": "光宗死后，宠妃李选侍赖在乾清宫不肯走，被大臣逼着搬出。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "rawDate": "1620",
+    "year": 1620,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-person-li-xuanshi",
+      "person:ming-emperor-xizong"
+    ],
+    "eventIds": [
+      "event:ming-event-yigong-an"
+    ],
+    "openQuestions": [
+      {
+        "question": "李选侍只是想照顾小皇帝，大臣却非要把她赶出宫——你觉得是'防患于未然'，还是'欺人太甚'？",
+        "context": "一个妃子想留在宫里，一群大臣坚决不许，吵得不可开交。",
+        "viewpoints": [
+          "有人说该赶：她想挟持皇帝干政，必须把她挡在权力之外。",
+          "有人说太绝：她毕竟是小皇帝的养母，硬逼她走，显得大臣太霸道。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-yuanchonghuan",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/7",
+    "sourceId": "ming-case-yuanchonghuan",
+    "raw": {
+      "id": "ming-case-yuanchonghuan",
+      "name": "袁崇焕案",
+      "category": "mingmo-yuanan",
+      "date": "1630",
+      "summary": "崇祯帝以'通敌'罪名凌迟处死守辽名将袁崇焕，是明末最大冤案之一。",
+      "nameOrigin": "以当事人袁崇焕（守辽名将、蓟辽督师）的名字命名——他因被诬'通敌'处死，此案因此叫'袁崇焕案'。",
+      "background": "明朝在辽东和后金（后来的清朝）连年作战，袁崇焕是少有的能打的名将，曾在宁远大捷中击退努尔哈赤。但崇祯帝多疑，朝中又有政敌散布流言。",
+      "people": [
+        {
+          "name": "袁崇焕",
+          "role": "受害者·蓟辽督师",
+          "note": "宁远大捷的名将，被诬通敌，凌迟处死。"
+        },
+        {
+          "name": "朱由检",
+          "role": "皇帝·崇祯帝",
+          "note": "多疑善变，听信反间计和流言，冤杀良将。"
+        },
+        {
+          "name": "皇太极",
+          "role": "对手·后金大汗",
+          "note": "用反间计散布袁崇焕通敌的消息，让崇祯起疑。"
+        }
+      ],
+      "process": "1629年，皇太极率后金军绕过关宁防线直逼北京，袁崇焕率军千里回援，血战退敌。但皇太极用反间计散布袁崇焕与后金有勾结的谣言，多疑的崇祯帝将他下狱。1630年，袁崇焕被以'通敌'罪名凌迟处死。",
+      "result": "京城百姓不明真相，还争着吃他的肉。直到清朝修《明史》时才为他平反。",
+      "impact": "明朝自毁长城，再无良将能守辽东，关宁防线人心涣散，加速了明朝的灭亡。",
+      "openQuestions": [
+        {
+          "question": "袁崇焕到底冤不冤？",
+          "context": "有人说他是冤枉的忠臣，有人说他确实有失误、跟皇太极有私下接触。",
+          "viewpoints": [
+            "有人说冤：他没有投降，一心守辽，是被谣言和崇祯的多疑害死的。",
+            "有人说不冤：他杀了毛文龙、擅自议和，崇祯有理由怀疑他。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "chongzhen"
+      ]
+    },
+    "title": "袁崇焕案",
+    "description": "崇祯帝以'通敌'罪名凌迟处死守辽名将袁崇焕，是明末最大冤案之一。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:chongzhen"
+    ],
+    "rawDate": "1630",
+    "year": 1630,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-person-yuan-chonghuan",
+      "person:ming-emperor-sizong",
+      "person:ming-person-huang-taiji"
+    ],
+    "eventIds": [
+      "event:ming-event-yuanchonghuan-an"
+    ],
+    "openQuestions": [
+      {
+        "question": "袁崇焕到底冤不冤？",
+        "context": "有人说他是冤枉的忠臣，有人说他确实有失误、跟皇太极有私下接触。",
+        "viewpoints": [
+          "有人说冤：他没有投降，一心守辽，是被谣言和崇祯的多疑害死的。",
+          "有人说不冤：他杀了毛文龙、擅自议和，崇祯有理由怀疑他。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-guoben",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/8",
+    "sourceId": "ming-case-guoben",
+    "raw": {
+      "id": "ming-case-guoben",
+      "name": "国本之争",
+      "category": "qita-zhengzhi",
+      "date": "1586",
+      "summary": "万历想立宠妃儿子为太子，大臣坚持立长子，僵持十五年。",
+      "nameOrigin": "'国本'指的就是皇位继承人（太子）——立谁是太子，是国家的根本大事，这场关于'国本'的争论因此得名。",
+      "background": "万历帝宠爱郑贵妃，想立她儿子朱常洵为太子。而大臣坚持'有嫡立嫡，无嫡立长'，要立长子朱常洛。皇帝和文官集团僵住了。",
+      "people": [
+        {
+          "name": "朱翊钧",
+          "role": "皇帝·万历帝",
+          "note": "想按自己心意立宠妃之子，被大臣阻拦，索性摆烂不上朝。"
+        },
+        {
+          "name": "朱常洛",
+          "role": "太子·受害者",
+          "note": "万历长子，苦等十九年才被立为太子，不受宠爱。"
+        },
+        {
+          "name": "郑贵妃",
+          "role": "万历宠妃",
+          "note": "力推自己的儿子当太子，是争议的中心。"
+        }
+      ],
+      "process": "从1586年起，万历帝想立郑贵妃之子为太子，大臣们坚持立长子朱常洛。双方僵持十五年，朝臣分成两派互相攻击，皇帝和大臣彻底闹翻。",
+      "result": "1601年，万历帝终于妥协，立朱常洛为太子。但这场拉锯耗尽了君臣信任，万历从此消极怠工、长期不上朝。",
+      "impact": "朝堂党争愈演愈烈，明朝中后期政治瘫痪的起点；也为后来的梃击案、红丸案、移宫案埋下伏笔。",
+      "openQuestions": [
+        {
+          "question": "皇帝想按自己的心意选太子，大臣非要按规矩来——你觉得谁该说了算？",
+          "context": "一边是皇帝的心愿，一边是朝廷的规矩。",
+          "viewpoints": [
+            "有人说该听皇帝的：天下是他的，儿子也是他的。",
+            "有人说该守规矩：规矩乱一次，天下就乱一次，太子必须名正言顺。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "wanli"
+      ]
+    },
+    "title": "国本之争",
+    "description": "万历想立宠妃儿子为太子，大臣坚持立长子，僵持十五年。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:wanli"
+    ],
+    "rawDate": "1586",
+    "year": 1586,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-shenzong",
+      "person:ming-emperor-guangzong",
+      "person:ming-person-zheng-gueifei"
+    ],
+    "eventIds": [
+      "event:ming-event-guoben"
+    ],
+    "openQuestions": [
+      {
+        "question": "皇帝想按自己的心意选太子，大臣非要按规矩来——你觉得谁该说了算？",
+        "context": "一边是皇帝的心愿，一边是朝廷的规矩。",
+        "viewpoints": [
+          "有人说该听皇帝的：天下是他的，儿子也是他的。",
+          "有人说该守规矩：规矩乱一次，天下就乱一次，太子必须名正言顺。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-yandang-donglin",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/9",
+    "sourceId": "ming-case-yandang-donglin",
+    "raw": {
+      "id": "ming-case-yandang-donglin",
+      "name": "阉党与东林党之争",
+      "category": "qita-zhengzhi",
+      "date": "1621",
+      "summary": "东林党人主导朝政，魏忠贤联合阉党反扑，最终清洗东林党，是明末党争最惨烈的一页。",
+      "nameOrigin": "东林党得名于东林书院（无锡讲学议政的书院）；阉党得名于'阉'（太监）——依附太监魏忠贤的官员被对手称为'阉党'。两派之争因此得名。",
+      "background": "明朝后期，官员按观点结党。东林党是一群讲气节、批评朝政的文官，天启初年拥立熹宗后一度主导朝政。魏忠贤则联合被东林党排挤的官员，结成'阉党'。",
+      "people": [
+        {
+          "name": "魏忠贤",
+          "role": "阉党之首·太监",
+          "note": "执掌东厂，联合阉党打压东林党，清洗朝廷。"
+        },
+        {
+          "name": "杨涟",
+          "role": "东林党领袖",
+          "note": "上疏弹劾魏忠贤二十四大罪，被下诏狱折磨致死。"
+        },
+        {
+          "name": "左光斗",
+          "role": "东林党骨干",
+          "note": "与杨涟一同弹劾魏忠贤，死于诏狱。"
+        },
+        {
+          "name": "高攀龙",
+          "role": "东林书院领袖",
+          "note": "被阉党追捕前投水自尽。"
+        }
+      ],
+      "process": "1624年，杨涟上疏弹劾魏忠贤二十四大罪，反被魏忠贤诬陷。1625年魏忠贤大兴冤狱，杨涟、左光斗被抓进诏狱，受尽酷刑而死，高攀龙投水自尽，无数东林官员被罢官流放。",
+      "result": "东林党几乎被一网打尽，朝廷里正直敢言的官员所剩无几。",
+      "impact": "党派互相攻击成了常态，明朝政治彻底走向内耗，为亡国埋下伏笔。",
+      "openQuestions": [
+        {
+          "question": "东林党和阉党斗得你死我活——你觉得'结党'这件事，到底是让朝廷更清明，还是更混乱？",
+          "context": "东林党人觉得自己是好人，阉党觉得自己被排挤才反击，两边都认为自己在'斗坏人'。",
+          "viewpoints": [
+            "有人说结党有其必要：一个人斗不过一群人，好人也要抱团。",
+            "有人说一结党就变味：本来对事不对人，一党争就成了对人不对事。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "阉党与东林党之争",
+    "description": "东林党人主导朝政，魏忠贤联合阉党反扑，最终清洗东林党，是明末党争最惨烈的一页。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "rawDate": "1621",
+    "year": 1621,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-person-wei-zhongxian",
+      "person:ming-person-yang-lian",
+      "person:ming-person-zuo-guangdou",
+      "person:ming-person-gao-panlong"
+    ],
+    "eventIds": [
+      "event:ming-event-yandang-donglin"
+    ],
+    "openQuestions": [
+      {
+        "question": "东林党和阉党斗得你死我活——你觉得'结党'这件事，到底是让朝廷更清明，还是更混乱？",
+        "context": "东林党人觉得自己是好人，阉党觉得自己被排挤才反击，两边都认为自己在'斗坏人'。",
+        "viewpoints": [
+          "有人说结党有其必要：一个人斗不过一群人，好人也要抱团。",
+          "有人说一结党就变味：本来对事不对人，一党争就成了对人不对事。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-duomen",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/10",
+    "sourceId": "ming-case-duomen",
+    "raw": {
+      "id": "ming-case-duomen",
+      "name": "夺门之变",
+      "category": "qita-zhengzhi",
+      "date": "1457",
+      "summary": "太上皇英宗趁弟弟病重发动政变，靠'夺门'抢回皇位。",
+      "nameOrigin": "政变当晚，石亨等人趁夜用斧头砍开宫门，把英宗簇拥上殿——皇位是靠夜里'夺门'（砍开宫门）抢回来的，因此叫'夺门之变'。",
+      "background": "土木堡之变后，英宗被瓦剌俘虏又被放回，当了七年太上皇，一直被软禁在南宫（今北京故宫以南）。1457年，弟弟景泰帝病重，武将石亨、太监曹吉祥等人密谋拥立英宗复位。",
+      "people": [
+        {
+          "name": "朱祁镇",
+          "role": "太上皇·英宗",
+          "note": "被软禁七年，趁弟弟病重复位。"
+        },
+        {
+          "name": "朱祁钰",
+          "role": "皇帝·景泰帝",
+          "note": "病重之际被哥哥夺回皇位，不久去世。"
+        },
+        {
+          "name": "石亨、曹吉祥",
+          "role": "密谋者",
+          "note": "趁夜砍开宫门，拥立英宗复位。"
+        },
+        {
+          "name": "于谦",
+          "role": "受害者·功臣",
+          "note": "北京保卫战的大功臣，英宗复位后被杀。"
+        }
+      ],
+      "process": "1457年正月，石亨等人趁景泰帝病重，深夜用斧头砍开长安门，把英宗簇拥上殿，宣布复位，改元天顺。第二天就杀了力主抗敌的功臣于谦。",
+      "result": "英宗重新当上皇帝，景泰帝不久去世，于谦含冤而死。",
+      "impact": "皇位又回到英宗手里，忠臣于谦含冤而死，明朝政治内斗的阴影更深了。",
+      "openQuestions": [
+        {
+          "question": "英宗复位后第一件事就是杀于谦——为什么他要杀大功臣？",
+          "context": "于谦拥立新君、保卫北京，是当时的头号功臣。",
+          "viewpoints": [
+            "有人说英宗记恨：于谦当初拥立弟弟，让被俘归来的他成了'多余的人'。",
+            "有人说身不由己：石亨等人怕于谦拦路，必须除掉他。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "夺门之变",
+    "description": "太上皇英宗趁弟弟病重发动政变，靠'夺门'抢回皇位。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "rawDate": "1457",
+    "year": 1457,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-yingzong",
+      "person:ming-emperor-daizong",
+      "person:ming-person-yu-qian"
+    ],
+    "eventIds": [
+      "event:ming-event-duomen"
+    ],
+    "openQuestions": [
+      {
+        "question": "英宗复位后第一件事就是杀于谦——为什么他要杀大功臣？",
+        "context": "于谦拥立新君、保卫北京，是当时的头号功臣。",
+        "viewpoints": [
+          "有人说英宗记恨：于谦当初拥立弟弟，让被俘归来的他成了'多余的人'。",
+          "有人说身不由己：石亨等人怕于谦拦路，必须除掉他。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:ming-case-renyin",
+    "scope": "ming",
+    "origin": "data/cases/cases.json#/cases/11",
+    "sourceId": "ming-case-renyin",
+    "raw": {
+      "id": "ming-case-renyin",
+      "name": "壬寅宫变",
+      "category": "qita-zhengzhi",
+      "date": "1542",
+      "summary": "宫女们想勒死嘉靖帝，他侥幸逃过一劫，此案震动朝野。",
+      "nameOrigin": "这年按干支纪年是壬寅年，又发生在皇宫里，因此叫'壬寅宫变'。",
+      "background": "嘉靖帝沉迷道教，让宫女们日夜为他炼丹药、采集露水，宫女们不堪折磨，动了杀心。",
+      "people": [
+        {
+          "name": "朱厚熜",
+          "role": "皇帝·嘉靖帝",
+          "note": "差点被宫女勒死，逃过一劫后更迷信道教。"
+        },
+        {
+          "name": "杨金英等宫女",
+          "role": "行凶者",
+          "note": "十六名宫女趁他熟睡动手，事败后全部被凌迟处死。"
+        }
+      ],
+      "process": "1542年，十六名宫女趁嘉靖熟睡，用黄绫布勒他的脖子。慌乱中布条打了个死结，勒不死人，有宫女害怕去告密，嘉靖才逃过一劫。事后宫女全部被处死。",
+      "result": "十六名宫女被凌迟处死，嘉靖从此搬到西苑（今北京中南海一带），不再回大内居住。",
+      "impact": "嘉靖更加迷信道教，长期不上朝，朝政渐渐被严嵩把持，成为嘉靖朝由盛转衰的节点。",
+      "openQuestions": [
+        {
+          "question": "宫女们冒着灭族的风险去杀皇帝——你觉得她们是'大逆不道'，还是被逼到了绝路？",
+          "context": "宫女们日夜为皇帝炼丹采露，受尽折磨。",
+          "viewpoints": [
+            "有人说大逆不道：杀皇帝是造反，无论如何都不该。",
+            "有人说被逼无奈：皇帝把她们当牲口使，反抗是走投无路。"
+          ]
+        }
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "壬寅宫变",
+    "description": "宫女们想勒死嘉靖帝，他侥幸逃过一劫，此案震动朝野。",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "rawDate": "1542",
+    "year": 1542,
+    "dynastyId": "dynasty:ming",
+    "personIds": [
+      "person:ming-emperor-shizong"
+    ],
+    "eventIds": [
+      "event:ming-event-renyin"
+    ],
+    "openQuestions": [
+      {
+        "question": "宫女们冒着灭族的风险去杀皇帝——你觉得她们是'大逆不道'，还是被逼到了绝路？",
+        "context": "宫女们日夜为皇帝炼丹采露，受尽折磨。",
+        "viewpoints": [
+          "有人说大逆不道：杀皇帝是造反，无论如何都不该。",
+          "有人说被逼无奈：皇帝把她们当牲口使，反抗是走投无路。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:jin-case-bawang",
+    "scope": "jin",
+    "origin": "data/jin/cases.json#/cases/0",
+    "sourceId": "jin-case-bawang",
+    "raw": {
+      "id": "jin-case-bawang",
+      "name": "八王之乱：第一刀是谁捅的",
+      "category": "jin-clan",
+      "date": "291-306",
+      "summary": "十六年里八个宗王轮番起兵，把西晋的中央军、财政与人口一起打空。可这场大乱并不是从「有人想当皇帝」开始的。",
+      "nameOrigin": "《晋书》把汝南王亮、楚王玮、赵王伦、齐王冏、长沙王乂、成都王颖、河间王颙、东海王越八人合为一传，后世遂称「八王之乱」。",
+      "background": "武帝 277 年使诸王就国置军，大国三军五千人，又让诸王都督所在州郡军事。惠帝即位后，外戚杨骏辅政，贾后与宗室都想分权。中央没有一个能压住各方的力量。",
+      "people": [
+        {
+          "name": "贾南风",
+          "role": "惠帝皇后",
+          "note": "291 年诛杨骏，是这场乱局的第一刀。"
+        },
+        {
+          "name": "司马亮",
+          "role": "汝南王",
+          "note": "与卫瓘同被贾后借楚王之手杀掉。"
+        },
+        {
+          "name": "司马玮",
+          "role": "楚王",
+          "note": "执行者，随即被以「矫诏」处死。"
+        },
+        {
+          "name": "司马伦",
+          "role": "赵王",
+          "note": "301 年废惠帝自立，开了宗王篡位的先例。"
+        },
+        {
+          "name": "司马越",
+          "role": "东海王",
+          "note": "最后赢家，307 年惠帝崩后独掌朝政。"
+        }
+      ],
+      "process": "291 年贾后诛杨骏、杀司马亮与卫瓘、处死司马玮，中枢三股力量同归于尽。300 年她废杀太子，赵王伦以「为太子报仇」入宫，杀贾后、废惠帝自立。齐王冏、成都王颖、河间王颙起兵讨伦，惠帝复位。此后诸王为争「挟天子」之位互相攻伐，洛阳、邺城、长安反复易手，惠帝被挟播迁。306 年司马越迎帝还洛，307 年惠帝崩。",
+      "result": "八王中七人被杀或败死，司马越成为最后的执政者。西晋中央军在内战中被消耗殆尽，国库空虚、户口锐减。",
+      "impact": "十年后洛阳在永嘉之乱中陷落。西晋不是被外族一击而亡，而是在内战里先把自己打空了。",
+      "sources": [
+        "jinshu",
+        "zitongjian",
+        "zhongguotongshi"
+      ],
+      "openQuestions": [
+        {
+          "question": "八王之乱的第一责任者，是贾后、武帝，还是分封制度？",
+          "context": "贾后动了第一刀，武帝给了诸王兵权，制度让每一次宫廷政变都能升级为战争。",
+          "viewpoints": [
+            "贾后：她杀杨骏、杀二王、废太子，一步步把宫廷矛盾推向宗室。",
+            "武帝：分封置军是结构性错误，换一个皇后也迟早出事。",
+            "制度：西晋没有能约束宗王的中央军与财政，谁进洛阳谁就能挟天子。"
+          ]
+        },
+        {
+          "question": "司马越赢了内战，为什么反而亡了西晋？",
+          "context": "他掌权后排除异己、把精锐带出洛阳，311 年自己病死、大军在宁平城被歼。",
+          "viewpoints": [
+            "内耗未尽：赢家也要继续清洗，中央始终没有恢复。",
+            "战略失误：把仅存的中央军带离首都，等于把洛阳直接交给刘曜。"
+          ]
+        }
+      ]
+    },
+    "title": "八王之乱：第一刀是谁捅的",
+    "description": "十六年里八个宗王轮番起兵，把西晋的中央军、财政与人口一起打空。可这场大乱并不是从「有人想当皇帝」开始的。",
+    "sourceIds": [
+      "source:jinshu",
+      "source:zitongjian",
+      "source:zhongguotongshi"
+    ],
+    "rawDate": "291-306",
+    "year": 291,
+    "endYear": 306,
+    "dynastyId": "dynasty:jin",
+    "personIds": [
+      "person:jin-p-jiananfeng"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "八王之乱的第一责任者，是贾后、武帝，还是分封制度？",
+        "context": "贾后动了第一刀，武帝给了诸王兵权，制度让每一次宫廷政变都能升级为战争。",
+        "viewpoints": [
+          "贾后：她杀杨骏、杀二王、废太子，一步步把宫廷矛盾推向宗室。",
+          "武帝：分封置军是结构性错误，换一个皇后也迟早出事。",
+          "制度：西晋没有能约束宗王的中央军与财政，谁进洛阳谁就能挟天子。"
+        ]
+      },
+      {
+        "question": "司马越赢了内战，为什么反而亡了西晋？",
+        "context": "他掌权后排除异己、把精锐带出洛阳，311 年自己病死、大军在宁平城被歼。",
+        "viewpoints": [
+          "内耗未尽：赢家也要继续清洗，中央始终没有恢复。",
+          "战略失误：把仅存的中央军带离首都，等于把洛阳直接交给刘曜。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:jin-case-roumi",
+    "scope": "jin",
+    "origin": "data/jin/cases.json#/cases/1",
+    "sourceId": "jin-case-roumi",
+    "raw": {
+      "id": "jin-case-roumi",
+      "name": "「何不食肉糜」：惠帝是真傻还是被架空",
+      "category": "jin-court",
+      "date": "290-307",
+      "summary": "一句「何不食肉糜」让司马衷成了千年的笑话。但同一本《晋书》里，他也在位十六年、从未真正发过一道自己的诏令。",
+      "nameOrigin": "《晋书·惠帝纪》：天下荒乱，百姓饿死，帝曰「何不食肉糜？」",
+      "background": "惠帝为武帝次子，九岁立为太子，朝臣卫瓘、和峤都曾委婉进言太子不堪政事。武帝以密封疑事试之，答卷实由东宫僚属代作。即位后杨骏辅政，次年贾后夺权。",
+      "people": [
+        {
+          "name": "司马衷",
+          "role": "惠帝",
+          "note": "在位十六年，从未亲政。"
+        },
+        {
+          "name": "贾南风",
+          "role": "皇后",
+          "note": "实际执政者，元康年间朝政出于其手。"
+        },
+        {
+          "name": "张华",
+          "role": "司空",
+          "note": "元康年间主持日常政务的能臣。"
+        },
+        {
+          "name": "卫瓘",
+          "role": "太保",
+          "note": "曾抚武帝座曰「此座可惜」，暗示太子不慧。"
+        }
+      ],
+      "process": "290 年即位后，诏令多出杨骏、贾后之手；291 年后贾后专断，张华等处理政务；300 年贾后杀太子，赵王伦入宫，惠帝被废、复位、挟迁，全程没有独立决策的记录。",
+      "result": "惠帝在八王之乱中被诸王当作「合法性印章」轮流挟持，307 年崩，死因不明。",
+      "impact": "「何不食肉糜」成为后世批评君主脱离现实的标准典故，也让西晋之亡被简化成「傻子皇帝」的故事。",
+      "sources": [
+        "jinshu",
+        "zitongjian"
+      ],
+      "openQuestions": [
+        {
+          "question": "这句话能证明惠帝智力低下吗？",
+          "context": "史书记他「不慧」，也记他能照稿答问、能在战乱中保命；「肉糜」之问出自哪一年、是否原话，都没有旁证。",
+          "viewpoints": [
+            "能：朝臣与武帝都私下承认，不是孤证。",
+            "不能：一句转述不足以判断智力，更可能是「不知民间饥荒」的常识缺失。"
+          ]
+        },
+        {
+          "question": "把西晋之亡归因于「傻皇帝」，是否掩盖了真正的问题？",
+          "context": "分封置军、门阀占田、中央军虚弱，这些结构问题不会因换一个聪明的皇帝而消失。",
+          "viewpoints": [
+            "掩盖了：制度与利益结构才是主因。",
+            "没掩盖：「皇帝不能决策」本身就是制度失效的表现。"
+          ]
+        }
+      ]
+    },
+    "title": "「何不食肉糜」：惠帝是真傻还是被架空",
+    "description": "一句「何不食肉糜」让司马衷成了千年的笑话。但同一本《晋书》里，他也在位十六年、从未真正发过一道自己的诏令。",
+    "sourceIds": [
+      "source:jinshu",
+      "source:zitongjian"
+    ],
+    "rawDate": "290-307",
+    "year": 290,
+    "endYear": 307,
+    "dynastyId": "dynasty:jin",
+    "personIds": [
+      "person:jin-emp-simazhong",
+      "person:jin-p-jiananfeng"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "这句话能证明惠帝智力低下吗？",
+        "context": "史书记他「不慧」，也记他能照稿答问、能在战乱中保命；「肉糜」之问出自哪一年、是否原话，都没有旁证。",
+        "viewpoints": [
+          "能：朝臣与武帝都私下承认，不是孤证。",
+          "不能：一句转述不足以判断智力，更可能是「不知民间饥荒」的常识缺失。"
+        ]
+      },
+      {
+        "question": "把西晋之亡归因于「傻皇帝」，是否掩盖了真正的问题？",
+        "context": "分封置军、门阀占田、中央军虚弱，这些结构问题不会因换一个聪明的皇帝而消失。",
+        "viewpoints": [
+          "掩盖了：制度与利益结构才是主因。",
+          "没掩盖：「皇帝不能决策」本身就是制度失效的表现。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:jin-case-wangma",
+    "scope": "jin",
+    "origin": "data/jin/cases.json#/cases/2",
+    "sourceId": "jin-case-wangma",
+    "raw": {
+      "id": "jin-case-wangma",
+      "name": "王与马共天下：东晋为什么是门阀共治",
+      "category": "jin-clan",
+      "date": "317-420",
+      "summary": "司马睿能在江左立国，靠的是琅琊王氏与江东世族；代价是此后一百年，皇权始终要在几家大门阀之间找平衡。",
+      "nameOrigin": "《晋书·王敦传》载当时人语：「王与马，共天下。」",
+      "background": "永嘉之乱后中原士族南渡，侨姓与吴姓世族在江左合流。司马睿本人无兵无地，王导主政、王敦掌兵，顾荣、贺循等吴姓领袖归附，东晋才站住脚。",
+      "people": [
+        {
+          "name": "司马睿",
+          "role": "晋元帝",
+          "note": "立国者，但兵权与财政都依赖世族。"
+        },
+        {
+          "name": "王导",
+          "role": "丞相",
+          "note": "以「宽和」调和侨吴，是东晋前期最稳定的执政者。"
+        },
+        {
+          "name": "王敦",
+          "role": "荆州刺史",
+          "note": "掌上游兵权，322 年、324 年两次起兵。"
+        },
+        {
+          "name": "谢安",
+          "role": "司徒",
+          "note": "陈郡谢氏，淝水之战后成为新的平衡者。"
+        },
+        {
+          "name": "桓温",
+          "role": "大司马",
+          "note": "谯国桓氏，以军功挑战皇权，废立皇帝。"
+        }
+      ],
+      "process": "317-322 年王导主政、王敦掌兵；322 年王敦起兵、元帝受制而崩；324 年明帝收回王氏兵权，但王导仍为相；327 年苏峻之乱后，庾氏、郗氏、陶氏轮流执政；347 年后桓温崛起，371 年废海西公；383 年谢氏以淝水之功掌权；396 年后司马道子、元显专权，孙恩、桓玄、刘裕相继而起。",
+      "result": "东晋皇权始终没有建立独立的军事与财政基础，门阀通过「出镇＋入相」轮流执政，直到刘裕以寒门军功终结这套结构。",
+      "impact": "「共天下」成为理解东晋政治的关键：它既是立国条件，也是百年内耗的根源。",
+      "sources": [
+        "jinshu",
+        "zitongjian",
+        "zhongguotongshi"
+      ],
+      "openQuestions": [
+        {
+          "question": "门阀共治是东晋的稳定器，还是衰亡的原因？",
+          "context": "它避免了单一权臣立即篡位，却让中央无法集中资源北伐。",
+          "viewpoints": [
+            "稳定器：几家互相牵制，皇位反而比单一权臣时代更安全。",
+            "衰亡原因：财政兵源分散，北伐屡屡因内斗功败垂成。"
+          ]
+        },
+        {
+          "question": "刘裕代晋，是终结门阀还是继承门阀逻辑？",
+          "context": "他出身寒门、以军功上台，但称帝后仍与世族共治，且杀旧君开南朝恶例。",
+          "viewpoints": [
+            "终结：北府兵与寒门军功集团取代了门阀掌兵。",
+            "继承：换了家族，仍是「兵权在手者执政」的同一套逻辑。"
+          ]
+        }
+      ]
+    },
+    "title": "王与马共天下：东晋为什么是门阀共治",
+    "description": "司马睿能在江左立国，靠的是琅琊王氏与江东世族；代价是此后一百年，皇权始终要在几家大门阀之间找平衡。",
+    "sourceIds": [
+      "source:jinshu",
+      "source:zitongjian",
+      "source:zhongguotongshi"
+    ],
+    "rawDate": "317-420",
+    "year": 317,
+    "endYear": 420,
+    "dynastyId": "dynasty:jin",
+    "personIds": [
+      "person:jin-emp-simarui",
+      "person:jin-p-wangdao",
+      "person:jin-p-wangdun",
+      "person:jin-p-xiean",
+      "person:jin-p-huanwen"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "门阀共治是东晋的稳定器，还是衰亡的原因？",
+        "context": "它避免了单一权臣立即篡位，却让中央无法集中资源北伐。",
+        "viewpoints": [
+          "稳定器：几家互相牵制，皇位反而比单一权臣时代更安全。",
+          "衰亡原因：财政兵源分散，北伐屡屡因内斗功败垂成。"
+        ]
+      },
+      {
+        "question": "刘裕代晋，是终结门阀还是继承门阀逻辑？",
+        "context": "他出身寒门、以军功上台，但称帝后仍与世族共治，且杀旧君开南朝恶例。",
+        "viewpoints": [
+          "终结：北府兵与寒门军功集团取代了门阀掌兵。",
+          "继承：换了家族，仍是「兵权在手者执政」的同一套逻辑。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:jin-case-feishui",
+    "scope": "jin",
+    "origin": "data/jin/cases.json#/cases/3",
+    "sourceId": "jin-case-feishui",
+    "raw": {
+      "id": "jin-case-feishui",
+      "name": "淝水八万破百万：侥幸还是必然",
+      "category": "jin-war",
+      "date": "383",
+      "summary": "八万北府兵击溃号称百万的前秦大军，这一战让「以少胜多」有了标准案例，也留下一个老问题：秦军到底为什么退？",
+      "nameOrigin": "淝水，今安徽寿县东南的东淝河一段，383 年两军在此决战。",
+      "background": "苻坚 376 年统一北方，383 年征发各族兵员南下，号称百万，实际到达前线的约三十万；东晋以谢玄北府兵八万迎击。",
+      "people": [
+        {
+          "name": "谢安",
+          "role": "征讨大都督",
+          "note": "坐镇建康调度，战后「小儿辈遂已破贼」。"
+        },
+        {
+          "name": "谢玄",
+          "role": "前锋都督",
+          "note": "率北府兵渡淝水击秦军。"
+        },
+        {
+          "name": "刘牢之",
+          "role": "北府兵将领",
+          "note": "洛涧一战破秦军前锋，斩梁成。"
+        },
+        {
+          "name": "苻坚",
+          "role": "前秦天王",
+          "note": "登寿阳城望八公山，草木皆以为晋兵。"
+        },
+        {
+          "name": "朱序",
+          "role": "前秦尚书·晋旧将",
+          "note": "阵后大呼「秦兵败矣」，加速秦军崩溃。"
+        }
+      ],
+      "process": "383 年八月苻坚南下，前锋至寿阳。刘牢之率北府兵渡洛涧破秦军梁成部。两军对峙淝水，晋军请秦军稍退以便渡河决战，苻坚欲趁晋军半渡击之，遂下令退阵。秦军多族拼凑、号令不一，退阵变成了溃退；朱序在阵后大呼，全线崩溃。苻坚中箭，单骑逃回淮北。",
+      "result": "前秦主力溃散，苻坚两年后被姚苌所杀，北方重新分裂；东晋保住江左，南北对峙延续两百年。",
+      "impact": "「草木皆兵」「风声鹤唳」成为成语；此战也被视为东晋立国以来最成功的一次防御战。",
+      "sources": [
+        "jinshu",
+        "zitongjian",
+        "zhongguotongshi"
+      ],
+      "openQuestions": [
+        {
+          "question": "秦军之败，主因是「退阵」的战术失误，还是内部离心？",
+          "context": "退阵令本身可以理解，但各族军队号令不一，一退即散；朱序的呼喊只是加速。",
+          "viewpoints": [
+            "战术失误：不该在敌前退阵，给对手可乘之机。",
+            "内部离心：鲜卑、羌、汉各族本就不愿为苻坚死战，退阵只是导火索。"
+          ]
+        },
+        {
+          "question": "东晋的胜利，是北府兵的战力，还是谢安的调度？",
+          "context": "北府兵训练有素、洛涧首战告捷；谢安坐镇建康，前方由谢玄、谢石执行。",
+          "viewpoints": [
+            "北府兵：八万精兵是硬实力，洛涧已证明战力差距。",
+            "谢安：能在朝中压住和战之争、让前线放手打，才是关键。"
+          ]
+        }
+      ]
+    },
+    "title": "淝水八万破百万：侥幸还是必然",
+    "description": "八万北府兵击溃号称百万的前秦大军，这一战让「以少胜多」有了标准案例，也留下一个老问题：秦军到底为什么退？",
+    "sourceIds": [
+      "source:jinshu",
+      "source:zitongjian",
+      "source:zhongguotongshi"
+    ],
+    "rawDate": "383",
+    "year": 383,
+    "dynastyId": "dynasty:jin",
+    "personIds": [
+      "person:jin-p-xiean",
+      "person:jin-p-xiexuan",
+      "person:jin-p-fujian"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "秦军之败，主因是「退阵」的战术失误，还是内部离心？",
+        "context": "退阵令本身可以理解，但各族军队号令不一，一退即散；朱序的呼喊只是加速。",
+        "viewpoints": [
+          "战术失误：不该在敌前退阵，给对手可乘之机。",
+          "内部离心：鲜卑、羌、汉各族本就不愿为苻坚死战，退阵只是导火索。"
+        ]
+      },
+      {
+        "question": "东晋的胜利，是北府兵的战力，还是谢安的调度？",
+        "context": "北府兵训练有素、洛涧首战告捷；谢安坐镇建康，前方由谢玄、谢石执行。",
+        "viewpoints": [
+          "北府兵：八万精兵是硬实力，洛涧已证明战力差距。",
+          "谢安：能在朝中压住和战之争、让前线放手打，才是关键。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:qin-case-shaqiu",
+    "scope": "qin",
+    "origin": "data/qin/cases.json#/cases/0",
+    "sourceId": "qin-case-shaqiu",
+    "raw": {
+      "id": "qin-case-shaqiu",
+      "name": "沙丘之变",
+      "category": "court",
+      "date": "-210",
+      "summary": "始皇崩于沙丘，赵高扣下玺书，说动李斯矫诏立胡亥、赐死扶苏，秦的继承秩序在一夜之间被改写。",
+      "nameOrigin": "事发于沙丘平台（今河北广宗），故称沙丘之变。",
+      "background": "前210年始皇第五次东巡，随行者有少子胡亥、丞相李斯、中车府令赵高。始皇病重时赐扶苏玺书「以兵属蒙恬，与丧会咸阳而葬」，书未发而崩。",
+      "people": [
+        {
+          "name": "赵高",
+          "role": "中车府令",
+          "note": "掌符玺，扣下赐扶苏的书，首先发难。"
+        },
+        {
+          "name": "李斯",
+          "role": "丞相",
+          "note": "被赵高以「扶苏即位必用蒙恬」说动，参与矫诏。"
+        },
+        {
+          "name": "胡亥",
+          "role": "少子",
+          "note": "随行之子，被立为太子，后即位为二世。"
+        }
+      ],
+      "process": "赵高先说服胡亥，再以利害动李斯：扶苏即位，蒙恬必为丞相，君侯终不怀通侯之印归乡里。李斯动摇，三人秘不发丧，置始皇于辒辌车，以鲍鱼乱臭。另作诏书赐扶苏、蒙恬死。扶苏得书即自杀，蒙恬疑而不从，被囚于阳周。",
+      "result": "胡亥即位为二世；扶苏死、蒙恬死；始皇诸子 later 被大规模清洗。",
+      "impact": "秦的继承在最关键节点上被私相授受，二世政权缺乏合法性，三年而亡。此后「沙丘」成为中国政治史上「矫诏夺位」的代名词。",
+      "sources": [
+        "shiji"
+      ],
+      "openQuestions": [
+        {
+          "question": "如果扶苏不死，秦还会三年而亡吗？",
+          "context": "扶苏素得人心，又与蒙恬拥兵三十万于上郡。陈胜起兵时即以「扶苏」为号召，说明其声望仍在。",
+          "viewpoints": [
+            "可能不会亡得这么快：扶苏宽仁，会修正始皇的急政，至少能稳住关中与北边军队。",
+            "未必能救：秦的制度性徭役与六国旧贵族的复国冲动仍在，换一个皇帝只能延寿，不能根治。"
+          ]
+        }
+      ]
+    },
+    "title": "沙丘之变",
+    "description": "始皇崩于沙丘，赵高扣下玺书，说动李斯矫诏立胡亥、赐死扶苏，秦的继承秩序在一夜之间被改写。",
+    "sourceIds": [
+      "source:shiji"
+    ],
+    "rawDate": "-210",
+    "year": -210,
+    "dynastyId": "dynasty:qin",
+    "personIds": [
+      "person:qin-p-zhaogao",
+      "person:qin-p-lisi",
+      "person:qin-emp-ershi"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "如果扶苏不死，秦还会三年而亡吗？",
+        "context": "扶苏素得人心，又与蒙恬拥兵三十万于上郡。陈胜起兵时即以「扶苏」为号召，说明其声望仍在。",
+        "viewpoints": [
+          "可能不会亡得这么快：扶苏宽仁，会修正始皇的急政，至少能稳住关中与北边军队。",
+          "未必能救：秦的制度性徭役与六国旧贵族的复国冲动仍在，换一个皇帝只能延寿，不能根治。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:qin-case-fenshu",
+    "scope": "qin",
+    "origin": "data/qin/cases.json#/cases/1",
+    "sourceId": "qin-case-fenshu",
+    "raw": {
+      "id": "qin-case-fenshu",
+      "name": "焚书坑儒",
+      "category": "thought",
+      "date": "-213--212",
+      "summary": "前213年焚诗书百家语，前212年坑术士四百六十余人，成为秦政「以吏为师」的极端注脚。",
+      "nameOrigin": "两事相连，后世合称「焚书坑儒」；《史记》原文于前212年作「坑术士」。",
+      "background": "始皇三十四年，置酒咸阳宫，博士七十人前为寿。仆射周青臣颂郡县之便，博士淳于越则主张师古、封子弟，认为「事不师古而能长久者，非所闻也」。",
+      "people": [
+        {
+          "name": "李斯",
+          "role": "丞相",
+          "note": "斥淳于越「不师今而学古」，请下令焚书。"
+        },
+        {
+          "name": "淳于越",
+          "role": "博士",
+          "note": "主张恢复分封，引发廷议。"
+        },
+        {
+          "name": "侯生、卢生",
+          "role": "方士",
+          "note": "求仙药不成而亡去，触发坑术士。"
+        }
+      ],
+      "process": "李斯请：史官非秦记皆烧；非博士官所职，天下敢有藏诗书百家语者，悉诣守尉杂烧；有敢偶语诗书者弃市，以古非今者族。制曰「可」。次年，侯生、卢生求药无验又讥议始皇，亡去。始皇怒，令御史案问，诸生转相告引，犯禁者四百六十余人皆坑之咸阳。",
+      "result": "民间诗书几乎绝迹，秦博士官所藏 later 亦毁于战火；汉初经学只能靠口传与壁藏重建。",
+      "impact": "思想统一被推到极端，秦失去士人支持；「焚书坑儒」成为历代批评文化专制的固定典故。",
+      "sources": [
+        "shiji"
+      ],
+      "openQuestions": [
+        {
+          "question": "焚书的损失到底有多大？",
+          "context": "秦博士官仍藏诗书，真正的大毁灭发生在项羽烧咸阳宫；但民间私藏被禁，传承链条已断。",
+          "viewpoints": [
+            "政策本身即灾难：禁民间私藏、禁以古非今，等于切断学术的民间土壤，博士官藏书本就不是公共传播。",
+            "战火才是主因：咸阳宫的火把官方藏书烧尽，焚书令只禁民间，两者叠加才造成大规模散佚。"
+          ]
+        }
+      ]
+    },
+    "title": "焚书坑儒",
+    "description": "前213年焚诗书百家语，前212年坑术士四百六十余人，成为秦政「以吏为师」的极端注脚。",
+    "sourceIds": [
+      "source:shiji"
+    ],
+    "rawDate": "-213--212",
+    "year": -213,
+    "endYear": -212,
+    "dynastyId": "dynasty:qin",
+    "personIds": [
+      "person:qin-p-lisi"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "焚书的损失到底有多大？",
+        "context": "秦博士官仍藏诗书，真正的大毁灭发生在项羽烧咸阳宫；但民间私藏被禁，传承链条已断。",
+        "viewpoints": [
+          "政策本身即灾难：禁民间私藏、禁以古非今，等于切断学术的民间土壤，博士官藏书本就不是公共传播。",
+          "战火才是主因：咸阳宫的火把官方藏书烧尽，焚书令只禁民间，两者叠加才造成大规模散佚。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:qing-case-kangxi",
+    "scope": "qing",
+    "origin": "data/qing/cases.json#/cases/0",
+    "sourceId": "qing-case-kangxi",
+    "raw": {
+      "id": "qing-case-kangxi",
+      "name": "康熙传位雍正之谜",
+      "category": "qing-early",
+      "date": "1722",
+      "summary": "康熙到底要传位给十四子胤禵，还是第四子胤禛？野史说遗诏被改了。",
+      "nameOrigin": "康熙晚年九个皇子争皇位，史称「九子夺嫡」。康熙六十一年（1722）十一月康熙在畅春园驾崩，步军统领隆科多宣布遗诏立皇四子胤禛，也就是雍正。",
+      "background": "康熙在位六十一年，晚年对立太子一事反复无常，两立两废太子胤礽。各位皇子纷纷结党争位，其中皇八子胤禩、皇十四子胤禵势力最大。康熙六十一年（1722）十一月冬至，康熙命皇四子胤禛代他到天坛祭天，十三日康熙突然病危，召众皇子到畅春园，步军统领隆科多当众宣布遗诏：传位皇四子胤禛。",
+      "people": [
+        {
+          "name": "康熙",
+          "role": "皇帝",
+          "note": "在位六十一年，临死前指定接班人。"
+        },
+        {
+          "name": "雍正",
+          "role": "皇四子 / 新帝",
+          "note": "即位后改元雍正，收拾兄弟们。"
+        },
+        {
+          "name": "胤禵",
+          "role": "皇十四子 / 抚远大将军",
+          "note": "当时在西北带兵，被雍正召回京禁锢。"
+        },
+        {
+          "name": "隆科多",
+          "role": "步军统领",
+          "note": "唯一听到康熙遗命的大臣，宣布传位胤禛。"
+        }
+      ],
+      "process": "民间野史说：康熙遗诏原文是「传位十四子」，雍正和隆科多串通，把「十」字改成「于」字，变成「传位于四子」。但现存中国第一历史档案馆的康熙遗诏是满、汉、蒙三种文字合璧，汉文写「雍亲王皇四子胤禛，人品贵重，深肖朕躬，必能克承大统」。满文蒙古文没法改字。雍正即位后，八阿哥胤禩、九阿哥胤禟相继被削宗籍、改名「阿其那」「塞思黑」（满语猪狗之意），在囚禁中惨死。",
+      "result": "雍正顺利即位，但合法性争议闹了两百年。现代史学界主流认为雍正即位合法——三种文字的诏书改不了字。",
+      "impact": "雍正是清朝最勤政的皇帝，在位十三年推行摊丁入亩、火耗归公、改土归流，为乾隆盛世攒下家底。但他对兄弟的残酷清洗，也成了他一生洗不掉的污点。",
+      "openQuestions": [
+        {
+          "question": "如果康熙真的想传位给十四子胤禵，雍正这皇位算篡位吗？",
+          "context": "康熙晚年确实派胤禵当抚远大将军西征，规格很高。",
+          "viewpoints": [
+            "有人说算篡位：遗诏被改，兄弟被屠。",
+            "有人说不算：满汉蒙三种文字的诏书改不了。"
+          ]
+        }
+      ],
+      "sources": [
+        "《清史稿·圣祖本纪》",
+        "《清实录·康熙朝》"
+      ]
+    },
+    "title": "康熙传位雍正之谜",
+    "description": "康熙到底要传位给十四子胤禵，还是第四子胤禛？野史说遗诏被改了。",
+    "sourceIds": [
+      "citation:《清史稿·圣祖本纪》",
+      "citation:《清实录·康熙朝》"
+    ],
+    "rawDate": "1722",
+    "year": 1722,
+    "dynastyId": "dynasty:qing",
+    "personIds": [],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "如果康熙真的想传位给十四子胤禵，雍正这皇位算篡位吗？",
+        "context": "康熙晚年确实派胤禵当抚远大将军西征，规格很高。",
+        "viewpoints": [
+          "有人说算篡位：遗诏被改，兄弟被屠。",
+          "有人说不算：满汉蒙三种文字的诏书改不了。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:qing-case-yongzheng",
+    "scope": "qing",
+    "origin": "data/qing/cases.json#/cases/1",
+    "sourceId": "qing-case-yongzheng",
+    "raw": {
+      "id": "qing-case-yongzheng",
+      "name": "雍正暴卒之谜",
+      "category": "qing-early",
+      "date": "1735",
+      "summary": "雍正白天还在办公，晚上突然死在圆明园。是病死、被刺杀，还是吃丹药中毒？",
+      "nameOrigin": "雍正十三年（1735）八月二十一日雍正还在圆明园正常办公，二十二日晚突然病危，二十三日子时驾崩，年五十八岁。正史只写「崩」，没写病因，民间立刻传开各种说法。",
+      "background": "雍正是历史上最勤政的皇帝，每天批奏折到半夜，他不好女色，唯独喜欢两件事：一是报祥瑞，二是吃道士炼的丹药。他在圆明园专门养了几个道士，比如张太虚、王定乾，给他炼丹。他还写过一首《烧丹》诗，公开赞美丹药。",
+      "people": [
+        {
+          "name": "雍正",
+          "role": "皇帝",
+          "note": "五十八岁暴卒，官方没写病因。"
+        },
+        {
+          "name": "吕四娘",
+          "role": "传说中的刺客",
+          "note": "民间传说她是吕留良孙女，砍了雍正的头。"
+        },
+        {
+          "name": "张太虚",
+          "role": "道士",
+          "note": "在圆明园给雍正炼丹的道士。"
+        }
+      ],
+      "process": "官方说法是病死。但民间立刻传出另一个版本：雍正六年（1728）发生曾静谋反案，牵连到思想家吕留良，吕留良被开棺戮尸，全家被杀。民间传说吕留良有个孙女叫吕四娘逃了出去，学了一身武功，雍正十三年潜入圆明园，砍了雍正的头。下葬时乾隆给他爸铸了个金头。但清宫档案里，雍正死前几天还在正常办公，而且圆明园守卫森严，一个民间女子根本进不去。历史学家翻清宫档案发现：雍正死前十二年一直在吃道士炼的丹药，丹药里铅、汞、硫黄含量极高。",
+      "result": "乾隆即位第二天，就把圆明园里的道士张太虚、王定乾全部赶走。现代史学界主流认为雍正是丹药铅汞中毒暴卒。",
+      "impact": "雍正暴卒让乾隆得以顺利接班，开启六十年乾隆盛世。吕四娘刺杀的故事被写进各种小说和电视剧，流传至今。",
+      "openQuestions": [
+        {
+          "question": "皇帝明明知道丹药有毒，为什么还要吃？",
+          "context": "古代皇帝都想长生不老，从秦始皇到雍正都在找仙丹。",
+          "viewpoints": [
+            "有人说他迷信：真相信道士能炼出长生药。",
+            "有人说他太累：批奏折到半夜，丹药能提神。"
+          ]
+        }
+      ],
+      "sources": [
+        "《清史稿·世宗本纪》",
+        "《清实录·雍正朝》"
+      ]
+    },
+    "title": "雍正暴卒之谜",
+    "description": "雍正白天还在办公，晚上突然死在圆明园。是病死、被刺杀，还是吃丹药中毒？",
+    "sourceIds": [
+      "citation:《清史稿·世宗本纪》",
+      "citation:《清实录·雍正朝》"
+    ],
+    "rawDate": "1735",
+    "year": 1735,
+    "dynastyId": "dynasty:qing",
+    "personIds": [],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "皇帝明明知道丹药有毒，为什么还要吃？",
+        "context": "古代皇帝都想长生不老，从秦始皇到雍正都在找仙丹。",
+        "viewpoints": [
+          "有人说他迷信：真相信道士能炼出长生药。",
+          "有人说他太累：批奏折到半夜，丹药能提神。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:qing-case-shunzhi",
+    "scope": "qing",
+    "origin": "data/qing/cases.json#/cases/2",
+    "sourceId": "qing-case-shunzhi",
+    "raw": {
+      "id": "qing-case-shunzhi",
+      "name": "顺治出家之谜",
+      "category": "qing-early",
+      "date": "1661",
+      "summary": "顺治是死于天花，还是因为董鄂妃死了伤心，跑到五台山当和尚？",
+      "nameOrigin": "顺治十八年（1661）正月初七，顺治帝福临崩于养心殿，年二十四。他最爱的董鄂妃前一年八月刚死，顺治悲痛得要出家，被孝庄太后拦住。民间从此传说：顺治根本没死，是跑到五台山当和尚去了。",
+      "background": "顺治是清朝入关第一个皇帝，六岁登基，十四岁亲政。他是个虔诚的佛教徒，跟和尚玉林琇、木陈忞关系很好，自己取法名「行痴」。顺治十七年（1660）八月，他最爱的董鄂妃病死，顺治痛不欲生，三月不理朝政，非要剃度出家。孝庄太后和众大臣拼命拦，最后顺治的师父茆溪森的师父玉林琇赶到，要烧死茆溪森，顺治才答应蓄发留俗。",
+      "people": [
+        {
+          "name": "顺治",
+          "role": "皇帝",
+          "note": "二十四岁死，正史说死于天花。"
+        },
+        {
+          "name": "孝庄太后",
+          "role": "太后",
+          "note": "顺治生母，坚决拦着儿子出家。"
+        },
+        {
+          "name": "董鄂妃",
+          "role": "皇贵妃",
+          "note": "顺治最爱的女人，她的死让顺治彻底崩溃。"
+        },
+        {
+          "name": "茆溪森",
+          "role": "和尚",
+          "note": "给顺治剃度的和尚，差点被烧死。"
+        }
+      ],
+      "process": "官方史书《清史稿》写得很清楚：顺治十八年正月初七崩于养心殿。汉官王熙在《自撰年谱》里写：初六夜里他被紧急召进养心殿，顺治已经病危，口授遗诏，他在枕头边写了下来。这是一手史料。但明末清初诗人吴伟业写过一首《清凉山赞佛诗》，影射顺治出家五台山。后来康熙四次上五台山拜佛，民间就说他是去看爸爸。",
+      "result": "正史证据偏向顺治确实死于天花。但他确实动过出家念头，被孝庄拦下来。",
+      "impact": "顺治死时康熙才八岁，孝庄太后站出来扶康熙即位，开启了中国历史上最长的「康乾盛世」。",
+      "openQuestions": [
+        {
+          "question": "皇帝为了一个妃子不要江山，你觉得是痴情，还是不负责任？",
+          "context": "顺治是清朝入关第一个皇帝，国家还没站稳脚跟。",
+          "viewpoints": [
+            "有人说痴情：爱情比皇位大。",
+            "有人说不负责任：国家和百姓怎么办？"
+          ]
+        }
+      ],
+      "sources": [
+        "《清史稿·世祖本纪》",
+        "《清实录·顺治朝》"
+      ]
+    },
+    "title": "顺治出家之谜",
+    "description": "顺治是死于天花，还是因为董鄂妃死了伤心，跑到五台山当和尚？",
+    "sourceIds": [
+      "citation:《清史稿·世祖本纪》",
+      "citation:《清实录·顺治朝》"
+    ],
+    "rawDate": "1661",
+    "year": 1661,
+    "dynastyId": "dynasty:qing",
+    "personIds": [
+      "person:qing-p-xiaozhuang"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "皇帝为了一个妃子不要江山，你觉得是痴情，还是不负责任？",
+        "context": "顺治是清朝入关第一个皇帝，国家还没站稳脚跟。",
+        "viewpoints": [
+          "有人说痴情：爱情比皇位大。",
+          "有人说不负责任：国家和百姓怎么办？"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:qing-case-guangxu",
+    "scope": "qing",
+    "origin": "data/qing/cases.json#/cases/3",
+    "sourceId": "qing-case-guangxu",
+    "raw": {
+      "id": "qing-case-guangxu",
+      "name": "光绪被毒死之谜",
+      "category": "qing-late",
+      "date": "1908",
+      "summary": "光绪比慈禧早死一天。2008年化验他的头发，砒霜含量是正常人的两千倍——他是被毒死的。",
+      "nameOrigin": "光绪三十四年十月二十一（1908年11月14日），光绪帝载湉崩于瀛台，年三十八。第二天下午，慈禧太后也死了。两人前后脚去世，民间议论纷纷：是不是慈禧毒死了光绪？",
+      "background": "光绪四岁入宫当皇帝，一直是慈禧的傀儡。1898年戊戌变法失败，慈禧把光绪囚禁在瀛台（中南海的一个小岛），整整十年。光绪身体一直不好，但官方病历写他只是长期遗精、神经衰弱，没说有急症。",
+      "people": [
+        {
+          "name": "光绪",
+          "role": "皇帝",
+          "note": "三十八岁死，被囚禁十年。"
+        },
+        {
+          "name": "慈禧",
+          "role": "皇太后",
+          "note": "光绪死第二天下午她也死了，年七十四。"
+        },
+        {
+          "name": "李莲英",
+          "role": "总管太监",
+          "note": "慈禧最信任的太监，有人说是他下的毒。"
+        },
+        {
+          "name": "袁世凯",
+          "role": "北洋大臣",
+          "note": "戊戌变法时他出卖了光绪，怕慈禧死后光绪清算他。"
+        }
+      ],
+      "process": "1980年代清西陵考古，打开了光绪的崇陵，留了他的头发和衣服。2003年央视和清西陵文物管理处联合化验，2008年公布结果：光绪头发里的砒霜含量是正常人的2400多倍，他胃肠表面也有大量砒霜。这证明他是被毒死的。慈禧临死前说过一句话：「我不能先尔死。」光绪自己在日记里写：「我病得很重，但老佛爷（慈禧）一定会死在我前面。」这话被李莲英报告给慈禧。",
+      "result": "化验结果实锤：光绪是砒霜中毒死的。凶手最大嫌疑是慈禧，其次是李莲英或袁世凯。",
+      "impact": "光绪一死，溥仪即位，三年后辛亥革命爆发，清朝灭亡。中国两千多年的皇帝制度到此结束。",
+      "openQuestions": [
+        {
+          "question": "如果光绪不死，继续变法，清朝会变成君主立宪制吗？",
+          "context": "戊戌变法时光绪想搞君主立宪，被慈禧镇压。",
+          "viewpoints": [
+            "有人说会：光绪有决心，也有康有为等人才。",
+            "有人说不会：慈禧和守旧派势力太大。"
+          ]
+        }
+      ],
+      "sources": [
+        "《清史稿·德宗本纪》",
+        "《崇陵地宫发掘报告》"
+      ]
+    },
+    "title": "光绪被毒死之谜",
+    "description": "光绪比慈禧早死一天。2008年化验他的头发，砒霜含量是正常人的两千倍——他是被毒死的。",
+    "sourceIds": [
+      "citation:《清史稿·德宗本纪》",
+      "citation:《崇陵地宫发掘报告》"
+    ],
+    "rawDate": "1908",
+    "year": 1908,
+    "dynastyId": "dynasty:qing",
+    "personIds": [],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "如果光绪不死，继续变法，清朝会变成君主立宪制吗？",
+        "context": "戊戌变法时光绪想搞君主立宪，被慈禧镇压。",
+        "viewpoints": [
+          "有人说会：光绪有决心，也有康有为等人才。",
+          "有人说不会：慈禧和守旧派势力太大。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:sanguo-case-caomao",
+    "scope": "sanguo",
+    "origin": "data/sanguo/cases.json#/cases/0",
+    "sourceId": "sanguo-case-caomao",
+    "raw": {
+      "id": "sanguo-case-caomao",
+      "name": "曹髦之死：谁该背这顶弑君的帽子",
+      "category": "sanguo-court",
+      "date": "260",
+      "summary": "二十岁的魏帝曹髦亲率僮仆冲出宫门讨伐司马昭，被太子舍人成济一矛刺死。事后司马昭灭成济三族，把罪全推给一个执行者。",
+      "nameOrigin": "「司马昭之心，路人所知也」——曹髦出兵前对王沈、王经、王业说的这句话，后来成了成语，也成了这桩案子的案名。",
+      "background": "甘露五年（260）五月，司马昭已受封晋公、加九锡，篡代之势人人可见。曹髦自被迎立起就没掌过一天实权：禁军、武库、城门都在司马氏手里，宫中只有僮仆、卫兵数百人。他不愿坐等被废，选择最公开的方式动手。",
+      "people": [
+        {
+          "name": "曹髦",
+          "role": "魏帝·高贵乡公",
+          "note": "二十岁，持剑冲出宫门，死于车下。"
+        },
+        {
+          "name": "司马昭",
+          "role": "大将军·晋公",
+          "note": "事发时不在现场，事后杀成济灭口、以王礼改葬。"
+        },
+        {
+          "name": "贾充",
+          "role": "中护军",
+          "note": "率兵迎击，喝令「公畜养汝等，正为今日」，是下令者。"
+        },
+        {
+          "name": "成济",
+          "role": "太子舍人",
+          "note": "持矛刺帝，刃出于背；事后被夷三族。"
+        },
+        {
+          "name": "王经",
+          "role": "尚书",
+          "note": "曾劝谏不可，事后与母亲一同被诛。"
+        },
+        {
+          "name": "陈泰",
+          "role": "尚书右仆射",
+          "note": "力请诛贾充以谢天下，司马昭不肯，只杀成济。"
+        }
+      ],
+      "process": "曹髦召王沈、王经、王业入宫，出示手中诏版，宣告讨司马昭。王沈、王业出宫即告密，王经未告。司马昭命贾充率禁军迎于宫门，曹髦持剑奋战，左右呼喝，禁军一时退却。成济问贾充怎么办，贾充说「公畜养汝等，正为今日」，成济遂持矛直刺，刃从背部穿出，曹髦崩于车下。",
+      "result": "司马昭闻讯大惊，入宫痛哭，随后以太后诏废曹髦为庶人、以民礼葬；陈泰、司马孚力争，改为王礼。成济兄弟被诛三族，贾充未受任何追究。",
+      "impact": "弑君成为公开事实，魏晋禅代的道义成本从此无法抹去；此后淮南、关中起兵者多引此事为辞，直到西晋建立仍有人提及。",
+      "sources": [
+        "sanguozhi",
+        "peizhu",
+        "jinshu",
+        "zitongjian"
+      ],
+      "openQuestions": [
+        {
+          "question": "这顶弑君的帽子，该戴在司马昭、贾充，还是成济头上？",
+          "context": "下令的是贾充，受益的是司马昭，动手的是成济；而《三国志》的正文几乎不提细节，细节主要来自裴注所引《汉晋春秋》《魏氏春秋》。",
+          "viewpoints": [
+            "该戴司马昭：他是主谋与受益者，杀成济只是灭口，陈泰要求诛贾充而他拒绝，正说明他要保的是自己人。",
+            "该戴贾充：当场下令的是他，「公畜养汝等，正为今日」一句直接构成教令，成济只是执行工具。",
+            "成济也有一份：他明知对方是皇帝仍持矛直刺，不是被动执行，事后又上书自辩，谈不上完全无辜。"
+          ]
+        },
+        {
+          "question": "曹髦明知必死还要冲出宫门，这是鲁莽还是算计？",
+          "context": "他无兵无援，选择的却是最公开、最难成功的方式；事后司马氏不得不杀成济、改葬礼、背恶名。",
+          "viewpoints": [
+            "鲁莽：实力悬殊，白白送命，魏室失去最后一个有号召力的君主。",
+            "以死为棋：把弑君变成天下共知的公开事实，为后世所有反对司马氏的人提供道义依据。"
+          ]
+        }
+      ]
+    },
+    "title": "曹髦之死：谁该背这顶弑君的帽子",
+    "description": "二十岁的魏帝曹髦亲率僮仆冲出宫门讨伐司马昭，被太子舍人成济一矛刺死。事后司马昭灭成济三族，把罪全推给一个执行者。",
+    "sourceIds": [
+      "source:sanguozhi",
+      "source:peizhu",
+      "source:jinshu",
+      "source:zitongjian"
+    ],
+    "rawDate": "260",
+    "year": 260,
+    "dynastyId": "dynasty:sanguo",
+    "personIds": [
+      "person:sanguo-emp-caomao"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "这顶弑君的帽子，该戴在司马昭、贾充，还是成济头上？",
+        "context": "下令的是贾充，受益的是司马昭，动手的是成济；而《三国志》的正文几乎不提细节，细节主要来自裴注所引《汉晋春秋》《魏氏春秋》。",
+        "viewpoints": [
+          "该戴司马昭：他是主谋与受益者，杀成济只是灭口，陈泰要求诛贾充而他拒绝，正说明他要保的是自己人。",
+          "该戴贾充：当场下令的是他，「公畜养汝等，正为今日」一句直接构成教令，成济只是执行工具。",
+          "成济也有一份：他明知对方是皇帝仍持矛直刺，不是被动执行，事后又上书自辩，谈不上完全无辜。"
+        ]
+      },
+      {
+        "question": "曹髦明知必死还要冲出宫门，这是鲁莽还是算计？",
+        "context": "他无兵无援，选择的却是最公开、最难成功的方式；事后司马氏不得不杀成济、改葬礼、背恶名。",
+        "viewpoints": [
+          "鲁莽：实力悬殊，白白送命，魏室失去最后一个有号召力的君主。",
+          "以死为棋：把弑君变成天下共知的公开事实，为后世所有反对司马氏的人提供道义依据。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:sanguo-case-zhiyu",
+    "scope": "sanguo",
+    "origin": "data/sanguo/cases.json#/cases/1",
+    "sourceId": "sanguo-case-zhiyu",
+    "raw": {
+      "id": "sanguo-case-zhiyu",
+      "name": "子午谷之谋：魏延的奇计该不该用",
+      "category": "sanguo-strategy",
+      "date": "228",
+      "summary": "首次北伐前，魏延请求率精兵五千从子午谷直取长安，诸葛亮不用，改走祁山稳取陇右。此后千年争论不休。",
+      "nameOrigin": "「子午谷」是关中通往汉中的一条险道，南北纵穿秦岭，谷长数百里、行军极难，因此这条计策被后世称为「子午谷奇谋」。",
+      "background": "建兴六年（228）春，诸葛亮第一次北伐。魏延提出：自率五千精兵、负粮五千，从褒中出、循秦岭而东，由子午谷北出，十日可抵长安；守将夏侯楙怯而无谋，必弃城走，届时诸葛亮主力从斜谷出，两军会于长安以西，咸阳以西可一举而定。",
+      "people": [
+        {
+          "name": "魏延",
+          "role": "蜀汉丞相司马·前部督",
+          "note": "献计者，蜀汉最敢冒险的将领，后与杨仪争权被杀。"
+        },
+        {
+          "name": "诸葛亮",
+          "role": "蜀汉丞相",
+          "note": "不用此计，主张「安从坦道，可以平取陇右，十全必克而无虞」。"
+        },
+        {
+          "name": "夏侯楙",
+          "role": "魏安西将军·镇长安",
+          "note": "曹操女婿，性无武略而好治产业，魏延判断他会弃城。"
+        },
+        {
+          "name": "司马懿",
+          "role": "魏荆州都督（时在宛）",
+          "note": "后来判断诸葛亮「必出斜谷」，与魏延的思路方向相近。"
+        }
+      ],
+      "process": "魏延在军前陈计，诸葛亮认为此计「悬危」不用，改由赵云、邓芝为疑兵出斜谷，自率主力攻祁山。南安、天水、安定三郡响应，关中震动；魏明帝亲镇长安，张郃破马谡于街亭，蜀军粮尽退兵。此后魏延常以此抱怨诸葛亮胆怯、己才不尽用。",
+      "result": "首次北伐以失街亭告终，蜀汉最接近成功的一次机会落空；魏延之谋被永久搁置，他与诸葛亮在战略上的分歧也一直延续到他死。",
+      "impact": "「子午谷之争」成为中国军事史上最著名的战略辩论之一，后世论蜀汉北伐者几乎必提此案；它也定型了诸葛亮「谨慎」与魏延「冒险」的两种形象。",
+      "sources": [
+        "sanguozhi",
+        "peizhu",
+        "zitongjian"
+      ],
+      "openQuestions": [
+        {
+          "question": "子午谷之谋若真被执行，能成功吗？",
+          "context": "子午谷全长数百里，道路险窄，一旦被魏军察觉封锁谷口，五千人将全军覆没；但 228 年魏国关中守备确实空虚，夏侯楙也非宿将。",
+          "viewpoints": [
+            "不能用：孤军深入、无补给、无退路，且一旦暴露就全灭，是拿国运赌一次小概率。",
+            "值得一试：蜀汉国力远弱于魏，打消耗战必输，只有奇袭才可能改变关中格局；后来邓艾偷渡阴平正是同类冒险。"
+          ]
+        },
+        {
+          "question": "诸葛亮不用此计，是谨慎，还是不敢放权？",
+          "context": "魏延是刘备破格提拔的汉中太守，性格高傲、与文官不睦；诸葛亮用兵讲究「十全必克」，且对魏延始终不完全放手。",
+          "viewpoints": [
+            "谨慎：蜀汉只有一州之力，输不起一次全军覆没，稳取陇右才是可持续的战略。",
+            "不敢放权：魏延若独立领兵成功，威望将压过丞相府，这是政治层面的顾虑。"
+          ]
+        }
+      ]
+    },
+    "title": "子午谷之谋：魏延的奇计该不该用",
+    "description": "首次北伐前，魏延请求率精兵五千从子午谷直取长安，诸葛亮不用，改走祁山稳取陇右。此后千年争论不休。",
+    "sourceIds": [
+      "source:sanguozhi",
+      "source:peizhu",
+      "source:zitongjian"
+    ],
+    "rawDate": "228",
+    "year": 228,
+    "dynastyId": "dynasty:sanguo",
+    "personIds": [
+      "person:sanguo-p-zhugeliang",
+      "person:sanguo-p-simayi"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "子午谷之谋若真被执行，能成功吗？",
+        "context": "子午谷全长数百里，道路险窄，一旦被魏军察觉封锁谷口，五千人将全军覆没；但 228 年魏国关中守备确实空虚，夏侯楙也非宿将。",
+        "viewpoints": [
+          "不能用：孤军深入、无补给、无退路，且一旦暴露就全灭，是拿国运赌一次小概率。",
+          "值得一试：蜀汉国力远弱于魏，打消耗战必输，只有奇袭才可能改变关中格局；后来邓艾偷渡阴平正是同类冒险。"
+        ]
+      },
+      {
+        "question": "诸葛亮不用此计，是谨慎，还是不敢放权？",
+        "context": "魏延是刘备破格提拔的汉中太守，性格高傲、与文官不睦；诸葛亮用兵讲究「十全必克」，且对魏延始终不完全放手。",
+        "viewpoints": [
+          "谨慎：蜀汉只有一州之力，输不起一次全军覆没，稳取陇右才是可持续的战略。",
+          "不敢放权：魏延若独立领兵成功，威望将压过丞相府，这是政治层面的顾虑。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:sanguo-case-lebugui",
+    "scope": "sanguo",
+    "origin": "data/sanguo/cases.json#/cases/2",
+    "sourceId": "sanguo-case-lebugui",
+    "raw": {
+      "id": "sanguo-case-lebugui",
+      "name": "「乐不思蜀」：刘禅是真糊涂还是装糊涂",
+      "category": "sanguo-record",
+      "date": "264",
+      "summary": "蜀亡后刘禅被迁洛阳，司马昭宴间令奏蜀乐，蜀旧臣皆泣，刘禅嬉笑自若；问「颇思蜀否」，答「此间乐，不思蜀」。",
+      "nameOrigin": "此语出自《三国志·后主传》裴注所引《汉晋春秋》，后世演为成语「乐不思蜀」，用来形容乐而忘返、忘本。",
+      "background": "景元五年（264），刘禅举家东迁洛阳，封安乐公。司马昭设宴，特意安排蜀地歌舞，随行的蜀臣多垂泪，唯刘禅谈笑自若。司马昭问「颇思蜀否」，刘禅答「此间乐，不思蜀」。旧臣郤正事后教他：若再问，当泣而答「先人坟墓在蜀，无日不思」。",
+      "people": [
+        {
+          "name": "刘禅",
+          "role": "蜀汉后主·安乐公",
+          "note": "在位四十一年，降魏后居洛阳，271 年卒。"
+        },
+        {
+          "name": "司马昭",
+          "role": "魏相国·晋王",
+          "note": "设宴试探，事后对人说「人之无情，乃可至于是乎」。"
+        },
+        {
+          "name": "郤正",
+          "role": "蜀汉秘书令",
+          "note": "随降入洛，私下教刘禅应对之辞。"
+        },
+        {
+          "name": "姜维",
+          "role": "蜀汉大将军",
+          "note": "降后诈附钟会图谋复国，事败被杀，与刘禅的选择形成对照。"
+        }
+      ],
+      "process": "宴上奏蜀乐，蜀臣泣，刘禅笑。司马昭问思蜀否，答「此间乐，不思蜀」。席散后郤正教其应对，后司马昭再问，刘禅照背郤正之辞，并坦白「是郤正教我说的」，司马昭与左右大笑。",
+      "result": "司马昭判定刘禅「无心肝」、不足为患，安乐公得以善终；蜀汉旧臣此后多被迁置或闲置，蜀地未再起大规模复国运动。",
+      "impact": "这段记载成为后世评价刘禅的核心证据：一派据以论其昏庸，一派据以论其保命之智。它也影响了后世对亡国之君的处置方式——「不杀降主」成了惯例。",
+      "sources": [
+        "sanguozhi",
+        "peizhu",
+        "zitongjian"
+      ],
+      "openQuestions": [
+        {
+          "question": "刘禅那两句话，是真心还是装出来的？",
+          "context": "他此前在位四十一年并非全然昏聩（诸葛亮死后仍维持蜀汉近三十年），降后又在洛阳活了七年；但这些表现也可能只是「无威胁」的结果。",
+          "viewpoints": [
+            "真糊涂：连郤正教的话都原样背出、还当场招认，不像有心机的人，司马昭的「无情」之评也基于此。",
+            "装糊涂：降主在敌国都城，任何「思蜀」的表示都可能招祸，装傻是最省成本的保命法；他照背郤正之辞反而像故意示拙。"
+          ]
+        },
+        {
+          "question": "刘禅开城投降，是止损还是弃国？",
+          "context": "邓艾兵临成都时，姜维主力尚在剑阁，南中、巴东也还有守军；但成都城内无兵，谯周力主出降。",
+          "viewpoints": [
+            "止损：成都无兵可守，再战只会让都城遭屠，降可保全宗室与百姓。",
+            "弃国：主力未损就投降，前线将士的抵抗全成空，姜维后来冒险复国正说明还有余地。"
+          ]
+        }
+      ]
+    },
+    "title": "「乐不思蜀」：刘禅是真糊涂还是装糊涂",
+    "description": "蜀亡后刘禅被迁洛阳，司马昭宴间令奏蜀乐，蜀旧臣皆泣，刘禅嬉笑自若；问「颇思蜀否」，答「此间乐，不思蜀」。",
+    "sourceIds": [
+      "source:sanguozhi",
+      "source:peizhu",
+      "source:zitongjian"
+    ],
+    "rawDate": "264",
+    "year": 264,
+    "dynastyId": "dynasty:sanguo",
+    "personIds": [
+      "person:sanguo-emp-liushan",
+      "person:sanguo-p-jiangwei"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "刘禅那两句话，是真心还是装出来的？",
+        "context": "他此前在位四十一年并非全然昏聩（诸葛亮死后仍维持蜀汉近三十年），降后又在洛阳活了七年；但这些表现也可能只是「无威胁」的结果。",
+        "viewpoints": [
+          "真糊涂：连郤正教的话都原样背出、还当场招认，不像有心机的人，司马昭的「无情」之评也基于此。",
+          "装糊涂：降主在敌国都城，任何「思蜀」的表示都可能招祸，装傻是最省成本的保命法；他照背郤正之辞反而像故意示拙。"
+        ]
+      },
+      {
+        "question": "刘禅开城投降，是止损还是弃国？",
+        "context": "邓艾兵临成都时，姜维主力尚在剑阁，南中、巴东也还有守军；但成都城内无兵，谯周力主出降。",
+        "viewpoints": [
+          "止损：成都无兵可守，再战只会让都城遭屠，降可保全宗室与百姓。",
+          "弃国：主力未损就投降，前线将士的抵抗全成空，姜维后来冒险复国正说明还有余地。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:sanguo-case-qiandu",
+    "scope": "sanguo",
+    "origin": "data/sanguo/cases.json#/cases/3",
+    "sourceId": "sanguo-case-qiandu",
+    "raw": {
+      "id": "sanguo-case-qiandu",
+      "name": "孙皓迁都武昌：一步棋还是一时兴",
+      "category": "sanguo-court",
+      "date": "265",
+      "summary": "甘露元年孙皓一度迁都武昌，欲据上游防晋，不足一年即还都建业，江东为之疲敝。",
+      "nameOrigin": "「迁都武昌」在吴国不是第一次：229 年孙权称帝也在武昌，同年即还建业。孙皓重演此事，故成悬案。",
+      "background": "孙皓即位次年，以「荆州上游为晋所窥」为由，下诏迁都武昌（今湖北鄂州）。武昌地处长江中游，控扼三峡出口，军事上确比建业更靠前；但吴国的财赋、粮运、士族根基都在下游扬州。",
+      "people": [
+        {
+          "name": "孙皓",
+          "role": "吴末帝",
+          "note": "决策者，即位初期尚有振作之志，后转暴虐。"
+        },
+        {
+          "name": "陆凯",
+          "role": "左丞相",
+          "note": "上疏力谏迁都劳民，引童谣「宁饮建业水，不食武昌鱼」。"
+        },
+        {
+          "name": "陆抗",
+          "role": "镇军大将军·荆州",
+          "note": "上游守将，主张稳固西陵、建平防线，未必赞成举朝迁徙。"
+        },
+        {
+          "name": "步阐",
+          "role": "西陵督",
+          "note": "272 年据西陵降晋，说明上游人心的确不稳。"
+        }
+      ],
+      "process": "孙皓下诏迁都，百官、宫室、仓廪皆需沿江转运，扬州民力大困；陆凯等上疏极谏，民间传「宁饮建业水，不食武昌鱼；宁还建业死，不止武昌居」。不久孙皓又还都建业，随即大兴土木修昭明宫。",
+      "result": "迁都未满一年而返，白白耗费转运之力；朝廷威信受损，陆凯等谏臣与孙皓的关系进一步恶化。",
+      "impact": "此事成为孙皓「有想法而无章法」的典型例证；也说明吴国的战略重心与财赋重心分离，上游守江与下游养国始终无法兼顾。",
+      "sources": [
+        "sanguozhi",
+        "peizhu",
+        "zitongjian"
+      ],
+      "openQuestions": [
+        {
+          "question": "迁都武昌，是军事上的正确判断，还是政治上的任性？",
+          "context": "晋军后来确实是从益州顺江东下破吴，说明上游确为命门；但吴国的粮赋几乎全在扬州，迁都等于把朝廷搬到没有饭碗的地方。",
+          "viewpoints": [
+            "判断正确：晋之威胁正在上游，朝廷前移便于调度，孙权当年也做过同样选择。",
+            "任性妄为：迁都不建配套、不修漕运，数月即返，徒耗民力，更像一时兴起。"
+          ]
+        }
+      ]
+    },
+    "title": "孙皓迁都武昌：一步棋还是一时兴",
+    "description": "甘露元年孙皓一度迁都武昌，欲据上游防晋，不足一年即还都建业，江东为之疲敝。",
+    "sourceIds": [
+      "source:sanguozhi",
+      "source:peizhu",
+      "source:zitongjian"
+    ],
+    "rawDate": "265",
+    "year": 265,
+    "dynastyId": "dynasty:sanguo",
+    "personIds": [
+      "person:sanguo-emp-sunhao",
+      "person:sanguo-p-lukang"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "迁都武昌，是军事上的正确判断，还是政治上的任性？",
+        "context": "晋军后来确实是从益州顺江东下破吴，说明上游确为命门；但吴国的粮赋几乎全在扬州，迁都等于把朝廷搬到没有饭碗的地方。",
+        "viewpoints": [
+          "判断正确：晋之威胁正在上游，朝廷前移便于调度，孙权当年也做过同样选择。",
+          "任性妄为：迁都不建配套、不修漕运，数月即返，徒耗民力，更像一时兴起。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:shang-case-yiyin",
+    "scope": "shang",
+    "origin": "data/shang/cases.json#/cases/0",
+    "sourceId": "shang-case-yiyin",
+    "raw": {
+      "id": "shang-case-yiyin",
+      "name": "伊尹放太甲",
+      "category": "court",
+      "date": "-1585",
+      "summary": "一个摄政者、一位失德的王、三年桐宫：中国最早的「还政」故事，也是最早被写成两套版本的故事。",
+      "nameOrigin": "「放」在先秦是「放逐、安置」之意，不含贬义；「伊尹放太甲」即伊尹将太甲安置于桐宫，使其离开权力中心。",
+      "background": "汤崩，太子太丁早卒，伊尹连立外丙、仲壬，王位最终回到太丁之子太甲。太甲即位后「不明，不类」，不行汤之政令。商初立国未久，先王之法即政权合法性的全部，破坏它等于自毁根基；而伊尹作为四朝元老，掌握着实际的行政与祭祀资源。",
+      "people": [
+        {
+          "name": "太甲",
+          "role": "商王",
+          "note": "汤长孙，即位后不遵汤法，被放桐宫三年。"
+        },
+        {
+          "name": "伊尹",
+          "role": "冢宰·摄政",
+          "note": "四朝元老，放太甲而摄政，后迎归还政；一说自立而被杀。"
+        }
+      ],
+      "process": "伊尹将太甲送至汤之葬地桐宫守丧，自己摄行政事、朝会诸侯。三年之间，太甲「悔过自责，反于善」，伊尹乃迎之归，「授之政」，并作《太甲》三篇训诫。另一种记载出自《竹书纪年》：伊尹放太甲而自立，七年后太甲潜出桐宫，杀伊尹而复位。",
+      "result": "《史记》版本以「君臣相得」收尾，伊尹卒后沃丁葬以天子之礼；《竹书》版本以太甲杀伊尹收尾。两版都没有否认「权力曾离开太甲三年」。",
+      "impact": "这是中国政治史上第一次「摄政—还政」，为后世权臣提供了合法性的模板，也提供了篡位的口实。霍光、张居正、多尔衮都曾被比作伊尹，这个比喻本身就是风险。",
+      "sources": [
+        "shiji",
+        "zhushu",
+        "shangshu"
+      ],
+      "openQuestions": [
+        {
+          "question": "伊尹是忠臣矫正，还是权臣篡位？",
+          "context": "《史记》《尚书》序记「摄政而后还政」，《竹书纪年》记「自立七年而被杀」。前者是西汉的国家叙事，后者是西晋出土的战国魏国史书。",
+          "viewpoints": [
+            "忠臣说：伊尹以冢宰守国，待君悔过而还政，符合商初「臣职守社稷」的政治伦理。",
+            "篡位说：《竹书》的版本里还政是被杀出来的，「摄政」是后人对既成事实的美化；卜辞中伊尹受祭的规格也高于一般臣子。"
+          ]
+        },
+        {
+          "question": "「桐宫三年」是守丧制度，还是政治软禁？",
+          "context": "桐为汤之葬地，居忧守丧在商代是真实仪式；但让君主在墓地「守丧三年」，等于强制其脱离决策。",
+          "viewpoints": [
+            "守丧说：仪式本身合乎商代礼制，太甲的悔过也是真实的心路。",
+            "软禁说：以礼制之名行隔离之实，是早期政治斗争最体面的形式。"
+          ]
+        }
+      ]
+    },
+    "title": "伊尹放太甲",
+    "description": "一个摄政者、一位失德的王、三年桐宫：中国最早的「还政」故事，也是最早被写成两套版本的故事。",
+    "sourceIds": [
+      "source:shiji",
+      "source:zhushu",
+      "source:shangshu"
+    ],
+    "rawDate": "-1585",
+    "year": -1585,
+    "dynastyId": "dynasty:shang",
+    "personIds": [
+      "person:shang-emp-taijia",
+      "person:shang-p-yiyin"
+    ],
+    "eventIds": [
+      "event:shang-event-yiyinfang"
+    ],
+    "openQuestions": [
+      {
+        "question": "伊尹是忠臣矫正，还是权臣篡位？",
+        "context": "《史记》《尚书》序记「摄政而后还政」，《竹书纪年》记「自立七年而被杀」。前者是西汉的国家叙事，后者是西晋出土的战国魏国史书。",
+        "viewpoints": [
+          "忠臣说：伊尹以冢宰守国，待君悔过而还政，符合商初「臣职守社稷」的政治伦理。",
+          "篡位说：《竹书》的版本里还政是被杀出来的，「摄政」是后人对既成事实的美化；卜辞中伊尹受祭的规格也高于一般臣子。"
+        ]
+      },
+      {
+        "question": "「桐宫三年」是守丧制度，还是政治软禁？",
+        "context": "桐为汤之葬地，居忧守丧在商代是真实仪式；但让君主在墓地「守丧三年」，等于强制其脱离决策。",
+        "viewpoints": [
+          "守丧说：仪式本身合乎商代礼制，太甲的悔过也是真实的心路。",
+          "软禁说：以礼制之名行隔离之实，是早期政治斗争最体面的形式。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:shang-case-pangeng",
+    "scope": "shang",
+    "origin": "data/shang/cases.json#/cases/1",
+    "sourceId": "shang-case-pangeng",
+    "raw": {
+      "id": "shang-case-pangeng",
+      "name": "盘庚迁殷之谜",
+      "category": "court",
+      "date": "-1300",
+      "summary": "为什么一个王朝要搬五次家？水患、贵族、战略，三种解释各有证据，却都无法单独说清。",
+      "nameOrigin": "「殷」即今安阳小屯一带，盘庚迁都于此，此后商又称「殷」。",
+      "background": "九世之乱后，商已迁都四次：嚣、相、邢、奄。王位反复争立，贵族各自盘踞旧都，诸侯不朝。盘庚即位时都于奄，贵族「协比谗言」抵制迁都，理由是「民不安其居」与「先王有旧制」。",
+      "people": [
+        {
+          "name": "盘庚",
+          "role": "商王",
+          "note": "以三诰训贵族，强行迁殷，商祚自此稳定二百五十余年。"
+        }
+      ],
+      "process": "盘庚连作三诰：上篇训贵族，说明迁都是「绍复先王之大业」；中篇训民众，承诺「永建乃家」；下篇训百官，警告「乃有不吉不迪，颠越不恭」者「我乃劓殄灭之」。随后自奄西迁至殷，营宫殿、王陵与手工业作坊，定王畿。",
+      "result": "迁殷成功，商在此建都二百五十余年，直至帝辛亡国。此后不再迁都，九世之乱式的争立也明显减少。",
+      "impact": "殷墟成为商代文明的代名词，甲骨文全部出土于此；商代晚期的制度、宗教与青铜工业都以殷为舞台。",
+      "sources": [
+        "shiji",
+        "shangshu",
+        "jiaguwen"
+      ],
+      "openQuestions": [
+        {
+          "question": "迁都是为了避水患、抑制贵族，还是战略重心的转移？",
+          "context": "《尚书·盘庚》的官方理由是「视民利用迁」，但篇中大量训诫针对贵族的抵制；殷地地势较高，且更靠近北方部族的战场。",
+          "viewpoints": [
+            "避患说：奄地近泗水，水患与土地盐碱化都可能迫使迁都，殷地地势高、资源稳。",
+            "抑贵族说：九世之乱后贵族盘根错节，迁都可一次性切断其地产与人脉，把权力收回王室。",
+            "战略说：殷位于太行山东麓，北控河北、南接中原，为武丁征鬼方、土方提供了前进基地。"
+          ]
+        },
+        {
+          "question": "《盘庚》三篇是当时的实录，还是后人的改写？",
+          "context": "三篇的语言古朴但结构整齐，学界对成书年代有西周、春秋两种主要意见。",
+          "viewpoints": [
+            "实录说：篇中「若网在纲」「若火之燎于原」等比喻与商代语境吻合，核心内容应出自当时。",
+            "改写说：文本经过史官整理，带有后世「以德训诫」的色彩，不能当作逐字记录。"
+          ]
+        }
+      ]
+    },
+    "title": "盘庚迁殷之谜",
+    "description": "为什么一个王朝要搬五次家？水患、贵族、战略，三种解释各有证据，却都无法单独说清。",
+    "sourceIds": [
+      "source:shiji",
+      "source:shangshu",
+      "source:jiaguwen"
+    ],
+    "rawDate": "-1300",
+    "year": -1300,
+    "dynastyId": "dynasty:shang",
+    "personIds": [
+      "person:shang-emp-pangeng"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "迁都是为了避水患、抑制贵族，还是战略重心的转移？",
+        "context": "《尚书·盘庚》的官方理由是「视民利用迁」，但篇中大量训诫针对贵族的抵制；殷地地势较高，且更靠近北方部族的战场。",
+        "viewpoints": [
+          "避患说：奄地近泗水，水患与土地盐碱化都可能迫使迁都，殷地地势高、资源稳。",
+          "抑贵族说：九世之乱后贵族盘根错节，迁都可一次性切断其地产与人脉，把权力收回王室。",
+          "战略说：殷位于太行山东麓，北控河北、南接中原，为武丁征鬼方、土方提供了前进基地。"
+        ]
+      },
+      {
+        "question": "《盘庚》三篇是当时的实录，还是后人的改写？",
+        "context": "三篇的语言古朴但结构整齐，学界对成书年代有西周、春秋两种主要意见。",
+        "viewpoints": [
+          "实录说：篇中「若网在纲」「若火之燎于原」等比喻与商代语境吻合，核心内容应出自当时。",
+          "改写说：文本经过史官整理，带有后世「以德训诫」的色彩，不能当作逐字记录。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:shang-case-dixin",
+    "scope": "shang",
+    "origin": "data/shang/cases.json#/cases/2",
+    "sourceId": "shang-case-dixin",
+    "raw": {
+      "id": "shang-case-dixin",
+      "name": "帝辛功过：鹿台之后",
+      "category": "thought",
+      "date": "-1046",
+      "summary": "亡国之君的罪状会随时间生长：从《牧誓》的四条，到《史记》的一大串，中间隔了五百年。",
+      "nameOrigin": "「纣」是周人给的恶谥，《谥法》「残义损善曰纣」；商人自称「帝辛」。",
+      "background": "帝辛即位时，商仍拥有最成熟的青铜工业与最庞大的王畿。他继续帝乙的东夷战争，把势力推到江淮；但长期战争抽空了王畿兵力，贵族与平民的离心也在加剧。牧野之战，商军数量占优却阵前倒戈。",
+      "people": [
+        {
+          "name": "帝辛",
+          "role": "商王",
+          "note": "材力过人，伐东夷而拓江淮，牧野兵败自焚。"
+        },
+        {
+          "name": "比干",
+          "role": "王叔·少师",
+          "note": "强谏三日，被剖心而死，成为忠谏的象征。"
+        },
+        {
+          "name": "箕子",
+          "role": "王叔·太师",
+          "note": "佯狂为奴，武王访以洪范九畴。"
+        },
+        {
+          "name": "微子启",
+          "role": "庶兄",
+          "note": "数谏不听而出走，后封于宋，奉商祀。"
+        }
+      ],
+      "process": "《尚书·牧誓》列的四条罪是：惟妇言是用、昏弃厥肆祀、遗王父母弟不迪、多方罪逋逃。战国文献增加「酒池肉林」「炮烙之刑」，汉代《史记》再添「剖比干心」「醢九侯」「脯鄂侯」。与此同时，殷墟晚期墓葬显示人殉与人祭的比例在下降，与「暴虐」的刻板印象并不完全一致。",
+      "result": "商亡，周立。帝辛自焚于鹿台，商遗民被封于宋，商祀未绝。",
+      "impact": "「纣」成为中国暴君的模板，与夏桀、隋炀帝构成一条「亡国之君」的叙事链；这条链的可靠性，取决于我们是否愿意追问每一条罪状是哪一年加上去的。",
+      "sources": [
+        "shiji",
+        "shangshu",
+        "jiaguwen",
+        "zhushu"
+      ],
+      "openQuestions": [
+        {
+          "question": "纣的暴君形象，有多少是周人宣传？",
+          "context": "罪状随时间层累增加，且与夏桀的罪状高度雷同（宠妃、酒池、杀谏臣），提示「亡国模板」的存在。",
+          "viewpoints": [
+            "层累造成：早期只有四条政治性罪状（不用旧臣、废祀、信妇言、收逋逃），后世不断加码到酷刑细节。",
+            "确有暴政：东夷战争与鹿台工程确实透支民力，殷墟晚期社会矛盾与「倒戈」都是实证。"
+          ]
+        },
+        {
+          "question": "商亡于牧野一战，还是亡于东夷战争？",
+          "context": "牧野之战商军数量占优却阵前倒戈，主力何在是解释商亡的关键。",
+          "viewpoints": [
+            "东夷说：商军主力正与东夷作战未及回师，牧野只是临时武装的奴隶与战俘。",
+            "内政说：即便主力回师，王畿贵族与平民已经离心，「倒戈」是政治崩溃的结果而非原因。"
+          ]
+        }
+      ]
+    },
+    "title": "帝辛功过：鹿台之后",
+    "description": "亡国之君的罪状会随时间生长：从《牧誓》的四条，到《史记》的一大串，中间隔了五百年。",
+    "sourceIds": [
+      "source:shiji",
+      "source:shangshu",
+      "source:jiaguwen",
+      "source:zhushu"
+    ],
+    "rawDate": "-1046",
+    "year": -1046,
+    "dynastyId": "dynasty:shang",
+    "personIds": [
+      "person:shang-emp-dixin",
+      "person:shang-p-bigan",
+      "person:shang-p-jizi",
+      "person:shang-p-weizi"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "纣的暴君形象，有多少是周人宣传？",
+        "context": "罪状随时间层累增加，且与夏桀的罪状高度雷同（宠妃、酒池、杀谏臣），提示「亡国模板」的存在。",
+        "viewpoints": [
+          "层累造成：早期只有四条政治性罪状（不用旧臣、废祀、信妇言、收逋逃），后世不断加码到酷刑细节。",
+          "确有暴政：东夷战争与鹿台工程确实透支民力，殷墟晚期社会矛盾与「倒戈」都是实证。"
+        ]
+      },
+      {
+        "question": "商亡于牧野一战，还是亡于东夷战争？",
+        "context": "牧野之战商军数量占优却阵前倒戈，主力何在是解释商亡的关键。",
+        "viewpoints": [
+          "东夷说：商军主力正与东夷作战未及回师，牧野只是临时武装的奴隶与战俘。",
+          "内政说：即便主力回师，王畿贵族与平民已经离心，「倒戈」是政治崩溃的结果而非原因。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:song-case-wutai",
+    "scope": "song",
+    "origin": "data/song/cases.json#/cases/0",
+    "sourceId": "song-case-wutai",
+    "raw": {
+      "id": "song-case-wutai",
+      "name": "乌台诗案",
+      "category": "songchao-yuanan",
+      "date": "1079",
+      "summary": "苏轼因为写的诗被指责'讥讽朝廷'，被捕下狱一百天，差点掉脑袋。",
+      "nameOrigin": "御史台官署里种着几棵老柏树，常有乌鸦在上做巢，所以宋朝人管御史台叫'乌台'。苏轼在御史台监狱里受审，这场案子就叫'乌台诗案'。",
+      "background": "苏轼反对王安石新法，被外放杭州、密州、徐州当地方官。他在诗里写了些牢骚话，比如'岂是闻韶解忘味，尔来三月食无盐'，被新党御史李定、舒亶挑出来，说他讽刺朝廷新法、骂皇帝。",
+      "people": [
+        {
+          "name": "苏轼",
+          "role": "被告",
+          "note": "大文豪，当时任湖州知州，上任谢表也被挑出毛病。"
+        },
+        {
+          "name": "李定",
+          "role": "弹劾者",
+          "note": "御史中丞，新党干将，执意要定苏轼死罪。"
+        },
+        {
+          "name": "王安石",
+          "role": "救援者",
+          "note": "已退居金陵，上书说'岂有圣世而杀才士者乎'。"
+        },
+        {
+          "name": "曹太后",
+          "role": "救援者",
+          "note": "仁宗皇后病重时劝神宗：'昔仁宗策贤良归，喜曰吾今又为子孙得太平宰相两人，盖轼、辙也，今闻以诗系之，细故耳。'"
+        }
+      ],
+      "process": "1079年三月，苏轼到湖州上任，按惯例上《湖州谢上表》，里面写'知其愚不适时，难以追陪新进'，被御史李定、舒亶摘出诗句，说他'包藏祸心'。八月，苏轼被捕押送京师，关进御史台监狱。审讯一百三十天，逼他承认每首诗都是讽刺。苏轼以为必死，给弟弟苏辙写了诀别诗：'与君世世为兄弟，更结来生未了因。'还把砒霜藏在牢里，一旦判死刑就自行了断。",
+      "result": "神宗本不想杀他，王安石上书求情，曹太后也发话，最终贬苏轼为黄州团练副使（湖北黄州民兵副部长，没实权）。苏辙、黄庭坚等二十九人被牵连贬官。",
+      "impact": "苏轼从'苏大学士'变成了'苏东坡'——在黄州城东开荒种地，自号'东坡居士'。他在黄州写了《念奴娇·赤壁怀古》《前赤壁赋》《后赤壁赋》，中国文学史上最伟大的作品都是在这场牢狱之灾之后写的。",
+      "openQuestions": [
+        {
+          "question": "写诗发牢骚就能坐牢杀头，你觉得宋朝这种'文字狱'该怕吗？",
+          "context": "苏轼只是在诗里写了点对新法的不满，就被关了一百天。",
+          "viewpoints": [
+            "有人说可怕：士大夫连写发牢骚的诗都不敢了，朝廷就听不到真话。",
+            "有人说还好：宋朝没杀苏轼，只贬官，比明朝的文字狱宽厚多了。"
+          ]
+        }
+      ],
+      "sources": [
+        "《宋史·苏轼传》",
+        "《续资治通鉴长编》"
+      ]
+    },
+    "title": "乌台诗案",
+    "description": "苏轼因为写的诗被指责'讥讽朝廷'，被捕下狱一百天，差点掉脑袋。",
+    "sourceIds": [
+      "citation:《宋史·苏轼传》",
+      "citation:《续资治通鉴长编》"
+    ],
+    "rawDate": "1079",
+    "year": 1079,
+    "dynastyId": "dynasty:song",
+    "personIds": [
+      "person:song-p-sushi",
+      "person:song-p-wanganshi"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "写诗发牢骚就能坐牢杀头，你觉得宋朝这种'文字狱'该怕吗？",
+        "context": "苏轼只是在诗里写了点对新法的不满，就被关了一百天。",
+        "viewpoints": [
+          "有人说可怕：士大夫连写发牢骚的诗都不敢了，朝廷就听不到真话。",
+          "有人说还好：宋朝没杀苏轼，只贬官，比明朝的文字狱宽厚多了。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:song-case-puyi",
+    "scope": "song",
+    "origin": "data/song/cases.json#/cases/1",
+    "sourceId": "song-case-puyi",
+    "raw": {
+      "id": "song-case-puyi",
+      "name": "濮议之争",
+      "category": "songchao-dangzheng",
+      "date": "1063",
+      "summary": "宋英宗想叫自己亲生父亲一声'皇考'，司马光、欧阳修两派吵了十八个月。",
+      "nameOrigin": "英宗的生父是濮王赵允让，'濮议'就是讨论濮王该叫什么名分的大礼。",
+      "background": "仁宗无子，死后传位给养子赵曙（英宗）。英宗即位后，想追尊自己的亲生父亲濮王赵允让为'皇考'（皇父）。但以司马光、贾黯为首的台谏官认为：英宗既然过继给仁宗，就该称仁宗为皇父，称濮王为'皇伯'（伯父）。以韩琦、欧阳修为首的执政大臣认为：亲爹就是亲爹，该称皇考。两派在朝堂上吵翻。",
+      "people": [
+        {
+          "name": "赵曙",
+          "role": "宋英宗",
+          "note": "他只想叫亲爹一声'爹'。"
+        },
+        {
+          "name": "司马光",
+          "role": "反对派领袖",
+          "note": "翰林学士，率台谏官集体伏阙力争。"
+        },
+        {
+          "name": "欧阳修",
+          "role": "支持派领袖",
+          "note": "翰林学士，写《濮议》三篇论证'为人后者不绝父子之恩'。"
+        },
+        {
+          "name": "曹太后",
+          "role": "关键裁决者",
+          "note": "起初下手书痛骂两派，后被韩琦等说服，同意称濮王为'皇考'。"
+        }
+      ],
+      "process": "1063年五月，韩琦等提出讨论濮王名分。司马光立刻上奏：'濮王于仁宗为兄，陛下宜称皇伯。'台谏官吕诲、范纯仁、吕大防等十多人连续上章弹劾欧阳修，甚至抬着官帽跪在垂拱殿门外。1064年十一月，曹太后在韩琦安排下手书同意称濮王为'皇考'。吕诲等三人被罢官出朝，范纯仁、吕大防等台谏官二十多人集体外放。",
+      "result": "英宗赢了，称濮王为'皇考'，立园庙。但他即位才四年就病死，这场争论白吵了。",
+      "impact": "这是宋朝士大夫'与皇帝共治天下'的标志性事件——大臣们敢为了一个礼仪问题和皇帝吵一年多，集体辞职抗议。但也开了宋朝官僚集团分裂的先例，后来的新旧党争比这激烈得多。",
+      "openQuestions": [
+        {
+          "question": "英宗想叫自己亲爹一声'皇考'，真的有那么重要吗？",
+          "context": "为了一个称呼，两派大臣吵了十八个月，几十个官被罢。",
+          "viewpoints": [
+            "有人说重要：礼制是国本，称呼错了，'过继'制度就乱了，以后谁都能认亲爹不认先帝。",
+            "有人说无聊：就是个人情世故，皇帝想叫亲爹一声爹，何必那么较真。"
+          ]
+        }
+      ],
+      "sources": [
+        "《宋史·英宗本纪》",
+        "《续资治通鉴长编》"
+      ]
+    },
+    "title": "濮议之争",
+    "description": "宋英宗想叫自己亲生父亲一声'皇考'，司马光、欧阳修两派吵了十八个月。",
+    "sourceIds": [
+      "citation:《宋史·英宗本纪》",
+      "citation:《续资治通鉴长编》"
+    ],
+    "rawDate": "1063",
+    "year": 1063,
+    "dynastyId": "dynasty:song",
+    "personIds": [
+      "person:song-emp-yingzong",
+      "person:song-p-simaguang",
+      "person:song-p-ouyangxiu"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "英宗想叫自己亲爹一声'皇考'，真的有那么重要吗？",
+        "context": "为了一个称呼，两派大臣吵了十八个月，几十个官被罢。",
+        "viewpoints": [
+          "有人说重要：礼制是国本，称呼错了，'过继'制度就乱了，以后谁都能认亲爹不认先帝。",
+          "有人说无聊：就是个人情世故，皇帝想叫亲爹一声爹，何必那么较真。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:song-case-yanyou",
+    "scope": "song",
+    "origin": "data/song/cases.json#/cases/2",
+    "sourceId": "song-case-yanyou",
+    "raw": {
+      "id": "song-case-yanyou",
+      "name": "元祐党人碑",
+      "category": "songchao-dangzheng",
+      "date": "1102",
+      "summary": "蔡京把司马光、苏轼等三百零九人列为'奸党'，刻石立碑，全国通报。",
+      "nameOrigin": "宋哲宗初年年号'元祐'，当时高太后听政，用司马光旧党废新法。徽宗时蔡京追贬元祐旧臣，立碑刻名，叫'元祐党人碑'。",
+      "background": "神宗用王安石变法，旧党被排挤。神宗死后哲宗幼年，太皇太后高氏听政，起用司马光尽废新法（元祐更化）。哲宗亲政后又用章惇恢复新法（绍圣绍述），把旧党贬到岭南。徽宗即位，蔡京拜相，打着'新法'旗号进一步打击旧党，把司马光、文彦博、苏轼、苏辙、程颐等三百零九人列为'奸党'，活着的流放，死了的追夺官职，子孙不许在京居住。",
+      "people": [
+        {
+          "name": "蔡京",
+          "role": "立碑者",
+          "note": "宰相，新党余孽，借打击旧党专权。"
+        },
+        {
+          "name": "司马光",
+          "role": "已故旧党领袖",
+          "note": "当时已死，被追贬为清远军节度副使。"
+        },
+        {
+          "name": "苏轼",
+          "role": "旧党文人",
+          "note": "立碑前一年（1101年）已卒于常州，被追夺官职，子孙不许做官。"
+        },
+        {
+          "name": "宋徽宗",
+          "role": "批准者",
+          "note": "亲自书写碑额'元祐党人碑'，立在文德殿门东壁。"
+        }
+      ],
+      "process": "1102年九月，蔡京籍定奸党名单，文彦博、司马光、吕公著等二十四人为'奸党'之首，秦观、黄庭坚等为'余官'，共三百零九人。徽宗御书刻石，立于端礼门。又诏'党人子弟不许到阙下'，不许擅自入京。苏轼的文集被下令焚毁。",
+      "result": "直到1126年金兵南下，徽宗才下旨销毁党人碑，赦免元祐党人，想挽回人心。但为时已晚。",
+      "impact": "宋朝新旧党争从政策之争变成了人身迫害，政策翻来覆去，朝廷耗尽在党争上。被列为奸党的人，后来在民间名声反而更好——《宋史》把司马光、苏轼都列入'贤臣传'，蔡京成了《奸臣传》第一人。",
+      "openQuestions": [
+        {
+          "question": "蔡京把司马光、苏轼定为'奸党'，你觉得他是在'继承王安石变法'还是借公报私仇？",
+          "context": "蔡京并不是真正想推行新法，而是借'新党'标签打击异己。",
+          "viewpoints": [
+            "有人说借公报私：他打着新法旗号，实际是为了自己专权。",
+            "有人说路线之争：旧党元祐更化确实尽废新法，新党报复也有道理。"
+          ]
+        }
+      ],
+      "sources": [
+        "《宋史·徽宗本纪》",
+        "《宋史·蔡京传》"
+      ]
+    },
+    "title": "元祐党人碑",
+    "description": "蔡京把司马光、苏轼等三百零九人列为'奸党'，刻石立碑，全国通报。",
+    "sourceIds": [
+      "citation:《宋史·徽宗本纪》",
+      "citation:《宋史·蔡京传》"
+    ],
+    "rawDate": "1102",
+    "year": 1102,
+    "dynastyId": "dynasty:song",
+    "personIds": [
+      "person:song-p-simaguang",
+      "person:song-p-sushi"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "蔡京把司马光、苏轼定为'奸党'，你觉得他是在'继承王安石变法'还是借公报私仇？",
+        "context": "蔡京并不是真正想推行新法，而是借'新党'标签打击异己。",
+        "viewpoints": [
+          "有人说借公报私：他打着新法旗号，实际是为了自己专权。",
+          "有人说路线之争：旧党元祐更化确实尽废新法，新党报复也有道理。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:song-case-mouxu",
+    "scope": "song",
+    "origin": "data/song/cases.json#/cases/3",
+    "sourceId": "song-case-mouxu",
+    "raw": {
+      "id": "song-case-mouxu",
+      "name": "岳飞莫须有案",
+      "category": "songchao-yuanan",
+      "date": "1141",
+      "summary": "岳飞在连胜之后被十二道金牌召回，以'莫须有'（也许有）的罪名赐死。",
+      "nameOrigin": "韩世忠质问秦桧岳飞到底犯了什么罪，秦桧回答'飞子云与张宪书虽不明，其事体莫须有'。'莫须有'是宋朝口语，意思是'也许有吧'。",
+      "background": "1140年岳飞北伐到朱仙镇（今河南开封西南），距开封仅四十五里。高宗和秦桧一心求和，连下十二道金牌召岳飞班师。1141年四月，收韩世忠、岳飞兵权。十月，秦桧让万俟卨弹劾岳飞，张俊拉拢岳家军都统制王贵、王俊诬告岳飞儿子岳云写信给张宪逼岳飞重掌兵权。",
+      "people": [
+        {
+          "name": "岳飞",
+          "role": "被告",
+          "note": "枢密副使，已被收兵权。"
+        },
+        {
+          "name": "秦桧",
+          "role": "主审",
+          "note": "宰相，主和派首领。"
+        },
+        {
+          "name": "万俟卨",
+          "role": "御史",
+          "note": "主审官，曾被岳飞看不起，借机报复。"
+        },
+        {
+          "name": "韩世忠",
+          "role": "质问者",
+          "note": "已被收兵权的老将，当面质问秦桧'莫须有三字何以服天下'。"
+        },
+        {
+          "name": "赵构",
+          "role": "幕后皇帝",
+          "note": "最终下旨赐死岳飞的是他。"
+        }
+      ],
+      "process": "1141年十月，岳飞下大理寺狱。万俟卨逼他承认'指斥乘舆'（骂皇帝）和'按兵逗遛'。岳飞撕开上衣露出背上'尽忠报国'四字（深入肤理），抗议。审讯两个月，找不到任何证据。十二月二十九日（1142年1月27日，除夕前一天），高宗下旨：'岳飞特赐死，张宪、岳云并依军法施行。'岳飞在风波亭被拉肋而死（用重锤击胸肋），年三十九。岳云、张宪被斩首。",
+      "result": "岳飞死时家里没有财宝，只有御赐的玉带、铜弩、田数顷。百姓闻之，无不流泪。狱卒隗顺冒死把岳飞遗体背出，埋在钱塘门外九曲丛祠，背上玉环做标记。",
+      "impact": "南宋自毁长城，再无人能北伐。孝宗即位后立刻平反，以礼改葬西湖栖霞岭，就是今天的岳王庙。秦桧夫妇、万俟卨、张俊四个铁跪像在岳王庙前跪了八百年。",
+      "openQuestions": [
+        {
+          "question": "杀岳飞的到底是秦桧还是宋高宗？",
+          "context": "秦桧是宰相，但最终下旨的是高宗。没有皇帝点头，秦桧杀不了一个枢密副使。",
+          "viewpoints": [
+            "有人说秦桧主谋：他是主和派，岳飞不死和议不成。",
+            "有人说高宗主谋：他怕岳飞打赢迎回钦宗，自己皇位不保；也怕武将学太祖兵变。"
+          ]
+        }
+      ],
+      "sources": [
+        "《宋史·岳飞传》",
+        "《建炎以来系年要录》"
+      ]
+    },
+    "title": "岳飞莫须有案",
+    "description": "岳飞在连胜之后被十二道金牌召回，以'莫须有'（也许有）的罪名赐死。",
+    "sourceIds": [
+      "citation:《宋史·岳飞传》",
+      "citation:《建炎以来系年要录》"
+    ],
+    "rawDate": "1141",
+    "year": 1141,
+    "dynastyId": "dynasty:song",
+    "personIds": [
+      "person:song-p-yuefei",
+      "person:song-p-qinhui",
+      "person:song-p-hanshizhong",
+      "person:song-emp-gaozong",
+      "person:song-p-gaozong"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "杀岳飞的到底是秦桧还是宋高宗？",
+        "context": "秦桧是宰相，但最终下旨的是高宗。没有皇帝点头，秦桧杀不了一个枢密副使。",
+        "viewpoints": [
+          "有人说秦桧主谋：他是主和派，岳飞不死和议不成。",
+          "有人说高宗主谋：他怕岳飞打赢迎回钦宗，自己皇位不保；也怕武将学太祖兵变。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:song-case-qingyuan",
+    "scope": "song",
+    "origin": "data/song/cases.json#/cases/4",
+    "sourceId": "song-case-qingyuan",
+    "raw": {
+      "id": "song-case-qingyuan",
+      "name": "庆元党禁",
+      "category": "songchao-dangzheng",
+      "date": "1196",
+      "summary": "韩侂胄把朱熹道学打成'伪学'，五十九人列入'逆党籍'，不许当官科举。",
+      "nameOrigin": "宋宁宗初年年号'庆元'，当时韩侂胄执政，禁绝朱熹道学，史称'庆元党禁'。",
+      "background": "宁宗即位后，外戚韩侂胄和宗室赵汝愚争权。赵汝愚推荐朱熹为侍讲，朱熹批评韩侂胄'窃弄威福'。1195年赵汝愚被罢相，路上暴死（一说被毒杀）。韩侂胄进而把朱熹的道学称为'伪学'，说他们'欺世盗名'。",
+      "people": [
+        {
+          "name": "韩侂胄",
+          "role": "执政",
+          "note": "外戚，太师、平章军国事。"
+        },
+        {
+          "name": "朱熹",
+          "role": "被禁者",
+          "note": "理学集大成者，当时在福建建阳讲学。"
+        },
+        {
+          "name": "赵汝愚",
+          "role": "前任宰相",
+          "note": "宗室，被罢相后暴死途中。"
+        },
+        {
+          "name": "宁宗",
+          "role": "皇帝",
+          "note": "二十多岁，被韩侂胄包围。"
+        }
+      ],
+      "process": "1196年，定'伪学逆党籍'五十九人，宰执有赵汝愚、留正，待制以上有朱熹、彭龟年，余官有蔡元定等。规定：道学之人不得任官，不得参加科举；推荐官员要写'不系伪学之人'。朱熹被罢官，他的学生有的干脆换了衣服、装疯卖傻才敢上门。",
+      "result": "1202年韩侂胄准备开禧北伐，需要笼络人心，才弛禁。四年后韩侂胄北伐失败，被史弥远政变杀死，首级送金。",
+      "impact": "道学被压七年，反而声望更高。朱熹在贬所专心著书，《四书章句集注》在这时定稿，后来成为元明清三朝科举教科书。",
+      "openQuestions": [
+        {
+          "question": "把一种学术思想打成'伪学'不许传播，这样做对吗？",
+          "context": "朱熹的道学后来成为中国七百年的官方哲学，当时却被说成'伪学'。",
+          "viewpoints": [
+            "有人说不对：学术自由，好坏让后人评说，不该用权力禁。",
+            "有人说当时有道理：道学末流确实空谈义理、不务实，韩侂胄是想整顿学风。"
+          ]
+        }
+      ],
+      "sources": [
+        "《宋史·宁宗本纪》",
+        "《续资治通鉴长编》"
+      ]
+    },
+    "title": "庆元党禁",
+    "description": "韩侂胄把朱熹道学打成'伪学'，五十九人列入'逆党籍'，不许当官科举。",
+    "sourceIds": [
+      "citation:《宋史·宁宗本纪》",
+      "citation:《续资治通鉴长编》"
+    ],
+    "rawDate": "1196",
+    "year": 1196,
+    "dynastyId": "dynasty:song",
+    "personIds": [
+      "person:song-p-zhuxi"
+    ],
+    "eventIds": [
+      "event:song-event-qingyuan"
+    ],
+    "openQuestions": [
+      {
+        "question": "把一种学术思想打成'伪学'不许传播，这样做对吗？",
+        "context": "朱熹的道学后来成为中国七百年的官方哲学，当时却被说成'伪学'。",
+        "viewpoints": [
+          "有人说不对：学术自由，好坏让后人评说，不该用权力禁。",
+          "有人说当时有道理：道学末流确实空谈义理、不务实，韩侂胄是想整顿学风。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:song-case-yashan",
+    "scope": "song",
+    "origin": "data/song/cases.json#/cases/5",
+    "sourceId": "song-case-yashan",
+    "raw": {
+      "id": "song-case-yashan",
+      "name": "崖山海战",
+      "category": "songmo-xunjie",
+      "date": "1279",
+      "summary": "宋元最后一战，陆秀夫负八岁幼帝投海，十万军民相继赴水，宋亡。",
+      "nameOrigin": "崖山在今广东江门新会南大海中，两山对峙如门，是珠江出海口。",
+      "background": "1276年元军入临安，谢太皇太后携五岁恭帝出降。张世杰、陆秀夫等护送益王赵昰、广王赵昺南逃，在温州拥立赵昰（端宗）。1278年端宗病死，再立八岁赵昺（帝昺），以崖山为据点，尚有战船千余艘、军民二十万。",
+      "people": [
+        {
+          "name": "张世杰",
+          "role": "宋军统帅",
+          "note": "把千余艘战船用铁索连成长城，陆上柴市被断。"
+        },
+        {
+          "name": "陆秀夫",
+          "role": "丞相",
+          "note": "签书枢密院事，最后负帝投海。"
+        },
+        {
+          "name": "张弘范",
+          "role": "元军统帅",
+          "note": "汉军世侯，忽必烈任命的元帅。"
+        },
+        {
+          "name": "赵昺",
+          "role": "宋帝昺",
+          "note": "八岁，被陆秀夫背起投海。"
+        }
+      ],
+      "process": "1279年正月，张弘范追到崖山。张世杰焚陆上营房，战船连环。元军封锁海口，断宋军柴水。宋军吃干粮、饮海水，呕泻不止。二月初六，元军四面猛攻。张世杰见围已破，斩缆率十余舰突围。陆秀夫在御船上，看逃不出去，先赶妻子投海，然后穿朝服，对八岁幼帝说：'陛下当为国死。德祐皇帝（恭帝）已辱，陛下不可再辱！'背起幼帝，用白绸绑住，投海而死。后宫、群臣、军民相继投海。",
+      "result": "七日后，海上浮尸十余万。张世杰突围后遇飓风，劝他登岸，他说'无以为也'，风吹船覆，溺死。",
+      "impact": "宋朝彻底灭亡，元朝统一中国。'崖山之后无中华'成为后世讨论的命题。张弘范在崖山石壁刻'镇国大将军张弘范灭宋于此'，后人加字讽刺他身为汉人帮蒙古灭宋。",
+      "openQuestions": [
+        {
+          "question": "十万军民跟着一个八岁皇帝投海，你觉得值得吗？",
+          "context": "他们明明可以投降——元军已经给很多降将封了官。",
+          "viewpoints": [
+            "有人说值得：这是中国人的气节，不做亡国奴。",
+            "有人说可惜：留得青山在，这么多人死了太可惜。"
+          ]
+        }
+      ],
+      "sources": [
+        "《宋史·瀛国公本纪》",
+        "《宋史·陆秀夫传》"
+      ]
+    },
+    "title": "崖山海战",
+    "description": "宋元最后一战，陆秀夫负八岁幼帝投海，十万军民相继赴水，宋亡。",
+    "sourceIds": [
+      "citation:《宋史·瀛国公本纪》",
+      "citation:《宋史·陆秀夫传》"
+    ],
+    "rawDate": "1279",
+    "year": 1279,
+    "dynastyId": "dynasty:song",
+    "personIds": [
+      "person:song-p-zhangshijie",
+      "person:song-p-luxiufu",
+      "person:song-emp-bing"
+    ],
+    "eventIds": [
+      "event:song-event-yashan"
+    ],
+    "openQuestions": [
+      {
+        "question": "十万军民跟着一个八岁皇帝投海，你觉得值得吗？",
+        "context": "他们明明可以投降——元军已经给很多降将封了官。",
+        "viewpoints": [
+          "有人说值得：这是中国人的气节，不做亡国奴。",
+          "有人说可惜：留得青山在，这么多人死了太可惜。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:song-case-wentianxiang",
+    "scope": "song",
+    "origin": "data/song/cases.json#/cases/6",
+    "sourceId": "song-case-wentianxiang",
+    "raw": {
+      "id": "song-case-wentianxiang",
+      "name": "文天祥就义",
+      "category": "songmo-xunjie",
+      "date": "1283",
+      "summary": "文天祥被俘三年，忽必烈亲自劝降许以中书宰相，他不屈，在大都柴市就义。",
+      "nameOrigin": "柴市是大都（今北京）的刑场，在今菜市口一带。",
+      "background": "文天祥1275年散尽家财起兵勤王。1276年临安陷落前以右丞相身份出使元营被扣留，中途逃脱，在江西、广东继续抗元。1278年在五坡岭（今广东海丰）兵败被俘，吞龙脑自杀不死。",
+      "people": [
+        {
+          "name": "文天祥",
+          "role": "俘虏",
+          "note": "宝祐四年状元，兵败被俘。"
+        },
+        {
+          "name": "张弘范",
+          "role": "劝降者",
+          "note": "崖山之战后押他随船北上。"
+        },
+        {
+          "name": "忽必烈",
+          "role": "劝降者",
+          "note": "元朝皇帝，亲自劝降。"
+        }
+      ],
+      "process": "张弘范押他到崖山，要他写信招降张世杰，他写《过零丁洋》：'人生自古谁无死，留取丹心照汗青。'到大都后，忽必烈敬他，许以中书宰相。文天祥说：'国亡，吾分一死矣。傥缘宽假，得以黄冠归故乡，他日以方外备顾问可也。'意思是：让我当道士回去，以后可以在野外出主意。忽必烈不想杀他，但元朝降臣留梦炎说：'天祥出，复召江南，置吾人何地？'1283年十二月初九，文天祥被押到柴市，面向南方拜了两拜（南宋所在方向），从容就义，年四十七。其妻欧阳氏收尸，在衣带中发现赞文：'孔曰成仁，孟曰取义，惟其义尽，所以仁至。读圣贤书，所学何事？而今而后，庶几无愧。'",
+      "result": "死后在衣袖里发现《正气歌》，写于狱中，列举十二位古代忠臣义士。",
+      "impact": "文天祥与陆秀夫、张世杰并称'宋末三杰'。《正气歌》成为中华民族气节的象征。北京文丞相祠至今在东府街。",
+      "openQuestions": [
+        {
+          "question": "文天祥为什么不投降当元朝的宰相？",
+          "context": "忽必烈许他中书宰相，他如果答应，立刻就是元朝大官。",
+          "viewpoints": [
+            "有人说他傻：良禽择木而栖，元朝也是中国，为什么不帮元朝治理天下？",
+            "有人说他伟大：他忠于的不是赵氏一家，而是'忠臣不事二君'的信念，这是他作为士大夫的底线。"
+          ]
+        }
+      ],
+      "sources": [
+        "《宋史·文天祥传》",
+        "《指南录后序》"
+      ]
+    },
+    "title": "文天祥就义",
+    "description": "文天祥被俘三年，忽必烈亲自劝降许以中书宰相，他不屈，在大都柴市就义。",
+    "sourceIds": [
+      "citation:《宋史·文天祥传》",
+      "citation:《指南录后序》"
+    ],
+    "rawDate": "1283",
+    "year": 1283,
+    "dynastyId": "dynasty:song",
+    "personIds": [
+      "person:song-p-wentianxiang"
+    ],
+    "eventIds": [
+      "event:song-event-wentianxiang"
+    ],
+    "openQuestions": [
+      {
+        "question": "文天祥为什么不投降当元朝的宰相？",
+        "context": "忽必烈许他中书宰相，他如果答应，立刻就是元朝大官。",
+        "viewpoints": [
+          "有人说他傻：良禽择木而栖，元朝也是中国，为什么不帮元朝治理天下？",
+          "有人说他伟大：他忠于的不是赵氏一家，而是'忠臣不事二君'的信念，这是他作为士大夫的底线。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:sui-case-wendi",
+    "scope": "sui",
+    "origin": "data/sui/cases.json#/cases/0",
+    "sourceId": "sui-case-wendi",
+    "raw": {
+      "id": "sui-case-wendi",
+      "name": "隋文帝死因之谜",
+      "category": "sui-politics",
+      "date": "604",
+      "summary": "隋文帝在仁寿宫暴崩，年六十四。正史说病死，野史说杨广和杨素合谋弑父。",
+      "nameOrigin": "仁寿四年（604）七月，隋文帝崩于仁寿宫大宝殿。因为他死前太子杨广正与杨素通信讨论后事，又调戏陈夫人，民间立刻传起「弑父」说。",
+      "background": "仁寿四年四月，文帝在仁寿宫病倒。七月病重，召太子杨广入居大宝殿。杨广给杨素写信商量后事，杨素回信被宫人误送到文帝处，文帝看了大怒。这时文帝宠爱的陈夫人（陈叔宝之妹）早上出去更衣，被杨广拦住逼幸，挣脱回来。文帝怪她脸色不对，问出缘故，拍床大骂「畜生何足付大事，独孤诚误我」，派人召原太子杨勇。",
+      "people": [
+        {
+          "name": "杨坚",
+          "role": "隋文帝",
+          "note": "六十四岁，病死还是被弑？"
+        },
+        {
+          "name": "杨广",
+          "role": "太子→炀帝",
+          "note": "调戏陈夫人，写信给杨素，立刻被怀疑。"
+        },
+        {
+          "name": "杨素",
+          "role": "越国公",
+          "note": "杨广谋主，配合封锁仁寿宫。"
+        },
+        {
+          "name": "陈夫人",
+          "role": "宣华夫人",
+          "note": "陈叔宝之妹，被杨广调戏，回宫哭诉。"
+        }
+      ],
+      "process": "《隋书·后妃传》写：文帝知道被调戏后，召柳述、元岩草诏召杨勇。杨广立刻与杨素合谋，派东宫兵士包围仁寿宫，令张衡入寝殿「侍疾」，把后宫人全部赶到别室。不久文帝崩。史载「血溅屏风，冤痛之声闻于外」（马总《通历》）。但这是野史笔法。",
+      "result": "文帝崩，杨广即位，是为炀帝。柳述、元岩被除名远贬，杨勇被赐死。",
+      "impact": "炀帝即位后滥用民力，隋朝二世而亡。如果文帝是被弑，那就是中国历史上最著名的弑父案之一。",
+      "sources": [
+        "suishu",
+        "zitongjian",
+        "beishi",
+        "shitong"
+      ],
+      "openQuestions": [
+        {
+          "question": "杨广到底有没有杀父？",
+          "context": "《隋书》是唐初魏徵编的，立场偏向批判隋炀帝。",
+          "viewpoints": [
+            "有人说弑父：调戏陈夫人被发现，他是狗急跳墙。",
+            "有人说病死：文帝六十四岁，本来就在病中，唐人为了正当化唐朝才写得难看。"
+          ]
+        }
+      ]
+    },
+    "title": "隋文帝死因之谜",
+    "description": "隋文帝在仁寿宫暴崩，年六十四。正史说病死，野史说杨广和杨素合谋弑父。",
+    "sourceIds": [
+      "source:suishu",
+      "source:zitongjian",
+      "source:beishi",
+      "source:shitong"
+    ],
+    "rawDate": "604",
+    "year": 604,
+    "dynastyId": "dynasty:sui",
+    "personIds": [
+      "person:sui-emp-wendi",
+      "person:sui-emp-yangdi",
+      "person:sui-p-yangsu"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "杨广到底有没有杀父？",
+        "context": "《隋书》是唐初魏徵编的，立场偏向批判隋炀帝。",
+        "viewpoints": [
+          "有人说弑父：调戏陈夫人被发现，他是狗急跳墙。",
+          "有人说病死：文帝六十四岁，本来就在病中，唐人为了正当化唐朝才写得难看。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:sui-case-yangguang",
+    "scope": "sui",
+    "origin": "data/sui/cases.json#/cases/1",
+    "sourceId": "sui-case-yangguang",
+    "raw": {
+      "id": "sui-case-yangguang",
+      "name": "隋炀帝三征高句丽到底为什么？",
+      "category": "sui-politics",
+      "date": "612-614",
+      "summary": "杨广为什么非要把国家打空也要征服高句丽？是个人野心，还是真有国防考虑？",
+      "nameOrigin": "高句丽（今朝鲜半岛北部+中国东北）在北魏时称臣，隋文帝晚年一度叛离。杨广三次征发百万大军，前后三年，把国家打空。",
+      "background": "高句丽从西汉就是中国郡县，后来成独立王国。北魏、北周时接受册封。隋文帝开皇十八年（598）高句丽王高汤寇辽西，文帝发三十万兵讨伐，因乏食而还。杨广即位后，认为高句丽不臣，必须亲征。",
+      "people": [
+        {
+          "name": "杨广",
+          "role": "隋炀帝",
+          "note": "三次御驾亲征，都失败。"
+        },
+        {
+          "name": "高元",
+          "role": "高句丽王",
+          "note": "婴阳王，表面投降，实际不降。"
+        },
+        {
+          "name": "宇文述",
+          "role": "兵部尚书",
+          "note": "第一次征讨的主帅，萨水溃败。"
+        }
+      ],
+      "process": "第一次（612）：征113万大军，号200万，馈运者再200万。炀帝分24路进军，自己节制，诸将不得擅自出战。辽东城久攻不下，宇文述一军渡鸭绿江，中乙支文德诱敌计，渡萨水时半渡被击，三十万五千人残回二千七百人。第二次（613）：杨玄感在黎阳起兵，炀帝连夜撤军。第三次（614）：高丽王高元请降，炀帝班师，但高元不来朝见。",
+      "result": "三次征发役丁数百万，天下户口减半，农民起义遍地。隋朝因此灭亡。",
+      "impact": "唐朝建立后，唐太宗、高宗继续征高句丽，直到668年才由李勣灭之。可见这是个东北亚大战略问题，不是杨广一个人发疯。",
+      "sources": [
+        "suishu",
+        "zitongjian",
+        "beishi",
+        "jiutangshu"
+      ],
+      "openQuestions": [
+        {
+          "question": "征高句丽是国防必要，还是好大喜功？",
+          "context": "唐太宗后来也征高句丽，说明这不是杨广一个人的怪癖。",
+          "viewpoints": [
+            "有人说有战略必要：高句丽占着汉四郡故地，联突厥就是边患。",
+            "有人说太大喜功：可以不打，是他非要面子打。"
+          ]
+        }
+      ]
+    },
+    "title": "隋炀帝三征高句丽到底为什么？",
+    "description": "杨广为什么非要把国家打空也要征服高句丽？是个人野心，还是真有国防考虑？",
+    "sourceIds": [
+      "source:suishu",
+      "source:zitongjian",
+      "source:beishi",
+      "source:jiutangshu"
+    ],
+    "rawDate": "612-614",
+    "year": 612,
+    "endYear": 614,
+    "dynastyId": "dynasty:sui",
+    "personIds": [
+      "person:sui-emp-yangdi"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "征高句丽是国防必要，还是好大喜功？",
+        "context": "唐太宗后来也征高句丽，说明这不是杨广一个人的怪癖。",
+        "viewpoints": [
+          "有人说有战略必要：高句丽占着汉四郡故地，联突厥就是边患。",
+          "有人说太大喜功：可以不打，是他非要面子打。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:tang-case-xuanwu",
+    "scope": "tang",
+    "origin": "data/tang/cases.json#/cases/0",
+    "sourceId": "tang-case-xuanwu",
+    "raw": {
+      "id": "tang-case-xuanwu",
+      "category": "tang-case-politics",
+      "name": "玄武门之变",
+      "era": "初唐",
+      "date": "626",
+      "summary": "六月初四，李世民在长安宫城北门埋伏，亲手射死哥哥太子建成，大将尉迟敬德射死四弟元吉。两个月后父亲李渊让位，李世民当上皇帝。",
+      "nameOrigin": "玄武门是长安宫城的北门，是禁军把守的重地。李世民在这里埋伏杀掉哥哥和弟弟，所以历史上叫「玄武门之变」。",
+      "background": "唐朝刚建国那几年，太子建成是老大，留在长安帮爸爸处理朝政；老二世民是秦王，带兵出去打天下，灭了刘武周、王世充、窦建德，功劳最大。世民身边聚了一堆能人——房玄龄、杜如晦、尉迟敬德、秦叔宝。建成怕皇位被弟弟抢走，联合四弟元吉，在爸爸面前说秦王府坏话，把房玄龄、杜如晦都赶了出去。两边明争暗斗了七年，已经到了不是你死就是我活的地步。",
+      "people": [
+        {
+          "name": "李世民",
+          "role": "秦王·胜利者",
+          "note": "老二，亲手一箭射死大哥建成。"
+        },
+        {
+          "name": "李建成",
+          "role": "太子",
+          "note": "老大，被弟弟射死，时年三十八岁。"
+        },
+        {
+          "name": "李元吉",
+          "role": "齐王",
+          "note": "老四，跟着大哥对付二哥，三箭都没射中世民，被尉迟敬德射死。"
+        },
+        {
+          "name": "尉迟敬德",
+          "role": "秦王府大将",
+          "note": "带七十名骑兵赶到现场，杀了元吉，又披甲入宫「保卫」皇帝。"
+        },
+        {
+          "name": "常何",
+          "role": "玄武门守将",
+          "note": "表面上是建成的人，其实早被世民收买，是关键内应。"
+        },
+        {
+          "name": "魏征",
+          "role": "太子洗马",
+          "note": "原是建成的谋士，曾经劝建成早点杀了世民。事变后被俘，世民不但不杀，还重用他。"
+        },
+        {
+          "name": "李渊",
+          "role": "唐高祖",
+          "note": "事变当天正在宫里的海池划船，被尉迟敬德带着矛冲进来「护驾」，只好立世民当太子，两个月后让位。"
+        }
+      ],
+      "process": "626年，突厥打过来，建成推荐元吉带兵北征，想趁机把尉迟敬德、秦叔宝这些秦王府猛将都调到自己手里，再在昆明池饯行时杀掉世民。世民得到消息，在长孙无忌、尉迟敬德劝说下决定先下手。六月初三，他向爸爸告状，说建成、元吉在后宫乱来。第二天六月初四，世民带长孙无忌、尉迟敬德等九个人在玄武门埋伏。建成、元吉走到临湖殿，发觉不对，掉头就想跑。世民追上去，一箭射死建成。尉迟敬德带七十骑兵赶到，元吉连射三箭都没射中，被敬德杀死。东宫和齐王府的两千卫兵猛攻玄武门，敬德把建成、元吉的人头扔出去，卫兵一看主子死了，立刻溃散。这时候高祖正在海池上划船，敬德披甲持矛冲进来，说「秦王因为太子、齐王作乱，已经出兵平乱，派我来保卫陛下」。",
+      "result": "高祖见大势已去，两天后立世民当太子，所有大事都交给他处理；八月初九正式让位。建成的五个儿子、元吉的五个儿子，不管大小全部处死，从皇室名册上删掉。魏征被抓来，世民亲自给他松绑，说「你为什么要离间我们兄弟？」魏征说「太子要是早听我的话，就不会有今天了」。世民不但不生气，还夸他直爽，让他当谏议大夫。",
+      "impact": "这一下开了个坏头：以后唐朝宫廷政变接二连三——神龙政变、唐隆政变、甘露之变，都是照着玄武门这个剧本演的。不过李世民当上皇帝后虚心听劝、减轻赋税，开创了「贞观之治」，被后世称为少见的好皇帝。今天的历史学家还怀疑：李世民硬要去看记录皇帝日常言行的《起居注》，是不是改过这段历史，把自己写成了被逼无奈的那一个？",
+      "openQuestions": [
+        {
+          "question": "如果李世民不动手，建成当了皇帝，会是个好皇帝吗？",
+          "context": "建成为人宽厚，不算昏君，但他和秦王府那帮功臣武将的矛盾已经解不开了。",
+          "viewpoints": [
+            "有人说会：建成是嫡长子，名正言顺，身边也有魏征、王珪这样的贤臣。",
+            "有人说不会：秦王府那帮跟着世民打天下的武将不会答应，迟早还是要兵变。"
+          ]
+        },
+        {
+          "question": "唐太宗看过《起居注》，我们今天看到的玄武门之变是真的吗？",
+          "context": "按规矩皇帝不能看自己的日常记录，太宗非要去看，还命令史官「照实写」，后人就怀疑他动过手脚。",
+          "viewpoints": [
+            "有人说改过：把建成、元吉写得又蠢又坏，把自己写成被逼无奈。",
+            "有人说没改：《资治通鉴》综合了好几种史料，大节应该假不了。"
+          ]
+        }
+      ],
+      "sources": [
+        "《旧唐书·太宗本纪》",
+        "《资治通鉴·唐纪七》"
+      ]
+    },
+    "title": "玄武门之变",
+    "description": "六月初四，李世民在长安宫城北门埋伏，亲手射死哥哥太子建成，大将尉迟敬德射死四弟元吉。两个月后父亲李渊让位，李世民当上皇帝。",
+    "sourceIds": [
+      "citation:《旧唐书·太宗本纪》",
+      "citation:《资治通鉴·唐纪七》"
+    ],
+    "rawDate": "626",
+    "year": 626,
+    "dynastyId": "dynasty:tang",
+    "personIds": [
+      "person:tang-emp-taizong",
+      "person:tang-p-lishimin",
+      "person:tang-p-weizheng",
+      "person:tang-emp-gaozu"
+    ],
+    "eventIds": [
+      "event:tang-event-xuanwu"
+    ],
+    "openQuestions": [
+      {
+        "question": "如果李世民不动手，建成当了皇帝，会是个好皇帝吗？",
+        "context": "建成为人宽厚，不算昏君，但他和秦王府那帮功臣武将的矛盾已经解不开了。",
+        "viewpoints": [
+          "有人说会：建成是嫡长子，名正言顺，身边也有魏征、王珪这样的贤臣。",
+          "有人说不会：秦王府那帮跟着世民打天下的武将不会答应，迟早还是要兵变。"
+        ]
+      },
+      {
+        "question": "唐太宗看过《起居注》，我们今天看到的玄武门之变是真的吗？",
+        "context": "按规矩皇帝不能看自己的日常记录，太宗非要去看，还命令史官「照实写」，后人就怀疑他动过手脚。",
+        "viewpoints": [
+          "有人说改过：把建成、元吉写得又蠢又坏，把自己写成被逼无奈。",
+          "有人说没改：《资治通鉴》综合了好几种史料，大节应该假不了。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:tang-case-wu-zhaoshu",
+    "scope": "tang",
+    "origin": "data/tang/cases.json#/cases/1",
+    "sourceId": "tang-case-wu-zhaoshu",
+    "raw": {
+      "id": "tang-case-wu-zhaoshu",
+      "category": "tang-case-politics",
+      "name": "武则天酷吏政治",
+      "era": "武周",
+      "date": "686-697",
+      "summary": "武则天为了镇压反对她的李唐宗室和大臣，重用来俊臣、周兴等酷吏，大开告密之门，杀李唐宗室数百人、大臣数百家。",
+      "nameOrigin": "武则天在朝堂下设铜制'匦'（告密信箱），有告密的，臣下不得过问，旅途供驿马粮米。酷吏负责审讯，专造谋反大案。",
+      "background": "690年武则天以太后身份改唐为周，自称圣神皇帝。女人当皇帝在当时是大逆不道，李唐宗室和旧臣反对者众多。688年琅邪王李冲、越王李贞起兵反武，被镇压。武则天想趁机杀尽李唐宗室，于是重用来俊臣、周兴、索元礼等酷吏，鼓励告密。",
+      "people": [
+        {
+          "name": "武曌",
+          "role": "圣神皇帝",
+          "note": "幕后主使，利用酷吏扫清障碍，统治稳固后又杀酷吏平民愤。"
+        },
+        {
+          "name": "来俊臣",
+          "role": "侍御史·御史中丞",
+          "note": "无赖出身，编《罗织经》教手下怎么编造谋反证据，造大枷十号，制'突地吼'等酷刑。"
+        },
+        {
+          "name": "周兴",
+          "role": "刑部侍郎",
+          "note": "「请君入瓮」的主角。后来被人告发谋反，来俊臣请他入瓮烹之。"
+        },
+        {
+          "name": "索元礼",
+          "role": "游击将军",
+          "note": "胡人，武则天男宠薛怀义的干爹，审讯一场常冤杀数千人。"
+        },
+        {
+          "name": "狄仁杰",
+          "role": "宰相",
+          "note": "被来俊臣下狱，因守备时期先认罪免刑，再让儿子喊冤，武则天亲问得释。"
+        },
+        {
+          "name": "太平公主",
+          "role": "武则天女儿",
+          "note": "后来参与诛二张、复唐，是武周末期关键人物。"
+        }
+      ],
+      "process": "686年，武则天下制大开告密：有告密的，臣下不得审问，旅途按五品官标准供驿马粮米，就算是农民、樵夫也能召见。说得称旨，破格封官。来俊臣、周兴等就在洛阳丽景门设推事院，专审谋反案。他们造大枷十号：定百脉、喘不得、突地吼、着即承、失魂胆、实同反、反是实、死猪愁、求即死、得魂逝。审人不问轻重，先灌醋灌鼻、地牢囚禁。满朝官员早上出门都要跟家人诀别：'不知晚上还见不见。'宰相魏玄同、苏良嗣、宗室李贞、李冲等相继被杀。691年有人告周兴谋反，来俊臣请周兴吃饭，说'犯人不认罪，怎么办'，周兴说'取大瓮，四周烧红，让犯人进去'，来俊臣照办，然后说'奉旨审兄，请君入瓮'，周兴立刻叩头认罪，流放岭南，半路被仇人所杀。",
+      "result": "来俊臣权势达到顶峰，连武氏诸王、太平公主都怕他。他后来想诬告武氏诸王及太平公主，反被诸公主联名告发。697年来俊臣被斩于西市，市民争着挖他的眼睛、剖他的腹、踩成肉泥。武则天这才知道民愤极大，下诏诛来俊臣全族，借此平民愤。",
+      "impact": "酷吏政治十四年，杀李唐宗室数百人、大臣数百家，刺史郎将以下不可胜数。武则天称帝的障碍被扫清，但也制造了大量冤案。699年后她不再用酷吏，起用狄仁杰、姚崇、宋璟等贤臣，为开元盛世储备了人才。'请君入瓮'、'罗织经'成为中国政治文化的著名典故。",
+      "openQuestions": [
+        {
+          "question": "酷吏政治是武则天个人残忍，还是形势所迫？",
+          "context": "她以女流当皇帝，反对派遍朝野，不用恐怖手段坐不稳。",
+          "viewpoints": [
+            "有人说形势所迫：不杀人，李唐旧臣就会起兵推翻她。",
+            "有人说个人残忍：她可以只杀首恶，没必要牵连数百家。"
+          ]
+        },
+        {
+          "question": "狄仁杰是怎么在酷吏手下活下来的？",
+          "context": "狄仁杰被来俊臣下狱，按律一问即承者减死。他下狱即认罪，然后趁狱卒松懈，把冤书写在棉衣里，让儿子带回家喊冤。武则天亲召狄仁杰问：'你为何承认谋反？'狄公答：'不承认，早就被拷打死了。'",
+          "viewpoints": [
+            "有人说他机智：懂酷吏规则，先保命再图后举。",
+            "有人说他运气好：武则天最后没真想杀他。"
+          ]
+        }
+      ],
+      "sources": [
+        "《旧唐书·来俊臣传》",
+        "《资治通鉴·唐纪》"
+      ]
+    },
+    "title": "武则天酷吏政治",
+    "description": "武则天为了镇压反对她的李唐宗室和大臣，重用来俊臣、周兴等酷吏，大开告密之门，杀李唐宗室数百人、大臣数百家。",
+    "sourceIds": [
+      "citation:《旧唐书·来俊臣传》",
+      "citation:《资治通鉴·唐纪》"
+    ],
+    "rawDate": "686-697",
+    "year": 686,
+    "endYear": 697,
+    "dynastyId": "dynasty:tang",
+    "personIds": [
+      "person:tang-emp-wu",
+      "person:tang-p-wu",
+      "person:tang-p-direnjie"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "酷吏政治是武则天个人残忍，还是形势所迫？",
+        "context": "她以女流当皇帝，反对派遍朝野，不用恐怖手段坐不稳。",
+        "viewpoints": [
+          "有人说形势所迫：不杀人，李唐旧臣就会起兵推翻她。",
+          "有人说个人残忍：她可以只杀首恶，没必要牵连数百家。"
+        ]
+      },
+      {
+        "question": "狄仁杰是怎么在酷吏手下活下来的？",
+        "context": "狄仁杰被来俊臣下狱，按律一问即承者减死。他下狱即认罪，然后趁狱卒松懈，把冤书写在棉衣里，让儿子带回家喊冤。武则天亲召狄仁杰问：'你为何承认谋反？'狄公答：'不承认，早就被拷打死了。'",
+        "viewpoints": [
+          "有人说他机智：懂酷吏规则，先保命再图后举。",
+          "有人说他运气好：武则天最后没真想杀他。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:tang-case-jiuzhen",
+    "scope": "tang",
+    "origin": "data/tang/cases.json#/cases/2",
+    "sourceId": "tang-case-jiuzhen",
+    "raw": {
+      "id": "tang-case-jiuzhen",
+      "category": "tang-case-literary",
+      "name": "永贞革新（二王八司马事件）",
+      "era": "中唐",
+      "date": "805",
+      "summary": "唐顺宗中风不能说话，用王叔文、王伾和刘禹锡、柳宗元等改革，只一百多天就被宦官俱文珍联合藩镇推翻。八人都被贬为远州司马。",
+      "nameOrigin": "顺宗即位后用'二王'（王叔文、王伾）主政，联合刘禹锡、柳宗元等八人推行改革；失败后八人都被贬为边州司马，史称'二王八司马事件'。这年顺宗年号'永贞'，所以叫永贞革新。",
+      "background": "安史之乱后唐朝皇帝被宦官包围。德宗在位二十六年，猜忌大臣，把神策军（中央禁军）交给宦官统领。顺宗李诵做太子二十年，久知其弊，身边的王叔文、王伾都是他当太子时的侍读。805年正月德宗崩，顺宗即位，却突然中风，失音不能说话。他靠宦官李忠言和妃子牛昭容传话，王叔文在翰林坐台裁决。",
+      "people": [
+        {
+          "name": "王叔文",
+          "role": "翰林学士·改革主导",
+          "note": "下棋待诏出身，有大志但操切。"
+        },
+        {
+          "name": "王伾",
+          "role": "翰林待诏",
+          "note": "书法待诏，王叔文盟友，为人贪财。"
+        },
+        {
+          "name": "刘禹锡",
+          "role": "屯田员外郎",
+          "note": "人称「诗豪」，后贬朗州（今湖南常德）司马十年。"
+        },
+        {
+          "name": "柳宗元",
+          "role": "礼部员外郎",
+          "note": "人称「柳柳州」，后贬永州（今湖南零陵）司马，写《永州八记》。"
+        },
+        {
+          "name": "韦执谊",
+          "role": "宰相",
+          "note": "王叔文荐为相，表面合作暗地不合。"
+        },
+        {
+          "name": "俱文珍",
+          "role": "右神策军中尉·宦官首领",
+          "note": "联合藩镇逼顺宗禅位给太子李纯（宪宗）。"
+        },
+        {
+          "name": "李诵",
+          "role": "唐顺宗",
+          "note": "中风失音，做了二十六年太子，在位仅八个月就被迫禅位，次年暴崩。"
+        }
+      ],
+      "process": "王叔文上台后推了一系列新政：罢宫市（宦官借皇宫采购之名抢劫）、罢五坊小儿（宦官养鹰狗扰民）、减免欠税、释放宫女、起用老臣陆贽、郑余庆。最大动作是想夺宦官手里的神策军兵权，派老将范希朝为神策军节度使。宦官俱文珍察觉，密令诸将'无以兵属人'。王叔文又因母丧丁忧去位，王伾中风瘫倒，改革集团失去主心骨。俱文珍联合剑南韦皋、荆南裴均、河东严绶等藩镇，上表说'王叔文专权，请太子监国'。八月，顺宗被迫禅位给太子李纯（宪宗）。王叔文贬渝州司户，次年被赐死；王伾贬开州司马，病死路上。",
+      "result": "805年九月，刘禹锡贬连州刺史，半路再贬朗州司马；柳宗元贬永州司马。加上韦执谊、韩泰、韩晔、陈谏、凌准、程异，共八人都贬为边州司马，史称'八司马'。改革一百四十六天就失败。顺宗次年暴崩，后人怀疑是宦官毒死。",
+      "impact": "这是唐朝最后一次内部改革尝试，失败后宦官专权直到唐亡。刘禹锡贬朗州十年，召回后又写'玄都观里桃千树，尽是刘郎去后栽'讽刺新贵，再贬十四年。柳宗元在永州写《永州八记》《捕蛇者说》《封建论》，在柳州释放奴婢、挖井办学，死在任上。二人的贬谪生涯反而成就了中国文学史上的丰碑。",
+      "openQuestions": [
+        {
+          "question": "如果顺宗不中风，永贞革新能成功吗？",
+          "context": "顺宗做太子二十年，早想除宦官，只是中风失音才让改革集团失去主心骨。",
+          "viewpoints": [
+            "有人说能：顺宗实权在握，可逐步收兵权。",
+            "有人说不能：宦官掌神策军已三十年，根深蒂固。"
+          ]
+        },
+        {
+          "question": "刘禹锡'前度刘郎今又来'为什么得罪了那么多人？",
+          "context": "他贬十年召回，游玄都观写'尽是刘郎去后栽'，讽刺新上台的权贵，再贬十四年。回来又写'前度刘郎今又来'，硬骨头。",
+          "viewpoints": [
+            "有人说他刚直：诗人不跪权贵。",
+            "有人说他急躁：都被贬过一次了，还不知收敛。"
+          ]
+        }
+      ],
+      "sources": [
+        "《旧唐书·王叔文传》",
+        "《资治通鉴·唐纪》"
+      ]
+    },
+    "title": "永贞革新（二王八司马事件）",
+    "description": "唐顺宗中风不能说话，用王叔文、王伾和刘禹锡、柳宗元等改革，只一百多天就被宦官俱文珍联合藩镇推翻。八人都被贬为远州司马。",
+    "sourceIds": [
+      "citation:《旧唐书·王叔文传》",
+      "citation:《资治通鉴·唐纪》"
+    ],
+    "rawDate": "805",
+    "year": 805,
+    "dynastyId": "dynasty:tang",
+    "personIds": [],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "如果顺宗不中风，永贞革新能成功吗？",
+        "context": "顺宗做太子二十年，早想除宦官，只是中风失音才让改革集团失去主心骨。",
+        "viewpoints": [
+          "有人说能：顺宗实权在握，可逐步收兵权。",
+          "有人说不能：宦官掌神策军已三十年，根深蒂固。"
+        ]
+      },
+      {
+        "question": "刘禹锡'前度刘郎今又来'为什么得罪了那么多人？",
+        "context": "他贬十年召回，游玄都观写'尽是刘郎去后栽'，讽刺新上台的权贵，再贬十四年。回来又写'前度刘郎今又来'，硬骨头。",
+        "viewpoints": [
+          "有人说他刚直：诗人不跪权贵。",
+          "有人说他急躁：都被贬过一次了，还不知收敛。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:tang-case-niu-li",
+    "scope": "tang",
+    "origin": "data/tang/cases.json#/cases/3",
+    "sourceId": "tang-case-niu-li",
+    "raw": {
+      "id": "tang-case-niu-li",
+      "category": "tang-case-literary",
+      "name": "牛李党争",
+      "era": "中晚唐",
+      "date": "808-846",
+      "summary": "以牛僧孺、李宗闵为首的'牛党'和以李德裕为首的'李党'，两派互相倾轧四十年，皇帝轮流换、宰相轮流贬，把唐晚期朝政耗尽。",
+      "nameOrigin": "牛党领袖牛僧孺、李宗闵；李党领袖李德裕（宰相李吉甫之子）。两派出身不同、政见不同，前后相争四十年，史称'牛李党争'。",
+      "background": "808年贤良方正直言极科考试，举人牛僧孺、李宗闵在策试里批评朝政。宰相李吉甫（李德裕之父）认为是攻击自己，哭着对宪宗说情，考官被贬，牛僧孺等久不得调。这是党争的开端。此后两派出身不同：牛党多科举进士出身，庶族地主；李党多门荫出身，山东士族。政见上：牛党主张对藩贼姑息、对回鹘安抚；李党主张强硬削藩、排斥进士浮华。",
+      "people": [
+        {
+          "name": "牛僧孺",
+          "role": "牛党领袖·宰相",
+          "note": "两入相位，对藩镇姑息。"
+        },
+        {
+          "name": "李宗闵",
+          "role": "牛党领袖·宰相",
+          "note": "与李德裕同年进士，互相仇视。"
+        },
+        {
+          "name": "李德裕",
+          "role": "李党领袖·宰相",
+          "note": "武宗朝为相，战功显赫，灭回鹘、平泽潞；宣宗即位后贬死崖州。"
+        },
+        {
+          "name": "唐武宗",
+          "role": "皇帝",
+          "note": "信用李德裕，李党全盛。"
+        },
+        {
+          "name": "唐宣宗",
+          "role": "皇帝",
+          "note": "人称「小太宗」，即位后一反武宗政治，尽逐李党，重用牛党。"
+        }
+      ],
+      "process": "穆宗长庆元年（821），李宗闵女婿进士及第，李德裕党段文昌告发科举舞弊，李宗闵被贬剑州。此后三十年，两派上台就把对方贬出朝：李党上台，牛党全贬岭南；牛党上台，李党全贬。840年武宗即位，李德裕为相，对回鹘、泽潞用兵，牛僧孺、李宗闵被贬。846年武宗崩，宣宗即位，李德裕被贬潮州司马，再贬崖州（今海南三亚）司户，850年死在崖州。牛党重新上台。",
+      "result": "李德裕贬死崖州，李党覆灭。四十年党争结束，唐朝已元气大伤。李商隐夹在两党之间，本有才华，却因娶了李党王茂元的女儿，被牛党视为背恩，一辈子不得志，写'可怜夜半虚前席，不问苍生问鬼神'自伤。",
+      "impact": "牛李党争是中国历史上最长的党争之一，跟唐朝后期宦官专权、藩镇割据并称'晚期三患'。朝廷政策随两派上台反复翻烧饼，没有人再认真治国。宣宗死后，唐朝撑了最后十四年就亡于黄巢。",
+      "openQuestions": [
+        {
+          "question": "李德裕是被冤的吗？",
+          "context": "他是晚唐最有能力的宰相，平泽潞、破回鹘、毁佛寺，却贬死海南。",
+          "viewpoints": [
+            "有人说被冤：宣宗为了翻武宗朝政治，借他立威。",
+            "有人说自取：他刚狠专断，得罪人太多。"
+          ]
+        }
+      ],
+      "sources": [
+        "《旧唐书·李德裕传》",
+        "《资治通鉴·唐纪》"
+      ]
+    },
+    "title": "牛李党争",
+    "description": "以牛僧孺、李宗闵为首的'牛党'和以李德裕为首的'李党'，两派互相倾轧四十年，皇帝轮流换、宰相轮流贬，把唐晚期朝政耗尽。",
+    "sourceIds": [
+      "citation:《旧唐书·李德裕传》",
+      "citation:《资治通鉴·唐纪》"
+    ],
+    "rawDate": "808-846",
+    "year": 808,
+    "endYear": 846,
+    "dynastyId": "dynasty:tang",
+    "personIds": [],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "李德裕是被冤的吗？",
+        "context": "他是晚唐最有能力的宰相，平泽潞、破回鹘、毁佛寺，却贬死海南。",
+        "viewpoints": [
+          "有人说被冤：宣宗为了翻武宗朝政治，借他立威。",
+          "有人说自取：他刚狠专断，得罪人太多。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:tang-case-ganlu",
+    "scope": "tang",
+    "origin": "data/tang/cases.json#/cases/4",
+    "sourceId": "tang-case-ganlu",
+    "raw": {
+      "id": "tang-case-ganlu",
+      "category": "tang-case-politics",
+      "name": "甘露之变",
+      "era": "晚唐",
+      "date": "835",
+      "summary": "唐文宗与李训、郑注谋诛宦官，谎称'左金吾大厅石榴夜降甘露'，想诱宦官仇士良等去看，伏兵杀之。谋泄，宦官劫持文宗，杀光宰相李训、王涯等四家，死者千余人。",
+      "nameOrigin": "「甘露」是甜美的露水，古人认为是祥瑞。文宗谎称石榴上降甘露，诱宦官去看，史称甘露之变。",
+      "background": "自唐德宗以来，宦官掌神策军，皇帝废立都由宦官决定。文宗李昂是被宦官王守澄拥立的，他不甘心，与李训、郑注密谋诛宦官。",
+      "people": [
+        {
+          "name": "李昂",
+          "role": "唐文宗",
+          "note": "想除宦官却失败，被软禁到死，自称'不如周赧王、汉献帝'。"
+        },
+        {
+          "name": "李训",
+          "role": "宰相",
+          "note": "原是经学博士，由郑注荐于文宗。"
+        },
+        {
+          "name": "郑注",
+          "role": "凤翔节度使",
+          "note": "医生出身，由宦官王守澄荐于文宗，反戈密谋。"
+        },
+        {
+          "name": "仇士良",
+          "role": "左神策军中尉",
+          "note": "宦官首领，发现伏兵后劫持文宗，纵兵杀朝臣。"
+        }
+      ],
+      "process": "835年十一月二十一日，文宗御宣政殿，李训奏称左金吾大厅后石榴树上夜降甘露。文宗先派宰相去看，回说不像真甘露。文宗再派仇士良、鱼弘志带宦官去看。仇士良到阶下，见帐幕微动、闻兵甲声，惊走。途中劫持文宗软舆入宫。李训呼金吾兵上殿，杀宦官数十人。但仇士良已把文宗劫入东阁，关上门。宰相王涯、贾餗等不知预谋，仓皇退到中书。不久，仇士良派神策兵五百人出丹凤门，逢人便杀，宰相李训、王涯、贾餗、舒元舆四家全灭，死千余人。郑注在凤翔听到事变，率五百兵东进，被监军太监张仲清诱杀。",
+      "result": "文宗被软禁，从此一蹶不振。他问学士周墀：'朕跟周赧王、汉献帝比如何？'周墀说'他们是亡国之君'，文宗哭：'我受制于家奴，连他们都不如。'840年文宗崩。此后唐朝皇帝尽由宦官废立，直到唐亡。",
+      "impact": "甘露之变是唐朝皇帝最后一次试图从宦官手里夺权，失败后宦官军政大权彻底稳固。朝官经此一难，几乎为之一空。之后宰相只是宦官的附庸，直到朱温诛宦官，唐朝也随之灭亡。",
+      "openQuestions": [
+        {
+          "question": "文宗为何失败？",
+          "context": "他谋事不密，用李训、郑注两个投机分子，伏兵布置被仇士良察觉。",
+          "viewpoints": [
+            "有人说用人不当：李郑都是投机者，没有军政班底。",
+            "有人说宦官兵权重：神策军全在宦官手里，硬碰硬必败。"
+          ]
+        }
+      ],
+      "sources": [
+        "《旧唐书·文宗本纪》",
+        "《资治通鉴·唐纪》"
+      ]
+    },
+    "title": "甘露之变",
+    "description": "唐文宗与李训、郑注谋诛宦官，谎称'左金吾大厅石榴夜降甘露'，想诱宦官仇士良等去看，伏兵杀之。谋泄，宦官劫持文宗，杀光宰相李训、王涯等四家，死者千余人。",
+    "sourceIds": [
+      "citation:《旧唐书·文宗本纪》",
+      "citation:《资治通鉴·唐纪》"
+    ],
+    "rawDate": "835",
+    "year": 835,
+    "dynastyId": "dynasty:tang",
+    "personIds": [],
+    "eventIds": [
+      "event:tang-event-ganlu"
+    ],
+    "openQuestions": [
+      {
+        "question": "文宗为何失败？",
+        "context": "他谋事不密，用李训、郑注两个投机分子，伏兵布置被仇士良察觉。",
+        "viewpoints": [
+          "有人说用人不当：李郑都是投机者，没有军政班底。",
+          "有人说宦官兵权重：神策军全在宦官手里，硬碰硬必败。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:wudai-case-yanyun",
+    "scope": "wudai",
+    "origin": "data/wudai/cases.json#/cases/0",
+    "sourceId": "wudai-case-yanyun",
+    "raw": {
+      "id": "wudai-case-yanyun",
+      "name": "石敬瑭为什么认契丹做父皇帝？",
+      "category": "wudai-politics",
+      "date": "936",
+      "summary": "石敬瑭比耶律德光大十岁，却甘愿称「儿皇帝」，割让燕云十六州。这是爱国卖国还是政治计算？",
+      "nameOrigin": "后世骂名主要来自宋朝人——因为宋朝一直在为燕云十六州头疼。",
+      "background": "后唐末帝李从珂猜忌河东节度使石敬瑭，欲夺其兵权。石敬瑭被围太原，急向契丹求援。他的谋士刘知远劝他：「称臣可矣，以父事之太过；厚以金帛赂之，自不致兵。」意思是赔点钱就行，别认爹。但石敬瑭不听，坚持要称臣+割地+认父。",
+      "people": [
+        {
+          "name": "石敬瑭",
+          "role": "后晋高祖",
+          "note": "45岁，认34岁的耶律德光为父。"
+        },
+        {
+          "name": "耶律德光",
+          "role": "辽太宗",
+          "note": "得到燕云十六州后，辽国从此有了农耕基地。"
+        },
+        {
+          "name": "刘知远",
+          "role": "部将",
+          "note": "后来的后汉高祖，当时就觉得过分。"
+        }
+      ],
+      "process": "936年九月，契丹主耶律德光自将五万骑南下，解太原围，大破后唐将张敬达。十一月，耶律德光作册书，立石敬瑭为大晋皇帝。石敬瑭即位后，割幽、蓟、瀛、莫、涿、檀、顺、新、妫、儒、武、云、应、寰、朔、蔚十六州，岁输帛三十万匹。",
+      "result": "后晋立，但燕云十六州从此不在中原手中。直到1368年明朝徐达北伐，才收复，整整432年。",
+      "impact": "北宋从建立之日起就面对一个无险可守的华北平原，最终亡于女真。史学家批评石敬瑭是「中华数百年之祸首」。",
+      "sources": [
+        "《旧五代史·晋书·高祖本纪》",
+        "《资治通鉴·后晋纪》"
+      ],
+      "openQuestions": [
+        {
+          "question": "石敬瑭是汉奸吗？",
+          "context": "他是沙陀族人，不是汉人。",
+          "viewpoints": [
+            "从现代民族观看，沙陀也是中华民族，骂他汉奸是时代错位。",
+            "但他割的是中原农耕民族的地，害中原四百年，从宋朝立场他就是罪人。"
+          ]
+        }
+      ]
+    },
+    "title": "石敬瑭为什么认契丹做父皇帝？",
+    "description": "石敬瑭比耶律德光大十岁，却甘愿称「儿皇帝」，割让燕云十六州。这是爱国卖国还是政治计算？",
+    "sourceIds": [
+      "citation:《旧五代史·晋书·高祖本纪》",
+      "citation:《资治通鉴·后晋纪》"
+    ],
+    "rawDate": "936",
+    "year": 936,
+    "dynastyId": "dynasty:wudai",
+    "personIds": [
+      "person:wudai-laterjin",
+      "person:wudai-laterhan"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "石敬瑭是汉奸吗？",
+        "context": "他是沙陀族人，不是汉人。",
+        "viewpoints": [
+          "从现代民族观看，沙陀也是中华民族，骂他汉奸是时代错位。",
+          "但他割的是中原农耕民族的地，害中原四百年，从宋朝立场他就是罪人。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:wudai-case-chaiwang",
+    "scope": "wudai",
+    "origin": "data/wudai/cases.json#/cases/1",
+    "sourceId": "wudai-case-chaiwang",
+    "raw": {
+      "id": "wudai-case-chaiwang",
+      "name": "柴荣为什么早死？",
+      "category": "wudai-politics",
+      "date": "959",
+      "summary": "后周世宗柴荣北伐契丹节节胜利，39岁暴病而亡。是天命还是被人暗害？",
+      "nameOrigin": "柴荣是五代十国公认的第一明君，他死得太早，历史学者一直惋惜。",
+      "background": "959年四月，柴荣亲征契丹，四十二天收复瀛、莫、易三州及益津、瓦桥、淤口三关。五月正要攻幽州（今北京），突然染病。六月崩于汴京万岁殿，年三十九。幼子柴宗训立，年七岁。半年后赵匡胤陈桥兵变。",
+      "people": [
+        {
+          "name": "柴荣",
+          "role": "后周世宗",
+          "note": "39岁崩。"
+        },
+        {
+          "name": "赵匡胤",
+          "role": "殿前都点检",
+          "note": "柴荣死后半年他就黄袍加身。"
+        },
+        {
+          "name": "王朴",
+          "role": "枢密副使",
+          "note": "一年前先死，预言过「臣殆不久」。"
+        }
+      ],
+      "process": "《旧五代史》只说「不豫」（生病），没写病因。民间传说他是在瓦桥关视察时受了风寒，也有人怀疑他是被亲近的宦官下毒。",
+      "result": "后周统一的希望随他而逝。赵匡胤后来基本按照王朴《平边策》「先南后北」的路线统一了南方，但燕云十六州终宋一代没能收回。",
+      "impact": "史学家司马光说：「世宗以信御天下，以义服诸侯。向使天假之年，其平定四海之功，岂可期哉！」",
+      "sources": [
+        "《旧五代史·周书·世宗本纪》",
+        "《资治通鉴·后周纪》"
+      ],
+      "openQuestions": [
+        {
+          "question": "柴荣不死，能收复燕云吗？",
+          "context": "他死前兵锋直指幽州。",
+          "viewpoints": [
+            "很可能：他才39岁，军政能力远超后来的宋太宗赵光义。",
+            "未必：契丹穆宗虽昏，但辽国精锐尚在；后来北宋两次北伐都败了。"
+          ]
+        }
+      ]
+    },
+    "title": "柴荣为什么早死？",
+    "description": "后周世宗柴荣北伐契丹节节胜利，39岁暴病而亡。是天命还是被人暗害？",
+    "sourceIds": [
+      "citation:《旧五代史·周书·世宗本纪》",
+      "citation:《资治通鉴·后周纪》"
+    ],
+    "rawDate": "959",
+    "year": 959,
+    "dynastyId": "dynasty:wudai",
+    "personIds": [
+      "person:wudai-laterzhou-shizong"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "柴荣不死，能收复燕云吗？",
+        "context": "他死前兵锋直指幽州。",
+        "viewpoints": [
+          "很可能：他才39岁，军政能力远超后来的宋太宗赵光义。",
+          "未必：契丹穆宗虽昏，但辽国精锐尚在；后来北宋两次北伐都败了。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:wudai-case-huiru",
+    "scope": "wudai",
+    "origin": "data/wudai/cases.json#/cases/2",
+    "sourceId": "wudai-case-huiru",
+    "raw": {
+      "id": "wudai-case-huiru",
+      "name": "花蕊夫人之谜",
+      "category": "wudai-politics",
+      "date": "965",
+      "summary": "后蜀孟昶妃子花蕊夫人，国亡后被赵匡胤纳入后宫，传说她写了「十四万人齐解甲，宁无一个是男儿」。",
+      "nameOrigin": "花蕊夫人是五代最著名的才女，关于她的死有三种说法。",
+      "background": "965年宋师伐后蜀，十四万蜀军不战而溃。孟昶与花蕊夫人被掳至汴京。孟昶七日而卒。赵匡胤纳花蕊夫人入宫。",
+      "people": [
+        {
+          "name": "花蕊夫人",
+          "role": "后蜀贵妃",
+          "note": "姓徐，一说姓费。"
+        },
+        {
+          "name": "孟昶",
+          "role": "后蜀后主",
+          "note": "降宋七日而死。"
+        },
+        {
+          "name": "赵匡胤",
+          "role": "宋太祖",
+          "note": "纳花蕊夫人入宫。"
+        },
+        {
+          "name": "赵光义",
+          "role": "晋王",
+          "note": "后来的宋太宗。传说他射杀了花蕊夫人。"
+        }
+      ],
+      "process": "花蕊夫人到汴京后，赵匡胤命她赋诗。她口占一绝：「君王城上竖降旗，妾在深宫那得知。十四万人齐解甲，宁无一个是男儿！」赵匡胤赞赏。但她后来的死，《宋史》没有明写。《铁围山丛谈》说赵光义从苑中射杀之；《烬余录》说她与赵光义有私情被撞破。",
+      "result": "花蕊夫人成了五代亡国才女的象征。《全唐诗》收她的《宫词》一百余首。",
+      "impact": "她的诗成为后世反思亡国的名句。",
+      "sources": [
+        "《宋史·西蜀孟氏世家》",
+        "《十国春秋·后蜀妃传》"
+      ],
+      "openQuestions": [
+        {
+          "question": "花蕊夫人到底是谁？",
+          "context": "历史上有三个「花蕊夫人」：前蜀王建的小徐妃、后蜀孟昶的费贵妃、南唐李煜的宫人。",
+          "viewpoints": [
+            "「十四万人齐解甲」这首是后蜀费贵妃写的。",
+            "也有人说是后人伪托，借女人之耻骂后蜀男人们。"
+          ]
+        }
+      ]
+    },
+    "title": "花蕊夫人之谜",
+    "description": "后蜀孟昶妃子花蕊夫人，国亡后被赵匡胤纳入后宫，传说她写了「十四万人齐解甲，宁无一个是男儿」。",
+    "sourceIds": [
+      "citation:《宋史·西蜀孟氏世家》",
+      "citation:《十国春秋·后蜀妃传》"
+    ],
+    "rawDate": "965",
+    "year": 965,
+    "dynastyId": "dynasty:wudai",
+    "personIds": [
+      "person:wudai-p-mengchang"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "花蕊夫人到底是谁？",
+        "context": "历史上有三个「花蕊夫人」：前蜀王建的小徐妃、后蜀孟昶的费贵妃、南唐李煜的宫人。",
+        "viewpoints": [
+          "「十四万人齐解甲」这首是后蜀费贵妃写的。",
+          "也有人说是后人伪托，借女人之耻骂后蜀男人们。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:xia-case-taikang",
+    "scope": "xia",
+    "origin": "data/xia/cases.json#/cases/0",
+    "sourceId": "xia-case-taikang",
+    "raw": {
+      "id": "xia-case-taikang",
+      "name": "太康失国",
+      "category": "court",
+      "date": "-2041",
+      "summary": "一个在外的君主、一支东夷的军队、一座被接管的都城：夏的第一次失国没有流血政变，只有一次精准的关门。",
+      "nameOrigin": "太康为启之子，因失德失国，史称「太康失国」；其五个弟弟在洛汭作歌，即《尚书·五子之歌》。",
+      "background": "启以世袭立国，晚年同样沉于酒乐。太康继位后不理政事，「盘游无度」，长期在外田猎。此时东夷有穷氏的后羿已迁居于穷石，掌握了一支善射的武力，正等待都城空虚的时机。",
+      "people": [
+        {
+          "name": "太康",
+          "role": "夏后",
+          "note": "畋于洛表，十旬不返，失国后流亡至死。"
+        },
+        {
+          "name": "后羿",
+          "role": "有穷氏首领",
+          "note": "自鉏迁穷石，据河拒太康，入主夏政。"
+        },
+        {
+          "name": "女娇",
+          "role": "启之母·涂山氏",
+          "note": "涂山氏与夏的姻亲关系，是夏初合法性的来源之一。"
+        }
+      ],
+      "process": "太康出猎于洛水之南，历十旬不归。后羿在黄河边设防，阻其归路，同时进入斟鄩，以「因夏民以代夏政」的方式接管国政。太康的五个弟弟携其母在洛汭等候，作《五子之歌》，责其「荒坠厥绪」。太康此后不得归国，流落于外，直至去世；后羿立其弟仲康为傀儡。",
+      "result": "夏统第一次中断，后羿专政，仲康、相相继为傀儡，最终由寒浞取代后羿并杀相，夏祀几绝。",
+      "impact": "「太康失国」成为后世劝谏君主勿荒于游畋的标准典故；它也第一次证明：世袭制下的共主，一旦离开都城与军队，合法性可以在几十天内被抹掉。",
+      "sources": [
+        "shiji",
+        "shangshu",
+        "zuozhuan"
+      ],
+      "openQuestions": [
+        {
+          "question": "太康失国是「君主失德」的个案，还是东夷势力崛起的必然？",
+          "context": "后羿并非孤例：夏一代与东夷的冲突反复出现，杼东征、槐时九夷来朝，都说明东线是长期压力区。",
+          "viewpoints": [
+            "失德论：太康长期离都给了对手机会，若他在位勤政，后羿无机可乘——《五子之歌》的叙事即持此说。",
+            "结构论：东夷诸部在龙山时代之后实力上升，夏的共主地位本就依赖联盟，一旦中央离开，联盟立刻改换盟主，与君主个人品德关系有限。"
+          ]
+        }
+      ]
+    },
+    "title": "太康失国",
+    "description": "一个在外的君主、一支东夷的军队、一座被接管的都城：夏的第一次失国没有流血政变，只有一次精准的关门。",
+    "sourceIds": [
+      "source:shiji",
+      "source:shangshu",
+      "source:zuozhuan"
+    ],
+    "rawDate": "-2041",
+    "year": -2041,
+    "dynastyId": "dynasty:xia",
+    "personIds": [
+      "person:xia-emp-taikang",
+      "person:xia-p-houyi",
+      "person:xia-p-nvjiao"
+    ],
+    "eventIds": [
+      "event:xia-event-taikang"
+    ],
+    "openQuestions": [
+      {
+        "question": "太康失国是「君主失德」的个案，还是东夷势力崛起的必然？",
+        "context": "后羿并非孤例：夏一代与东夷的冲突反复出现，杼东征、槐时九夷来朝，都说明东线是长期压力区。",
+        "viewpoints": [
+          "失德论：太康长期离都给了对手机会，若他在位勤政，后羿无机可乘——《五子之歌》的叙事即持此说。",
+          "结构论：东夷诸部在龙山时代之后实力上升，夏的共主地位本就依赖联盟，一旦中央离开，联盟立刻改换盟主，与君主个人品德关系有限。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:xia-case-shaokang",
+    "scope": "xia",
+    "origin": "data/xia/cases.json#/cases/1",
+    "sourceId": "xia-case-shaokang",
+    "raw": {
+      "id": "xia-case-shaokang",
+      "name": "少康中兴",
+      "category": "court",
+      "date": "-1990--1969",
+      "summary": "中国史上第一次「以最小基业复国」：一个遗腹子、一成之田、一旅之众，加上一个间谍和一群遗民。",
+      "nameOrigin": "少康为夏后相之遗腹子，复国后夏祀重续，史称「少康中兴」。",
+      "background": "寒浞杀后羿而代其政，使子浇灭斟灌、斟鄩，杀夏后相。相妻后缗有孕，自墙洞逃出，奔母家有仍氏，生少康。夏的世系到此只剩这一个婴儿，而寒氏父子掌控了中原核心区。",
+      "people": [
+        {
+          "name": "少康",
+          "role": "夏后相之子",
+          "note": "生于有仍，长为牧正，后奔有虞，邑于纶。"
+        },
+        {
+          "name": "靡",
+          "role": "夏之遗臣",
+          "note": "逃奔有鬲，收二斟遗民，为复国主力。"
+        },
+        {
+          "name": "女艾",
+          "role": "少康之谍",
+          "note": "入过地为谍，为灭浇提供内应。"
+        },
+        {
+          "name": "寒浇",
+          "role": "过之君",
+          "note": "多力善战，灭二斟、杀相，终被少康所灭。"
+        }
+      ],
+      "process": "少康在有仍做牧正，被浇追索，逃奔有虞氏，做庖正，有虞君妻以二女、邑诸纶，「有田一成，有众一旅」。他以纶邑为基地，派女艾潜入过地为谍，派季杼诱寒豷，同时靡在有鬲收聚斟灌、斟鄩遗民。随后灭过杀浇、灭戈杀豷，进而攻灭寒浞，复位为夏后。",
+      "result": "夏祀在中断约二十年后重建，诸侯复朝；少康之后杼、槐两代进入夏的极盛期。",
+      "impact": "「少康中兴」成为后世复国叙事的第一范本（光武中兴、少康复国常被并称）；它也留下一条重要的政治经验：复国的关键不在兵力多寡，而在情报、内应与旧部的重新聚合。",
+      "sources": [
+        "zuozhuan",
+        "shiji",
+        "zhushu"
+      ],
+      "openQuestions": [
+        {
+          "question": "「有田一成，有众一旅」是实录还是修辞？",
+          "context": "《左传·哀公元年》的这段记载，数字过于整齐（十里之田、五百之众），与「中兴」的叙事结构高度契合。",
+          "viewpoints": [
+            "修辞论：这是伍子胥劝谏吴王时引用的典故，重点在讲「少康以微小基业终得复国」的道理，数字是服务于论点的约数。",
+            "实录论：夏代基层单位本就有「成」「旅」的编制，数字可能来自更早的史料传承，不能因整齐就判为虚构。"
+          ]
+        }
+      ]
+    },
+    "title": "少康中兴",
+    "description": "中国史上第一次「以最小基业复国」：一个遗腹子、一成之田、一旅之众，加上一个间谍和一群遗民。",
+    "sourceIds": [
+      "source:zuozhuan",
+      "source:shiji",
+      "source:zhushu"
+    ],
+    "rawDate": "-1990--1969",
+    "year": -1990,
+    "endYear": -1969,
+    "dynastyId": "dynasty:xia",
+    "personIds": [
+      "person:xia-emp-shaokang",
+      "person:xia-p-mi",
+      "person:xia-p-nvai",
+      "person:xia-p-hanjiao"
+    ],
+    "eventIds": [
+      "event:xia-event-shaokang"
+    ],
+    "openQuestions": [
+      {
+        "question": "「有田一成，有众一旅」是实录还是修辞？",
+        "context": "《左传·哀公元年》的这段记载，数字过于整齐（十里之田、五百之众），与「中兴」的叙事结构高度契合。",
+        "viewpoints": [
+          "修辞论：这是伍子胥劝谏吴王时引用的典故，重点在讲「少康以微小基业终得复国」的道理，数字是服务于论点的约数。",
+          "实录论：夏代基层单位本就有「成」「旅」的编制，数字可能来自更早的史料传承，不能因整齐就判为虚构。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:xia-case-wangguo",
+    "scope": "xia",
+    "origin": "data/xia/cases.json#/cases/2",
+    "sourceId": "xia-case-wangguo",
+    "raw": {
+      "id": "xia-case-wangguo",
+      "name": "夏亡于桀，还是亡于孔甲",
+      "category": "thought",
+      "date": "-1870--1600",
+      "summary": "《史记》把夏的衰败起点写在孔甲，「诸侯畔之」；两百年后的桀只是最后清账的人。",
+      "nameOrigin": "《史记·夏本纪》「帝孔甲立，好方鬼神，事淫乱。夏后氏德衰，诸侯畔之」，后世因有「孔甲乱政」与「桀亡夏」两种归因。",
+      "background": "夏自少康中兴后，杼、槐、芒、泄数代维持了对东夷的优势。至孔甲，情况逆转：他好方术鬼神、豢龙、僭祀，诸侯开始不服号令。此后皋、发两代无甚作为，末代君主桀以暴虐著称，最终在鸣条败亡。",
+      "people": [
+        {
+          "name": "孔甲",
+          "role": "夏后",
+          "note": "好方鬼神、事淫乱，豢龙赐氏，诸侯畔之。"
+        },
+        {
+          "name": "刘累",
+          "role": "御龙氏",
+          "note": "为孔甲养龙，龙死而逃奔鲁县。"
+        },
+        {
+          "name": "桀",
+          "role": "夏后·履癸",
+          "note": "筑倾宫、宠妹喜、杀谏臣，鸣条败亡。"
+        }
+      ],
+      "process": "孔甲一代，夏的号令在诸部间失效，豢龙、僭祀等事被后世记为「妖孽」之兆。皋、发两代维持颓势，至桀则加速：大兴土木、囚汤于夏台、杀关龙逄，商汤趁机剪除韦、顾、昆吾等夏的羽翼，最终在鸣条决战。",
+      "result": "夏亡于桀之手，但「诸侯畔之」的离心过程已持续约两百年。",
+      "impact": "这一归因分歧直接影响后世的历史观：若亡于末代暴君，则「换一个好皇帝」即可救；若亡于结构性衰败，则制度与联盟关系的瓦解才是主因。",
+      "sources": [
+        "shiji",
+        "zhushu",
+        "guoyu"
+      ],
+      "openQuestions": [
+        {
+          "question": "孔甲「乱政」的记载，是史实还是「国之将亡必有妖孽」的叙事模板？",
+          "context": "豢龙、僭祀这类故事，与后世亡国之君的「祥瑞倒置」叙事高度相似，而夏代文献本身极为稀薄。",
+          "viewpoints": [
+            "模板论：豢龙、龙死、臣逃，是典型的「德衰则异物现」叙事，功能在于为「诸侯畔之」提供超自然解释。",
+            "史实论：孔甲一代确实出现了联盟离心，「好方鬼神」可能指其改革祭祀体系、触动诸部旧俗，这才是诸侯叛离的现实原因。"
+          ]
+        },
+        {
+          "question": "二里头晚期都邑的衰败，能否作为「夏亡」的考古证据？",
+          "context": "二里头遗址在约前1530年前后出现宫殿废弃、人口外流的迹象，与夏商更替的推定年代接近。",
+          "viewpoints": [
+            "可以：都邑废弃与青铜作坊停摆，说明核心区的政治组织能力已崩解，与「鸣条之战后夏亡」吻合。",
+            "需谨慎：遗址年代与文献纪年存在误差区间，且「夏都」本身仍是推论，用一个推论去证另一个推论，证据链偏弱。"
+          ]
+        }
+      ]
+    },
+    "title": "夏亡于桀，还是亡于孔甲",
+    "description": "《史记》把夏的衰败起点写在孔甲，「诸侯畔之」；两百年后的桀只是最后清账的人。",
+    "sourceIds": [
+      "source:shiji",
+      "source:zhushu",
+      "source:guoyu"
+    ],
+    "rawDate": "-1870--1600",
+    "year": -1870,
+    "endYear": -1600,
+    "dynastyId": "dynasty:xia",
+    "personIds": [
+      "person:xia-emp-kongjia",
+      "person:xia-p-liulei",
+      "person:xia-emp-jie"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "孔甲「乱政」的记载，是史实还是「国之将亡必有妖孽」的叙事模板？",
+        "context": "豢龙、僭祀这类故事，与后世亡国之君的「祥瑞倒置」叙事高度相似，而夏代文献本身极为稀薄。",
+        "viewpoints": [
+          "模板论：豢龙、龙死、臣逃，是典型的「德衰则异物现」叙事，功能在于为「诸侯畔之」提供超自然解释。",
+          "史实论：孔甲一代确实出现了联盟离心，「好方鬼神」可能指其改革祭祀体系、触动诸部旧俗，这才是诸侯叛离的现实原因。"
+        ]
+      },
+      {
+        "question": "二里头晚期都邑的衰败，能否作为「夏亡」的考古证据？",
+        "context": "二里头遗址在约前1530年前后出现宫殿废弃、人口外流的迹象，与夏商更替的推定年代接近。",
+        "viewpoints": [
+          "可以：都邑废弃与青铜作坊停摆，说明核心区的政治组织能力已崩解，与「鸣条之战后夏亡」吻合。",
+          "需谨慎：遗址年代与文献纪年存在误差区间，且「夏都」本身仍是推论，用一个推论去证另一个推论，证据链偏弱。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:xihan-case-wugu",
+    "scope": "xihan",
+    "origin": "data/xihan/cases.json#/cases/0",
+    "sourceId": "xihan-case-wugu",
+    "raw": {
+      "id": "xihan-case-wugu",
+      "name": "巫蛊之祸",
+      "category": "court",
+      "date": "-91",
+      "summary": "武帝晚年疑心巫蛊，江充借机构陷太子，长安五日血战，皇后与太子俱死。",
+      "nameOrigin": "时人以为巫者埋木人于地下诅咒，故称「巫蛊」。",
+      "background": "武帝年老多病，疑左右以巫蛊诅咒。江充与太子据有隙，先查后宫，再于太子宫掘得桐木人。太子不能自明，遂起兵。",
+      "people": [
+        {
+          "name": "江充",
+          "role": "绣衣直指使者",
+          "note": "以巫蛊案构陷太子，被太子所杀。"
+        },
+        {
+          "name": "刘据",
+          "role": "太子",
+          "note": "起兵杀江充，与丞相军战于长安，兵败自杀。"
+        },
+        {
+          "name": "卫子夫",
+          "role": "皇后",
+          "note": "太子之母，交玺绶助太子起兵，事败自杀。"
+        }
+      ],
+      "process": "江充率胡巫入宫掘蛊，于太子宫得桐木人。太子问少傅石德，石德言「前丞相父子皆以此死」，劝其矫诏捕江充。太子遂使人诈称使者，收捕江充，自临斩之。丞相刘屈氂闻变，发兵与太子战于长安，五日死者数万。太子兵败，出亡，后自缢。",
+      "result": "太子、皇后死，卫氏一门几乎尽灭；武帝后知太子冤，作思子宫、归来望思之台。",
+      "impact": "储君空缺，武帝立幼子弗陵，杀其母以防女主干政，为霍光辅政与昭宣中兴铺路。",
+      "sources": [
+        "shiji"
+      ],
+      "openQuestions": [
+        {
+          "question": "太子起兵是「谋反」还是「自保」？",
+          "context": "太子无兵权，起兵靠的是临时矫诏与北军部分响应；他杀的是构陷自己的江充，不是武帝。",
+          "viewpoints": [
+            "是自保：江充已封死太子自辩之路，不起兵就是待死，起兵目标明确指向江充。",
+            "形同谋反：矫诏、发兵、与丞相军交战，客观上已是对皇权的武装对抗，性质无法洗白。"
+          ]
+        }
+      ]
+    },
+    "title": "巫蛊之祸",
+    "description": "武帝晚年疑心巫蛊，江充借机构陷太子，长安五日血战，皇后与太子俱死。",
+    "sourceIds": [
+      "source:shiji"
+    ],
+    "rawDate": "-91",
+    "year": -91,
+    "dynastyId": "dynasty:han",
+    "personIds": [],
+    "eventIds": [
+      "event:xihan-event-wugu"
+    ],
+    "openQuestions": [
+      {
+        "question": "太子起兵是「谋反」还是「自保」？",
+        "context": "太子无兵权，起兵靠的是临时矫诏与北军部分响应；他杀的是构陷自己的江充，不是武帝。",
+        "viewpoints": [
+          "是自保：江充已封死太子自辩之路，不起兵就是待死，起兵目标明确指向江充。",
+          "形同谋反：矫诏、发兵、与丞相军交战，客观上已是对皇权的武装对抗，性质无法洗白。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:xihan-case-qiguo",
+    "scope": "xihan",
+    "origin": "data/xihan/cases.json#/cases/1",
+    "sourceId": "xihan-case-qiguo",
+    "raw": {
+      "id": "xihan-case-qiguo",
+      "name": "七国之乱",
+      "category": "politics",
+      "date": "-154",
+      "summary": "晁错削藩，吴楚七国以「清君侧」起兵，三个月被周亚夫平定，诸侯王自此名存实亡。",
+      "nameOrigin": "起兵者为吴、楚、赵、胶西、胶东、淄川、济南七国，史称七国之乱。",
+      "background": "汉初郡国并行，诸侯王占地千里、自置官吏、煮盐铸钱。文帝时贾谊已言「天下之势，病在诸侯」，景帝即位，晁错请削其支郡。",
+      "people": [
+        {
+          "name": "刘濞",
+          "role": "吴王",
+          "note": "煮海为盐、铸山为钱，蓄谋四十年，起兵主力。"
+        },
+        {
+          "name": "晁错",
+          "role": "御史大夫",
+          "note": "削藩的主谋，被景帝斩于东市。"
+        },
+        {
+          "name": "周亚夫",
+          "role": "太尉",
+          "note": "据昌邑、断粮道，三月平乱。"
+        }
+      ],
+      "process": "景帝前三年，晁错奏削吴会稽、豫章郡。吴王刘濞联合六国反，以「诛晁错、清君侧」为名，吴楚军西向攻梁。景帝斩晁错，叛军不退。周亚夫坚壁昌邑，派轻兵断淮泗口，吴楚粮绝而溃，刘濞走死丹徒。",
+      "result": "七国皆平，诸王或死或废；景帝令诸侯不得复治国，改丞相为相，减吏员。",
+      "impact": "中央集权确立，王国问题基本解决；但「清君侧」从此成为地方起兵的经典口号。",
+      "sources": [
+        "shiji"
+      ],
+      "openQuestions": [
+        {
+          "question": "削藩是否操之过急？",
+          "context": "晁错一次性削吴楚大郡，七国同时反；贾谊主张「众建诸侯而少其力」，分而弱之。",
+          "viewpoints": [
+            "操之过急：晁错只削支郡却逼反强藩，景帝杀他止损，说明准备不足。",
+            "不削更危：诸侯坐大四十年，晚削只会更难；三月平定证明中央有实力，问题在策略而非方向。"
+          ]
+        }
+      ]
+    },
+    "title": "七国之乱",
+    "description": "晁错削藩，吴楚七国以「清君侧」起兵，三个月被周亚夫平定，诸侯王自此名存实亡。",
+    "sourceIds": [
+      "source:shiji"
+    ],
+    "rawDate": "-154",
+    "year": -154,
+    "dynastyId": "dynasty:han",
+    "personIds": [],
+    "eventIds": [
+      "event:xihan-event-qiguo"
+    ],
+    "openQuestions": [
+      {
+        "question": "削藩是否操之过急？",
+        "context": "晁错一次性削吴楚大郡，七国同时反；贾谊主张「众建诸侯而少其力」，分而弱之。",
+        "viewpoints": [
+          "操之过急：晁错只削支郡却逼反强藩，景帝杀他止损，说明准备不足。",
+          "不削更危：诸侯坐大四十年，晚削只会更难；三月平定证明中央有实力，问题在策略而非方向。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:xin-case-gaizhi",
+    "scope": "xin",
+    "origin": "data/xin/cases.json#/cases/0",
+    "sourceId": "xin-case-gaizhi",
+    "raw": {
+      "id": "xin-case-gaizhi",
+      "name": "王莽改制",
+      "category": "reform",
+      "date": "9-23",
+      "summary": "王田、私属、币制、六筦、改地名，十五年间的密集改制为何全面失败？",
+      "nameOrigin": "王莽以《周礼》为蓝本「托古改制」，故称。",
+      "background": "西汉末年土地兼并、奴婢众多、财政困窘，儒生群体普遍相信「再受命」与井田之制可以救世。王莽代汉后，立即按古文经设计新制。",
+      "people": [
+        {
+          "name": "王莽",
+          "role": "皇帝",
+          "note": "改制总设计师，亲自裁定条文。"
+        },
+        {
+          "name": "刘歆",
+          "role": "国师",
+          "note": "古文经学领袖，为改制提供经典依据。"
+        },
+        {
+          "name": "区博",
+          "role": "中郎",
+          "note": "谏王田制不可行，王莽不听。"
+        }
+      ],
+      "process": "9年行王田私属；10年废五铢、行大泉五十；12年行六筦；同时改官制、改郡县名、改匈奴单于号。每项都依《周礼》文本，条文繁密，吏民不能尽记。",
+      "result": "王田三年而弛，币制屡变而民怨，六筦与民争利，改地名造成行政混乱；豪强与农民同时不满。",
+      "impact": "新朝失去社会基础，绿林赤眉并起，十五年而亡；「托古改制」成为后世改革失败的经典案例。",
+      "sources": [
+        "hanshu"
+      ],
+      "openQuestions": [
+        {
+          "question": "如果王莽只改一项，能成功吗？",
+          "context": "王田制若稳步推行、币制若保持稳定，新朝未必速亡；但他同时推进五六项互相冲突的改革。",
+          "viewpoints": [
+            "单项可行：土地与奴婢问题是真问题，渐进改革有空间，失败在全面铺开、朝令夕改。",
+            "单项也难：任何一项都触动豪强，王莽没有自己的执行官僚，靠的是旧吏，改革必然走形。"
+          ]
+        }
+      ]
+    },
+    "title": "王莽改制",
+    "description": "王田、私属、币制、六筦、改地名，十五年间的密集改制为何全面失败？",
+    "sourceIds": [
+      "citation:hanshu"
+    ],
+    "rawDate": "9-23",
+    "year": 9,
+    "endYear": 23,
+    "dynastyId": "dynasty:han",
+    "personIds": [
+      "person:xin-emp-wangmang",
+      "person:xin-p-wangmang",
+      "person:xin-p-liuxin"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "如果王莽只改一项，能成功吗？",
+        "context": "王田制若稳步推行、币制若保持稳定，新朝未必速亡；但他同时推进五六项互相冲突的改革。",
+        "viewpoints": [
+          "单项可行：土地与奴婢问题是真问题，渐进改革有空间，失败在全面铺开、朝令夕改。",
+          "单项也难：任何一项都触动豪强，王莽没有自己的执行官僚，靠的是旧吏，改革必然走形。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:xin-case-kunyang",
+    "scope": "xin",
+    "origin": "data/xin/cases.json#/cases/1",
+    "sourceId": "xin-case-kunyang",
+    "raw": {
+      "id": "xin-case-kunyang",
+      "name": "昆阳之战",
+      "category": "war",
+      "date": "23",
+      "summary": "四十二万新军围昆阳，为何被数千援军击溃？",
+      "nameOrigin": "战于昆阳（今河南叶县），故名。",
+      "background": "23年，绿林军围攻宛城，王莽遣王邑、王寻发州郡兵四十二万救宛，路过昆阳，欲先屠城以立威。",
+      "people": [
+        {
+          "name": "王邑",
+          "role": "大司空",
+          "note": "新军主帅，不听严尤谏，坚持围昆阳。"
+        },
+        {
+          "name": "王寻",
+          "role": "大司徒",
+          "note": "新军副帅，战中阵亡。"
+        },
+        {
+          "name": "刘秀",
+          "role": "偏将军",
+          "note": "率十三骑突围求援，又率敢死士冲中军。"
+        }
+      ],
+      "process": "新军围昆阳数十重，造云车、掘地道，城中矢如雨下。刘秀突围至定陵、郾城，集兵数千，自率三千敢死士渡水冲其中军。王邑轻敌，令军不得擅动，中军被破，王寻死，城中守军鼓噪而出，新军大溃，恰逢暴雨，滍水暴涨，溺死者众。",
+      "result": "新军主力尽丧，王邑仅率数千人逃回洛阳。",
+      "impact": "新朝失去野战力量，关中空虚；刘秀一战成名，为东汉建立奠基。",
+      "sources": [
+        "hanshu"
+      ],
+      "openQuestions": [
+        {
+          "question": "昆阳之败，是王邑无能，还是新军本无战心？",
+          "context": "新军四十二万是州郡征发，成分复杂；王邑自恃兵多，拒绝分兵救宛，也拒绝受降。",
+          "viewpoints": [
+            "指挥责任为主：围城不攻、拒纳降、令军不动，三步都是主帅失误。",
+            "士气与制度为主：征发之兵不愿为王莽死战，一遇挫败即全线崩溃。"
+          ]
+        }
+      ]
+    },
+    "title": "昆阳之战",
+    "description": "四十二万新军围昆阳，为何被数千援军击溃？",
+    "sourceIds": [
+      "citation:hanshu"
+    ],
+    "rawDate": "23",
+    "year": 23,
+    "dynastyId": "dynasty:han",
+    "personIds": [
+      "person:xin-p-liuxiu"
+    ],
+    "eventIds": [
+      "event:xin-event-kunyang"
+    ],
+    "openQuestions": [
+      {
+        "question": "昆阳之败，是王邑无能，还是新军本无战心？",
+        "context": "新军四十二万是州郡征发，成分复杂；王邑自恃兵多，拒绝分兵救宛，也拒绝受降。",
+        "viewpoints": [
+          "指挥责任为主：围城不攻、拒纳降、令军不动，三步都是主帅失误。",
+          "士气与制度为主：征发之兵不愿为王莽死战，一遇挫败即全线崩溃。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:yuan-case-nanpo",
+    "scope": "yuan",
+    "origin": "data/yuan/cases.json#/cases/0",
+    "sourceId": "yuan-case-nanpo",
+    "raw": {
+      "id": "yuan-case-nanpo",
+      "category": "yuan-case-politics",
+      "name": "南坡之变",
+      "era": "元中期",
+      "date": "1323",
+      "summary": "十八岁的元英宗和年轻丞相拜住锐意改革，被守旧贵族铁失等弑于南坡店。",
+      "nameOrigin": "英宗从上都南返，驻跸在南坡店（今内蒙古正蓝旗东北），弑君发生在这里，史称「南坡之变」。",
+      "background": "英宗硕德八剌十八岁即位，有心想改一改权臣秉政的局面。他任年轻的拜住为右丞相，清算铁木迭儿余党，推行新政。守旧贵族利益受损，御史大夫铁失（铁木迭儿义子）密谋弑君。",
+      "people": [
+        {
+          "name": "硕德八剌",
+          "role": "元英宗",
+          "note": "十八岁，锐意改革，被弑时年二十一。"
+        },
+        {
+          "name": "拜住",
+          "role": "中书右丞相",
+          "note": "木华黎后裔，随英宗同时被杀。"
+        },
+        {
+          "name": "铁失",
+          "role": "御史大夫",
+          "note": "弑帝主谋，领卫兵。"
+        },
+        {
+          "name": "也孙铁木儿",
+          "role": "晋王·后来的泰定帝",
+          "note": "铁失事前派人联络，他扣押使者，等事成后即位。"
+        }
+      ],
+      "process": "1323年八月初四，英宗从上都南返，驻跸南坡店。当夜铁失领阿速卫兵闯入皇帝行幄，先杀拜住，再亲手弑英宗。诸臣连夜北迎晋王也孙铁木儿。九月，也孙铁木儿在龙居河即位，是为泰定帝。他即位一个月后，把铁失等弑君者全部处死灭口。",
+      "result": "英宗和拜住死，改革人亡政息。泰定帝在位五年，没有大作为。",
+      "impact": "这是元朝第一次臣下弑君，从此皇位继承更乱，二十五年换了八个皇帝，直到元亡。",
+      "openQuestions": [
+        {
+          "question": "英宗改革为什么会招来杀身之祸？",
+          "context": "他想清算贪腐、起用汉臣，得罪了蒙古守旧贵族。",
+          "viewpoints": [
+            "有人说太急：十八岁少年锐意改革，没稳住军队。",
+            "有人说必然：蒙古贵族守旧势力太强，任何改革都会反弹。"
+          ]
+        }
+      ],
+      "sources": [
+        "《元史·英宗本纪》",
+        "《元史·铁失传》"
+      ]
+    },
+    "title": "南坡之变",
+    "description": "十八岁的元英宗和年轻丞相拜住锐意改革，被守旧贵族铁失等弑于南坡店。",
+    "sourceIds": [
+      "citation:《元史·英宗本纪》",
+      "citation:《元史·铁失传》"
+    ],
+    "rawDate": "1323",
+    "year": 1323,
+    "dynastyId": "dynasty:yuan",
+    "personIds": [
+      "person:yuan-emp-yingzong",
+      "person:yuan-emp-taiding"
+    ],
+    "eventIds": [
+      "event:yuan-ev-1323"
+    ],
+    "openQuestions": [
+      {
+        "question": "英宗改革为什么会招来杀身之祸？",
+        "context": "他想清算贪腐、起用汉臣，得罪了蒙古守旧贵族。",
+        "viewpoints": [
+          "有人说太急：十八岁少年锐意改革，没稳住军队。",
+          "有人说必然：蒙古贵族守旧势力太强，任何改革都会反弹。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:yuan-case-tianli",
+    "scope": "yuan",
+    "origin": "data/yuan/cases.json#/cases/1",
+    "sourceId": "yuan-case-tianli",
+    "raw": {
+      "id": "yuan-case-tianli",
+      "category": "yuan-case-politics",
+      "name": "天历之变",
+      "era": "元中期",
+      "date": "1329",
+      "summary": "元文宗图帖睦尔先即位，后让位给长兄明宗和世㻋，兄弟相会才三天，明宗暴死，文宗复辟。",
+      "nameOrigin": "文宗即位后年号「天历」，毒杀兄长、复辟这件事就叫「天历之变」。",
+      "background": "1328年泰定帝死后，权臣燕帖木儿在大都迎立怀王图帖睦尔（文宗），上都立皇太子阿速吉八（天顺帝），爆发两都之战。文宗胜位。为了正名，他派使者迎立长兄和世㻋于漠北。和世㻋在和林之北即位，是为明宗。",
+      "people": [
+        {
+          "name": "图帖睦尔",
+          "role": "元文宗",
+          "note": "先即位，让位给长兄，三天后复辟。"
+        },
+        {
+          "name": "和世㻋",
+          "role": "元明宗",
+          "note": "长兄，在和林即位，南迎途中暴死。"
+        },
+        {
+          "name": "燕帖木儿",
+          "role": "权臣·太平王",
+          "note": "拥立文宗，明宗即位后想夺他权，他参与毒杀。"
+        }
+      ],
+      "process": "1329年正月，明宗在和林之北即位。四月，文宗被立为皇太子。八月，兄弟俩在王忽察都（今河北张北）相会。明宗沿途更换随从，任用自己的官属，燕帖木儿感到权位受威胁。相会才三天，明宗「暴崩」，年三十。燕帖木儿当场取皇帝宝玺，驰还文宗，文宗立刻复位。",
+      "result": "明宗死，文宗复辟。史家用词很隐晦：「帝暴崩」。",
+      "impact": "文宗从此心虚，直到1332年死前，遗诏传位给明宗的儿子（先后是宁宗和顺帝），算是还债。但顺帝后来还是把文宗庙主撤了。",
+      "openQuestions": [
+        {
+          "question": "明宗是病死的还是被毒杀的？",
+          "context": "史无明文，但《元史纪事本末》直接说「实文宗与燕帖木儿为之」。",
+          "viewpoints": [
+            "有人说病死：长途跋涉，三十岁暴卒也有可能。",
+            "有人说被毒杀：文宗让位是假，想堵天下人之口，毒杀是实。"
+          ]
+        }
+      ],
+      "sources": [
+        "《元史·明宗本纪》",
+        "《元史·燕帖木儿传》"
+      ]
+    },
+    "title": "天历之变",
+    "description": "元文宗图帖睦尔先即位，后让位给长兄明宗和世㻋，兄弟相会才三天，明宗暴死，文宗复辟。",
+    "sourceIds": [
+      "citation:《元史·明宗本纪》",
+      "citation:《元史·燕帖木儿传》"
+    ],
+    "rawDate": "1329",
+    "year": 1329,
+    "dynastyId": "dynasty:yuan",
+    "personIds": [
+      "person:yuan-emp-wenzong"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "明宗是病死的还是被毒杀的？",
+        "context": "史无明文，但《元史纪事本末》直接说「实文宗与燕帖木儿为之」。",
+        "viewpoints": [
+          "有人说病死：长途跋涉，三十岁暴卒也有可能。",
+          "有人说被毒杀：文宗让位是假，想堵天下人之口，毒杀是实。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:yuan-case-gaoyou",
+    "scope": "yuan",
+    "origin": "data/yuan/cases.json#/cases/2",
+    "sourceId": "yuan-case-gaoyou",
+    "raw": {
+      "id": "yuan-case-gaoyou",
+      "category": "yuan-case-final",
+      "name": "高邮之战与脱脱罢相",
+      "era": "元末",
+      "date": "1354",
+      "summary": "脱脱率百万大军围高邮张士诚，城将下，元顺帝临阵易帅，削脱脱官爵。百万大军溃散，元军再无力镇压红巾军。",
+      "nameOrigin": "战事在高邮（今江苏高邮），关键转折是临阵罢相。",
+      "background": "1351年红巾军起义，天下大乱。丞相脱脱亲自出师，先平徐州芝麻李，再围高邮张士诚。张士诚是盐贩出身，1353年在高邮建大周，是东南最大的割据势力。",
+      "people": [
+        {
+          "name": "脱脱",
+          "role": "中书右丞相",
+          "note": "统兵百万，围城将下，被劾罢。"
+        },
+        {
+          "name": "张士诚",
+          "role": "大周诚王",
+          "note": "困守高邮，城几乎要破，绝处逢生。"
+        },
+        {
+          "name": "哈麻",
+          "role": "中书左丞",
+          "note": "进谗言，说脱脱「劳师费财」。"
+        },
+        {
+          "name": "元顺帝",
+          "role": "皇帝",
+          "note": "临阵下诏书削脱脱官，安置淮安。"
+        }
+      ],
+      "process": "1354年九月，脱脱督军至高邮，连破张士诚军。十一月，围高邮城，城将破。城里张士诚「自危，计未所出」，想投降又怕不赦。这时朝中哈麻弹劾脱脱「出师三月，略无寸功，倾国家之财以为己用」。顺帝听信，临阵下诏书削脱脱官爵，安置淮南。军中大理卿哈刺那海说「将帅不可从中御」，脱脱说「违诏失礼，罪当死」，立刻受命交出兵权。百万大军一时溃散，「无所统附，从红军者十四五」。张士诚绝处逢生。",
+      "result": "脱脱先贬淮安，再转云南，1356年初被哈麻假传诏命毒死，年四十二。元军主力溃散，从此再无力组织大规模镇压。",
+      "impact": "这是元朝亡国的关键转折。明军后来能顺利北伐，就是因为元军在内部混战，没人顾上江南。《元史》说「元亡盖自脱脱罢相始」。",
+      "openQuestions": [
+        {
+          "question": "顺帝为什么在胜局已定时下诏易帅？",
+          "context": "哈麻进谗说脱脱权太重，顺帝也怕他学赵匡胤黄袍加身。",
+          "viewpoints": [
+            "有人猜怕兵变：脱脱掌百万兵，和赵匡胤当年一样。",
+            "有人猜朝政被哈麻控制：顺帝当时已沉迷运气修法，不亲政事。"
+          ]
+        }
+      ],
+      "sources": [
+        "《元史·脱脱传》",
+        "《元史·顺帝本纪》"
+      ]
+    },
+    "title": "高邮之战与脱脱罢相",
+    "description": "脱脱率百万大军围高邮张士诚，城将下，元顺帝临阵易帅，削脱脱官爵。百万大军溃散，元军再无力镇压红巾军。",
+    "sourceIds": [
+      "citation:《元史·脱脱传》",
+      "citation:《元史·顺帝本纪》"
+    ],
+    "rawDate": "1354",
+    "year": 1354,
+    "dynastyId": "dynasty:yuan",
+    "personIds": [
+      "person:yuan-p-tuotuo",
+      "person:yuan-p-zhangshicheng"
+    ],
+    "eventIds": [
+      "event:yuan-ev-1354"
+    ],
+    "openQuestions": [
+      {
+        "question": "顺帝为什么在胜局已定时下诏易帅？",
+        "context": "哈麻进谗说脱脱权太重，顺帝也怕他学赵匡胤黄袍加身。",
+        "viewpoints": [
+          "有人猜怕兵变：脱脱掌百万兵，和赵匡胤当年一样。",
+          "有人猜朝政被哈麻控制：顺帝当时已沉迷运气修法，不亲政事。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:zhou-case-zhougong",
+    "scope": "zhou",
+    "origin": "data/zhou/cases.json#/cases/0",
+    "sourceId": "zhou-case-zhougong",
+    "raw": {
+      "id": "zhou-case-zhougong",
+      "name": "周公摄政：践祚还是摄位",
+      "category": "court",
+      "date": "-1042",
+      "summary": "一个人替幼主执政七年，然后还政——这是忠臣的最高形态，还是篡位的最优策略？",
+      "nameOrigin": "「摄政」即代行君权。《史记》称周公「摄行政当国」，《荀子》《尸子》则有「履天子之籍」「践奄而王」一类说法，后世遂有「摄政称王」之争。",
+      "background": "武王克商二年而崩，成王年幼，「天下未集」。周初面对的是殷遗民与东夷的普遍不服，若无强力中枢，新生的周邦随时可能解体。周公以武王之弟、文王之子、且为「太宰」的身份当国，是最自然的选择，也最容易招忌——管叔以兄长之尊反而「监」于外，流言由此而生。",
+      "people": [
+        {
+          "name": "周公旦",
+          "role": "摄政者",
+          "note": "文王之子、武王之弟，摄政七年，东征、营洛、制礼，后还政成王。"
+        },
+        {
+          "name": "周成王",
+          "role": "幼主",
+          "note": "武王之子，名诵，即位时年幼，七年后亲政。"
+        },
+        {
+          "name": "管叔鲜",
+          "role": "三监之首",
+          "note": "武王之弟，封于管，监武庚；散布「公将不利于孺子」的流言，叛乱被杀。"
+        },
+        {
+          "name": "召公奭",
+          "role": "太保",
+          "note": "与周公「分陕而治」，一度亦疑周公，后作《君奭》与之相勉。"
+        }
+      ],
+      "process": "武王崩，周公践阼代王，「屏成王而及武王」，南面朝群臣。管叔、蔡叔疑之，与武庚及东夷同叛。周公作《大诰》自明，东征三年，诛武庚、杀管叔、放蔡叔。此后营成周、封建亲戚、制礼作乐，至第七年「反政成王」，「北面就臣位，夔夔然如畏」。另一种说法（《荀子·儒效》《礼记·明堂位》一路）认为他确实「履天子之籍」而称王，还政只是退让。",
+      "result": "成王亲政，周公仍居洛、仍为太师，直至老死。周初的政治危机化解，而「摄政—还政」成了一个可被反复借用的政治剧本。",
+      "impact": "此后两千年，凡权臣当国必自称「周公」，凡幼主即位必防「周公」：霍光、王莽、多尔衮、载沣，无一不在这个剧本里。争议本身也说明：同一段史实可以同时供给「忠」与「篡」两种合法性。",
+      "sources": [
+        "shiji",
+        "shangshu",
+        "xunzi",
+        "liji"
+      ],
+      "openQuestions": [
+        {
+          "question": "周公究竟有没有「称王」？",
+          "context": "《尚书》诸诰中周公常以「王」的口吻说话（如《康诰》「王若曰」），而《史记》明言「周公乃践阼代成王」。两汉以下，今古文家各执一端。",
+          "viewpoints": [
+            "称王说：青铜器铭文与《尚书》诰命中的「王」若指成王，则文气不合；且「践阼」二字本身即指登位，非仅摄事。",
+            "摄位说：先秦「摄」本有代行之意，周公以王的名义发号令，是代行而非篡夺；还政之举恰证明其无王心。"
+          ]
+        }
+      ]
+    },
+    "title": "周公摄政：践祚还是摄位",
+    "description": "一个人替幼主执政七年，然后还政——这是忠臣的最高形态，还是篡位的最优策略？",
+    "sourceIds": [
+      "source:shiji",
+      "source:shangshu",
+      "source:xunzi",
+      "source:liji"
+    ],
+    "rawDate": "-1042",
+    "year": -1042,
+    "dynastyId": "dynasty:zhou",
+    "personIds": [
+      "person:zhou-p-zhougong",
+      "person:zhou-p-zhaogong"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "周公究竟有没有「称王」？",
+        "context": "《尚书》诸诰中周公常以「王」的口吻说话（如《康诰》「王若曰」），而《史记》明言「周公乃践阼代成王」。两汉以下，今古文家各执一端。",
+        "viewpoints": [
+          "称王说：青铜器铭文与《尚书》诰命中的「王」若指成王，则文气不合；且「践阼」二字本身即指登位，非仅摄事。",
+          "摄位说：先秦「摄」本有代行之意，周公以王的名义发号令，是代行而非篡夺；还政之举恰证明其无王心。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:zhou-case-gonghe",
+    "scope": "zhou",
+    "origin": "data/zhou/cases.json#/cases/1",
+    "sourceId": "zhou-case-gonghe",
+    "raw": {
+      "id": "zhou-case-gonghe",
+      "name": "国人暴动与共和行政",
+      "category": "thought",
+      "date": "-841",
+      "summary": "「共和」是一个人，还是两个人？这决定了中国第一个「无君之治」究竟是什么形态。",
+      "nameOrigin": "「共和」一词出自《史记·周本纪》「召公、周公二相行政，号曰共和」。而《竹书纪年》记「共伯和干王位」——共国之君名和，入为王官而摄政。两说的差别不只是人名，而是执政主体的性质。",
+      "background": "厉王专利、监谤，国人暴动，王奔彘。太子静匿于召公之家，召公以己子代死。此时王室无主，而诸侯、卿士仍在，谁来填补这个空位？十四年间（前841—前828），周王的号仍在，但没有人以「王」的名义发号令。",
+      "people": [
+        {
+          "name": "周厉王",
+          "role": "出奔之王",
+          "note": "名胡，专利监谤，前841年奔彘，前828年死于此。"
+        },
+        {
+          "name": "共伯和",
+          "role": "摄政者（一说）",
+          "note": "共国之君，名和，《竹书纪年》记其「干王位」。"
+        },
+        {
+          "name": "召穆公",
+          "role": "卿士",
+          "note": "名虎，谏「防民之口甚于防川」，以己子代太子静死。"
+        },
+        {
+          "name": "周定公",
+          "role": "卿士",
+          "note": "与召公「二相行政」的另一位，见《史记》系统。"
+        }
+      ],
+      "process": "按《史记》：厉王出奔，太子静尚幼，召公、周公二相「共理国事」，故号「共和」。按《竹书纪年》：共伯和以诸侯之贤入为天子官，摄行王政，十四年后宣王即位，共伯和归于共（一说被杀）。两说的史料来源不同：《史记》本于《世本》与汉初传说，《竹书》出于战国魏史。",
+      "result": "前828年厉王死，前827年太子静即位为宣王，「共和」结束。十四年间无王而有政，社会秩序未崩，这本身是重要的事实。",
+      "impact": "「共和」因此成了汉语里一个特殊的词：它既指一段无君而治的历史，也在近代被借来翻译 republic。而它的歧义提醒我们：同一个词可以承载两种完全不同的政治想象。",
+      "sources": [
+        "shiji",
+        "zhushu",
+        "guoyu"
+      ],
+      "openQuestions": [
+        {
+          "question": "「共和」是共伯和一人摄政，还是周召二公联合执政？",
+          "context": "《史记》与《竹书纪年》的记载互不相容，而《左传》「诸侯释位，以间王政」的说法，又像是第三种描述。",
+          "viewpoints": [
+            "一人摄政说：战国魏史《竹书纪年》年代更近，且「干王位」是具体的政治动作，不像汉代追述那样含混。",
+            "二公执政说：西周金文中「周」「召」两家世卿并立，联合执政有制度基础；「共和」的「共」也可解作「共同」。"
+          ]
+        }
+      ]
+    },
+    "title": "国人暴动与共和行政",
+    "description": "「共和」是一个人，还是两个人？这决定了中国第一个「无君之治」究竟是什么形态。",
+    "sourceIds": [
+      "source:shiji",
+      "source:zhushu",
+      "source:guoyu"
+    ],
+    "rawDate": "-841",
+    "year": -841,
+    "dynastyId": "dynasty:zhou",
+    "personIds": [
+      "person:zhou-p-gongbohe",
+      "person:zhou-p-zhaomugong"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "「共和」是共伯和一人摄政，还是周召二公联合执政？",
+        "context": "《史记》与《竹书纪年》的记载互不相容，而《左传》「诸侯释位，以间王政」的说法，又像是第三种描述。",
+        "viewpoints": [
+          "一人摄政说：战国魏史《竹书纪年》年代更近，且「干王位」是具体的政治动作，不像汉代追述那样含混。",
+          "二公执政说：西周金文中「周」「召」两家世卿并立，联合执政有制度基础；「共和」的「共」也可解作「共同」。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:zhou-case-fenghuo",
+    "scope": "zhou",
+    "origin": "data/zhou/cases.json#/cases/2",
+    "sourceId": "zhou-case-fenghuo",
+    "raw": {
+      "id": "zhou-case-fenghuo",
+      "name": "烽火戏诸侯真伪",
+      "category": "court",
+      "date": "-771",
+      "summary": "一个被讲了两千年的故事：点烽火骗诸侯跑来，只为博美人一笑。先秦文献里却没有它。",
+      "nameOrigin": "「烽火戏诸侯」见《史记·周本纪》：褒姒不好笑，幽王欲其笑，「为烽燧大鼓，有寇至则举烽火」，诸侯悉至而无寇，褒姒乃大笑。",
+      "background": "西周的灭亡有清楚的政治因果：幽王废申后及太子宜臼，立褒姒之子伯服，申侯怒而引犬戎入寇，幽王死于骊山。这条链条在《国语》《竹书纪年》《诗经》里都能找到，唯独不见「烽火」。",
+      "people": [
+        {
+          "name": "周幽王",
+          "role": "亡国之君",
+          "note": "名宫湦，废嫡立庶，前771年死于骊山之下。"
+        },
+        {
+          "name": "褒姒",
+          "role": "王后",
+          "note": "褒人所献，幽王嬖之，「不好笑」，后世「女祸」叙事的第一主角之一。"
+        },
+        {
+          "name": "申侯",
+          "role": "申国国君",
+          "note": "申后之父，联合缯与犬戎攻周，是灭周的直接推手。"
+        },
+        {
+          "name": "司马迁",
+          "role": "记载者",
+          "note": "《史记》成书于汉武帝时，距幽王已八百年，采摭传说而入正文。"
+        }
+      ],
+      "process": "先秦文献（《诗经·小雅·正月》《国语·晋语》《竹书纪年》）记幽王嬖褒姒、废申后、申侯引戎，均无烽火之事。「烽燧」作为边塞制度，制度化的记载多见于战国秦汉；西周是否已有可「一举而诸侯皆至」的烽燧体系，本身可疑。",
+      "result": "「烽火戏诸侯」作为一个故事流传极广，作为史实则缺乏先秦依据。它更像是对「亡国因女色」这一模板的又一次填充。",
+      "impact": "这个故事的功能是道德教训，不是史实记录。它把一场王位继承之争＋外族入寇的政治危机，改写成「君王荒唐、美人误国」的道德剧——这也正是后世史家最常用的一种叙事简化。",
+      "sources": [
+        "shiji",
+        "guoyu",
+        "zhushu",
+        "shijing"
+      ],
+      "openQuestions": [
+        {
+          "question": "「烽火戏诸侯」是史实、隐喻，还是司马迁采信了传说？",
+          "context": "《史记》之前的文献无一字提及烽火；而战国策士说辞中，「美女亡国」的套语极为常见。",
+          "viewpoints": [
+            "传说附会说：故事结构与「桀宠妹喜」「纣宠妲己」高度雷同，是「亡国模板」的第三次复用。",
+            "制度失真说：西周或有烽燧传警之法，但「诸侯悉至」的效果被夸大了；司马迁取其事而略其制度，遂成孤证。"
+          ]
+        }
+      ]
+    },
+    "title": "烽火戏诸侯真伪",
+    "description": "一个被讲了两千年的故事：点烽火骗诸侯跑来，只为博美人一笑。先秦文献里却没有它。",
+    "sourceIds": [
+      "source:shiji",
+      "source:guoyu",
+      "source:zhushu",
+      "source:shijing"
+    ],
+    "rawDate": "-771",
+    "year": -771,
+    "dynastyId": "dynasty:zhou",
+    "personIds": [
+      "person:zhou-p-baosi",
+      "person:zhou-p-shenhou"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "「烽火戏诸侯」是史实、隐喻，还是司马迁采信了传说？",
+        "context": "《史记》之前的文献无一字提及烽火；而战国策士说辞中，「美女亡国」的套语极为常见。",
+        "viewpoints": [
+          "传说附会说：故事结构与「桀宠妹喜」「纣宠妲己」高度雷同，是「亡国模板」的第三次复用。",
+          "制度失真说：西周或有烽燧传警之法，但「诸侯悉至」的效果被夸大了；司马迁取其事而略其制度，遂成孤证。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "case:zhou-case-ruge",
+    "scope": "zhou",
+    "origin": "data/zhou/cases.json#/cases/3",
+    "sourceId": "zhou-case-ruge",
+    "raw": {
+      "id": "zhou-case-ruge",
+      "name": "繻葛之战与礼崩",
+      "category": "war",
+      "date": "-707",
+      "summary": "天子亲征而败于诸侯，还被射中肩膀——这是战术失误，还是秩序本身的判决？",
+      "nameOrigin": "繻葛（今河南长葛）是郑之边地，周桓王率周师与陈、蔡、卫之师伐郑，战于此地，王师败绩，祝聃射王中肩。",
+      "background": "平王东迁靠的是晋、郑、卫、秦。郑庄公为周卿士，一面以王命扩张，一面与王室争权。桓王即位后「夺郑伯之政」，郑不再朝，双方由政治摩擦走到军事摊牌。",
+      "people": [
+        {
+          "name": "周桓王",
+          "role": "天子",
+          "note": "名林，平王之孙，试图以军事手段重建王威。"
+        },
+        {
+          "name": "郑庄公",
+          "role": "诸侯",
+          "note": "名寤生，为周卿士而兼郑伯，「以王命讨不庭」的熟练使用者。"
+        },
+        {
+          "name": "祝聃",
+          "role": "郑将",
+          "note": "繻葛之战射王中肩者，一箭射穿了天子的神圣性。"
+        },
+        {
+          "name": "王师（周·陈·蔡·卫联军）",
+          "role": "从征之师",
+          "note": "周师为主，陈、蔡、卫从征；陈国内乱，士气先溃，侧翼一触即溃。"
+        }
+      ],
+      "process": "郑子元献策：陈国方乱，「民莫有斗心」，先犯陈师则必溃，蔡、卫亦不能支，然后集中攻王卒。实战如其所料，陈师先奔，周师侧翼动摇，祝聃射王中肩。王师夜遁。战后郑庄公使祭足「劳王，且问左右」，既不追击也不谢罪，把「礼」的最后一点体面留给了自己。",
+      "result": "王师败绩，天子受伤；郑国不失一城一地，却从此不必再朝。周王此后再无能力独立发动对诸侯的战争。",
+      "impact": "繻葛之后，「礼乐征伐自天子出」正式变为「自诸侯出」。这不是某一场战役的偶然结果，而是封建秩序的内在逻辑：当封国的实力超过王室，君臣之名就只剩仪式。",
+      "sources": [
+        "zuozhuan",
+        "shiji"
+      ],
+      "openQuestions": [
+        {
+          "question": "繻葛之败是战术失误，还是封建秩序的必然？",
+          "context": "王师兵力并不弱，败因是陈师先溃、侧翼动摇；但更深的问题是：为什么诸侯的军队比天子的军队更能打？",
+          "viewpoints": [
+            "战术论：桓王不知兵，把陈、蔡这类内乱之国编入侧翼，一触即溃，属指挥失误。",
+            "制度论：西周的「西六师」「成周八师」早已衰败，天子要靠诸侯从征；一旦诸侯不肯死战，王师必败。这一战只是把结构性问题变成了一次可见的溃败。"
+          ]
+        }
+      ]
+    },
+    "title": "繻葛之战与礼崩",
+    "description": "天子亲征而败于诸侯，还被射中肩膀——这是战术失误，还是秩序本身的判决？",
+    "sourceIds": [
+      "source:zuozhuan",
+      "source:shiji"
+    ],
+    "rawDate": "-707",
+    "year": -707,
+    "dynastyId": "dynasty:zhou",
+    "personIds": [
+      "person:zhou-p-zhengzhuanggong"
+    ],
+    "eventIds": [],
+    "openQuestions": [
+      {
+        "question": "繻葛之败是战术失误，还是封建秩序的必然？",
+        "context": "王师兵力并不弱，败因是陈师先溃、侧翼动摇；但更深的问题是：为什么诸侯的军队比天子的军队更能打？",
+        "viewpoints": [
+          "战术论：桓王不知兵，把陈、蔡这类内乱之国编入侧翼，一触即溃，属指挥失误。",
+          "制度论：西周的「西六师」「成周八师」早已衰败，天子要靠诸侯从征；一旦诸侯不肯死战，王师必败。这一战只是把结构性问题变成了一次可见的溃败。"
+        ]
+      }
+    ]
+  }
+]

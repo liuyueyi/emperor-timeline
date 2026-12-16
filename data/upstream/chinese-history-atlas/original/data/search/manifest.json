@@ -1,0 +1,39 @@
+{
+ "v": "1.6.0",
+ "sig": "4a3ee8d951fa32769cf274ef558e6d416dd67201",
+ "builtAt": "2026-12-13T18:00:33.623Z",
+ "docs": 1401,
+ "title": 328660,
+ "shards": [
+  {
+   "m": "emperors",
+   "f": "body-emperors.json",
+   "n": 490,
+   "bytes": 665711
+  },
+  {
+   "m": "shiwen",
+   "f": "body-shiwen.json",
+   "n": 264,
+   "bytes": 328561
+  },
+  {
+   "m": "myth",
+   "f": "body-myth.json",
+   "n": 260,
+   "bytes": 166862
+  },
+  {
+   "m": "thought",
+   "f": "body-thought.json",
+   "n": 199,
+   "bytes": 245586
+  },
+  {
+   "m": "gewu",
+   "f": "body-gewu.json",
+   "n": 188,
+   "bytes": 199139
+  }
+ ]
+}

@@ -1,0 +1,9510 @@
+[
+  {
+    "id": "bio:xia-emp-yu:0",
+    "year": -2080
+  },
+  {
+    "id": "event:xia-event-zhishui",
+    "year": -2080,
+    "endYear": -2070
+  },
+  {
+    "id": "map-event:xia:0",
+    "year": -2080
+  },
+  {
+    "id": "route:xia-yuji",
+    "year": -2080
+  },
+  {
+    "id": "dynasty:xia",
+    "year": -2070,
+    "endYear": -1600
+  },
+  {
+    "id": "person:xia-emp-yu",
+    "year": -2070,
+    "endYear": -2050
+  },
+  {
+    "id": "bio:xia-emp-yu:1",
+    "year": -2070
+  },
+  {
+    "id": "bio:xia-emp-yu:2",
+    "year": -2070
+  },
+  {
+    "id": "event:xia-event-tushan",
+    "year": -2070
+  },
+  {
+    "id": "map-event:xia:1",
+    "year": -2070
+  },
+  {
+    "id": "bio:xia-emp-yu:3",
+    "year": -2060
+  },
+  {
+    "id": "bio:xia-emp-yu:4",
+    "year": -2050
+  },
+  {
+    "id": "person:xia-emp-qi",
+    "year": -2050,
+    "endYear": -2041
+  },
+  {
+    "id": "bio:xia-emp-qi:0",
+    "year": -2050
+  },
+  {
+    "id": "event:xia-event-jiatianxia",
+    "year": -2050,
+    "endYear": -2049
+  },
+  {
+    "id": "bio:xia-emp-qi:1",
+    "year": -2049
+  },
+  {
+    "id": "bio:xia-emp-qi:2",
+    "year": -2045
+  },
+  {
+    "id": "map-event:xia:2",
+    "year": -2045
+  },
+  {
+    "id": "bio:xia-emp-qi:3",
+    "year": -2043
+  },
+  {
+    "id": "bio:xia-emp-qi:4",
+    "year": -2041
+  },
+  {
+    "id": "person:xia-emp-taikang",
+    "year": -2041,
+    "endYear": -2019
+  },
+  {
+    "id": "bio:xia-emp-taikang:0",
+    "year": -2041
+  },
+  {
+    "id": "event:xia-event-taikang",
+    "year": -2041,
+    "endYear": -2019
+  },
+  {
+    "id": "map-event:xia:3",
+    "year": -2041
+  },
+  {
+    "id": "case:xia-case-taikang",
+    "year": -2041
+  },
+  {
+    "id": "bio:xia-emp-taikang:1",
+    "year": -2035
+  },
+  {
+    "id": "bio:xia-emp-taikang:2",
+    "year": -2034
+  },
+  {
+    "id": "bio:xia-emp-taikang:3",
+    "year": -2030
+  },
+  {
+    "id": "bio:xia-emp-taikang:4",
+    "year": -2019
+  },
+  {
+    "id": "person:xia-emp-zhongkang",
+    "year": -2019,
+    "endYear": -2006
+  },
+  {
+    "id": "bio:xia-emp-zhongkang:0",
+    "year": -2019
+  },
+  {
+    "id": "bio:xia-emp-zhongkang:1",
+    "year": -2015
+  },
+  {
+    "id": "event:xia-event-hanzhuo",
+    "year": -2015,
+    "endYear": -1990
+  },
+  {
+    "id": "bio:xia-emp-zhongkang:2",
+    "year": -2012
+  },
+  {
+    "id": "bio:xia-emp-zhongkang:3",
+    "year": -2008
+  },
+  {
+    "id": "bio:xia-emp-zhongkang:4",
+    "year": -2006
+  },
+  {
+    "id": "person:xia-emp-xiang",
+    "year": -2006,
+    "endYear": -1990
+  },
+  {
+    "id": "bio:xia-emp-xiang:0",
+    "year": -2006
+  },
+  {
+    "id": "bio:xia-emp-xiang:1",
+    "year": -1995
+  },
+  {
+    "id": "map-event:xia:4",
+    "year": -1995
+  },
+  {
+    "id": "bio:xia-emp-xiang:2",
+    "year": -1994
+  },
+  {
+    "id": "bio:xia-emp-xiang:3",
+    "year": -1990
+  },
+  {
+    "id": "person:xia-emp-shaokang",
+    "year": -1990,
+    "endYear": -1969
+  },
+  {
+    "id": "bio:xia-emp-shaokang:0",
+    "year": -1990
+  },
+  {
+    "id": "event:xia-event-shaokang",
+    "year": -1990,
+    "endYear": -1969
+  },
+  {
+    "id": "case:xia-case-shaokang",
+    "year": -1990,
+    "endYear": -1969
+  },
+  {
+    "id": "route:xia-shaokang",
+    "year": -1990
+  },
+  {
+    "id": "bio:xia-emp-xiang:4",
+    "year": -1988
+  },
+  {
+    "id": "bio:xia-emp-shaokang:1",
+    "year": -1985
+  },
+  {
+    "id": "bio:xia-emp-shaokang:2",
+    "year": -1978
+  },
+  {
+    "id": "bio:xia-emp-shaokang:3",
+    "year": -1975
+  },
+  {
+    "id": "map-event:xia:5",
+    "year": -1975
+  },
+  {
+    "id": "bio:xia-emp-shaokang:4",
+    "year": -1970
+  },
+  {
+    "id": "bio:xia-emp-shaokang:5",
+    "year": -1969
+  },
+  {
+    "id": "person:xia-emp-zhu",
+    "year": -1969,
+    "endYear": -1952
+  },
+  {
+    "id": "bio:xia-emp-zhu:0",
+    "year": -1969
+  },
+  {
+    "id": "event:xia-event-zhujia",
+    "year": -1969,
+    "endYear": -1952
+  },
+  {
+    "id": "bio:xia-emp-zhu:1",
+    "year": -1965
+  },
+  {
+    "id": "bio:xia-emp-zhu:2",
+    "year": -1960
+  },
+  {
+    "id": "bio:xia-emp-zhu:3",
+    "year": -1958
+  },
+  {
+    "id": "bio:xia-emp-zhu:4",
+    "year": -1952
+  },
+  {
+    "id": "person:xia-emp-huai",
+    "year": -1952,
+    "endYear": -1938
+  },
+  {
+    "id": "bio:xia-emp-huai:0",
+    "year": -1952
+  },
+  {
+    "id": "event:xia-event-jiuyi",
+    "year": -1952,
+    "endYear": -1938
+  },
+  {
+    "id": "bio:xia-emp-huai:1",
+    "year": -1949
+  },
+  {
+    "id": "bio:xia-emp-huai:2",
+    "year": -1945
+  },
+  {
+    "id": "bio:xia-emp-huai:3",
+    "year": -1941
+  },
+  {
+    "id": "bio:xia-emp-huai:4",
+    "year": -1938
+  },
+  {
+    "id": "person:xia-emp-kongjia",
+    "year": -1870,
+    "endYear": -1848
+  },
+  {
+    "id": "bio:xia-emp-kongjia:0",
+    "year": -1870
+  },
+  {
+    "id": "event:xia-event-kongjia",
+    "year": -1870,
+    "endYear": -1848
+  },
+  {
+    "id": "case:xia-case-wangguo",
+    "year": -1870,
+    "endYear": -1600
+  },
+  {
+    "id": "bio:xia-emp-kongjia:1",
+    "year": -1865
+  },
+  {
+    "id": "bio:xia-emp-kongjia:2",
+    "year": -1862
+  },
+  {
+    "id": "bio:xia-emp-kongjia:3",
+    "year": -1855
+  },
+  {
+    "id": "bio:xia-emp-kongjia:4",
+    "year": -1848
+  },
+  {
+    "id": "person:xia-emp-jie",
+    "year": -1652,
+    "endYear": -1600
+  },
+  {
+    "id": "bio:xia-emp-jie:0",
+    "year": -1652
+  },
+  {
+    "id": "bio:xia-emp-jie:1",
+    "year": -1640
+  },
+  {
+    "id": "bio:xia-emp-jie:2",
+    "year": -1625
+  },
+  {
+    "id": "bio:xia-emp-jie:3",
+    "year": -1620
+  },
+  {
+    "id": "bio:xia-emp-jie:4",
+    "year": -1601
+  },
+  {
+    "id": "dynasty:shang",
+    "year": -1600,
+    "endYear": -1046
+  },
+  {
+    "id": "person:shang-emp-tang",
+    "year": -1600,
+    "endYear": -1587
+  },
+  {
+    "id": "bio:shang-emp-tang:0",
+    "year": -1600
+  },
+  {
+    "id": "bio:shang-emp-tang:1",
+    "year": -1600
+  },
+  {
+    "id": "event:shang-event-mingtiao",
+    "year": -1600
+  },
+  {
+    "id": "event:shang-event-jingbo",
+    "year": -1600
+  },
+  {
+    "id": "map-event:shang:0",
+    "year": -1600
+  },
+  {
+    "id": "map-event:shang:1",
+    "year": -1600
+  },
+  {
+    "id": "route:shang-tangmiexia",
+    "year": -1600
+  },
+  {
+    "id": "bio:xia-emp-jie:5",
+    "year": -1600
+  },
+  {
+    "id": "event:xia-event-mingtiao",
+    "year": -1600
+  },
+  {
+    "id": "map-event:xia:6",
+    "year": -1600
+  },
+  {
+    "id": "map-event:xia:7",
+    "year": -1600
+  },
+  {
+    "id": "bio:shang-emp-tang:2",
+    "year": -1598
+  },
+  {
+    "id": "bio:shang-emp-tang:3",
+    "year": -1597
+  },
+  {
+    "id": "bio:shang-emp-tang:4",
+    "year": -1590
+  },
+  {
+    "id": "bio:shang-emp-tang:5",
+    "year": -1587
+  },
+  {
+    "id": "person:shang-emp-waibing",
+    "year": -1587,
+    "endYear": -1585
+  },
+  {
+    "id": "bio:shang-emp-waibing:0",
+    "year": -1587
+  },
+  {
+    "id": "event:shang-event-jitong",
+    "year": -1587
+  },
+  {
+    "id": "bio:shang-emp-waibing:1",
+    "year": -1586
+  },
+  {
+    "id": "bio:shang-emp-waibing:2",
+    "year": -1586
+  },
+  {
+    "id": "bio:shang-emp-waibing:3",
+    "year": -1585
+  },
+  {
+    "id": "bio:shang-emp-waibing:4",
+    "year": -1585
+  },
+  {
+    "id": "person:shang-emp-taijia",
+    "year": -1585,
+    "endYear": -1557
+  },
+  {
+    "id": "bio:shang-emp-taijia:0",
+    "year": -1585
+  },
+  {
+    "id": "event:shang-event-yiyinfang",
+    "year": -1585
+  },
+  {
+    "id": "case:shang-case-yiyin",
+    "year": -1585
+  },
+  {
+    "id": "bio:shang-emp-taijia:1",
+    "year": -1583
+  },
+  {
+    "id": "event:shang-event-taijiafuguo",
+    "year": -1582
+  },
+  {
+    "id": "bio:shang-emp-taijia:2",
+    "year": -1581
+  },
+  {
+    "id": "bio:shang-emp-taijia:3",
+    "year": -1570
+  },
+  {
+    "id": "bio:shang-emp-taijia:4",
+    "year": -1557
+  },
+  {
+    "id": "person:shang-emp-taiwu",
+    "year": -1486,
+    "endYear": -1411
+  },
+  {
+    "id": "bio:shang-emp-taiwu:0",
+    "year": -1486
+  },
+  {
+    "id": "bio:shang-emp-taiwu:1",
+    "year": -1480
+  },
+  {
+    "id": "event:shang-event-sanggu",
+    "year": -1480
+  },
+  {
+    "id": "bio:shang-emp-taiwu:2",
+    "year": -1470
+  },
+  {
+    "id": "bio:shang-emp-taiwu:3",
+    "year": -1450
+  },
+  {
+    "id": "bio:shang-emp-taiwu:4",
+    "year": -1440
+  },
+  {
+    "id": "bio:shang-emp-taiwu:5",
+    "year": -1411
+  },
+  {
+    "id": "person:shang-emp-zhongding",
+    "year": -1411,
+    "endYear": -1400
+  },
+  {
+    "id": "bio:shang-emp-zhongding:0",
+    "year": -1411
+  },
+  {
+    "id": "event:shang-event-jiushizhiluan",
+    "year": -1411
+  },
+  {
+    "id": "map-event:shang:2",
+    "year": -1411
+  },
+  {
+    "id": "route:shang-qianyi",
+    "year": -1411
+  },
+  {
+    "id": "bio:shang-emp-zhongding:1",
+    "year": -1408
+  },
+  {
+    "id": "bio:shang-emp-zhongding:2",
+    "year": -1406
+  },
+  {
+    "id": "bio:shang-emp-zhongding:3",
+    "year": -1405
+  },
+  {
+    "id": "bio:shang-emp-zhongding:4",
+    "year": -1400
+  },
+  {
+    "id": "map-event:shang:3",
+    "year": -1400
+  },
+  {
+    "id": "map-event:shang:4",
+    "year": -1390
+  },
+  {
+    "id": "map-event:shang:5",
+    "year": -1320
+  },
+  {
+    "id": "person:shang-emp-pangeng",
+    "year": -1300,
+    "endYear": -1277
+  },
+  {
+    "id": "bio:shang-emp-pangeng:0",
+    "year": -1300
+  },
+  {
+    "id": "event:shang-event-pangengqianyin",
+    "year": -1300
+  },
+  {
+    "id": "map-event:shang:6",
+    "year": -1300
+  },
+  {
+    "id": "case:shang-case-pangeng",
+    "year": -1300
+  },
+  {
+    "id": "bio:shang-emp-pangeng:1",
+    "year": -1299
+  },
+  {
+    "id": "bio:shang-emp-pangeng:2",
+    "year": -1290
+  },
+  {
+    "id": "bio:shang-emp-pangeng:3",
+    "year": -1285
+  },
+  {
+    "id": "bio:shang-emp-pangeng:4",
+    "year": -1277
+  },
+  {
+    "id": "person:shang-emp-wuding",
+    "year": -1250,
+    "endYear": -1192
+  },
+  {
+    "id": "bio:shang-emp-wuding:0",
+    "year": -1250
+  },
+  {
+    "id": "event:shang-event-wudingzhongxing",
+    "year": -1250
+  },
+  {
+    "id": "bio:shang-emp-wuding:1",
+    "year": -1245
+  },
+  {
+    "id": "bio:shang-emp-wuding:2",
+    "year": -1240
+  },
+  {
+    "id": "event:shang-event-fuhao",
+    "year": -1240
+  },
+  {
+    "id": "map-event:shang:7",
+    "year": -1240
+  },
+  {
+    "id": "bio:shang-emp-wuding:3",
+    "year": -1230
+  },
+  {
+    "id": "bio:shang-emp-wuding:4",
+    "year": -1210
+  },
+  {
+    "id": "bio:shang-emp-wuding:5",
+    "year": -1192
+  },
+  {
+    "id": "person:shang-emp-zujia",
+    "year": -1192,
+    "endYear": -1160
+  },
+  {
+    "id": "bio:shang-emp-zujia:0",
+    "year": -1192
+  },
+  {
+    "id": "bio:shang-emp-zujia:1",
+    "year": -1180
+  },
+  {
+    "id": "event:shang-event-zujiagaizhi",
+    "year": -1180
+  },
+  {
+    "id": "bio:shang-emp-zujia:2",
+    "year": -1170
+  },
+  {
+    "id": "bio:shang-emp-zujia:3",
+    "year": -1165
+  },
+  {
+    "id": "bio:shang-emp-zujia:4",
+    "year": -1160
+  },
+  {
+    "id": "person:shang-emp-linxin",
+    "year": -1160,
+    "endYear": -1150
+  },
+  {
+    "id": "bio:shang-emp-linxin:0",
+    "year": -1160
+  },
+  {
+    "id": "bio:shang-emp-linxin:1",
+    "year": -1155
+  },
+  {
+    "id": "event:shang-event-linxin",
+    "year": -1155
+  },
+  {
+    "id": "bio:shang-emp-linxin:2",
+    "year": -1153
+  },
+  {
+    "id": "bio:shang-emp-linxin:3",
+    "year": -1151
+  },
+  {
+    "id": "bio:shang-emp-linxin:4",
+    "year": -1150
+  },
+  {
+    "id": "person:shang-emp-wuyi",
+    "year": -1147,
+    "endYear": -1113
+  },
+  {
+    "id": "bio:shang-emp-wuyi:0",
+    "year": -1147
+  },
+  {
+    "id": "bio:shang-emp-wuyi:1",
+    "year": -1140
+  },
+  {
+    "id": "event:shang-event-wuyishetian",
+    "year": -1140
+  },
+  {
+    "id": "bio:shang-emp-wuyi:2",
+    "year": -1125
+  },
+  {
+    "id": "bio:shang-emp-wuyi:3",
+    "year": -1120
+  },
+  {
+    "id": "bio:shang-emp-wuyi:4",
+    "year": -1113
+  },
+  {
+    "id": "person:shang-emp-diyi",
+    "year": -1101,
+    "endYear": -1075
+  },
+  {
+    "id": "bio:shang-emp-diyi:0",
+    "year": -1101
+  },
+  {
+    "id": "bio:shang-emp-diyi:1",
+    "year": -1090
+  },
+  {
+    "id": "event:shang-event-diyizhengrenfang",
+    "year": -1090
+  },
+  {
+    "id": "bio:shang-emp-diyi:2",
+    "year": -1085
+  },
+  {
+    "id": "bio:shang-emp-diyi:3",
+    "year": -1080
+  },
+  {
+    "id": "bio:shang-emp-diyi:4",
+    "year": -1075
+  },
+  {
+    "id": "person:shang-emp-dixin",
+    "year": -1075,
+    "endYear": -1046
+  },
+  {
+    "id": "bio:shang-emp-dixin:0",
+    "year": -1075
+  },
+  {
+    "id": "bio:shang-emp-dixin:1",
+    "year": -1070
+  },
+  {
+    "id": "bio:shang-emp-dixin:2",
+    "year": -1060
+  },
+  {
+    "id": "bio:shang-emp-dixin:3",
+    "year": -1050
+  },
+  {
+    "id": "bio:zhou-emp-wuwang:0",
+    "year": -1048
+  },
+  {
+    "id": "bio:shang-emp-dixin:4",
+    "year": -1047
+  },
+  {
+    "id": "bio:zhou-emp-wuwang:1",
+    "year": -1047
+  },
+  {
+    "id": "dynasty:zhou",
+    "year": -1046,
+    "endYear": -256
+  },
+  {
+    "id": "bio:shang-emp-dixin:5",
+    "year": -1046
+  },
+  {
+    "id": "event:shang-event-muye",
+    "year": -1046
+  },
+  {
+    "id": "map-event:shang:8",
+    "year": -1046
+  },
+  {
+    "id": "case:shang-case-dixin",
+    "year": -1046
+  },
+  {
+    "id": "person:zhou-emp-wuwang",
+    "year": -1046,
+    "endYear": -1043
+  },
+  {
+    "id": "bio:zhou-emp-wuwang:2",
+    "year": -1046
+  },
+  {
+    "id": "event:zhou-event-muye",
+    "year": -1046
+  },
+  {
+    "id": "map-event:zhou:0",
+    "year": -1046
+  },
+  {
+    "id": "route:zhou-fazhou",
+    "year": -1046
+  },
+  {
+    "id": "bio:zhou-emp-wuwang:3",
+    "year": -1045
+  },
+  {
+    "id": "bio:zhou-emp-wuwang:4",
+    "year": -1045
+  },
+  {
+    "id": "event:zhou-event-fengjian",
+    "year": -1045
+  },
+  {
+    "id": "bio:zhou-emp-wuwang:5",
+    "year": -1044
+  },
+  {
+    "id": "bio:zhou-emp-wuwang:6",
+    "year": -1043
+  },
+  {
+    "id": "person:zhou-emp-chengwang",
+    "year": -1042,
+    "endYear": -1021
+  },
+  {
+    "id": "bio:zhou-emp-chengwang:0",
+    "year": -1042
+  },
+  {
+    "id": "bio:zhou-emp-chengwang:1",
+    "year": -1042
+  },
+  {
+    "id": "event:zhou-event-sanjian",
+    "year": -1042
+  },
+  {
+    "id": "case:zhou-case-zhougong",
+    "year": -1042
+  },
+  {
+    "id": "route:zhou-dongzheng",
+    "year": -1042
+  },
+  {
+    "id": "map-event:zhou:1",
+    "year": -1040
+  },
+  {
+    "id": "bio:zhou-emp-chengwang:2",
+    "year": -1039
+  },
+  {
+    "id": "bio:zhou-emp-chengwang:3",
+    "year": -1036
+  },
+  {
+    "id": "event:zhou-event-luoyi",
+    "year": -1036
+  },
+  {
+    "id": "map-event:zhou:2",
+    "year": -1036
+  },
+  {
+    "id": "bio:zhou-emp-chengwang:4",
+    "year": -1035
+  },
+  {
+    "id": "bio:zhou-emp-chengwang:5",
+    "year": -1030
+  },
+  {
+    "id": "bio:zhou-emp-chengwang:6",
+    "year": -1021
+  },
+  {
+    "id": "person:zhou-emp-kangwang",
+    "year": -1020,
+    "endYear": -996
+  },
+  {
+    "id": "bio:zhou-emp-kangwang:0",
+    "year": -1020
+  },
+  {
+    "id": "event:zhou-event-chengkang",
+    "year": -1020
+  },
+  {
+    "id": "bio:zhou-emp-kangwang:1",
+    "year": -1016
+  },
+  {
+    "id": "bio:zhou-emp-kangwang:2",
+    "year": -1010
+  },
+  {
+    "id": "bio:zhou-emp-kangwang:3",
+    "year": -996
+  },
+  {
+    "id": "bio:zhou-emp-kangwang:4",
+    "year": -996
+  },
+  {
+    "id": "event:zhou-event-guifang",
+    "year": -996
+  },
+  {
+    "id": "person:zhou-emp-zhaowang",
+    "year": -995,
+    "endYear": -977
+  },
+  {
+    "id": "bio:zhou-emp-zhaowang:0",
+    "year": -995
+  },
+  {
+    "id": "bio:zhou-emp-zhaowang:1",
+    "year": -988
+  },
+  {
+    "id": "bio:zhou-emp-zhaowang:2",
+    "year": -985
+  },
+  {
+    "id": "bio:zhou-emp-zhaowang:3",
+    "year": -977
+  },
+  {
+    "id": "bio:zhou-emp-zhaowang:4",
+    "year": -977
+  },
+  {
+    "id": "event:zhou-event-zhaonan",
+    "year": -977
+  },
+  {
+    "id": "map-event:zhou:3",
+    "year": -977
+  },
+  {
+    "id": "person:zhou-emp-muwang",
+    "year": -976,
+    "endYear": -922
+  },
+  {
+    "id": "bio:zhou-emp-muwang:0",
+    "year": -976
+  },
+  {
+    "id": "bio:zhou-emp-muwang:1",
+    "year": -973
+  },
+  {
+    "id": "bio:zhou-emp-muwang:2",
+    "year": -964
+  },
+  {
+    "id": "bio:zhou-emp-muwang:3",
+    "year": -963
+  },
+  {
+    "id": "bio:zhou-emp-muwang:4",
+    "year": -960
+  },
+  {
+    "id": "event:zhou-event-muxi",
+    "year": -960
+  },
+  {
+    "id": "map-event:zhou:4",
+    "year": -960
+  },
+  {
+    "id": "bio:zhou-emp-muwang:5",
+    "year": -950
+  },
+  {
+    "id": "event:zhou-event-lvxing",
+    "year": -950
+  },
+  {
+    "id": "bio:zhou-emp-muwang:6",
+    "year": -930
+  },
+  {
+    "id": "bio:zhou-emp-muwang:7",
+    "year": -922
+  },
+  {
+    "id": "person:zhou-emp-gongwang",
+    "year": -922,
+    "endYear": -900
+  },
+  {
+    "id": "bio:zhou-emp-gongwang:0",
+    "year": -922
+  },
+  {
+    "id": "bio:zhou-emp-gongwang:1",
+    "year": -918
+  },
+  {
+    "id": "bio:zhou-emp-gongwang:2",
+    "year": -910
+  },
+  {
+    "id": "event:zhou-event-mimi",
+    "year": -910
+  },
+  {
+    "id": "bio:zhou-emp-gongwang:3",
+    "year": -905
+  },
+  {
+    "id": "bio:zhou-emp-gongwang:4",
+    "year": -900
+  },
+  {
+    "id": "person:zhou-emp-yiwang",
+    "year": -899,
+    "endYear": -892
+  },
+  {
+    "id": "bio:zhou-emp-yiwang:0",
+    "year": -899
+  },
+  {
+    "id": "bio:zhou-emp-yiwang:1",
+    "year": -898
+  },
+  {
+    "id": "bio:zhou-emp-yiwang:2",
+    "year": -895
+  },
+  {
+    "id": "event:zhou-event-yidi",
+    "year": -895
+  },
+  {
+    "id": "map-event:zhou:5",
+    "year": -895
+  },
+  {
+    "id": "bio:zhou-emp-yiwang:3",
+    "year": -893
+  },
+  {
+    "id": "bio:zhou-emp-yiwang:4",
+    "year": -892
+  },
+  {
+    "id": "person:zhou-emp-xiaowang",
+    "year": -891,
+    "endYear": -886
+  },
+  {
+    "id": "bio:zhou-emp-xiaowang:0",
+    "year": -891
+  },
+  {
+    "id": "bio:zhou-emp-xiaowang:1",
+    "year": -890
+  },
+  {
+    "id": "event:zhou-event-fengfeizi",
+    "year": -890
+  },
+  {
+    "id": "bio:zhou-emp-xiaowang:2",
+    "year": -889
+  },
+  {
+    "id": "bio:zhou-emp-xiaowang:3",
+    "year": -888
+  },
+  {
+    "id": "bio:zhou-emp-xiaowang:4",
+    "year": -886
+  },
+  {
+    "id": "person:zhou-emp-yiwang2",
+    "year": -885,
+    "endYear": -878
+  },
+  {
+    "id": "bio:zhou-emp-yiwang2:0",
+    "year": -885
+  },
+  {
+    "id": "bio:zhou-emp-yiwang2:1",
+    "year": -883
+  },
+  {
+    "id": "bio:zhou-emp-yiwang2:2",
+    "year": -880
+  },
+  {
+    "id": "bio:zhou-emp-yiwang2:3",
+    "year": -879
+  },
+  {
+    "id": "event:zhou-event-pengqi",
+    "year": -879
+  },
+  {
+    "id": "bio:zhou-emp-yiwang2:4",
+    "year": -878
+  },
+  {
+    "id": "person:zhou-emp-liwang",
+    "year": -877,
+    "endYear": -841
+  },
+  {
+    "id": "bio:zhou-emp-liwang:0",
+    "year": -877
+  },
+  {
+    "id": "bio:zhou-emp-liwang:1",
+    "year": -870
+  },
+  {
+    "id": "bio:zhou-emp-liwang:2",
+    "year": -865
+  },
+  {
+    "id": "bio:zhou-emp-liwang:3",
+    "year": -845
+  },
+  {
+    "id": "bio:zhou-emp-liwang:4",
+    "year": -841
+  },
+  {
+    "id": "event:zhou-event-guoren",
+    "year": -841
+  },
+  {
+    "id": "event:zhou-event-gonghe",
+    "year": -841
+  },
+  {
+    "id": "map-event:zhou:6",
+    "year": -841
+  },
+  {
+    "id": "case:zhou-case-gonghe",
+    "year": -841
+  },
+  {
+    "id": "bio:zhou-emp-liwang:5",
+    "year": -828
+  },
+  {
+    "id": "person:zhou-emp-xuanwang",
+    "year": -827,
+    "endYear": -782
+  },
+  {
+    "id": "bio:zhou-emp-xuanwang:0",
+    "year": -827
+  },
+  {
+    "id": "bio:zhou-emp-xuanwang:1",
+    "year": -823
+  },
+  {
+    "id": "bio:zhou-emp-xuanwang:2",
+    "year": -820
+  },
+  {
+    "id": "event:zhou-event-xuanwang",
+    "year": -820
+  },
+  {
+    "id": "bio:zhou-emp-xuanwang:3",
+    "year": -815
+  },
+  {
+    "id": "bio:zhou-emp-xuanwang:4",
+    "year": -789
+  },
+  {
+    "id": "event:zhou-event-qianmu",
+    "year": -789
+  },
+  {
+    "id": "bio:zhou-emp-xuanwang:5",
+    "year": -782
+  },
+  {
+    "id": "person:zhou-emp-youwang",
+    "year": -781,
+    "endYear": -771
+  },
+  {
+    "id": "bio:zhou-emp-youwang:0",
+    "year": -781
+  },
+  {
+    "id": "bio:zhou-emp-youwang:1",
+    "year": -780
+  },
+  {
+    "id": "bio:zhou-emp-youwang:2",
+    "year": -779
+  },
+  {
+    "id": "bio:zhou-emp-youwang:3",
+    "year": -774
+  },
+  {
+    "id": "bio:zhou-emp-youwang:4",
+    "year": -773
+  },
+  {
+    "id": "bio:zhou-emp-youwang:5",
+    "year": -771
+  },
+  {
+    "id": "event:zhou-event-quanrong",
+    "year": -771
+  },
+  {
+    "id": "map-event:zhou:7",
+    "year": -771
+  },
+  {
+    "id": "case:zhou-case-fenghuo",
+    "year": -771
+  },
+  {
+    "id": "person:zhou-emp-pingwang",
+    "year": -770,
+    "endYear": -720
+  },
+  {
+    "id": "bio:zhou-emp-pingwang:0",
+    "year": -770
+  },
+  {
+    "id": "event:zhou-event-dongqian",
+    "year": -770
+  },
+  {
+    "id": "map-event:zhou:8",
+    "year": -770
+  },
+  {
+    "id": "bio:zhou-emp-pingwang:1",
+    "year": -769
+  },
+  {
+    "id": "bio:zhou-emp-pingwang:2",
+    "year": -760
+  },
+  {
+    "id": "person:zhou-p-zhengzhuanggong",
+    "year": -757,
+    "endYear": -701
+  },
+  {
+    "id": "bio:zhou-emp-pingwang:3",
+    "year": -750
+  },
+  {
+    "id": "person:zhou-p-guanzhong",
+    "year": -723,
+    "endYear": -645,
+    "approx": true
+  },
+  {
+    "id": "bio:zhou-emp-pingwang:4",
+    "year": -722
+  },
+  {
+    "id": "bio:zhou-emp-pingwang:5",
+    "year": -720
+  },
+  {
+    "id": "bio:zhou-emp-huanwang:0",
+    "year": -720
+  },
+  {
+    "id": "person:zhou-emp-huanwang",
+    "year": -719,
+    "endYear": -697
+  },
+  {
+    "id": "bio:zhou-emp-huanwang:1",
+    "year": -719
+  },
+  {
+    "id": "bio:zhou-emp-huanwang:2",
+    "year": -712
+  },
+  {
+    "id": "bio:zhou-emp-huanwang:3",
+    "year": -707
+  },
+  {
+    "id": "event:zhou-event-ruge",
+    "year": -707
+  },
+  {
+    "id": "map-event:zhou:9",
+    "year": -707
+  },
+  {
+    "id": "case:zhou-case-ruge",
+    "year": -707
+  },
+  {
+    "id": "bio:zhou-emp-huanwang:4",
+    "year": -697
+  },
+  {
+    "id": "person:zhou-emp-zhuangwang",
+    "year": -696,
+    "endYear": -682
+  },
+  {
+    "id": "bio:zhou-emp-zhuangwang:0",
+    "year": -696
+  },
+  {
+    "id": "bio:zhou-emp-zhuangwang:1",
+    "year": -694
+  },
+  {
+    "id": "event:zhou-event-wangzike",
+    "year": -694
+  },
+  {
+    "id": "bio:zhou-emp-zhuangwang:2",
+    "year": -690
+  },
+  {
+    "id": "bio:zhou-emp-zhuangwang:3",
+    "year": -685
+  },
+  {
+    "id": "bio:zhou-emp-zhuangwang:4",
+    "year": -682
+  },
+  {
+    "id": "person:zhou-emp-huiwang",
+    "year": -676,
+    "endYear": -652
+  },
+  {
+    "id": "bio:zhou-emp-huiwang:0",
+    "year": -676
+  },
+  {
+    "id": "bio:zhou-emp-huiwang:1",
+    "year": -675
+  },
+  {
+    "id": "event:zhou-event-wangzitui",
+    "year": -675
+  },
+  {
+    "id": "bio:zhou-emp-huiwang:2",
+    "year": -673
+  },
+  {
+    "id": "bio:zhou-emp-huiwang:3",
+    "year": -656
+  },
+  {
+    "id": "bio:zhou-emp-huiwang:4",
+    "year": -652
+  },
+  {
+    "id": "person:zhou-emp-xiangwang",
+    "year": -651,
+    "endYear": -619
+  },
+  {
+    "id": "bio:zhou-emp-xiangwang:0",
+    "year": -651
+  },
+  {
+    "id": "event:zhou-event-kuqiu",
+    "year": -651
+  },
+  {
+    "id": "map-event:zhou:10",
+    "year": -651
+  },
+  {
+    "id": "bio:zhou-emp-xiangwang:1",
+    "year": -649
+  },
+  {
+    "id": "bio:zhou-emp-xiangwang:2",
+    "year": -636
+  },
+  {
+    "id": "event:zhou-event-wangzidai",
+    "year": -636
+  },
+  {
+    "id": "bio:zhou-emp-xiangwang:3",
+    "year": -635
+  },
+  {
+    "id": "bio:zhou-emp-xiangwang:4",
+    "year": -632
+  },
+  {
+    "id": "event:zhou-event-chengpu",
+    "year": -632
+  },
+  {
+    "id": "map-event:zhou:11",
+    "year": -632
+  },
+  {
+    "id": "bio:zhou-emp-xiangwang:5",
+    "year": -619
+  },
+  {
+    "id": "person:zhou-emp-dingwang",
+    "year": -606,
+    "endYear": -586
+  },
+  {
+    "id": "bio:zhou-emp-dingwang:0",
+    "year": -606
+  },
+  {
+    "id": "bio:zhou-emp-dingwang:1",
+    "year": -606
+  },
+  {
+    "id": "event:zhou-event-wending",
+    "year": -606
+  },
+  {
+    "id": "bio:zhou-emp-dingwang:2",
+    "year": -597
+  },
+  {
+    "id": "event:zhou-event-bi",
+    "year": -597
+  },
+  {
+    "id": "map-event:zhou:12",
+    "year": -597
+  },
+  {
+    "id": "bio:zhou-emp-dingwang:3",
+    "year": -594
+  },
+  {
+    "id": "bio:zhou-emp-dingwang:4",
+    "year": -590
+  },
+  {
+    "id": "bio:zhou-emp-dingwang:5",
+    "year": -586
+  },
+  {
+    "id": "person:zhou-p-kongzi",
+    "year": -551,
+    "endYear": -479
+  },
+  {
+    "id": "event:zhou-event-mibing",
+    "year": -546
+  },
+  {
+    "id": "map-event:zhou:13",
+    "year": -546
+  },
+  {
+    "id": "bio:zhou-emp-jingwang:0",
+    "year": -520
+  },
+  {
+    "id": "person:zhou-emp-jingwang",
+    "year": -519,
+    "endYear": -476
+  },
+  {
+    "id": "bio:zhou-emp-jingwang:1",
+    "year": -519
+  },
+  {
+    "id": "bio:zhou-emp-jingwang:2",
+    "year": -516
+  },
+  {
+    "id": "event:zhou-event-wangzichao",
+    "year": -516
+  },
+  {
+    "id": "bio:zhou-emp-jingwang:3",
+    "year": -505
+  },
+  {
+    "id": "bio:zhou-emp-jingwang:4",
+    "year": -497
+  },
+  {
+    "id": "bio:zhou-emp-jingwang:5",
+    "year": -476
+  },
+  {
+    "id": "person:zhou-p-weiwenhou",
+    "year": -472,
+    "endYear": -396
+  },
+  {
+    "id": "person:zhou-p-mozi",
+    "year": -468,
+    "endYear": -376,
+    "approx": true
+  },
+  {
+    "id": "event:zhou-event-sanjia",
+    "year": -453
+  },
+  {
+    "id": "map-event:zhou:17",
+    "year": -453
+  },
+  {
+    "id": "person:zhou-p-liezi",
+    "year": -450,
+    "endYear": -375,
+    "approx": true
+  },
+  {
+    "id": "person:zhou-emp-weiliewang",
+    "year": -425,
+    "endYear": -402
+  },
+  {
+    "id": "bio:zhou-emp-weiliewang:0",
+    "year": -425
+  },
+  {
+    "id": "bio:zhou-emp-weiliewang:1",
+    "year": -416
+  },
+  {
+    "id": "bio:zhou-emp-weiliewang:2",
+    "year": -412
+  },
+  {
+    "id": "bio:zhou-emp-weiliewang:3",
+    "year": -407
+  },
+  {
+    "id": "bio:zhou-emp-weiliewang:4",
+    "year": -403
+  },
+  {
+    "id": "event:zhou-event-sanwei",
+    "year": -403
+  },
+  {
+    "id": "map-event:zhou:14",
+    "year": -403
+  },
+  {
+    "id": "bio:zhou-emp-weiliewang:5",
+    "year": -402
+  },
+  {
+    "id": "person:zhou-p-shangyang",
+    "year": -390,
+    "endYear": -338,
+    "approx": true
+  },
+  {
+    "id": "person:zhou-p-mengzi",
+    "year": -372,
+    "endYear": -289,
+    "approx": true
+  },
+  {
+    "id": "person:zhou-p-zhuangzi",
+    "year": -369,
+    "endYear": -286,
+    "approx": true
+  },
+  {
+    "id": "person:zhou-emp-xianwang",
+    "year": -368,
+    "endYear": -321
+  },
+  {
+    "id": "bio:zhou-emp-xianwang:0",
+    "year": -368
+  },
+  {
+    "id": "bio:zhou-emp-xianwang:1",
+    "year": -361
+  },
+  {
+    "id": "bio:zhou-emp-xianwang:2",
+    "year": -356
+  },
+  {
+    "id": "event:zhou-event-shangyang",
+    "year": -356
+  },
+  {
+    "id": "map-event:zhou:15",
+    "year": -356
+  },
+  {
+    "id": "bio:zhou-emp-xianwang:3",
+    "year": -344
+  },
+  {
+    "id": "person:zhou-p-quyuan",
+    "year": -340,
+    "endYear": -278,
+    "approx": true
+  },
+  {
+    "id": "bio:zhou-emp-xianwang:4",
+    "year": -334
+  },
+  {
+    "id": "event:zhou-event-xuzhou",
+    "year": -334
+  },
+  {
+    "id": "map-event:zhou:16",
+    "year": -334
+  },
+  {
+    "id": "bio:zhou-emp-xianwang:5",
+    "year": -321
+  },
+  {
+    "id": "person:zhou-p-gongsunlong",
+    "year": -320,
+    "endYear": -250,
+    "approx": true
+  },
+  {
+    "id": "person:zhou-emp-nanwang",
+    "year": -314,
+    "endYear": -256
+  },
+  {
+    "id": "bio:zhou-emp-nanwang:0",
+    "year": -314
+  },
+  {
+    "id": "person:zhou-p-xunzi",
+    "year": -313,
+    "endYear": -238,
+    "approx": true
+  },
+  {
+    "id": "bio:zhou-emp-nanwang:1",
+    "year": -307
+  },
+  {
+    "id": "bio:zhou-emp-nanwang:2",
+    "year": -288
+  },
+  {
+    "id": "person:qin-p-lisi",
+    "year": -284,
+    "endYear": -208,
+    "approx": true
+  },
+  {
+    "id": "person:zhou-p-hanfei",
+    "year": -280,
+    "endYear": -233,
+    "approx": true
+  },
+  {
+    "id": "event:zhou-event-changping",
+    "year": -260
+  },
+  {
+    "id": "map-event:zhou:18",
+    "year": -260
+  },
+  {
+    "id": "bio:qin-emp-shihuang:0",
+    "year": -259
+  },
+  {
+    "id": "person:qin-p-liubang",
+    "year": -256,
+    "endYear": -195
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:0",
+    "year": -256
+  },
+  {
+    "id": "bio:zhou-emp-nanwang:3",
+    "year": -256
+  },
+  {
+    "id": "event:zhou-event-miezhou",
+    "year": -256
+  },
+  {
+    "id": "bio:zhou-emp-nanwang:4",
+    "year": -249
+  },
+  {
+    "id": "person:qin-emp-shihuang",
+    "year": -246,
+    "endYear": -210
+  },
+  {
+    "id": "bio:qin-emp-shihuang:1",
+    "year": -246
+  },
+  {
+    "id": "bio:qin-emp-shihuang:2",
+    "year": -238
+  },
+  {
+    "id": "person:qin-p-xiangyu",
+    "year": -232,
+    "endYear": -202
+  },
+  {
+    "id": "bio:qin-emp-shihuang:3",
+    "year": -230
+  },
+  {
+    "id": "bio:qin-emp-ershi:0",
+    "year": -230
+  },
+  {
+    "id": "event:qin-event-mieliu",
+    "year": -230,
+    "endYear": -221
+  },
+  {
+    "id": "map-event:qin:0",
+    "year": -230,
+    "endYear": -221
+  },
+  {
+    "id": "route:qin-mieliu",
+    "year": -230
+  },
+  {
+    "id": "bio:qin-emp-shihuang:4",
+    "year": -228
+  },
+  {
+    "id": "bio:qin-emp-shihuang:5",
+    "year": -225
+  },
+  {
+    "id": "bio:qin-emp-shihuang:6",
+    "year": -223
+  },
+  {
+    "id": "bio:qin-emp-shihuang:7",
+    "year": -222
+  },
+  {
+    "id": "dynasty:qin",
+    "year": -221,
+    "endYear": -207
+  },
+  {
+    "id": "bio:qin-emp-shihuang:8",
+    "year": -221
+  },
+  {
+    "id": "event:qin-event-junxian",
+    "year": -221
+  },
+  {
+    "id": "event:qin-event-shutongwen",
+    "year": -221
+  },
+  {
+    "id": "map-event:qin:1",
+    "year": -221
+  },
+  {
+    "id": "route:qin-dongxun",
+    "year": -219
+  },
+  {
+    "id": "bio:qin-emp-shihuang:9",
+    "year": -215
+  },
+  {
+    "id": "bio:qin-emp-shihuang:10",
+    "year": -214
+  },
+  {
+    "id": "bio:qin-emp-shihuang:11",
+    "year": -213
+  },
+  {
+    "id": "event:qin-event-fenshu",
+    "year": -213
+  },
+  {
+    "id": "map-event:qin:2",
+    "year": -213
+  },
+  {
+    "id": "case:qin-case-fenshu",
+    "year": -213,
+    "endYear": -212
+  },
+  {
+    "id": "bio:qin-emp-shihuang:12",
+    "year": -212
+  },
+  {
+    "id": "event:qin-event-kengru",
+    "year": -212
+  },
+  {
+    "id": "bio:qin-emp-shihuang:13",
+    "year": -210
+  },
+  {
+    "id": "person:qin-emp-ershi",
+    "year": -210,
+    "endYear": -207
+  },
+  {
+    "id": "bio:qin-emp-ershi:1",
+    "year": -210
+  },
+  {
+    "id": "event:qin-event-shaqiu",
+    "year": -210
+  },
+  {
+    "id": "map-event:qin:3",
+    "year": -210
+  },
+  {
+    "id": "case:qin-case-shaqiu",
+    "year": -210
+  },
+  {
+    "id": "bio:xihan-emp-huidi:0",
+    "year": -210
+  },
+  {
+    "id": "bio:qin-emp-ershi:2",
+    "year": -209
+  },
+  {
+    "id": "bio:qin-emp-ershi:3",
+    "year": -209
+  },
+  {
+    "id": "bio:qin-emp-ershi:4",
+    "year": -209
+  },
+  {
+    "id": "event:qin-event-dazexiang",
+    "year": -209
+  },
+  {
+    "id": "map-event:qin:4",
+    "year": -209
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:1",
+    "year": -209
+  },
+  {
+    "id": "bio:qin-emp-ershi:5",
+    "year": -208
+  },
+  {
+    "id": "bio:qin-emp-ershi:6",
+    "year": -207
+  },
+  {
+    "id": "bio:qin-emp-ershi:7",
+    "year": -207
+  },
+  {
+    "id": "bio:qin-emp-ershi:8",
+    "year": -207
+  },
+  {
+    "id": "person:qin-emp-ziying",
+    "year": -207,
+    "endYear": -207
+  },
+  {
+    "id": "bio:qin-emp-ziying:0",
+    "year": -207
+  },
+  {
+    "id": "bio:qin-emp-ziying:1",
+    "year": -207
+  },
+  {
+    "id": "bio:qin-emp-ziying:2",
+    "year": -207
+  },
+  {
+    "id": "event:qin-event-julu",
+    "year": -207
+  },
+  {
+    "id": "event:qin-event-qinwang",
+    "year": -207
+  },
+  {
+    "id": "map-event:qin:5",
+    "year": -207
+  },
+  {
+    "id": "map-event:qin:6",
+    "year": -207
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:2",
+    "year": -207
+  },
+  {
+    "id": "bio:qin-emp-ziying:3",
+    "year": -206
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:3",
+    "year": -206
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:4",
+    "year": -205
+  },
+  {
+    "id": "bio:xihan-emp-wendi:0",
+    "year": -203
+  },
+  {
+    "id": "dynasty:han",
+    "year": -202,
+    "endYear": 220
+  },
+  {
+    "id": "person:xihan-emp-gaozu",
+    "year": -202,
+    "endYear": -195
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:5",
+    "year": -202
+  },
+  {
+    "id": "event:xihan-event-gaixia",
+    "year": -202
+  },
+  {
+    "id": "map-event:xihan:0",
+    "year": -202
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:6",
+    "year": -200
+  },
+  {
+    "id": "event:xihan-event-baideng",
+    "year": -200
+  },
+  {
+    "id": "map-event:xihan:1",
+    "year": -200
+  },
+  {
+    "id": "route:xihan-baideng",
+    "year": -200
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:7",
+    "year": -196
+  },
+  {
+    "id": "bio:xihan-emp-gaozu:8",
+    "year": -195
+  },
+  {
+    "id": "person:xihan-emp-huidi",
+    "year": -195,
+    "endYear": -188
+  },
+  {
+    "id": "bio:xihan-emp-huidi:1",
+    "year": -195
+  },
+  {
+    "id": "bio:xihan-emp-huidi:2",
+    "year": -194
+  },
+  {
+    "id": "bio:xihan-emp-huidi:3",
+    "year": -191
+  },
+  {
+    "id": "bio:xihan-emp-huidi:4",
+    "year": -188
+  },
+  {
+    "id": "bio:xihan-emp-jingdi:0",
+    "year": -188
+  },
+  {
+    "id": "person:xihan-emp-wendi",
+    "year": -180,
+    "endYear": -157
+  },
+  {
+    "id": "bio:xihan-emp-wendi:1",
+    "year": -180
+  },
+  {
+    "id": "event:xihan-event-zhulu",
+    "year": -180
+  },
+  {
+    "id": "map-event:xihan:2",
+    "year": -180
+  },
+  {
+    "id": "bio:xihan-emp-wendi:2",
+    "year": -179
+  },
+  {
+    "id": "person:xihan-p-dongzhongshu",
+    "year": -179,
+    "endYear": -104
+  },
+  {
+    "id": "bio:xihan-emp-wendi:3",
+    "year": -178
+  },
+  {
+    "id": "bio:xihan-emp-wendi:4",
+    "year": -167
+  },
+  {
+    "id": "bio:xihan-emp-wendi:5",
+    "year": -162
+  },
+  {
+    "id": "bio:xihan-emp-wendi:6",
+    "year": -157
+  },
+  {
+    "id": "person:xihan-emp-jingdi",
+    "year": -157,
+    "endYear": -141
+  },
+  {
+    "id": "bio:xihan-emp-jingdi:1",
+    "year": -157
+  },
+  {
+    "id": "bio:xihan-emp-wudi:0",
+    "year": -156
+  },
+  {
+    "id": "bio:xihan-emp-jingdi:2",
+    "year": -154
+  },
+  {
+    "id": "bio:xihan-emp-jingdi:3",
+    "year": -154
+  },
+  {
+    "id": "event:xihan-event-qiguo",
+    "year": -154
+  },
+  {
+    "id": "map-event:xihan:3",
+    "year": -154
+  },
+  {
+    "id": "case:xihan-case-qiguo",
+    "year": -154
+  },
+  {
+    "id": "bio:xihan-emp-jingdi:4",
+    "year": -147
+  },
+  {
+    "id": "bio:xihan-emp-jingdi:5",
+    "year": -141
+  },
+  {
+    "id": "person:xihan-emp-wudi",
+    "year": -141,
+    "endYear": -87
+  },
+  {
+    "id": "bio:xihan-emp-wudi:1",
+    "year": -141
+  },
+  {
+    "id": "person:xihan-p-huogubing",
+    "year": -140,
+    "endYear": -117
+  },
+  {
+    "id": "bio:xihan-emp-wudi:2",
+    "year": -138
+  },
+  {
+    "id": "event:xihan-event-zhangqian",
+    "year": -138
+  },
+  {
+    "id": "map-event:xihan:4",
+    "year": -138
+  },
+  {
+    "id": "route:xihan-zhangqian",
+    "year": -138
+  },
+  {
+    "id": "bio:xihan-emp-wudi:3",
+    "year": -133
+  },
+  {
+    "id": "event:xihan-event-mayi",
+    "year": -133
+  },
+  {
+    "id": "bio:xihan-emp-wudi:4",
+    "year": -127
+  },
+  {
+    "id": "event:xihan-event-henan",
+    "year": -127
+  },
+  {
+    "id": "bio:xihan-emp-wudi:5",
+    "year": -119
+  },
+  {
+    "id": "event:xihan-event-mobei",
+    "year": -119
+  },
+  {
+    "id": "map-event:xihan:5",
+    "year": -119
+  },
+  {
+    "id": "route:xihan-mobei",
+    "year": -119
+  },
+  {
+    "id": "bio:xihan-emp-wudi:6",
+    "year": -104
+  },
+  {
+    "id": "event:xihan-event-taichu",
+    "year": -104
+  },
+  {
+    "id": "bio:xihan-emp-zhaodi:0",
+    "year": -94
+  },
+  {
+    "id": "bio:xihan-emp-wudi:7",
+    "year": -91
+  },
+  {
+    "id": "bio:xihan-emp-xuandi:0",
+    "year": -91
+  },
+  {
+    "id": "event:xihan-event-wugu",
+    "year": -91
+  },
+  {
+    "id": "map-event:xihan:6",
+    "year": -91
+  },
+  {
+    "id": "case:xihan-case-wugu",
+    "year": -91
+  },
+  {
+    "id": "bio:xihan-emp-wudi:8",
+    "year": -89
+  },
+  {
+    "id": "bio:xihan-emp-wudi:9",
+    "year": -87
+  },
+  {
+    "id": "person:xihan-emp-zhaodi",
+    "year": -87,
+    "endYear": -74
+  },
+  {
+    "id": "bio:xihan-emp-zhaodi:1",
+    "year": -87
+  },
+  {
+    "id": "bio:xihan-emp-zhaodi:2",
+    "year": -81
+  },
+  {
+    "id": "event:xihan-event-yantie",
+    "year": -81
+  },
+  {
+    "id": "bio:xihan-emp-zhaodi:3",
+    "year": -80
+  },
+  {
+    "id": "bio:xihan-emp-zhaodi:4",
+    "year": -74
+  },
+  {
+    "id": "person:xihan-emp-xuandi",
+    "year": -74,
+    "endYear": -49
+  },
+  {
+    "id": "bio:xihan-emp-xuandi:1",
+    "year": -74
+  },
+  {
+    "id": "bio:xihan-emp-yuandi:0",
+    "year": -74
+  },
+  {
+    "id": "bio:xihan-emp-xuandi:2",
+    "year": -71
+  },
+  {
+    "id": "bio:xihan-emp-xuandi:3",
+    "year": -68
+  },
+  {
+    "id": "bio:xihan-emp-xuandi:4",
+    "year": -60
+  },
+  {
+    "id": "bio:xihan-emp-xuandi:5",
+    "year": -51
+  },
+  {
+    "id": "bio:xihan-emp-chengdi:0",
+    "year": -51
+  },
+  {
+    "id": "event:xihan-event-huhanye",
+    "year": -51
+  },
+  {
+    "id": "map-event:xihan:7",
+    "year": -51
+  },
+  {
+    "id": "person:xin-p-liuxin",
+    "year": -50,
+    "endYear": 23,
+    "approx": true
+  },
+  {
+    "id": "bio:xihan-emp-xuandi:6",
+    "year": -49
+  },
+  {
+    "id": "person:xihan-emp-yuandi",
+    "year": -49,
+    "endYear": -33
+  },
+  {
+    "id": "bio:xihan-emp-yuandi:1",
+    "year": -49
+  },
+  {
+    "id": "bio:xihan-emp-yuandi:2",
+    "year": -47
+  },
+  {
+    "id": "person:xihan-p-wangmang",
+    "year": -45,
+    "endYear": 23
+  },
+  {
+    "id": "bio:xin-emp-wangmang:0",
+    "year": -45
+  },
+  {
+    "id": "person:xin-p-wangmang",
+    "year": -45,
+    "endYear": 23
+  },
+  {
+    "id": "bio:xihan-emp-yuandi:3",
+    "year": -36
+  },
+  {
+    "id": "map-event:xihan:8",
+    "year": -36
+  },
+  {
+    "id": "bio:xihan-emp-yuandi:4",
+    "year": -33
+  },
+  {
+    "id": "bio:xihan-emp-yuandi:5",
+    "year": -33
+  },
+  {
+    "id": "person:xihan-emp-chengdi",
+    "year": -33,
+    "endYear": -7
+  },
+  {
+    "id": "bio:xihan-emp-chengdi:1",
+    "year": -33
+  },
+  {
+    "id": "map-event:xihan:9",
+    "year": -33
+  },
+  {
+    "id": "bio:xihan-emp-chengdi:2",
+    "year": -27
+  },
+  {
+    "id": "bio:xihan-emp-aidi:0",
+    "year": -25
+  },
+  {
+    "id": "bio:xihan-emp-chengdi:3",
+    "year": -18
+  },
+  {
+    "id": "bio:xihan-emp-chengdi:4",
+    "year": -16
+  },
+  {
+    "id": "bio:xin-emp-wangmang:1",
+    "year": -16
+  },
+  {
+    "id": "bio:xihan-emp-pingdi:0",
+    "year": -9
+  },
+  {
+    "id": "bio:xin-emp-wangmang:2",
+    "year": -8
+  },
+  {
+    "id": "bio:xihan-emp-chengdi:5",
+    "year": -7
+  },
+  {
+    "id": "person:xihan-emp-aidi",
+    "year": -7,
+    "endYear": -1
+  },
+  {
+    "id": "bio:xihan-emp-aidi:1",
+    "year": -7
+  },
+  {
+    "id": "bio:xihan-emp-aidi:2",
+    "year": -6
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:0",
+    "year": -5
+  },
+  {
+    "id": "person:xin-p-liuxiu",
+    "year": -5,
+    "endYear": 57
+  },
+  {
+    "id": "bio:xihan-emp-aidi:3",
+    "year": -3
+  },
+  {
+    "id": "bio:xihan-emp-aidi:4",
+    "year": -1
+  },
+  {
+    "id": "person:xihan-emp-pingdi",
+    "year": -1,
+    "endYear": 5
+  },
+  {
+    "id": "bio:xihan-emp-pingdi:1",
+    "year": -1
+  },
+  {
+    "id": "bio:xihan-emp-pingdi:2",
+    "year": 1
+  },
+  {
+    "id": "bio:xin-emp-wangmang:3",
+    "year": 1
+  },
+  {
+    "id": "bio:xihan-emp-pingdi:3",
+    "year": 2
+  },
+  {
+    "id": "bio:xihan-emp-pingdi:4",
+    "year": 3
+  },
+  {
+    "id": "bio:xihan-emp-pingdi:5",
+    "year": 5
+  },
+  {
+    "id": "bio:xihan-emp-ruzi:0",
+    "year": 5
+  },
+  {
+    "id": "person:xihan-emp-ruzi",
+    "year": 6,
+    "endYear": 8
+  },
+  {
+    "id": "bio:xihan-emp-ruzi:1",
+    "year": 6
+  },
+  {
+    "id": "bio:xin-emp-wangmang:4",
+    "year": 6
+  },
+  {
+    "id": "bio:xihan-emp-ruzi:2",
+    "year": 8
+  },
+  {
+    "id": "event:xihan-event-wangmang",
+    "year": 8
+  },
+  {
+    "id": "map-event:xihan:10",
+    "year": 8
+  },
+  {
+    "id": "bio:xihan-emp-ruzi:3",
+    "year": 9
+  },
+  {
+    "id": "person:xin-emp-wangmang",
+    "year": 9,
+    "endYear": 23
+  },
+  {
+    "id": "bio:xin-emp-wangmang:5",
+    "year": 9
+  },
+  {
+    "id": "bio:xin-emp-wangmang:6",
+    "year": 9
+  },
+  {
+    "id": "event:xin-event-daihan",
+    "year": 9
+  },
+  {
+    "id": "event:xin-event-wangtian",
+    "year": 9
+  },
+  {
+    "id": "map-event:xin:0",
+    "year": 9
+  },
+  {
+    "id": "map-event:xin:1",
+    "year": 9
+  },
+  {
+    "id": "case:xin-case-gaizhi",
+    "year": 9,
+    "endYear": 23
+  },
+  {
+    "id": "bio:xin-emp-wangmang:7",
+    "year": 10
+  },
+  {
+    "id": "event:xin-event-bizhi",
+    "year": 10
+  },
+  {
+    "id": "map-event:xin:2",
+    "year": 10
+  },
+  {
+    "id": "bio:xin-emp-wangmang:8",
+    "year": 12
+  },
+  {
+    "id": "event:xin-event-liuguan",
+    "year": 12
+  },
+  {
+    "id": "bio:xin-emp-wangmang:9",
+    "year": 17
+  },
+  {
+    "id": "event:xin-event-qibing",
+    "year": 17
+  },
+  {
+    "id": "map-event:xin:3",
+    "year": 17
+  },
+  {
+    "id": "route:xin-lvlin",
+    "year": 17
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:1",
+    "year": 22
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:2",
+    "year": 23
+  },
+  {
+    "id": "event:donghan-event-kunyang",
+    "year": 23
+  },
+  {
+    "id": "map-event:donghan:1",
+    "year": 23
+  },
+  {
+    "id": "bio:xin-emp-wangmang:10",
+    "year": 23
+  },
+  {
+    "id": "bio:xin-emp-wangmang:11",
+    "year": 23
+  },
+  {
+    "id": "event:xin-event-kunyang",
+    "year": 23
+  },
+  {
+    "id": "event:xin-event-changan",
+    "year": 23
+  },
+  {
+    "id": "map-event:xin:4",
+    "year": 23
+  },
+  {
+    "id": "map-event:xin:5",
+    "year": 23
+  },
+  {
+    "id": "case:xin-case-kunyang",
+    "year": 23
+  },
+  {
+    "id": "route:xin-kunyang",
+    "year": 23
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:3",
+    "year": 24
+  },
+  {
+    "id": "person:donghan-emp-guangwu",
+    "year": 25,
+    "endYear": 57
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:4",
+    "year": 25
+  },
+  {
+    "id": "event:donghan-event-chengdi",
+    "year": 25
+  },
+  {
+    "id": "map-event:donghan:0",
+    "year": 25
+  },
+  {
+    "id": "route:donghan-guangwu",
+    "year": 25
+  },
+  {
+    "id": "bio:donghan-emp-mingdi:0",
+    "year": 28
+  },
+  {
+    "id": "person:donghan-p-banchao",
+    "year": 32,
+    "endYear": 102
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:5",
+    "year": 36
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:6",
+    "year": 39
+  },
+  {
+    "id": "event:donghan-event-dufu",
+    "year": 39
+  },
+  {
+    "id": "map-event:donghan:2",
+    "year": 39
+  },
+  {
+    "id": "bio:donghan-emp-guangwu:7",
+    "year": 57
+  },
+  {
+    "id": "person:donghan-emp-mingdi",
+    "year": 57,
+    "endYear": 75
+  },
+  {
+    "id": "bio:donghan-emp-mingdi:1",
+    "year": 57
+  },
+  {
+    "id": "bio:donghan-emp-zhangdi:0",
+    "year": 57
+  },
+  {
+    "id": "bio:donghan-emp-mingdi:2",
+    "year": 64
+  },
+  {
+    "id": "bio:donghan-emp-mingdi:3",
+    "year": 68
+  },
+  {
+    "id": "bio:donghan-emp-mingdi:4",
+    "year": 73
+  },
+  {
+    "id": "route:donghan-banchao",
+    "year": 73
+  },
+  {
+    "id": "bio:donghan-emp-mingdi:5",
+    "year": 75
+  },
+  {
+    "id": "person:donghan-emp-zhangdi",
+    "year": 75,
+    "endYear": 88
+  },
+  {
+    "id": "bio:donghan-emp-zhangdi:1",
+    "year": 75
+  },
+  {
+    "id": "bio:donghan-emp-zhangdi:2",
+    "year": 77
+  },
+  {
+    "id": "person:donghan-p-zhangheng",
+    "year": 78,
+    "endYear": 139
+  },
+  {
+    "id": "bio:donghan-emp-zhangdi:3",
+    "year": 79
+  },
+  {
+    "id": "bio:donghan-emp-hedi:0",
+    "year": 79
+  },
+  {
+    "id": "event:donghan-event-baiyue",
+    "year": 79
+  },
+  {
+    "id": "map-event:donghan:3",
+    "year": 79
+  },
+  {
+    "id": "bio:donghan-emp-zhangdi:4",
+    "year": 80
+  },
+  {
+    "id": "bio:donghan-emp-zhangdi:5",
+    "year": 88
+  },
+  {
+    "id": "person:donghan-emp-hedi",
+    "year": 88,
+    "endYear": 106
+  },
+  {
+    "id": "bio:donghan-emp-hedi:1",
+    "year": 88
+  },
+  {
+    "id": "bio:donghan-emp-hedi:2",
+    "year": 89
+  },
+  {
+    "id": "event:donghan-event-yanran",
+    "year": 89
+  },
+  {
+    "id": "map-event:donghan:4",
+    "year": 89
+  },
+  {
+    "id": "bio:donghan-emp-hedi:3",
+    "year": 92
+  },
+  {
+    "id": "bio:donghan-emp-hedi:4",
+    "year": 94
+  },
+  {
+    "id": "bio:donghan-emp-andi:0",
+    "year": 94
+  },
+  {
+    "id": "event:donghan-event-banchao",
+    "year": 94
+  },
+  {
+    "id": "map-event:donghan:5",
+    "year": 94
+  },
+  {
+    "id": "bio:donghan-emp-hedi:5",
+    "year": 97
+  },
+  {
+    "id": "bio:donghan-emp-hedi:6",
+    "year": 105
+  },
+  {
+    "id": "bio:donghan-emp-shangdi:0",
+    "year": 105
+  },
+  {
+    "id": "event:donghan-event-zaozhi",
+    "year": 105
+  },
+  {
+    "id": "map-event:donghan:6",
+    "year": 105
+  },
+  {
+    "id": "bio:donghan-emp-hedi:7",
+    "year": 106
+  },
+  {
+    "id": "person:donghan-emp-shangdi",
+    "year": 106,
+    "endYear": 106
+  },
+  {
+    "id": "bio:donghan-emp-shangdi:1",
+    "year": 106
+  },
+  {
+    "id": "bio:donghan-emp-shangdi:2",
+    "year": 106
+  },
+  {
+    "id": "person:donghan-emp-andi",
+    "year": 106,
+    "endYear": 125
+  },
+  {
+    "id": "bio:donghan-emp-andi:1",
+    "year": 106
+  },
+  {
+    "id": "bio:donghan-emp-andi:2",
+    "year": 109
+  },
+  {
+    "id": "person:donghan-p-liying",
+    "year": 110,
+    "endYear": 169
+  },
+  {
+    "id": "bio:donghan-emp-shundi:0",
+    "year": 115
+  },
+  {
+    "id": "bio:donghan-emp-andi:3",
+    "year": 121
+  },
+  {
+    "id": "bio:donghan-emp-andi:4",
+    "year": 124
+  },
+  {
+    "id": "bio:donghan-emp-andi:5",
+    "year": 125
+  },
+  {
+    "id": "person:donghan-emp-yi",
+    "year": 125,
+    "endYear": 125
+  },
+  {
+    "id": "bio:donghan-emp-yi:0",
+    "year": 125
+  },
+  {
+    "id": "bio:donghan-emp-yi:1",
+    "year": 125
+  },
+  {
+    "id": "person:donghan-emp-shundi",
+    "year": 125,
+    "endYear": 144
+  },
+  {
+    "id": "bio:donghan-emp-shundi:1",
+    "year": 125
+  },
+  {
+    "id": "person:donghan-p-zhengxuan",
+    "year": 127,
+    "endYear": 200
+  },
+  {
+    "id": "bio:donghan-emp-shundi:2",
+    "year": 132
+  },
+  {
+    "id": "bio:donghan-emp-huandi:0",
+    "year": 132
+  },
+  {
+    "id": "bio:donghan-emp-zhidi:0",
+    "year": 138
+  },
+  {
+    "id": "bio:donghan-emp-shundi:3",
+    "year": 141
+  },
+  {
+    "id": "bio:donghan-emp-chongdi:0",
+    "year": 143
+  },
+  {
+    "id": "bio:donghan-emp-shundi:4",
+    "year": 144
+  },
+  {
+    "id": "person:donghan-emp-chongdi",
+    "year": 144,
+    "endYear": 145
+  },
+  {
+    "id": "bio:donghan-emp-chongdi:1",
+    "year": 144
+  },
+  {
+    "id": "bio:donghan-emp-chongdi:2",
+    "year": 145
+  },
+  {
+    "id": "person:donghan-emp-zhidi",
+    "year": 145,
+    "endYear": 146
+  },
+  {
+    "id": "bio:donghan-emp-zhidi:1",
+    "year": 145
+  },
+  {
+    "id": "bio:donghan-emp-zhidi:2",
+    "year": 146
+  },
+  {
+    "id": "bio:donghan-emp-zhidi:3",
+    "year": 146
+  },
+  {
+    "id": "person:donghan-emp-huandi",
+    "year": 146,
+    "endYear": 168
+  },
+  {
+    "id": "bio:donghan-emp-huandi:1",
+    "year": 146
+  },
+  {
+    "id": "person:donghan-p-caocao",
+    "year": 155,
+    "endYear": 220
+  },
+  {
+    "id": "person:sanguo-p-caocao",
+    "year": 155,
+    "endYear": 220
+  },
+  {
+    "id": "bio:donghan-emp-lingdi:0",
+    "year": 156
+  },
+  {
+    "id": "person:sanguo-p-bishi",
+    "year": 156,
+    "endYear": 236
+  },
+  {
+    "id": "bio:donghan-emp-huandi:2",
+    "year": 159
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:0",
+    "year": 161
+  },
+  {
+    "id": "bio:donghan-emp-huandi:3",
+    "year": 165
+  },
+  {
+    "id": "event:donghan-event-danggu",
+    "year": 166
+  },
+  {
+    "id": "map-event:donghan:7",
+    "year": 166
+  },
+  {
+    "id": "case:donghan-case-danggu",
+    "year": 166,
+    "endYear": 184
+  },
+  {
+    "id": "bio:donghan-emp-huandi:4",
+    "year": 168
+  },
+  {
+    "id": "person:donghan-emp-lingdi",
+    "year": 168,
+    "endYear": 189
+  },
+  {
+    "id": "bio:donghan-emp-lingdi:1",
+    "year": 168
+  },
+  {
+    "id": "person:sanguo-p-zhouyu",
+    "year": 175,
+    "endYear": 210
+  },
+  {
+    "id": "bio:donghan-emp-shaodi:0",
+    "year": 176
+  },
+  {
+    "id": "bio:donghan-emp-lingdi:2",
+    "year": 178
+  },
+  {
+    "id": "person:sanguo-p-simayi",
+    "year": 179,
+    "endYear": 251
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:0",
+    "year": 181
+  },
+  {
+    "id": "person:sanguo-p-zhugeliang",
+    "year": 181,
+    "endYear": 234
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:0",
+    "year": 182
+  },
+  {
+    "id": "person:sanguo-p-luxun",
+    "year": 183,
+    "endYear": 245
+  },
+  {
+    "id": "bio:donghan-emp-lingdi:3",
+    "year": 184
+  },
+  {
+    "id": "event:donghan-event-huangjin",
+    "year": 184
+  },
+  {
+    "id": "map-event:donghan:8",
+    "year": 184
+  },
+  {
+    "id": "case:donghan-case-huangjin",
+    "year": 184
+  },
+  {
+    "id": "route:donghan-huangjin",
+    "year": 184
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:1",
+    "year": 184
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:0",
+    "year": 187
+  },
+  {
+    "id": "bio:donghan-emp-lingdi:4",
+    "year": 188
+  },
+  {
+    "id": "bio:donghan-emp-lingdi:5",
+    "year": 189
+  },
+  {
+    "id": "person:donghan-emp-shaodi",
+    "year": 189,
+    "endYear": 189
+  },
+  {
+    "id": "bio:donghan-emp-shaodi:1",
+    "year": 189
+  },
+  {
+    "id": "bio:donghan-emp-shaodi:2",
+    "year": 189
+  },
+  {
+    "id": "bio:donghan-emp-shaodi:3",
+    "year": 189
+  },
+  {
+    "id": "person:donghan-emp-xiandi",
+    "year": 189,
+    "endYear": 220
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:1",
+    "year": 189
+  },
+  {
+    "id": "event:donghan-event-dongzhuo",
+    "year": 189
+  },
+  {
+    "id": "map-event:donghan:9",
+    "year": 189
+  },
+  {
+    "id": "bio:donghan-emp-shaodi:4",
+    "year": 190
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:2",
+    "year": 190
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:3",
+    "year": 195
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:4",
+    "year": 196
+  },
+  {
+    "id": "person:sanguo-p-dengai",
+    "year": 197,
+    "endYear": 264
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:5",
+    "year": 200
+  },
+  {
+    "id": "event:donghan-event-guandu",
+    "year": 200
+  },
+  {
+    "id": "map-event:donghan:10",
+    "year": 200
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:1",
+    "year": 200
+  },
+  {
+    "id": "person:sanguo-p-jiangwei",
+    "year": 202,
+    "endYear": 264
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:0",
+    "year": 204
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:2",
+    "year": 207
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:0",
+    "year": 207
+  },
+  {
+    "id": "event:donghan-event-chibi",
+    "year": 208
+  },
+  {
+    "id": "map-event:donghan:11",
+    "year": 208
+  },
+  {
+    "id": "route:donghan-chibi",
+    "year": 208
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:3",
+    "year": 208
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:2",
+    "year": 208
+  },
+  {
+    "id": "event:sanguo-event-chibi",
+    "year": 208
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:1",
+    "year": 211
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:4",
+    "year": 214
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:2",
+    "year": 217
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:5",
+    "year": 219
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:6",
+    "year": 219
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:3",
+    "year": 219
+  },
+  {
+    "id": "event:sanguo-event-jingzhou",
+    "year": 219
+  },
+  {
+    "id": "dynasty:sanguo",
+    "year": 220,
+    "endYear": 280
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:6",
+    "year": 220
+  },
+  {
+    "id": "event:donghan-event-shanwei",
+    "year": 220
+  },
+  {
+    "id": "map-event:donghan:12",
+    "year": 220
+  },
+  {
+    "id": "regime:sanguo:魏",
+    "year": 220,
+    "endYear": 265
+  },
+  {
+    "id": "person:sanguo-emp-caopi",
+    "year": 220,
+    "endYear": 226
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:3",
+    "year": 220
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:4",
+    "year": 220
+  },
+  {
+    "id": "map-event:sanguo:0",
+    "year": 220
+  },
+  {
+    "id": "regime:sanguo:蜀（汉）",
+    "year": 221,
+    "endYear": 263
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:5",
+    "year": 221
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:1",
+    "year": 221
+  },
+  {
+    "id": "person:sanguo-emp-liubei",
+    "year": 221,
+    "endYear": 223
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:7",
+    "year": 221
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:4",
+    "year": 221,
+    "endYear": 222
+  },
+  {
+    "id": "event:sanguo-event-chengdu",
+    "year": 221
+  },
+  {
+    "id": "map-event:sanguo:1",
+    "year": 221
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:6",
+    "year": 222
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:8",
+    "year": 222
+  },
+  {
+    "id": "event:sanguo-event-yiling",
+    "year": 222
+  },
+  {
+    "id": "map-event:sanguo:2",
+    "year": 222
+  },
+  {
+    "id": "bio:sanguo-emp-liubei:9",
+    "year": 223
+  },
+  {
+    "id": "person:sanguo-emp-liushan",
+    "year": 223,
+    "endYear": 263
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:1",
+    "year": 223
+  },
+  {
+    "id": "map-event:sanguo:3",
+    "year": 223
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:7",
+    "year": 224
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:2",
+    "year": 225
+  },
+  {
+    "id": "map-event:sanguo:4",
+    "year": 225
+  },
+  {
+    "id": "bio:sanguo-emp-caopi:8",
+    "year": 226
+  },
+  {
+    "id": "person:sanguo-emp-caorui",
+    "year": 226,
+    "endYear": 239
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:2",
+    "year": 226
+  },
+  {
+    "id": "person:sanguo-p-lukang",
+    "year": 226,
+    "endYear": 274
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:3",
+    "year": 227
+  },
+  {
+    "id": "event:sanguo-event-chushibiao",
+    "year": 227
+  },
+  {
+    "id": "map-event:sanguo:5",
+    "year": 227
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:3",
+    "year": 228
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:4",
+    "year": 228
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:4",
+    "year": 228,
+    "endYear": 234
+  },
+  {
+    "id": "map-event:sanguo:6",
+    "year": 228
+  },
+  {
+    "id": "case:sanguo-case-zhiyu",
+    "year": 228
+  },
+  {
+    "id": "route:sanguo-zhuge-beifa",
+    "year": 228
+  },
+  {
+    "id": "regime:sanguo:吴",
+    "year": 229,
+    "endYear": 280
+  },
+  {
+    "id": "person:sanguo-emp-sunquan",
+    "year": 229,
+    "endYear": 252
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:5",
+    "year": 229
+  },
+  {
+    "id": "event:sanguo-event-wuchang",
+    "year": 229
+  },
+  {
+    "id": "map-event:sanguo:7",
+    "year": 229
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:5",
+    "year": 231,
+    "endYear": 234
+  },
+  {
+    "id": "bio:sanguo-emp-caofang:0",
+    "year": 232
+  },
+  {
+    "id": "person:sanguo-p-chensou",
+    "year": 233,
+    "endYear": 297
+  },
+  {
+    "id": "bio:donghan-emp-xiandi:7",
+    "year": 234
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:5",
+    "year": 234,
+    "endYear": 253
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:6",
+    "year": 234,
+    "endYear": 241
+  },
+  {
+    "id": "event:sanguo-event-wuzhangyuan",
+    "year": 234
+  },
+  {
+    "id": "map-event:sanguo:8",
+    "year": 234
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:6",
+    "year": 235,
+    "endYear": 239
+  },
+  {
+    "id": "bio:sanguo-emp-sunxiu:0",
+    "year": 235
+  },
+  {
+    "id": "bio:jin-emp-simayan:0",
+    "year": 236
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:7",
+    "year": 238
+  },
+  {
+    "id": "bio:sanguo-emp-caorui:8",
+    "year": 239
+  },
+  {
+    "id": "person:sanguo-emp-caofang",
+    "year": 239,
+    "endYear": 254
+  },
+  {
+    "id": "bio:sanguo-emp-caofang:1",
+    "year": 239
+  },
+  {
+    "id": "bio:sanguo-emp-caofang:2",
+    "year": 240,
+    "endYear": 248
+  },
+  {
+    "id": "bio:sanguo-emp-caomao:0",
+    "year": 241
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:7",
+    "year": 241,
+    "endYear": 250
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:0",
+    "year": 242
+  },
+  {
+    "id": "bio:sanguo-emp-sunliang:0",
+    "year": 243
+  },
+  {
+    "id": "bio:sanguo-emp-caohuan:0",
+    "year": 246
+  },
+  {
+    "id": "bio:sanguo-emp-caofang:3",
+    "year": 249
+  },
+  {
+    "id": "event:sanguo-event-gaopingling",
+    "year": 249
+  },
+  {
+    "id": "map-event:sanguo:9",
+    "year": 249
+  },
+  {
+    "id": "bio:sanguo-emp-caofang:4",
+    "year": 251
+  },
+  {
+    "id": "bio:sanguo-emp-sunquan:8",
+    "year": 252
+  },
+  {
+    "id": "person:sanguo-emp-sunliang",
+    "year": 252,
+    "endYear": 258
+  },
+  {
+    "id": "bio:sanguo-emp-sunliang:1",
+    "year": 252
+  },
+  {
+    "id": "bio:sanguo-emp-sunliang:2",
+    "year": 252,
+    "endYear": 253
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:6",
+    "year": 253
+  },
+  {
+    "id": "bio:sanguo-emp-sunliang:3",
+    "year": 253
+  },
+  {
+    "id": "bio:sanguo-emp-sunliang:4",
+    "year": 253,
+    "endYear": 256
+  },
+  {
+    "id": "route:sanguo-jiangwei-beifa",
+    "year": 253
+  },
+  {
+    "id": "bio:sanguo-emp-caofang:5",
+    "year": 254
+  },
+  {
+    "id": "bio:sanguo-emp-caofang:6",
+    "year": 254
+  },
+  {
+    "id": "person:sanguo-emp-caomao",
+    "year": 254,
+    "endYear": 260
+  },
+  {
+    "id": "bio:sanguo-emp-caomao:1",
+    "year": 254
+  },
+  {
+    "id": "bio:sanguo-emp-caomao:2",
+    "year": 255
+  },
+  {
+    "id": "bio:sanguo-emp-caomao:3",
+    "year": 255,
+    "endYear": 259
+  },
+  {
+    "id": "person:jin-p-jiananfeng",
+    "year": 257,
+    "endYear": 300
+  },
+  {
+    "id": "bio:sanguo-emp-caomao:4",
+    "year": 257,
+    "endYear": 258
+  },
+  {
+    "id": "event:sanguo-event-shouchun",
+    "year": 257
+  },
+  {
+    "id": "map-event:sanguo:10",
+    "year": 257
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:7",
+    "year": 258,
+    "endYear": 262
+  },
+  {
+    "id": "bio:sanguo-emp-sunliang:5",
+    "year": 258
+  },
+  {
+    "id": "person:sanguo-emp-sunxiu",
+    "year": 258,
+    "endYear": 264
+  },
+  {
+    "id": "bio:sanguo-emp-sunxiu:1",
+    "year": 258
+  },
+  {
+    "id": "bio:sanguo-emp-sunxiu:2",
+    "year": 258
+  },
+  {
+    "id": "bio:sanguo-emp-sunxiu:3",
+    "year": 258,
+    "endYear": 264
+  },
+  {
+    "id": "bio:jin-emp-simazhong:0",
+    "year": 259
+  },
+  {
+    "id": "person:jin-p-taokan",
+    "year": 259,
+    "endYear": 334
+  },
+  {
+    "id": "bio:sanguo-emp-caomao:5",
+    "year": 260
+  },
+  {
+    "id": "bio:sanguo-emp-caomao:6",
+    "year": 260
+  },
+  {
+    "id": "person:sanguo-emp-caohuan",
+    "year": 260,
+    "endYear": 265
+  },
+  {
+    "id": "bio:sanguo-emp-caohuan:1",
+    "year": 260
+  },
+  {
+    "id": "bio:sanguo-emp-sunliang:6",
+    "year": 260
+  },
+  {
+    "id": "map-event:sanguo:11",
+    "year": 260
+  },
+  {
+    "id": "case:sanguo-case-caomao",
+    "year": 260
+  },
+  {
+    "id": "bio:sanguo-emp-caohuan:2",
+    "year": 263
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:8",
+    "year": 263
+  },
+  {
+    "id": "bio:sanguo-emp-sunxiu:4",
+    "year": 263
+  },
+  {
+    "id": "event:sanguo-event-mieshu",
+    "year": 263
+  },
+  {
+    "id": "map-event:sanguo:12",
+    "year": 263
+  },
+  {
+    "id": "route:sanguo-dengai-mieshu",
+    "year": 263
+  },
+  {
+    "id": "bio:sanguo-emp-caohuan:3",
+    "year": 264
+  },
+  {
+    "id": "bio:sanguo-emp-caohuan:4",
+    "year": 264
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:9",
+    "year": 264
+  },
+  {
+    "id": "bio:sanguo-emp-sunxiu:5",
+    "year": 264
+  },
+  {
+    "id": "person:sanguo-emp-sunhao",
+    "year": 264,
+    "endYear": 280
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:1",
+    "year": 264
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:2",
+    "year": 264,
+    "endYear": 280
+  },
+  {
+    "id": "case:sanguo-case-lebugui",
+    "year": 264
+  },
+  {
+    "id": "dynasty:jin",
+    "year": 265,
+    "endYear": 420
+  },
+  {
+    "id": "regime:jin:西晋",
+    "year": 265,
+    "endYear": 316
+  },
+  {
+    "id": "person:jin-emp-simayan",
+    "year": 265,
+    "endYear": 290
+  },
+  {
+    "id": "bio:jin-emp-simayan:1",
+    "year": 265
+  },
+  {
+    "id": "event:jin-event-shouchan",
+    "year": 265
+  },
+  {
+    "id": "map-event:jin:0",
+    "year": 265
+  },
+  {
+    "id": "bio:sanguo-emp-caohuan:5",
+    "year": 265
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:3",
+    "year": 265
+  },
+  {
+    "id": "map-event:sanguo:13",
+    "year": 265
+  },
+  {
+    "id": "case:sanguo-case-qiandu",
+    "year": 265
+  },
+  {
+    "id": "person:jin-p-wangdun",
+    "year": 266,
+    "endYear": 324
+  },
+  {
+    "id": "person:jin-p-zuti",
+    "year": 266,
+    "endYear": 321
+  },
+  {
+    "id": "bio:sanguo-emp-liushan:10",
+    "year": 271
+  },
+  {
+    "id": "bio:jin-emp-simayan:2",
+    "year": 272
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:4",
+    "year": 272
+  },
+  {
+    "id": "person:jin-p-shile",
+    "year": 274,
+    "endYear": 333
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:5",
+    "year": 274
+  },
+  {
+    "id": "bio:jin-emp-simarui:0",
+    "year": 276
+  },
+  {
+    "id": "person:jin-p-wangdao",
+    "year": 276,
+    "endYear": 339
+  },
+  {
+    "id": "bio:jin-emp-simayan:3",
+    "year": 277
+  },
+  {
+    "id": "event:jin-event-fengwang",
+    "year": 277
+  },
+  {
+    "id": "bio:jin-emp-simayan:4",
+    "year": 279
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:6",
+    "year": 279,
+    "endYear": 280
+  },
+  {
+    "id": "route:sanguo-jin-miewu",
+    "year": 279
+  },
+  {
+    "id": "bio:jin-emp-simayan:5",
+    "year": 280
+  },
+  {
+    "id": "bio:jin-emp-simayan:6",
+    "year": 280
+  },
+  {
+    "id": "event:jin-event-miewu",
+    "year": 280
+  },
+  {
+    "id": "map-event:jin:1",
+    "year": 280
+  },
+  {
+    "id": "bio:sanguo-emp-sunhao:7",
+    "year": 280,
+    "endYear": 284
+  },
+  {
+    "id": "event:sanguo-event-pingwu",
+    "year": 280
+  },
+  {
+    "id": "map-event:sanguo:14",
+    "year": 280
+  },
+  {
+    "id": "bio:jin-emp-simachi:0",
+    "year": 284
+  },
+  {
+    "id": "person:jin-p-yuliang",
+    "year": 289,
+    "endYear": 340
+  },
+  {
+    "id": "bio:jin-emp-simayan:7",
+    "year": 290
+  },
+  {
+    "id": "person:jin-emp-simazhong",
+    "year": 290,
+    "endYear": 307
+  },
+  {
+    "id": "bio:jin-emp-simazhong:1",
+    "year": 290
+  },
+  {
+    "id": "case:jin-case-roumi",
+    "year": 290,
+    "endYear": 307
+  },
+  {
+    "id": "bio:jin-emp-simazhong:2",
+    "year": 291
+  },
+  {
+    "id": "bio:jin-emp-simazhong:3",
+    "year": 291
+  },
+  {
+    "id": "event:jin-event-jiashi",
+    "year": 291
+  },
+  {
+    "id": "map-event:jin:2",
+    "year": 291
+  },
+  {
+    "id": "case:jin-case-bawang",
+    "year": 291,
+    "endYear": 306
+  },
+  {
+    "id": "bio:jin-emp-simingshao:0",
+    "year": 299
+  },
+  {
+    "id": "bio:jin-emp-simazhong:4",
+    "year": 300
+  },
+  {
+    "id": "bio:jin-emp-simaye:0",
+    "year": 300
+  },
+  {
+    "id": "event:jin-event-feitaizi",
+    "year": 300
+  },
+  {
+    "id": "map-event:jin:3",
+    "year": 300
+  },
+  {
+    "id": "regime:jin:前凉",
+    "year": 301,
+    "endYear": 376
+  },
+  {
+    "id": "bio:jin-emp-simazhong:5",
+    "year": 301
+  },
+  {
+    "id": "bio:sanguo-emp-caohuan:6",
+    "year": 302
+  },
+  {
+    "id": "regime:jin:成汉",
+    "year": 304,
+    "endYear": 347
+  },
+  {
+    "id": "regime:jin:汉赵（前赵）",
+    "year": 304,
+    "endYear": 329
+  },
+  {
+    "id": "bio:jin-emp-simazhong:6",
+    "year": 304
+  },
+  {
+    "id": "event:jin-event-liuyuan",
+    "year": 304
+  },
+  {
+    "id": "map-event:jin:4",
+    "year": 304
+  },
+  {
+    "id": "bio:jin-emp-simazhong:7",
+    "year": 307
+  },
+  {
+    "id": "person:jin-emp-simachi",
+    "year": 307,
+    "endYear": 311
+  },
+  {
+    "id": "bio:jin-emp-simachi:1",
+    "year": 307
+  },
+  {
+    "id": "bio:jin-emp-simarui:1",
+    "year": 307
+  },
+  {
+    "id": "bio:jin-emp-simachi:2",
+    "year": 309
+  },
+  {
+    "id": "bio:jin-emp-simachi:3",
+    "year": 311
+  },
+  {
+    "id": "bio:jin-emp-simachi:4",
+    "year": 311
+  },
+  {
+    "id": "bio:jin-emp-simarui:2",
+    "year": 311
+  },
+  {
+    "id": "event:jin-event-yongjia",
+    "year": 311
+  },
+  {
+    "id": "map-event:jin:5",
+    "year": 311
+  },
+  {
+    "id": "person:jin-p-huanwen",
+    "year": 312,
+    "endYear": 373
+  },
+  {
+    "id": "bio:jin-emp-simachi:5",
+    "year": 313
+  },
+  {
+    "id": "person:jin-emp-simaye",
+    "year": 313,
+    "endYear": 316
+  },
+  {
+    "id": "bio:jin-emp-simaye:1",
+    "year": 313
+  },
+  {
+    "id": "bio:jin-emp-simarui:3",
+    "year": 313,
+    "endYear": 321
+  },
+  {
+    "id": "route:jin-zuti-beifa",
+    "year": 313
+  },
+  {
+    "id": "bio:jin-emp-simaye:2",
+    "year": 315
+  },
+  {
+    "id": "bio:jin-emp-simaye:3",
+    "year": 316
+  },
+  {
+    "id": "event:jin-event-changan",
+    "year": 316
+  },
+  {
+    "id": "map-event:jin:6",
+    "year": 316
+  },
+  {
+    "id": "regime:jin:东晋",
+    "year": 317,
+    "endYear": 420
+  },
+  {
+    "id": "person:jin-emp-simarui",
+    "year": 317,
+    "endYear": 323
+  },
+  {
+    "id": "bio:jin-emp-simarui:4",
+    "year": 317
+  },
+  {
+    "id": "event:jin-event-dujiang",
+    "year": 317
+  },
+  {
+    "id": "map-event:jin:7",
+    "year": 317
+  },
+  {
+    "id": "case:jin-case-wangma",
+    "year": 317,
+    "endYear": 420
+  },
+  {
+    "id": "bio:jin-emp-simaye:4",
+    "year": 318
+  },
+  {
+    "id": "bio:jin-emp-simarui:5",
+    "year": 318
+  },
+  {
+    "id": "regime:jin:后赵",
+    "year": 319,
+    "endYear": 351
+  },
+  {
+    "id": "bio:jin-emp-simayu:0",
+    "year": 320
+  },
+  {
+    "id": "person:jin-p-xiean",
+    "year": 320,
+    "endYear": 385
+  },
+  {
+    "id": "bio:jin-emp-simayan2:0",
+    "year": 321
+  },
+  {
+    "id": "bio:jin-emp-simarui:6",
+    "year": 322
+  },
+  {
+    "id": "bio:jin-emp-simingshao:1",
+    "year": 322
+  },
+  {
+    "id": "bio:jin-emp-simayue:0",
+    "year": 322
+  },
+  {
+    "id": "event:jin-event-wangdun",
+    "year": 322
+  },
+  {
+    "id": "map-event:jin:8",
+    "year": 322
+  },
+  {
+    "id": "person:jin-emp-simingshao",
+    "year": 323,
+    "endYear": 325
+  },
+  {
+    "id": "bio:jin-emp-simingshao:2",
+    "year": 323
+  },
+  {
+    "id": "bio:jin-emp-simingshao:3",
+    "year": 324
+  },
+  {
+    "id": "bio:jin-emp-simingshao:4",
+    "year": 325
+  },
+  {
+    "id": "person:jin-emp-simayan2",
+    "year": 325,
+    "endYear": 342
+  },
+  {
+    "id": "bio:jin-emp-simayan2:1",
+    "year": 325
+  },
+  {
+    "id": "bio:jin-emp-simayan2:2",
+    "year": 327
+  },
+  {
+    "id": "event:jin-event-sujun",
+    "year": 327
+  },
+  {
+    "id": "map-event:jin:9",
+    "year": 327
+  },
+  {
+    "id": "bio:jin-emp-simayan2:3",
+    "year": 329
+  },
+  {
+    "id": "bio:jin-emp-simayan2:4",
+    "year": 335
+  },
+  {
+    "id": "regime:jin:前燕",
+    "year": 337,
+    "endYear": 370
+  },
+  {
+    "id": "person:jin-p-fujian",
+    "year": 338,
+    "endYear": 385
+  },
+  {
+    "id": "bio:jin-emp-simayan2:5",
+    "year": 339
+  },
+  {
+    "id": "bio:jin-emp-simapi:0",
+    "year": 341
+  },
+  {
+    "id": "bio:jin-emp-simayan2:6",
+    "year": 342
+  },
+  {
+    "id": "person:jin-emp-simayue",
+    "year": 342,
+    "endYear": 344
+  },
+  {
+    "id": "bio:jin-emp-simayue:1",
+    "year": 342
+  },
+  {
+    "id": "bio:jin-emp-simayi:0",
+    "year": 342
+  },
+  {
+    "id": "bio:jin-emp-simayue:2",
+    "year": 343
+  },
+  {
+    "id": "bio:jin-emp-simadan:0",
+    "year": 343
+  },
+  {
+    "id": "person:jin-p-xiexuan",
+    "year": 343,
+    "endYear": 388
+  },
+  {
+    "id": "bio:jin-emp-simayue:3",
+    "year": 344
+  },
+  {
+    "id": "person:jin-emp-simadan",
+    "year": 344,
+    "endYear": 361
+  },
+  {
+    "id": "bio:jin-emp-simadan:1",
+    "year": 347
+  },
+  {
+    "id": "event:jin-event-miechenghan",
+    "year": 347
+  },
+  {
+    "id": "map-event:jin:10",
+    "year": 347
+  },
+  {
+    "id": "bio:jin-emp-simadan:2",
+    "year": 349
+  },
+  {
+    "id": "regime:jin:前秦",
+    "year": 351,
+    "endYear": 394
+  },
+  {
+    "id": "bio:jin-emp-simadan:3",
+    "year": 352
+  },
+  {
+    "id": "bio:jin-emp-simadan:4",
+    "year": 354
+  },
+  {
+    "id": "event:jin-event-bashang",
+    "year": 354
+  },
+  {
+    "id": "map-event:jin:11",
+    "year": 354
+  },
+  {
+    "id": "route:jin-huanwen-beifa",
+    "year": 354
+  },
+  {
+    "id": "bio:jin-emp-simadan:5",
+    "year": 356
+  },
+  {
+    "id": "bio:jin-emp-simadan:6",
+    "year": 361
+  },
+  {
+    "id": "person:jin-emp-simapi",
+    "year": 361,
+    "endYear": 365
+  },
+  {
+    "id": "bio:jin-emp-simapi:1",
+    "year": 361
+  },
+  {
+    "id": "bio:jin-emp-simapi:2",
+    "year": 362
+  },
+  {
+    "id": "bio:jin-emp-simayao:0",
+    "year": 362
+  },
+  {
+    "id": "person:jin-p-liuyu",
+    "year": 363,
+    "endYear": 422
+  },
+  {
+    "id": "bio:jin-emp-simapi:3",
+    "year": 364
+  },
+  {
+    "id": "bio:jin-emp-simapi:4",
+    "year": 365
+  },
+  {
+    "id": "person:jin-emp-simayi",
+    "year": 365,
+    "endYear": 371
+  },
+  {
+    "id": "bio:jin-emp-simayi:1",
+    "year": 365
+  },
+  {
+    "id": "bio:jin-emp-simayi:2",
+    "year": 369
+  },
+  {
+    "id": "map-event:jin:12",
+    "year": 369
+  },
+  {
+    "id": "route:jin-huanwen-fangtou",
+    "year": 369
+  },
+  {
+    "id": "person:jin-p-huanxuan",
+    "year": 369,
+    "endYear": 404
+  },
+  {
+    "id": "bio:jin-emp-simayi:3",
+    "year": 371
+  },
+  {
+    "id": "person:jin-emp-simayu",
+    "year": 371,
+    "endYear": 372
+  },
+  {
+    "id": "bio:jin-emp-simayu:1",
+    "year": 371
+  },
+  {
+    "id": "bio:jin-emp-simayi:4",
+    "year": 372
+  },
+  {
+    "id": "bio:jin-emp-simayu:2",
+    "year": 372
+  },
+  {
+    "id": "bio:jin-emp-simayu:3",
+    "year": 372
+  },
+  {
+    "id": "person:jin-emp-simayao",
+    "year": 372,
+    "endYear": 396
+  },
+  {
+    "id": "bio:jin-emp-simayao:1",
+    "year": 376
+  },
+  {
+    "id": "bio:jin-emp-simadezong:0",
+    "year": 382
+  },
+  {
+    "id": "bio:jin-emp-simayao:2",
+    "year": 383
+  },
+  {
+    "id": "event:jin-event-feishui",
+    "year": 383
+  },
+  {
+    "id": "map-event:jin:13",
+    "year": 383
+  },
+  {
+    "id": "case:jin-case-feishui",
+    "year": 383
+  },
+  {
+    "id": "route:jin-feishui",
+    "year": 383
+  },
+  {
+    "id": "regime:jin:后秦",
+    "year": 384,
+    "endYear": 417
+  },
+  {
+    "id": "regime:jin:后燕",
+    "year": 384,
+    "endYear": 407
+  },
+  {
+    "id": "regime:jin:西秦",
+    "year": 385,
+    "endYear": 431
+  },
+  {
+    "id": "bio:jin-emp-simayao:3",
+    "year": 385
+  },
+  {
+    "id": "regime:jin:后凉",
+    "year": 386,
+    "endYear": 403
+  },
+  {
+    "id": "bio:jin-emp-simadewen:0",
+    "year": 386
+  },
+  {
+    "id": "bio:jin-emp-simayao:4",
+    "year": 396
+  },
+  {
+    "id": "bio:jin-emp-simayao:5",
+    "year": 396
+  },
+  {
+    "id": "person:jin-emp-simadezong",
+    "year": 396,
+    "endYear": 419
+  },
+  {
+    "id": "bio:jin-emp-simadezong:1",
+    "year": 396
+  },
+  {
+    "id": "regime:jin:南凉",
+    "year": 397,
+    "endYear": 414
+  },
+  {
+    "id": "regime:jin:北凉",
+    "year": 397,
+    "endYear": 439
+  },
+  {
+    "id": "regime:jin:南燕",
+    "year": 398,
+    "endYear": 410
+  },
+  {
+    "id": "bio:jin-emp-simadezong:2",
+    "year": 399
+  },
+  {
+    "id": "map-event:jin:14",
+    "year": 399
+  },
+  {
+    "id": "regime:jin:西凉",
+    "year": 400,
+    "endYear": 421
+  },
+  {
+    "id": "bio:jin-emp-simadezong:3",
+    "year": 403
+  },
+  {
+    "id": "event:jin-event-huanyuan",
+    "year": 403
+  },
+  {
+    "id": "map-event:jin:15",
+    "year": 403
+  },
+  {
+    "id": "bio:jin-emp-simadezong:4",
+    "year": 404
+  },
+  {
+    "id": "regime:jin:夏",
+    "year": 407,
+    "endYear": 431
+  },
+  {
+    "id": "regime:jin:北燕",
+    "year": 407,
+    "endYear": 436
+  },
+  {
+    "id": "bio:jin-emp-simadezong:5",
+    "year": 409
+  },
+  {
+    "id": "route:jin-liuyu-beifa",
+    "year": 409
+  },
+  {
+    "id": "map-event:jin:16",
+    "year": 410
+  },
+  {
+    "id": "event:jin-event-liuyu",
+    "year": 417
+  },
+  {
+    "id": "map-event:jin:17",
+    "year": 417
+  },
+  {
+    "id": "bio:jin-emp-simadezong:6",
+    "year": 419
+  },
+  {
+    "id": "person:jin-emp-simadewen",
+    "year": 419,
+    "endYear": 420
+  },
+  {
+    "id": "bio:jin-emp-simadewen:1",
+    "year": 419
+  },
+  {
+    "id": "bio:jin-emp-simadewen:2",
+    "year": 420
+  },
+  {
+    "id": "event:jin-event-chanrang",
+    "year": 420
+  },
+  {
+    "id": "map-event:jin:18",
+    "year": 420
+  },
+  {
+    "id": "bio:jin-emp-simadewen:3",
+    "year": 421
+  },
+  {
+    "id": "person:sui-p-hanqinhu",
+    "year": 538,
+    "endYear": 592
+  },
+  {
+    "id": "bio:sui-emp-wendi:0",
+    "year": 541
+  },
+  {
+    "id": "person:sui-p-heruobi",
+    "year": 544,
+    "endYear": 607
+  },
+  {
+    "id": "person:sui-p-dugu",
+    "year": 553,
+    "endYear": 602
+  },
+  {
+    "id": "person:sui-p-ywenkui",
+    "year": 555,
+    "endYear": 612
+  },
+  {
+    "id": "person:sui-p-xiao",
+    "year": 566,
+    "endYear": 647
+  },
+  {
+    "id": "bio:tang-emp-gaozu:0",
+    "year": 566
+  },
+  {
+    "id": "bio:sui-emp-yangdi:0",
+    "year": 569
+  },
+  {
+    "id": "person:sui-p-doujiande",
+    "year": 573,
+    "endYear": 621
+  },
+  {
+    "id": "person:tang-p-fangxuanling",
+    "year": 579,
+    "endYear": 648
+  },
+  {
+    "id": "bio:sui-emp-wendi:1",
+    "year": 580
+  },
+  {
+    "id": "person:tang-p-weizheng",
+    "year": 580,
+    "endYear": 643
+  },
+  {
+    "id": "dynasty:sui",
+    "year": 581,
+    "endYear": 618
+  },
+  {
+    "id": "person:sui-emp-wendi",
+    "year": 581,
+    "endYear": 604
+  },
+  {
+    "id": "bio:sui-emp-wendi:2",
+    "year": 581
+  },
+  {
+    "id": "event:sui-ev-581",
+    "year": 581
+  },
+  {
+    "id": "map-event:sui:0",
+    "year": 581
+  },
+  {
+    "id": "person:sui-p-limi",
+    "year": 582,
+    "endYear": 618
+  },
+  {
+    "id": "bio:sui-emp-wendi:3",
+    "year": 583
+  },
+  {
+    "id": "bio:sui-emp-wendi:4",
+    "year": 583,
+    "endYear": 584
+  },
+  {
+    "id": "person:tang-p-duruhui",
+    "year": 585,
+    "endYear": 630
+  },
+  {
+    "id": "bio:sui-emp-wendi:5",
+    "year": 587
+  },
+  {
+    "id": "bio:sui-emp-wendi:6",
+    "year": 587,
+    "endYear": 605
+  },
+  {
+    "id": "bio:sui-emp-yangdi:1",
+    "year": 588
+  },
+  {
+    "id": "bio:sui-emp-wendi:7",
+    "year": 589
+  },
+  {
+    "id": "event:sui-ev-589",
+    "year": 589
+  },
+  {
+    "id": "map-event:sui:1",
+    "year": 589
+  },
+  {
+    "id": "route:sui-pingchen",
+    "year": 589
+  },
+  {
+    "id": "bio:sui-emp-wendi:8",
+    "year": 590,
+    "endYear": 600
+  },
+  {
+    "id": "bio:sui-emp-wendi:9",
+    "year": 591,
+    "endYear": 602
+  },
+  {
+    "id": "bio:tang-emp-taizong:0",
+    "year": 598
+  },
+  {
+    "id": "person:tang-p-lishimin",
+    "year": 598,
+    "endYear": 649
+  },
+  {
+    "id": "bio:sui-emp-wendi:10",
+    "year": 600
+  },
+  {
+    "id": "bio:sui-emp-yangdi:2",
+    "year": 600
+  },
+  {
+    "id": "person:tang-p-zhuanhuan",
+    "year": 602,
+    "endYear": 664
+  },
+  {
+    "id": "bio:sui-emp-wendi:11",
+    "year": 604
+  },
+  {
+    "id": "person:sui-emp-yangdi",
+    "year": 604,
+    "endYear": 618
+  },
+  {
+    "id": "bio:sui-emp-yangdi:3",
+    "year": 604
+  },
+  {
+    "id": "map-event:sui:8",
+    "year": 604
+  },
+  {
+    "id": "case:sui-case-wendi",
+    "year": 604
+  },
+  {
+    "id": "bio:sui-emp-yangdi:4",
+    "year": 605
+  },
+  {
+    "id": "bio:sui-emp-yangdi:5",
+    "year": 605,
+    "endYear": 610
+  },
+  {
+    "id": "bio:sui-emp-yangdi:6",
+    "year": 605,
+    "endYear": 616
+  },
+  {
+    "id": "bio:sui-emp-gongdi:0",
+    "year": 605
+  },
+  {
+    "id": "event:sui-ev-605",
+    "year": 605
+  },
+  {
+    "id": "event:sui-ev-canal",
+    "year": 605,
+    "approx": "605-610"
+  },
+  {
+    "id": "map-event:sui:2",
+    "year": 605
+  },
+  {
+    "id": "map-event:sui:3",
+    "year": 605
+  },
+  {
+    "id": "bio:sui-emp-yangdi:7",
+    "year": 607
+  },
+  {
+    "id": "bio:sui-emp-yangdi:8",
+    "year": 609
+  },
+  {
+    "id": "route:sui-yunhe",
+    "year": 610
+  },
+  {
+    "id": "bio:sui-emp-yangdi:10",
+    "year": 611,
+    "endYear": 617
+  },
+  {
+    "id": "event:sui-event-wagang",
+    "year": 611,
+    "approx": "611-618"
+  },
+  {
+    "id": "event:sui-event-gaojibo",
+    "year": 611,
+    "approx": "611-621"
+  },
+  {
+    "id": "map-event:sui:5",
+    "year": 611
+  },
+  {
+    "id": "map-event:sui:6",
+    "year": 611
+  },
+  {
+    "id": "bio:sui-emp-yangdi:9",
+    "year": 612,
+    "endYear": 614
+  },
+  {
+    "id": "event:sui-ev-goguryeo",
+    "year": 612,
+    "approx": "612-614"
+  },
+  {
+    "id": "map-event:sui:4",
+    "year": 612
+  },
+  {
+    "id": "case:sui-case-yangguang",
+    "year": 612,
+    "endYear": 614
+  },
+  {
+    "id": "route:sui-zheng-gaogouli",
+    "year": 612
+  },
+  {
+    "id": "map-event:sui:9",
+    "year": 613
+  },
+  {
+    "id": "bio:tang-emp-taizong:1",
+    "year": 613
+  },
+  {
+    "id": "route:sui-jiangdu",
+    "year": 616
+  },
+  {
+    "id": "person:sui-emp-gongdi",
+    "year": 617,
+    "endYear": 618
+  },
+  {
+    "id": "bio:sui-emp-gongdi:1",
+    "year": 617
+  },
+  {
+    "id": "map-event:sui:10",
+    "year": 617
+  },
+  {
+    "id": "bio:tang-emp-gaozu:1",
+    "year": 617
+  },
+  {
+    "id": "event:tang-event-jinyang",
+    "year": 617
+  },
+  {
+    "id": "map-event:tang:0",
+    "year": 617
+  },
+  {
+    "id": "route:tang-jinyang-changan",
+    "year": 617
+  },
+  {
+    "id": "dynasty:tang",
+    "year": 618,
+    "endYear": 907
+  },
+  {
+    "id": "bio:sui-emp-yangdi:11",
+    "year": 618
+  },
+  {
+    "id": "bio:sui-emp-gongdi:2",
+    "year": 618
+  },
+  {
+    "id": "event:sui-ev-jiangdu",
+    "year": 618
+  },
+  {
+    "id": "map-event:sui:7",
+    "year": 618
+  },
+  {
+    "id": "person:tang-emp-gaozu",
+    "year": 618,
+    "endYear": 626
+  },
+  {
+    "id": "bio:tang-emp-gaozu:2",
+    "year": 618
+  },
+  {
+    "id": "bio:tang-emp-gaozu:3",
+    "year": 618,
+    "endYear": 620
+  },
+  {
+    "id": "bio:tang-emp-taizong:2",
+    "year": 618,
+    "endYear": 624
+  },
+  {
+    "id": "event:tang-event-jianguo",
+    "year": 618
+  },
+  {
+    "id": "map-event:tang:1",
+    "year": 618
+  },
+  {
+    "id": "bio:sui-emp-gongdi:3",
+    "year": 619
+  },
+  {
+    "id": "bio:tang-emp-gaozu:4",
+    "year": 621
+  },
+  {
+    "id": "event:tang-event-hulao",
+    "year": 621
+  },
+  {
+    "id": "map-event:tang:2",
+    "year": 621
+  },
+  {
+    "id": "bio:tang-emp-gaozu:5",
+    "year": 622
+  },
+  {
+    "id": "bio:tang-emp-gaozu:6",
+    "year": 624
+  },
+  {
+    "id": "bio:tang-emp-wu:0",
+    "year": 624
+  },
+  {
+    "id": "person:tang-p-wu",
+    "year": 624,
+    "endYear": 705
+  },
+  {
+    "id": "bio:tang-emp-gaozu:7",
+    "year": 626
+  },
+  {
+    "id": "person:tang-emp-taizong",
+    "year": 626,
+    "endYear": 649
+  },
+  {
+    "id": "bio:tang-emp-taizong:3",
+    "year": 626
+  },
+  {
+    "id": "event:tang-event-xuanwu",
+    "year": 626
+  },
+  {
+    "id": "map-event:tang:3",
+    "year": 626
+  },
+  {
+    "id": "case:tang-case-xuanwu",
+    "year": 626
+  },
+  {
+    "id": "bio:tang-emp-taizong:4",
+    "year": 627
+  },
+  {
+    "id": "event:tang-event-zhenguan",
+    "year": 627,
+    "approx": "627-649"
+  },
+  {
+    "id": "map-event:tang:4",
+    "year": 627
+  },
+  {
+    "id": "bio:tang-emp-gaozong:0",
+    "year": 628
+  },
+  {
+    "id": "bio:tang-emp-taizong:5",
+    "year": 630
+  },
+  {
+    "id": "event:tang-event-mie-dongtujue",
+    "year": 630
+  },
+  {
+    "id": "map-event:tang:5",
+    "year": 630
+  },
+  {
+    "id": "route:tang-mie-dongtujue",
+    "year": 630
+  },
+  {
+    "id": "person:tang-p-direnjie",
+    "year": 630,
+    "endYear": 700
+  },
+  {
+    "id": "bio:tang-emp-taizong:6",
+    "year": 634
+  },
+  {
+    "id": "bio:tang-emp-taizong:7",
+    "year": 634,
+    "endYear": 635
+  },
+  {
+    "id": "bio:tang-emp-taizong:8",
+    "year": 636
+  },
+  {
+    "id": "event:tang-event-gaochang",
+    "year": 640
+  },
+  {
+    "id": "map-event:tang:6",
+    "year": 640
+  },
+  {
+    "id": "bio:tang-emp-taizong:9",
+    "year": 641
+  },
+  {
+    "id": "bio:tang-emp-taizong:10",
+    "year": 643
+  },
+  {
+    "id": "event:tang-event-zheng-gaogouli",
+    "year": 645
+  },
+  {
+    "id": "map-event:tang:7",
+    "year": 645
+  },
+  {
+    "id": "route:tang-zheng-gaogouli",
+    "year": 645
+  },
+  {
+    "id": "bio:tang-emp-taizong:11",
+    "year": 649
+  },
+  {
+    "id": "person:tang-emp-gaozong",
+    "year": 649,
+    "endYear": 683
+  },
+  {
+    "id": "bio:tang-emp-gaozong:1",
+    "year": 649
+  },
+  {
+    "id": "bio:tang-emp-wu:1",
+    "year": 649
+  },
+  {
+    "id": "person:tang-p-yaochong",
+    "year": 650,
+    "endYear": 721
+  },
+  {
+    "id": "bio:tang-emp-gaozong:2",
+    "year": 651
+  },
+  {
+    "id": "bio:tang-emp-wu:2",
+    "year": 651
+  },
+  {
+    "id": "bio:tang-emp-gaozong:3",
+    "year": 655
+  },
+  {
+    "id": "bio:tang-emp-wu:3",
+    "year": 655
+  },
+  {
+    "id": "bio:tang-emp-zhongzong:0",
+    "year": 656
+  },
+  {
+    "id": "event:tang-event-mie-xitujue",
+    "year": 657
+  },
+  {
+    "id": "map-event:tang:8",
+    "year": 657
+  },
+  {
+    "id": "bio:tang-emp-gaozong:4",
+    "year": 660
+  },
+  {
+    "id": "bio:tang-emp-wu:4",
+    "year": 660
+  },
+  {
+    "id": "bio:tang-emp-ruizong:0",
+    "year": 662
+  },
+  {
+    "id": "bio:tang-emp-gaozong:5",
+    "year": 663
+  },
+  {
+    "id": "person:tang-p-songjing",
+    "year": 663,
+    "endYear": 737
+  },
+  {
+    "id": "bio:tang-emp-gaozong:6",
+    "year": 668
+  },
+  {
+    "id": "event:tang-event-mie-gaogouli",
+    "year": 668
+  },
+  {
+    "id": "map-event:tang:9",
+    "year": 668
+  },
+  {
+    "id": "bio:tang-emp-gaozong:7",
+    "year": 674
+  },
+  {
+    "id": "bio:tang-emp-gaozong:8",
+    "year": 683
+  },
+  {
+    "id": "bio:tang-emp-wu:5",
+    "year": 683
+  },
+  {
+    "id": "person:tang-emp-zhongzong",
+    "year": 683,
+    "endYear": 710
+  },
+  {
+    "id": "bio:tang-emp-zhongzong:1",
+    "year": 683
+  },
+  {
+    "id": "person:tang-emp-ruizong",
+    "year": 684,
+    "endYear": 712
+  },
+  {
+    "id": "bio:tang-emp-ruizong:1",
+    "year": 684
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:0",
+    "year": 685
+  },
+  {
+    "id": "case:tang-case-wu-zhaoshu",
+    "year": 686,
+    "endYear": 697
+  },
+  {
+    "id": "bio:tang-emp-wu:6",
+    "year": 688
+  },
+  {
+    "id": "person:tang-emp-wu",
+    "year": 690,
+    "endYear": 705
+  },
+  {
+    "id": "bio:tang-emp-wu:7",
+    "year": 690
+  },
+  {
+    "id": "bio:tang-emp-wu:8",
+    "year": 690,
+    "endYear": 705
+  },
+  {
+    "id": "event:tang-event-wuwei",
+    "year": 690
+  },
+  {
+    "id": "map-event:tang:10",
+    "year": 690
+  },
+  {
+    "id": "person:tang-p-guoziyi",
+    "year": 697,
+    "endYear": 781
+  },
+  {
+    "id": "bio:tang-emp-wu:9",
+    "year": 698
+  },
+  {
+    "id": "person:tang-p-libai",
+    "year": 701,
+    "endYear": 762
+  },
+  {
+    "id": "person:tang-p-anshan",
+    "year": 703,
+    "endYear": 757
+  },
+  {
+    "id": "bio:tang-emp-wu:10",
+    "year": 705
+  },
+  {
+    "id": "bio:tang-emp-zhongzong:2",
+    "year": 705
+  },
+  {
+    "id": "person:tang-p-liguangbi",
+    "year": 708,
+    "endYear": 764
+  },
+  {
+    "id": "bio:tang-emp-zhongzong:3",
+    "year": 710
+  },
+  {
+    "id": "bio:tang-emp-ruizong:2",
+    "year": 710
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:1",
+    "year": 710
+  },
+  {
+    "id": "event:tang-event-tanglong",
+    "year": 710
+  },
+  {
+    "id": "map-event:tang:11",
+    "year": 710
+  },
+  {
+    "id": "bio:tang-emp-suzong:0",
+    "year": 711
+  },
+  {
+    "id": "bio:tang-emp-ruizong:3",
+    "year": 712
+  },
+  {
+    "id": "person:tang-emp-xuanzong",
+    "year": 712,
+    "endYear": 756
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:2",
+    "year": 712
+  },
+  {
+    "id": "person:tang-p-dufu",
+    "year": 712,
+    "endYear": 770
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:3",
+    "year": 713,
+    "endYear": 741
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:4",
+    "year": 713,
+    "endYear": 721
+  },
+  {
+    "id": "event:tang-event-kaiyuan",
+    "year": 713,
+    "approx": "713-741"
+  },
+  {
+    "id": "map-event:tang:12",
+    "year": 713
+  },
+  {
+    "id": "person:tang-p-yangguifei",
+    "year": 719,
+    "endYear": 756
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:5",
+    "year": 721
+  },
+  {
+    "id": "bio:tang-emp-daizong:0",
+    "year": 726
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:6",
+    "year": 736
+  },
+  {
+    "id": "bio:tang-emp-deizong:0",
+    "year": 742
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:7",
+    "year": 744
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:8",
+    "year": 751
+  },
+  {
+    "id": "event:tang-event-daluosi",
+    "year": 751
+  },
+  {
+    "id": "map-event:tang:13",
+    "year": 751
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:9",
+    "year": 752
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:10",
+    "year": 755
+  },
+  {
+    "id": "event:tang-event-anshi",
+    "year": 755,
+    "approx": "755-763"
+  },
+  {
+    "id": "event:tang-event-anshi-baofa",
+    "year": 755
+  },
+  {
+    "id": "map-event:tang:14",
+    "year": 755
+  },
+  {
+    "id": "route:tang-anshi",
+    "year": 755
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:11",
+    "year": 756
+  },
+  {
+    "id": "person:tang-emp-suzong",
+    "year": 756,
+    "endYear": 762
+  },
+  {
+    "id": "bio:tang-emp-suzong:1",
+    "year": 756
+  },
+  {
+    "id": "event:tang-event-maweiyi",
+    "year": 756
+  },
+  {
+    "id": "map-event:tang:15",
+    "year": 756
+  },
+  {
+    "id": "bio:tang-emp-suzong:2",
+    "year": 757
+  },
+  {
+    "id": "event:tang-event-suiyang",
+    "year": 757
+  },
+  {
+    "id": "event:tang-event-shoufu",
+    "year": 757
+  },
+  {
+    "id": "map-event:tang:16",
+    "year": 757
+  },
+  {
+    "id": "map-event:tang:17",
+    "year": 757
+  },
+  {
+    "id": "bio:tang-emp-suzong:3",
+    "year": 759
+  },
+  {
+    "id": "bio:tang-emp-xuanzong:12",
+    "year": 762
+  },
+  {
+    "id": "bio:tang-emp-suzong:4",
+    "year": 762
+  },
+  {
+    "id": "person:tang-emp-daizong",
+    "year": 762,
+    "endYear": 779
+  },
+  {
+    "id": "bio:tang-emp-suzong:5",
+    "year": 763
+  },
+  {
+    "id": "bio:tang-emp-daizong:1",
+    "year": 763
+  },
+  {
+    "id": "bio:tang-emp-daizong:2",
+    "year": 763
+  },
+  {
+    "id": "event:tang-event-anshi-pingding",
+    "year": 763
+  },
+  {
+    "id": "map-event:tang:18",
+    "year": 763
+  },
+  {
+    "id": "person:tang-p-lihuai",
+    "year": 773,
+    "endYear": 821
+  },
+  {
+    "id": "bio:tang-emp-xianzong:0",
+    "year": 778
+  },
+  {
+    "id": "bio:tang-emp-daizong:3",
+    "year": 779
+  },
+  {
+    "id": "person:tang-emp-deizong",
+    "year": 779,
+    "endYear": 805
+  },
+  {
+    "id": "bio:tang-emp-deizong:1",
+    "year": 780
+  },
+  {
+    "id": "bio:tang-emp-deizong:2",
+    "year": 783
+  },
+  {
+    "id": "event:tang-event-jingyuan",
+    "year": 783
+  },
+  {
+    "id": "map-event:tang:19",
+    "year": 783
+  },
+  {
+    "id": "bio:tang-emp-deizong:3",
+    "year": 805
+  },
+  {
+    "id": "person:tang-emp-xianzong",
+    "year": 805,
+    "endYear": 820
+  },
+  {
+    "id": "bio:tang-emp-xianzong:1",
+    "year": 805
+  },
+  {
+    "id": "event:tang-event-yongzhen",
+    "year": 805
+  },
+  {
+    "id": "map-event:tang:20",
+    "year": 805
+  },
+  {
+    "id": "case:tang-case-jiuzhen",
+    "year": 805
+  },
+  {
+    "id": "bio:tang-emp-xianzong:2",
+    "year": 806
+  },
+  {
+    "id": "event:tang-event-yuanhe",
+    "year": 806,
+    "approx": "806-820"
+  },
+  {
+    "id": "case:tang-case-niu-li",
+    "year": 808,
+    "endYear": 846
+  },
+  {
+    "id": "bio:tang-emp-xuizong2:0",
+    "year": 810
+  },
+  {
+    "id": "bio:tang-emp-xianzong:3",
+    "year": 812
+  },
+  {
+    "id": "bio:tang-emp-xianzong:4",
+    "year": 814
+  },
+  {
+    "id": "bio:tang-emp-wuzong:0",
+    "year": 814
+  },
+  {
+    "id": "bio:tang-emp-xianzong:5",
+    "year": 817
+  },
+  {
+    "id": "event:tang-event-caizhou",
+    "year": 817
+  },
+  {
+    "id": "map-event:tang:21",
+    "year": 817
+  },
+  {
+    "id": "route:tang-caizhou",
+    "year": 817
+  },
+  {
+    "id": "bio:tang-emp-xianzong:6",
+    "year": 819
+  },
+  {
+    "id": "bio:tang-emp-xianzong:7",
+    "year": 820
+  },
+  {
+    "id": "event:tang-event-ganlu",
+    "year": 835
+  },
+  {
+    "id": "map-event:tang:22",
+    "year": 835
+  },
+  {
+    "id": "case:tang-case-ganlu",
+    "year": 835
+  },
+  {
+    "id": "person:tang-emp-wuzong",
+    "year": 840,
+    "endYear": 846
+  },
+  {
+    "id": "bio:tang-emp-wuzong:1",
+    "year": 845
+  },
+  {
+    "id": "bio:tang-emp-wuzong:2",
+    "year": 846
+  },
+  {
+    "id": "person:tang-emp-xuizong2",
+    "year": 846,
+    "endYear": 859
+  },
+  {
+    "id": "bio:tang-emp-xuizong2:1",
+    "year": 846
+  },
+  {
+    "id": "bio:tang-emp-xuizong2:2",
+    "year": 851
+  },
+  {
+    "id": "bio:wudai-laterliang:0",
+    "year": 852
+  },
+  {
+    "id": "person:wudai-p-qianliu",
+    "year": 852,
+    "endYear": 932
+  },
+  {
+    "id": "bio:tang-emp-xuizong2:3",
+    "year": 859
+  },
+  {
+    "id": "bio:tang-emp-xuizong:0",
+    "year": 862
+  },
+  {
+    "id": "person:tang-emp-xuizong",
+    "year": 873,
+    "endYear": 888
+  },
+  {
+    "id": "bio:tang-emp-xuizong:1",
+    "year": 874
+  },
+  {
+    "id": "bio:tang-emp-xuizong:2",
+    "year": 875
+  },
+  {
+    "id": "event:tang-event-huangchao",
+    "year": 875,
+    "approx": "875-884"
+  },
+  {
+    "id": "map-event:tang:23",
+    "year": 875
+  },
+  {
+    "id": "route:tang-huangchao",
+    "year": 875
+  },
+  {
+    "id": "bio:tang-emp-xuizong:3",
+    "year": 878
+  },
+  {
+    "id": "bio:tang-emp-xuizong:4",
+    "year": 879
+  },
+  {
+    "id": "bio:tang-emp-xuizong:5",
+    "year": 880
+  },
+  {
+    "id": "event:tang-event-huangchao-changan",
+    "year": 880
+  },
+  {
+    "id": "map-event:tang:24",
+    "year": 880
+  },
+  {
+    "id": "bio:tang-emp-xuizong:6",
+    "year": 882
+  },
+  {
+    "id": "bio:wudai-laterliang:1",
+    "year": 882
+  },
+  {
+    "id": "bio:tang-emp-xuizong:7",
+    "year": 884
+  },
+  {
+    "id": "event:tang-event-huangchao-baiwang",
+    "year": 884
+  },
+  {
+    "id": "map-event:tang:25",
+    "year": 884
+  },
+  {
+    "id": "bio:tang-emp-xuizong:8",
+    "year": 885
+  },
+  {
+    "id": "bio:wudai-latertang:0",
+    "year": 885
+  },
+  {
+    "id": "bio:tang-emp-xuizong:9",
+    "year": 888
+  },
+  {
+    "id": "bio:wudai-laterjin:0",
+    "year": 892
+  },
+  {
+    "id": "bio:wudai-laterhan:0",
+    "year": 895
+  },
+  {
+    "id": "regime:wudai:吴",
+    "year": 902,
+    "endYear": 937
+  },
+  {
+    "id": "bio:wudai-laterliang:2",
+    "year": 904
+  },
+  {
+    "id": "bio:wudai-laterzhou:0",
+    "year": 904
+  },
+  {
+    "id": "event:tang-event-baimayi",
+    "year": 905
+  },
+  {
+    "id": "map-event:tang:26",
+    "year": 905
+  },
+  {
+    "id": "bio:wudai-laterliang:3",
+    "year": 905
+  },
+  {
+    "id": "event:wudai-ev-baima",
+    "year": 905
+  },
+  {
+    "id": "dynasty:wudai",
+    "year": 907,
+    "endYear": 960
+  },
+  {
+    "id": "event:tang-event-mietang",
+    "year": 907
+  },
+  {
+    "id": "map-event:tang:27",
+    "year": 907
+  },
+  {
+    "id": "regime:wudai:前蜀",
+    "year": 907,
+    "endYear": 925
+  },
+  {
+    "id": "regime:wudai:吴越",
+    "year": 907,
+    "endYear": 978
+  },
+  {
+    "id": "regime:wudai:楚",
+    "year": 907,
+    "endYear": 951
+  },
+  {
+    "id": "person:wudai-laterliang",
+    "year": 907,
+    "endYear": 912
+  },
+  {
+    "id": "bio:wudai-laterliang:4",
+    "year": 907
+  },
+  {
+    "id": "event:wudai-ev-907",
+    "year": 907
+  },
+  {
+    "id": "event:wudai-event-wuyue",
+    "year": 907,
+    "approx": "907-978"
+  },
+  {
+    "id": "event:wudai-event-shu",
+    "year": 907,
+    "approx": "907-965"
+  },
+  {
+    "id": "map-event:wudai:0",
+    "year": 907
+  },
+  {
+    "id": "map-event:wudai:8",
+    "year": 907
+  },
+  {
+    "id": "map-event:wudai:10",
+    "year": 907
+  },
+  {
+    "id": "bio:wudai-latertang:1",
+    "year": 908
+  },
+  {
+    "id": "event:wudai-ev-sanyishi",
+    "year": 908
+  },
+  {
+    "id": "regime:wudai:闽",
+    "year": 909,
+    "endYear": 945
+  },
+  {
+    "id": "bio:wudai-latertang:2",
+    "year": 911
+  },
+  {
+    "id": "bio:wudai-laterliang:5",
+    "year": 912
+  },
+  {
+    "id": "regime:wudai:南汉",
+    "year": 917,
+    "endYear": 971
+  },
+  {
+    "id": "person:wudai-p-mengchang",
+    "year": 919,
+    "endYear": 965
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:0",
+    "year": 921
+  },
+  {
+    "id": "person:song-p-zhaopu",
+    "year": 922,
+    "endYear": 992
+  },
+  {
+    "id": "person:wudai-p-zhaopu",
+    "year": 922,
+    "endYear": 992
+  },
+  {
+    "id": "bio:wudai-laterliang:6",
+    "year": 923
+  },
+  {
+    "id": "person:wudai-latertang",
+    "year": 923,
+    "endYear": 926
+  },
+  {
+    "id": "bio:wudai-latertang:3",
+    "year": 923
+  },
+  {
+    "id": "event:wudai-event-houtang",
+    "year": 923
+  },
+  {
+    "id": "map-event:wudai:1",
+    "year": 923
+  },
+  {
+    "id": "route:wudai-houtang-mie-liang",
+    "year": 923
+  },
+  {
+    "id": "regime:wudai:南平（荆南）",
+    "year": 924,
+    "endYear": 963
+  },
+  {
+    "id": "bio:wudai-latertang:4",
+    "year": 925
+  },
+  {
+    "id": "bio:wudai-latertang:5",
+    "year": 926
+  },
+  {
+    "id": "bio:song-emp-taizu:0",
+    "year": 927
+  },
+  {
+    "id": "person:song-p-zhaokuangyin",
+    "year": 927,
+    "endYear": 976
+  },
+  {
+    "id": "regime:wudai:后蜀",
+    "year": 934,
+    "endYear": 965
+  },
+  {
+    "id": "bio:wudai-laterjin:1",
+    "year": 934
+  },
+  {
+    "id": "bio:wudai-latertang:6",
+    "year": 936
+  },
+  {
+    "id": "person:wudai-laterjin",
+    "year": 936,
+    "endYear": 942
+  },
+  {
+    "id": "bio:wudai-laterjin:2",
+    "year": 936
+  },
+  {
+    "id": "bio:wudai-laterjin:3",
+    "year": 936
+  },
+  {
+    "id": "event:wudai-ev-yanyun",
+    "year": 936
+  },
+  {
+    "id": "map-event:wudai:2",
+    "year": 936
+  },
+  {
+    "id": "case:wudai-case-yanyun",
+    "year": 936
+  },
+  {
+    "id": "regime:wudai:南唐",
+    "year": 937,
+    "endYear": 975
+  },
+  {
+    "id": "bio:wudai-laterjin:4",
+    "year": 937
+  },
+  {
+    "id": "event:wudai-event-nantang",
+    "year": 937,
+    "approx": "937-975"
+  },
+  {
+    "id": "map-event:wudai:9",
+    "year": 937
+  },
+  {
+    "id": "person:wudai-p-liyu",
+    "year": 937,
+    "endYear": 978
+  },
+  {
+    "id": "map-event:wudai:3",
+    "year": 938
+  },
+  {
+    "id": "bio:song-emp-taizong:0",
+    "year": 939
+  },
+  {
+    "id": "bio:wudai-laterjin:5",
+    "year": 942
+  },
+  {
+    "id": "bio:wudai-laterjin:6",
+    "year": 947
+  },
+  {
+    "id": "person:wudai-laterhan",
+    "year": 947,
+    "endYear": 948
+  },
+  {
+    "id": "bio:wudai-laterhan:1",
+    "year": 947
+  },
+  {
+    "id": "bio:wudai-laterhan:2",
+    "year": 947
+  },
+  {
+    "id": "bio:wudai-laterzhou:1",
+    "year": 947
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:2",
+    "year": 947,
+    "endYear": 953
+  },
+  {
+    "id": "event:wudai-event-houhan",
+    "year": 947
+  },
+  {
+    "id": "map-event:wudai:4",
+    "year": 947
+  },
+  {
+    "id": "bio:song-emp-taizu:1",
+    "year": 948
+  },
+  {
+    "id": "bio:wudai-laterhan:3",
+    "year": 948
+  },
+  {
+    "id": "bio:wudai-laterhan:4",
+    "year": 950
+  },
+  {
+    "id": "bio:wudai-laterzhou:2",
+    "year": 950
+  },
+  {
+    "id": "regime:wudai:北汉",
+    "year": 951,
+    "endYear": 979
+  },
+  {
+    "id": "bio:wudai-laterhan:5",
+    "year": 951
+  },
+  {
+    "id": "person:wudai-laterzhou",
+    "year": 951,
+    "endYear": 954
+  },
+  {
+    "id": "bio:wudai-laterzhou:3",
+    "year": 951
+  },
+  {
+    "id": "event:wudai-event-houzhou",
+    "year": 951
+  },
+  {
+    "id": "event:wudai-event-beihan",
+    "year": 951,
+    "approx": "951-979"
+  },
+  {
+    "id": "map-event:wudai:5",
+    "year": 951
+  },
+  {
+    "id": "map-event:wudai:11",
+    "year": 951
+  },
+  {
+    "id": "bio:song-emp-taizu:2",
+    "year": 954
+  },
+  {
+    "id": "bio:wudai-laterzhou:4",
+    "year": 954
+  },
+  {
+    "id": "bio:wudai-laterzhou:5",
+    "year": 954
+  },
+  {
+    "id": "person:wudai-laterzhou-shizong",
+    "year": 954,
+    "endYear": 959
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:3",
+    "year": 954
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:4",
+    "year": 954
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:5",
+    "year": 954,
+    "endYear": 955
+  },
+  {
+    "id": "event:wudai-ev-gaoping",
+    "year": 954
+  },
+  {
+    "id": "bio:wudai-laterzhou:6",
+    "year": 955,
+    "endYear": 958
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:6",
+    "year": 955
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:7",
+    "year": 955
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:8",
+    "year": 955,
+    "endYear": 958
+  },
+  {
+    "id": "bio:song-emp-taizu:3",
+    "year": 959
+  },
+  {
+    "id": "bio:wudai-laterzhou:7",
+    "year": 959
+  },
+  {
+    "id": "bio:wudai-laterzhou:8",
+    "year": 959
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:9",
+    "year": 959
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:10",
+    "year": 959
+  },
+  {
+    "id": "event:wudai-event-chairong",
+    "year": 959
+  },
+  {
+    "id": "map-event:wudai:6",
+    "year": 959
+  },
+  {
+    "id": "case:wudai-case-chaiwang",
+    "year": 959
+  },
+  {
+    "id": "route:wudai-chairong-beifa",
+    "year": 959
+  },
+  {
+    "id": "dynasty:song",
+    "year": 960,
+    "endYear": 1279
+  },
+  {
+    "id": "person:song-emp-taizu",
+    "year": 960,
+    "endYear": 976
+  },
+  {
+    "id": "bio:song-emp-taizu:4",
+    "year": 960
+  },
+  {
+    "id": "bio:song-emp-taizong:1",
+    "year": 960
+  },
+  {
+    "id": "event:song-event-chenqiao",
+    "year": 960
+  },
+  {
+    "id": "map-event:song:0",
+    "year": 960
+  },
+  {
+    "id": "route:song-chenqiao",
+    "year": 960
+  },
+  {
+    "id": "bio:wudai-laterzhou:9",
+    "year": 960
+  },
+  {
+    "id": "bio:wudai-laterzhou-shizong:11",
+    "year": 960
+  },
+  {
+    "id": "event:wudai-ev-chenqiao",
+    "year": 960
+  },
+  {
+    "id": "map-event:wudai:7",
+    "year": 960
+  },
+  {
+    "id": "bio:song-emp-taizu:5",
+    "year": 961
+  },
+  {
+    "id": "event:song-event-beijiufu",
+    "year": 961
+  },
+  {
+    "id": "person:song-p-kouzhun",
+    "year": 961,
+    "endYear": 1023
+  },
+  {
+    "id": "bio:song-emp-taizu:6",
+    "year": 963,
+    "endYear": 975
+  },
+  {
+    "id": "case:wudai-case-huiru",
+    "year": 965
+  },
+  {
+    "id": "bio:song-emp-zhenzong:0",
+    "year": 968
+  },
+  {
+    "id": "bio:song-emp-taizu:7",
+    "year": 976
+  },
+  {
+    "id": "person:song-emp-taizong",
+    "year": 976,
+    "endYear": 997
+  },
+  {
+    "id": "bio:song-emp-taizong:2",
+    "year": 976
+  },
+  {
+    "id": "bio:song-emp-taizong:3",
+    "year": 978
+  },
+  {
+    "id": "bio:song-emp-taizong:4",
+    "year": 979
+  },
+  {
+    "id": "bio:song-emp-taizong:5",
+    "year": 979
+  },
+  {
+    "id": "bio:song-emp-taizong:6",
+    "year": 981
+  },
+  {
+    "id": "bio:song-emp-taizong:7",
+    "year": 986
+  },
+  {
+    "id": "event:song-event-yongxi",
+    "year": 986
+  },
+  {
+    "id": "map-event:song:1",
+    "year": 986
+  },
+  {
+    "id": "person:song-p-fanzhongyan",
+    "year": 989,
+    "endYear": 1052
+  },
+  {
+    "id": "bio:song-emp-taizong:8",
+    "year": 997
+  },
+  {
+    "id": "person:song-emp-zhenzong",
+    "year": 997,
+    "endYear": 1022
+  },
+  {
+    "id": "bio:song-emp-zhenzong:1",
+    "year": 997
+  },
+  {
+    "id": "person:song-p-baokzheng",
+    "year": 999,
+    "endYear": 1062
+  },
+  {
+    "id": "bio:song-emp-zhenzong:2",
+    "year": 1004
+  },
+  {
+    "id": "bio:song-emp-zhenzong:3",
+    "year": 1005
+  },
+  {
+    "id": "event:song-event-chanyuan",
+    "year": 1005
+  },
+  {
+    "id": "map-event:song:2",
+    "year": 1005
+  },
+  {
+    "id": "person:song-p-ouyangxiu",
+    "year": 1007,
+    "endYear": 1072
+  },
+  {
+    "id": "bio:song-emp-zhenzong:4",
+    "year": 1008
+  },
+  {
+    "id": "bio:song-emp-renzong:0",
+    "year": 1010
+  },
+  {
+    "id": "person:song-p-simaguang",
+    "year": 1019,
+    "endYear": 1086
+  },
+  {
+    "id": "person:song-p-wanganshi",
+    "year": 1021,
+    "endYear": 1086
+  },
+  {
+    "id": "bio:song-emp-zhenzong:5",
+    "year": 1022
+  },
+  {
+    "id": "person:song-emp-renzong",
+    "year": 1022,
+    "endYear": 1063
+  },
+  {
+    "id": "bio:song-emp-renzong:1",
+    "year": 1022
+  },
+  {
+    "id": "bio:song-emp-yingzong:0",
+    "year": 1032
+  },
+  {
+    "id": "bio:song-emp-renzong:2",
+    "year": 1033
+  },
+  {
+    "id": "person:song-p-sushi",
+    "year": 1037,
+    "endYear": 1101
+  },
+  {
+    "id": "bio:song-emp-renzong:3",
+    "year": 1038,
+    "endYear": 1044
+  },
+  {
+    "id": "bio:song-emp-renzong:4",
+    "year": 1043
+  },
+  {
+    "id": "event:song-event-qingli",
+    "year": 1043
+  },
+  {
+    "id": "bio:song-emp-shenzong:0",
+    "year": 1048
+  },
+  {
+    "id": "bio:song-emp-renzong:5",
+    "year": 1056
+  },
+  {
+    "id": "bio:song-emp-renzong:6",
+    "year": 1057
+  },
+  {
+    "id": "bio:song-emp-renzong:7",
+    "year": 1063
+  },
+  {
+    "id": "person:song-emp-yingzong",
+    "year": 1063,
+    "endYear": 1067
+  },
+  {
+    "id": "bio:song-emp-yingzong:1",
+    "year": 1063
+  },
+  {
+    "id": "bio:song-emp-yingzong:2",
+    "year": 1063,
+    "endYear": 1066
+  },
+  {
+    "id": "case:song-case-puyi",
+    "year": 1063
+  },
+  {
+    "id": "bio:song-emp-yingzong:3",
+    "year": 1066
+  },
+  {
+    "id": "bio:song-emp-yingzong:4",
+    "year": 1067
+  },
+  {
+    "id": "person:song-emp-shenzong",
+    "year": 1067,
+    "endYear": 1085
+  },
+  {
+    "id": "bio:song-emp-shenzong:1",
+    "year": 1067
+  },
+  {
+    "id": "bio:song-emp-shenzong:2",
+    "year": 1069
+  },
+  {
+    "id": "event:song-event-wanganshi",
+    "year": 1069
+  },
+  {
+    "id": "map-event:song:3",
+    "year": 1069
+  },
+  {
+    "id": "bio:song-emp-shenzong:3",
+    "year": 1070,
+    "endYear": 1074
+  },
+  {
+    "id": "bio:song-emp-shenzong:4",
+    "year": 1074
+  },
+  {
+    "id": "bio:song-emp-shenzong:5",
+    "year": 1075
+  },
+  {
+    "id": "bio:song-emp-shenzong:6",
+    "year": 1076
+  },
+  {
+    "id": "bio:song-emp-shezong:0",
+    "year": 1077
+  },
+  {
+    "id": "case:song-case-wutai",
+    "year": 1079
+  },
+  {
+    "id": "bio:song-emp-shenzong:7",
+    "year": 1081,
+    "endYear": 1082
+  },
+  {
+    "id": "bio:song-emp-huizong:0",
+    "year": 1082
+  },
+  {
+    "id": "person:song-p-huizong",
+    "year": 1082,
+    "endYear": 1135
+  },
+  {
+    "id": "person:song-p-ligang",
+    "year": 1083,
+    "endYear": 1140
+  },
+  {
+    "id": "bio:song-emp-shenzong:8",
+    "year": 1085
+  },
+  {
+    "id": "person:song-emp-shezong",
+    "year": 1085,
+    "endYear": 1100
+  },
+  {
+    "id": "bio:song-emp-shezong:1",
+    "year": 1085
+  },
+  {
+    "id": "bio:song-emp-shezong:2",
+    "year": 1086,
+    "endYear": 1093
+  },
+  {
+    "id": "person:song-p-hanshizhong",
+    "year": 1089,
+    "endYear": 1151
+  },
+  {
+    "id": "person:song-p-qinhui",
+    "year": 1090,
+    "endYear": 1155
+  },
+  {
+    "id": "bio:song-emp-shezong:3",
+    "year": 1093
+  },
+  {
+    "id": "bio:song-emp-shezong:4",
+    "year": 1094,
+    "endYear": 1100
+  },
+  {
+    "id": "bio:song-emp-shezong:5",
+    "year": 1100
+  },
+  {
+    "id": "person:song-emp-huizong",
+    "year": 1100,
+    "endYear": 1126
+  },
+  {
+    "id": "bio:song-emp-huizong:1",
+    "year": 1100
+  },
+  {
+    "id": "bio:song-emp-qinzong:0",
+    "year": 1100
+  },
+  {
+    "id": "bio:song-emp-huizong:2",
+    "year": 1102
+  },
+  {
+    "id": "case:song-case-yanyou",
+    "year": 1102
+  },
+  {
+    "id": "person:song-p-yuefei",
+    "year": 1103,
+    "endYear": 1142
+  },
+  {
+    "id": "bio:song-emp-huizong:3",
+    "year": 1105
+  },
+  {
+    "id": "bio:song-emp-gaozong:0",
+    "year": 1107
+  },
+  {
+    "id": "person:song-p-gaozong",
+    "year": 1107,
+    "endYear": 1187
+  },
+  {
+    "id": "bio:song-emp-huizong:4",
+    "year": 1119,
+    "endYear": 1121
+  },
+  {
+    "id": "bio:song-emp-huizong:5",
+    "year": 1120
+  },
+  {
+    "id": "bio:song-emp-huizong:6",
+    "year": 1125
+  },
+  {
+    "id": "bio:song-emp-qinzong:1",
+    "year": 1125
+  },
+  {
+    "id": "person:song-p-luyou",
+    "year": 1125,
+    "endYear": 1210
+  },
+  {
+    "id": "person:song-emp-qinzong",
+    "year": 1126,
+    "endYear": 1127
+  },
+  {
+    "id": "bio:song-emp-qinzong:2",
+    "year": 1126
+  },
+  {
+    "id": "bio:song-emp-qinzong:3",
+    "year": 1126,
+    "endYear": 1127
+  },
+  {
+    "id": "bio:song-emp-gaozong:1",
+    "year": 1126
+  },
+  {
+    "id": "bio:song-emp-huizong:7",
+    "year": 1127
+  },
+  {
+    "id": "bio:song-emp-qinzong:4",
+    "year": 1127
+  },
+  {
+    "id": "person:song-emp-gaozong",
+    "year": 1127,
+    "endYear": 1162
+  },
+  {
+    "id": "bio:song-emp-gaozong:2",
+    "year": 1127
+  },
+  {
+    "id": "bio:song-emp-gaozong:3",
+    "year": 1127,
+    "endYear": 1130
+  },
+  {
+    "id": "bio:song-emp-xiaozong:0",
+    "year": 1127
+  },
+  {
+    "id": "event:song-event-jiakang",
+    "year": 1127
+  },
+  {
+    "id": "event:song-event-nandu",
+    "year": 1127
+  },
+  {
+    "id": "map-event:song:4",
+    "year": 1127
+  },
+  {
+    "id": "map-event:song:5",
+    "year": 1127
+  },
+  {
+    "id": "route:song-nandu",
+    "year": 1127
+  },
+  {
+    "id": "bio:song-emp-gaozong:4",
+    "year": 1130
+  },
+  {
+    "id": "person:song-p-zhuxi",
+    "year": 1130,
+    "endYear": 1200
+  },
+  {
+    "id": "bio:song-emp-xiaozong:1",
+    "year": 1132
+  },
+  {
+    "id": "bio:song-emp-gaozong:5",
+    "year": 1138
+  },
+  {
+    "id": "bio:song-emp-gaozong:6",
+    "year": 1140
+  },
+  {
+    "id": "event:song-event-yuefei",
+    "year": 1140
+  },
+  {
+    "id": "map-event:song:6",
+    "year": 1140
+  },
+  {
+    "id": "route:song-yuefei",
+    "year": 1140
+  },
+  {
+    "id": "person:song-p-xinqiji",
+    "year": 1140,
+    "endYear": 1207
+  },
+  {
+    "id": "event:song-event-shaoxing-heyi",
+    "year": 1141
+  },
+  {
+    "id": "case:song-case-mouxu",
+    "year": 1141
+  },
+  {
+    "id": "bio:song-emp-gaozong:7",
+    "year": 1142
+  },
+  {
+    "id": "map-event:song:7",
+    "year": 1142
+  },
+  {
+    "id": "bio:song-emp-guangzong:0",
+    "year": 1147
+  },
+  {
+    "id": "bio:song-emp-xiaozong:2",
+    "year": 1160
+  },
+  {
+    "id": "bio:song-emp-gaozong:8",
+    "year": 1162
+  },
+  {
+    "id": "person:song-emp-xiaozong",
+    "year": 1162,
+    "endYear": 1189
+  },
+  {
+    "id": "bio:song-emp-xiaozong:3",
+    "year": 1162
+  },
+  {
+    "id": "bio:song-emp-xiaozong:4",
+    "year": 1163
+  },
+  {
+    "id": "event:song-event-longxing",
+    "year": 1163
+  },
+  {
+    "id": "map-event:song:8",
+    "year": 1163
+  },
+  {
+    "id": "bio:song-emp-xiaozong:5",
+    "year": 1165,
+    "endYear": 1189
+  },
+  {
+    "id": "bio:song-emp-ningzong:0",
+    "year": 1168
+  },
+  {
+    "id": "bio:song-emp-xiaozong:6",
+    "year": 1187
+  },
+  {
+    "id": "bio:song-emp-xiaozong:7",
+    "year": 1189
+  },
+  {
+    "id": "person:song-emp-guangzong",
+    "year": 1189,
+    "endYear": 1194
+  },
+  {
+    "id": "bio:song-emp-guangzong:1",
+    "year": 1189
+  },
+  {
+    "id": "person:yuan-p-yeluchucai",
+    "year": 1190,
+    "endYear": 1244
+  },
+  {
+    "id": "bio:song-emp-guangzong:2",
+    "year": 1191
+  },
+  {
+    "id": "bio:song-emp-guangzong:3",
+    "year": 1194
+  },
+  {
+    "id": "bio:song-emp-guangzong:4",
+    "year": 1194
+  },
+  {
+    "id": "person:song-emp-ningzong",
+    "year": 1194,
+    "endYear": 1224
+  },
+  {
+    "id": "bio:song-emp-ningzong:1",
+    "year": 1194
+  },
+  {
+    "id": "bio:song-emp-ningzong:2",
+    "year": 1195,
+    "endYear": 1196
+  },
+  {
+    "id": "event:song-event-qingyuan",
+    "year": 1196
+  },
+  {
+    "id": "case:song-case-qingyuan",
+    "year": 1196
+  },
+  {
+    "id": "bio:song-emp-lizong:0",
+    "year": 1205
+  },
+  {
+    "id": "bio:song-emp-ningzong:3",
+    "year": 1206
+  },
+  {
+    "id": "event:song-event-kaixi",
+    "year": 1206
+  },
+  {
+    "id": "map-event:song:9",
+    "year": 1206
+  },
+  {
+    "id": "event:yuan-event-tiemuzhen",
+    "year": 1206
+  },
+  {
+    "id": "map-event:yuan:0",
+    "year": 1206
+  },
+  {
+    "id": "bio:song-emp-ningzong:4",
+    "year": 1207
+  },
+  {
+    "id": "bio:song-emp-ningzong:5",
+    "year": 1207,
+    "endYear": 1224
+  },
+  {
+    "id": "bio:yuan-emp-shizu:0",
+    "year": 1215
+  },
+  {
+    "id": "event:yuan-event-zhongdu",
+    "year": 1215
+  },
+  {
+    "id": "map-event:yuan:1",
+    "year": 1215
+  },
+  {
+    "id": "person:yuan-p-liubingzhong",
+    "year": 1216,
+    "endYear": 1274
+  },
+  {
+    "id": "event:yuan-event-hualazimo",
+    "year": 1219,
+    "approx": "1219-1225"
+  },
+  {
+    "id": "map-event:yuan:2",
+    "year": 1219
+  },
+  {
+    "id": "bio:song-emp-ningzong:6",
+    "year": 1224
+  },
+  {
+    "id": "person:song-emp-lizong",
+    "year": 1224,
+    "endYear": 1264
+  },
+  {
+    "id": "bio:song-emp-lizong:1",
+    "year": 1224
+  },
+  {
+    "id": "bio:song-emp-lizong:2",
+    "year": 1233
+  },
+  {
+    "id": "bio:song-emp-lizong:3",
+    "year": 1234
+  },
+  {
+    "id": "bio:song-emp-lizong:4",
+    "year": 1234
+  },
+  {
+    "id": "event:song-event-duanping",
+    "year": 1234
+  },
+  {
+    "id": "map-event:song:10",
+    "year": 1234
+  },
+  {
+    "id": "event:yuan-event-miejin",
+    "year": 1234
+  },
+  {
+    "id": "map-event:yuan:4",
+    "year": 1234
+  },
+  {
+    "id": "route:yuan-miejin",
+    "year": 1234
+  },
+  {
+    "id": "person:song-p-wentianxiang",
+    "year": 1236,
+    "endYear": 1283
+  },
+  {
+    "id": "person:song-p-luxiufu",
+    "year": 1236,
+    "endYear": 1279
+  },
+  {
+    "id": "event:yuan-event-diyuci-xizheng",
+    "year": 1236,
+    "approx": "1236-1242"
+  },
+  {
+    "id": "map-event:yuan:3",
+    "year": 1236
+  },
+  {
+    "id": "person:yuan-p-boyan",
+    "year": 1236,
+    "endYear": 1295
+  },
+  {
+    "id": "bio:song-emp-duzong:0",
+    "year": 1240
+  },
+  {
+    "id": "event:yuan-event-disanci-xizheng",
+    "year": 1253,
+    "approx": "1253-1260"
+  },
+  {
+    "id": "map-event:yuan:5",
+    "year": 1253
+  },
+  {
+    "id": "person:yuan-p-makeluo",
+    "year": 1254,
+    "endYear": 1324
+  },
+  {
+    "id": "bio:yuan-emp-shizu:1",
+    "year": 1259
+  },
+  {
+    "id": "event:yuan-event-diaoyu",
+    "year": 1259
+  },
+  {
+    "id": "map-event:yuan:6",
+    "year": 1259
+  },
+  {
+    "id": "bio:yuan-emp-shizu:2",
+    "year": 1260
+  },
+  {
+    "id": "event:yuan-event-kiping",
+    "year": 1260
+  },
+  {
+    "id": "map-event:yuan:7",
+    "year": 1260
+  },
+  {
+    "id": "bio:song-emp-lizong:5",
+    "year": 1264
+  },
+  {
+    "id": "person:song-emp-duzong",
+    "year": 1264,
+    "endYear": 1274
+  },
+  {
+    "id": "bio:song-emp-duzong:1",
+    "year": 1264
+  },
+  {
+    "id": "bio:song-emp-duzong:2",
+    "year": 1267,
+    "endYear": 1273
+  },
+  {
+    "id": "event:song-event-xiangfan",
+    "year": 1267
+  },
+  {
+    "id": "event:yuan-ev-1273",
+    "year": 1267,
+    "approx": "1267-1273"
+  },
+  {
+    "id": "bio:song-emp-duanzong:0",
+    "year": 1269
+  },
+  {
+    "id": "dynasty:yuan",
+    "year": 1271,
+    "endYear": 1368
+  },
+  {
+    "id": "bio:song-emp-gongdi:0",
+    "year": 1271
+  },
+  {
+    "id": "person:yuan-emp-shizu",
+    "year": 1271,
+    "endYear": 1294
+  },
+  {
+    "id": "bio:yuan-emp-shizu:3",
+    "year": 1271
+  },
+  {
+    "id": "event:yuan-ev-1271",
+    "year": 1271
+  },
+  {
+    "id": "map-event:yuan:8",
+    "year": 1271
+  },
+  {
+    "id": "bio:song-emp-bing:0",
+    "year": 1272
+  },
+  {
+    "id": "bio:yuan-emp-shizu:4",
+    "year": 1272
+  },
+  {
+    "id": "map-event:song:11",
+    "year": 1273
+  },
+  {
+    "id": "bio:yuan-emp-shizu:5",
+    "year": 1273
+  },
+  {
+    "id": "bio:song-emp-duzong:3",
+    "year": 1274
+  },
+  {
+    "id": "person:song-emp-gongdi",
+    "year": 1274,
+    "endYear": 1276
+  },
+  {
+    "id": "bio:song-emp-gongdi:1",
+    "year": 1274
+  },
+  {
+    "id": "bio:song-emp-gongdi:2",
+    "year": 1275
+  },
+  {
+    "id": "event:yuan-event-zhenghe",
+    "year": 1275,
+    "approx": "1275-1292"
+  },
+  {
+    "id": "map-event:yuan:10",
+    "year": 1275
+  },
+  {
+    "id": "route:yuan-makeluo",
+    "year": 1275
+  },
+  {
+    "id": "bio:song-emp-gongdi:3",
+    "year": 1276
+  },
+  {
+    "id": "bio:song-emp-gongdi:4",
+    "year": 1276
+  },
+  {
+    "id": "person:song-emp-duanzong",
+    "year": 1276,
+    "endYear": 1278
+  },
+  {
+    "id": "bio:song-emp-duanzong:1",
+    "year": 1276
+  },
+  {
+    "id": "bio:song-emp-duanzong:2",
+    "year": 1276,
+    "endYear": 1278
+  },
+  {
+    "id": "route:song-yashan",
+    "year": 1276
+  },
+  {
+    "id": "bio:yuan-emp-shizu:6",
+    "year": 1276
+  },
+  {
+    "id": "event:yuan-ev-1276",
+    "year": 1276
+  },
+  {
+    "id": "route:yuan-miesong",
+    "year": 1276
+  },
+  {
+    "id": "bio:song-emp-duanzong:3",
+    "year": 1278
+  },
+  {
+    "id": "person:song-emp-bing",
+    "year": 1278,
+    "endYear": 1279
+  },
+  {
+    "id": "bio:song-emp-bing:1",
+    "year": 1278
+  },
+  {
+    "id": "bio:song-emp-bing:2",
+    "year": 1279
+  },
+  {
+    "id": "bio:song-emp-bing:3",
+    "year": 1279
+  },
+  {
+    "id": "event:song-event-yashan",
+    "year": 1279
+  },
+  {
+    "id": "map-event:song:12",
+    "year": 1279
+  },
+  {
+    "id": "case:song-case-yashan",
+    "year": 1279
+  },
+  {
+    "id": "bio:yuan-emp-shizu:7",
+    "year": 1279
+  },
+  {
+    "id": "bio:yuan-emp-shizu:8",
+    "year": 1279,
+    "endYear": 1294
+  },
+  {
+    "id": "event:yuan-ev-1279",
+    "year": 1279
+  },
+  {
+    "id": "map-event:yuan:9",
+    "year": 1279
+  },
+  {
+    "id": "person:yuan-p-bayan",
+    "year": 1280,
+    "endYear": 1340
+  },
+  {
+    "id": "event:song-event-wentianxiang",
+    "year": 1283
+  },
+  {
+    "id": "map-event:song:13",
+    "year": 1283
+  },
+  {
+    "id": "case:song-case-wentianxiang",
+    "year": 1283
+  },
+  {
+    "id": "event:yuan-ev-1287",
+    "year": 1287
+  },
+  {
+    "id": "bio:yuan-emp-shizu:9",
+    "year": 1294
+  },
+  {
+    "id": "person:yuan-emp-chengzong",
+    "year": 1294,
+    "endYear": 1307
+  },
+  {
+    "id": "bio:yuan-emp-chengzong:0",
+    "year": 1294
+  },
+  {
+    "id": "bio:yuan-emp-chengzong:1",
+    "year": 1301
+  },
+  {
+    "id": "bio:yuan-emp-chengzong:2",
+    "year": 1307
+  },
+  {
+    "id": "person:yuan-emp-wuzong",
+    "year": 1307,
+    "endYear": 1311
+  },
+  {
+    "id": "bio:yuan-emp-wuzong:0",
+    "year": 1307
+  },
+  {
+    "id": "bio:yuan-emp-wuzong:1",
+    "year": 1308,
+    "endYear": 1310
+  },
+  {
+    "id": "person:ming-person-liu-ji",
+    "year": 1311,
+    "endYear": 1375
+  },
+  {
+    "id": "bio:yuan-emp-wuzong:2",
+    "year": 1311
+  },
+  {
+    "id": "person:yuan-emp-renzeng",
+    "year": 1311,
+    "endYear": 1320
+  },
+  {
+    "id": "bio:yuan-emp-renzeng:0",
+    "year": 1311
+  },
+  {
+    "id": "bio:yuan-emp-renzeng:1",
+    "year": 1313
+  },
+  {
+    "id": "person:yuan-p-tuotuo",
+    "year": 1314,
+    "endYear": 1356
+  },
+  {
+    "id": "bio:yuan-emp-renzeng:2",
+    "year": 1315
+  },
+  {
+    "id": "event:yuan-ev-1315",
+    "year": 1315
+  },
+  {
+    "id": "bio:yuan-emp-renzeng:3",
+    "year": 1320
+  },
+  {
+    "id": "person:yuan-emp-yingzong",
+    "year": 1320,
+    "endYear": 1323
+  },
+  {
+    "id": "bio:yuan-emp-yingzong:0",
+    "year": 1320
+  },
+  {
+    "id": "person:yuan-p-chenyouliang",
+    "year": 1320,
+    "endYear": 1363
+  },
+  {
+    "id": "person:yuan-p-zhangshicheng",
+    "year": 1321,
+    "endYear": 1367
+  },
+  {
+    "id": "bio:yuan-emp-yingzong:1",
+    "year": 1322
+  },
+  {
+    "id": "bio:yuan-emp-yingzong:2",
+    "year": 1323
+  },
+  {
+    "id": "bio:yuan-emp-yingzong:3",
+    "year": 1323
+  },
+  {
+    "id": "person:yuan-emp-taiding",
+    "year": 1323,
+    "endYear": 1328
+  },
+  {
+    "id": "bio:yuan-emp-taiding:0",
+    "year": 1323
+  },
+  {
+    "id": "event:yuan-ev-1323",
+    "year": 1323
+  },
+  {
+    "id": "case:yuan-case-nanpo",
+    "year": 1323
+  },
+  {
+    "id": "bio:yuan-emp-taiding:1",
+    "year": 1324,
+    "endYear": 1327
+  },
+  {
+    "id": "bio:ming-emperor-taizu:0",
+    "year": 1328
+  },
+  {
+    "id": "bio:yuan-emp-taiding:2",
+    "year": 1328
+  },
+  {
+    "id": "person:yuan-emp-wenzong",
+    "year": 1328,
+    "endYear": 1332
+  },
+  {
+    "id": "bio:yuan-emp-wenzong:0",
+    "year": 1328
+  },
+  {
+    "id": "event:yuan-ev-1328",
+    "year": 1328
+  },
+  {
+    "id": "person:yuan-p-zhuyuanzhang",
+    "year": 1328,
+    "endYear": 1398
+  },
+  {
+    "id": "bio:yuan-emp-wenzong:1",
+    "year": 1329
+  },
+  {
+    "id": "bio:yuan-emp-wenzong:2",
+    "year": 1329,
+    "endYear": 1332
+  },
+  {
+    "id": "case:yuan-case-tianli",
+    "year": 1329
+  },
+  {
+    "id": "person:ming-person-xu-da",
+    "year": 1332,
+    "endYear": 1385
+  },
+  {
+    "id": "person:ming-person-ma-huanghou",
+    "year": 1332,
+    "endYear": 1382
+  },
+  {
+    "id": "bio:yuan-emp-wenzong:3",
+    "year": 1332
+  },
+  {
+    "id": "person:yuan-emp-shundi",
+    "year": 1333,
+    "endYear": 1368
+  },
+  {
+    "id": "bio:yuan-emp-shundi:0",
+    "year": 1333
+  },
+  {
+    "id": "person:ming-person-yao-guangxiao",
+    "year": 1335,
+    "endYear": 1418
+  },
+  {
+    "id": "bio:yuan-emp-shundi:1",
+    "year": 1340
+  },
+  {
+    "id": "bio:yuan-emp-shundi:2",
+    "year": 1340,
+    "endYear": 1344
+  },
+  {
+    "id": "bio:ming-emperor-taizu:1",
+    "year": 1344
+  },
+  {
+    "id": "bio:yuan-emp-shundi:3",
+    "year": 1344,
+    "endYear": 1349
+  },
+  {
+    "id": "person:ming-person-huang-zicheng",
+    "year": 1350,
+    "endYear": 1402
+  },
+  {
+    "id": "bio:yuan-emp-shundi:4",
+    "year": 1351
+  },
+  {
+    "id": "event:yuan-ev-1351",
+    "year": 1351
+  },
+  {
+    "id": "map-event:yuan:11",
+    "year": 1351
+  },
+  {
+    "id": "route:yuan-hongjin",
+    "year": 1351
+  },
+  {
+    "id": "bio:ming-emperor-taizu:2",
+    "year": 1352
+  },
+  {
+    "id": "event:ming-event-fengyang-qibing",
+    "year": 1352
+  },
+  {
+    "id": "map-event:ming:18",
+    "year": 1352
+  },
+  {
+    "id": "bio:yuan-emp-shundi:5",
+    "year": 1354
+  },
+  {
+    "id": "event:yuan-ev-1354",
+    "year": 1354
+  },
+  {
+    "id": "case:yuan-case-gaoyou",
+    "year": 1354
+  },
+  {
+    "id": "person:ming-person-zhu-biao",
+    "year": 1355,
+    "endYear": 1392
+  },
+  {
+    "id": "bio:yuan-emp-shundi:6",
+    "year": 1355,
+    "endYear": 1365
+  },
+  {
+    "id": "bio:ming-emperor-taizu:3",
+    "year": 1356
+  },
+  {
+    "id": "event:yuan-event-zhuyuanzhang",
+    "year": 1356
+  },
+  {
+    "id": "map-event:yuan:12",
+    "year": 1356
+  },
+  {
+    "id": "person:ming-person-fang-xiaoru",
+    "year": 1357,
+    "endYear": 1402
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:0",
+    "year": 1360
+  },
+  {
+    "id": "bio:ming-emperor-taizu:4",
+    "year": 1363
+  },
+  {
+    "id": "event:ming-event-poyang",
+    "year": 1363
+  },
+  {
+    "id": "map-event:ming:0",
+    "year": 1363
+  },
+  {
+    "id": "person:ming-person-yang-shiqi",
+    "year": 1365,
+    "endYear": 1446
+  },
+  {
+    "id": "bio:yuan-emp-shundi:7",
+    "year": 1365,
+    "endYear": 1368
+  },
+  {
+    "id": "dynasty:ming",
+    "year": 1368,
+    "endYear": 1644
+  },
+  {
+    "id": "person:ming-emperor-taizu",
+    "year": 1368,
+    "endYear": 1398
+  },
+  {
+    "id": "bio:ming-emperor-taizu:5",
+    "year": 1368
+  },
+  {
+    "id": "event:ming-event-ke-dadu",
+    "year": 1368
+  },
+  {
+    "id": "map-event:ming:19",
+    "year": 1368
+  },
+  {
+    "id": "bio:yuan-emp-shundi:8",
+    "year": 1368
+  },
+  {
+    "id": "event:yuan-ev-1368",
+    "year": 1368
+  },
+  {
+    "id": "map-event:yuan:13",
+    "year": 1368
+  },
+  {
+    "id": "route:yuan-beiyuan",
+    "year": 1368
+  },
+  {
+    "id": "person:ming-person-xie-jin",
+    "year": 1369,
+    "endYear": 1415
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:1",
+    "year": 1370
+  },
+  {
+    "id": "event:ming-event-hongwu-yimin",
+    "year": 1370
+  },
+  {
+    "id": "map-event:ming:1",
+    "year": 1370
+  },
+  {
+    "id": "bio:yuan-emp-shundi:9",
+    "year": 1370
+  },
+  {
+    "id": "person:ming-person-zheng-he",
+    "year": 1371,
+    "endYear": 1433
+  },
+  {
+    "id": "bio:ming-emperor-taizu:6",
+    "year": 1376
+  },
+  {
+    "id": "event:ming-event-kongyin-an",
+    "year": 1376
+  },
+  {
+    "id": "case:ming-case-kongyin",
+    "year": 1376
+  },
+  {
+    "id": "bio:ming-emperor-huidi:0",
+    "year": 1377
+  },
+  {
+    "id": "bio:ming-emperor-renzong:0",
+    "year": 1378
+  },
+  {
+    "id": "bio:ming-emperor-taizu:7",
+    "year": 1380
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:2",
+    "year": 1380
+  },
+  {
+    "id": "event:ming-event-feichu-chengxiang",
+    "year": 1380
+  },
+  {
+    "id": "event:ming-event-hu-weiyong",
+    "year": 1380
+  },
+  {
+    "id": "map-event:ming:21",
+    "year": 1380
+  },
+  {
+    "id": "case:ming-case-hu-weiyong",
+    "year": 1380
+  },
+  {
+    "id": "person:ming-person-zhu-gaoxu",
+    "year": 1380,
+    "endYear": 1426
+  },
+  {
+    "id": "bio:ming-emperor-taizu:8",
+    "year": 1382
+  },
+  {
+    "id": "event:ming-event-jinyiwei",
+    "year": 1382
+  },
+  {
+    "id": "bio:ming-emperor-taizu:9",
+    "year": 1385
+  },
+  {
+    "id": "event:ming-event-guohuan-an",
+    "year": 1385
+  },
+  {
+    "id": "case:ming-case-guohuan",
+    "year": 1385
+  },
+  {
+    "id": "event:ming-event-buyuerhai",
+    "year": 1388
+  },
+  {
+    "id": "map-event:ming:20",
+    "year": 1388
+  },
+  {
+    "id": "bio:ming-emperor-huidi:1",
+    "year": 1392
+  },
+  {
+    "id": "bio:ming-emperor-taizu:10",
+    "year": 1393
+  },
+  {
+    "id": "event:ming-event-lanyu-an",
+    "year": 1393
+  },
+  {
+    "id": "case:ming-case-lanyu",
+    "year": 1393
+  },
+  {
+    "id": "bio:ming-emperor-taizu:11",
+    "year": 1398
+  },
+  {
+    "id": "person:ming-emperor-huidi",
+    "year": 1398,
+    "endYear": 1402
+  },
+  {
+    "id": "bio:ming-emperor-huidi:2",
+    "year": 1398
+  },
+  {
+    "id": "person:ming-person-yu-qian",
+    "year": 1398,
+    "endYear": 1457
+  },
+  {
+    "id": "bio:ming-emperor-huidi:3",
+    "year": 1399
+  },
+  {
+    "id": "bio:ming-emperor-huidi:4",
+    "year": 1399
+  },
+  {
+    "id": "bio:ming-emperor-huidi:5",
+    "year": 1399
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:3",
+    "year": 1399
+  },
+  {
+    "id": "bio:ming-emperor-renzong:1",
+    "year": 1399
+  },
+  {
+    "id": "bio:ming-emperor-xuanzong:0",
+    "year": 1399
+  },
+  {
+    "id": "event:ming-event-jianwen-xiaofan",
+    "year": 1399
+  },
+  {
+    "id": "event:ming-event-jingnan",
+    "year": 1399
+  },
+  {
+    "id": "bio:ming-emperor-huidi:6",
+    "year": 1402
+  },
+  {
+    "id": "person:ming-emperor-chengzu",
+    "year": 1402,
+    "endYear": 1424
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:4",
+    "year": 1402
+  },
+  {
+    "id": "map-event:ming:2",
+    "year": 1402
+  },
+  {
+    "id": "route:jingnan-south",
+    "year": 1402
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:5",
+    "year": 1403
+  },
+  {
+    "id": "event:ming-event-yongle-dadian",
+    "year": 1403
+  },
+  {
+    "id": "bio:ming-emperor-renzong:2",
+    "year": 1404
+  },
+  {
+    "id": "event:ming-event-zhenghe-xixia",
+    "year": 1405
+  },
+  {
+    "id": "event:ming-event-zhenghe-qihang",
+    "year": 1405
+  },
+  {
+    "id": "map-event:ming:39",
+    "year": 1405
+  },
+  {
+    "id": "route:zhenghe-west",
+    "year": 1405
+  },
+  {
+    "id": "voyage:zh-1",
+    "year": 1405,
+    "endYear": 1407
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:6",
+    "year": 1406
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:7",
+    "year": 1407
+  },
+  {
+    "id": "voyage:zh-2",
+    "year": 1407,
+    "endYear": 1409
+  },
+  {
+    "id": "map-event:ming:36",
+    "year": 1408
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:8",
+    "year": 1409
+  },
+  {
+    "id": "event:ming-event-nuergan",
+    "year": 1409
+  },
+  {
+    "id": "map-event:ming:38",
+    "year": 1409
+  },
+  {
+    "id": "voyage:zh-3",
+    "year": 1409,
+    "endYear": 1411
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:9",
+    "year": 1411
+  },
+  {
+    "id": "bio:ming-emperor-xuanzong:1",
+    "year": 1411
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:10",
+    "year": 1412
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:11",
+    "year": 1413
+  },
+  {
+    "id": "voyage:zh-4",
+    "year": 1413,
+    "endYear": 1415
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:12",
+    "year": 1414
+  },
+  {
+    "id": "route:yongle-beizheng",
+    "year": 1414
+  },
+  {
+    "id": "person:ming-person-shang-lu",
+    "year": 1414,
+    "endYear": 1486
+  },
+  {
+    "id": "voyage:zh-5",
+    "year": 1417,
+    "endYear": 1419
+  },
+  {
+    "id": "event:ming-event-tangsair",
+    "year": 1420
+  },
+  {
+    "id": "map-event:ming:37",
+    "year": 1420
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:13",
+    "year": 1421
+  },
+  {
+    "id": "event:ming-event-qian-du",
+    "year": 1421
+  },
+  {
+    "id": "voyage:zh-6",
+    "year": 1421,
+    "endYear": 1422
+  },
+  {
+    "id": "route:qian-du",
+    "year": 1421
+  },
+  {
+    "id": "bio:ming-emperor-chengzu:14",
+    "year": 1424
+  },
+  {
+    "id": "person:ming-emperor-renzong",
+    "year": 1424,
+    "endYear": 1425
+  },
+  {
+    "id": "bio:ming-emperor-renzong:3",
+    "year": 1424
+  },
+  {
+    "id": "bio:ming-emperor-renzong:4",
+    "year": 1424
+  },
+  {
+    "id": "event:ming-event-tingzhi-yuanyang",
+    "year": 1424
+  },
+  {
+    "id": "event:ming-event-pingfan-yuanan",
+    "year": 1424
+  },
+  {
+    "id": "bio:ming-emperor-renzong:5",
+    "year": 1425
+  },
+  {
+    "id": "person:ming-emperor-xuanzong",
+    "year": 1425,
+    "endYear": 1435
+  },
+  {
+    "id": "bio:ming-emperor-xuanzong:2",
+    "year": 1425
+  },
+  {
+    "id": "event:ming-event-renxuan-zhizhi",
+    "year": 1425
+  },
+  {
+    "id": "bio:ming-emperor-xuanzong:3",
+    "year": 1426
+  },
+  {
+    "id": "event:ming-event-pingding-hanwang",
+    "year": 1426
+  },
+  {
+    "id": "map-event:ming:3",
+    "year": 1426
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:0",
+    "year": 1427
+  },
+  {
+    "id": "bio:ming-emperor-daizong:0",
+    "year": 1428
+  },
+  {
+    "id": "person:ming-person-wan-guifei",
+    "year": 1428,
+    "endYear": 1487
+  },
+  {
+    "id": "voyage:zh-7",
+    "year": 1430,
+    "endYear": 1433
+  },
+  {
+    "id": "bio:ming-emperor-xuanzong:4",
+    "year": 1433
+  },
+  {
+    "id": "bio:ming-emperor-xuanzong:5",
+    "year": 1435
+  },
+  {
+    "id": "person:ming-emperor-yingzong",
+    "year": 1435,
+    "endYear": 1464
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:1",
+    "year": 1435
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:0",
+    "year": 1447
+  },
+  {
+    "id": "person:ming-person-li-dongyang",
+    "year": 1447,
+    "endYear": 1531
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:2",
+    "year": 1449
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:3",
+    "year": 1449
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:4",
+    "year": 1449
+  },
+  {
+    "id": "person:ming-emperor-daizong",
+    "year": 1449,
+    "endYear": 1457
+  },
+  {
+    "id": "bio:ming-emperor-daizong:1",
+    "year": 1449
+  },
+  {
+    "id": "bio:ming-emperor-daizong:2",
+    "year": 1449
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:1",
+    "year": 1449
+  },
+  {
+    "id": "event:ming-event-tumu",
+    "year": 1449
+  },
+  {
+    "id": "event:ming-event-beijing-fangwei",
+    "year": 1449
+  },
+  {
+    "id": "map-event:ming:4",
+    "year": 1449
+  },
+  {
+    "id": "map-event:ming:5",
+    "year": 1449
+  },
+  {
+    "id": "route:yexian-nanxia",
+    "year": 1449
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:5",
+    "year": 1450
+  },
+  {
+    "id": "bio:ming-emperor-daizong:3",
+    "year": 1450
+  },
+  {
+    "id": "person:ming-person-liu-jin",
+    "year": 1451,
+    "endYear": 1510
+  },
+  {
+    "id": "bio:ming-emperor-daizong:4",
+    "year": 1452
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:6",
+    "year": 1457
+  },
+  {
+    "id": "bio:ming-emperor-daizong:5",
+    "year": 1457
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:2",
+    "year": 1457
+  },
+  {
+    "id": "event:ming-event-duomen",
+    "year": 1457
+  },
+  {
+    "id": "map-event:ming:6",
+    "year": 1457
+  },
+  {
+    "id": "case:ming-case-duomen",
+    "year": 1457
+  },
+  {
+    "id": "event:ming-event-caoshi",
+    "year": 1461
+  },
+  {
+    "id": "map-event:ming:40",
+    "year": 1461
+  },
+  {
+    "id": "bio:ming-emperor-yingzong:7",
+    "year": 1464
+  },
+  {
+    "id": "person:ming-emperor-xianzong",
+    "year": 1464,
+    "endYear": 1487
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:3",
+    "year": 1464
+  },
+  {
+    "id": "event:ming-event-feichu-xunzang",
+    "year": 1464
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:4",
+    "year": 1467
+  },
+  {
+    "id": "event:ming-event-chenghua-liting",
+    "year": 1467
+  },
+  {
+    "id": "map-event:ming:7",
+    "year": 1467
+  },
+  {
+    "id": "bio:ming-emperor-xiaozong:0",
+    "year": 1470
+  },
+  {
+    "id": "person:ming-person-zhang-huanghou",
+    "year": 1470,
+    "endYear": 1541
+  },
+  {
+    "id": "person:ming-person-wang-shouren",
+    "year": 1472,
+    "endYear": 1529
+  },
+  {
+    "id": "bio:ming-emperor-xiaozong:1",
+    "year": 1475
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:5",
+    "year": 1477
+  },
+  {
+    "id": "event:ming-event-sheli-xichang",
+    "year": 1477
+  },
+  {
+    "id": "person:ming-person-yan-song",
+    "year": 1480,
+    "endYear": 1567
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:6",
+    "year": 1482
+  },
+  {
+    "id": "bio:ming-emperor-xianzong:7",
+    "year": 1487
+  },
+  {
+    "id": "person:ming-emperor-xiaozong",
+    "year": 1487,
+    "endYear": 1505
+  },
+  {
+    "id": "bio:ming-emperor-xiaozong:2",
+    "year": 1487
+  },
+  {
+    "id": "bio:ming-emperor-xiaozong:3",
+    "year": 1488
+  },
+  {
+    "id": "event:ming-event-hongzhi-zhongxing",
+    "year": 1488
+  },
+  {
+    "id": "map-event:ming:41",
+    "year": 1488
+  },
+  {
+    "id": "bio:ming-emperor-wuzong:0",
+    "year": 1491
+  },
+  {
+    "id": "event:ming-event-liudaxia-he",
+    "year": 1493
+  },
+  {
+    "id": "map-event:ming:42",
+    "year": 1493
+  },
+  {
+    "id": "person:ming-person-xu-jie",
+    "year": 1503,
+    "endYear": 1583
+  },
+  {
+    "id": "bio:ming-emperor-xiaozong:4",
+    "year": 1505
+  },
+  {
+    "id": "person:ming-emperor-wuzong",
+    "year": 1505,
+    "endYear": 1521
+  },
+  {
+    "id": "bio:ming-emperor-wuzong:1",
+    "year": 1505
+  },
+  {
+    "id": "bio:ming-emperor-wuzong:2",
+    "year": 1507
+  },
+  {
+    "id": "bio:ming-emperor-shizong:0",
+    "year": 1507
+  },
+  {
+    "id": "event:ming-event-baofang",
+    "year": 1507
+  },
+  {
+    "id": "event:ming-event-longchang",
+    "year": 1508
+  },
+  {
+    "id": "map-event:ming:22",
+    "year": 1508
+  },
+  {
+    "id": "bio:ming-emperor-wuzong:3",
+    "year": 1510
+  },
+  {
+    "id": "person:ming-person-gao-gong",
+    "year": 1513,
+    "endYear": 1578
+  },
+  {
+    "id": "person:ming-person-hai-rui",
+    "year": 1514,
+    "endYear": 1587
+  },
+  {
+    "id": "bio:ming-emperor-wuzong:4",
+    "year": 1517
+  },
+  {
+    "id": "event:ming-event-yingzhou-dajie",
+    "year": 1517
+  },
+  {
+    "id": "map-event:ming:8",
+    "year": 1517
+  },
+  {
+    "id": "bio:ming-emperor-wuzong:5",
+    "year": 1519
+  },
+  {
+    "id": "event:ming-event-ningwang",
+    "year": 1519
+  },
+  {
+    "id": "map-event:ming:23",
+    "year": 1519
+  },
+  {
+    "id": "bio:ming-emperor-wuzong:6",
+    "year": 1521
+  },
+  {
+    "id": "person:ming-emperor-shizong",
+    "year": 1521,
+    "endYear": 1567
+  },
+  {
+    "id": "bio:ming-emperor-shizong:1",
+    "year": 1521
+  },
+  {
+    "id": "bio:ming-emperor-shizong:2",
+    "year": 1521
+  },
+  {
+    "id": "event:ming-event-jiajing-daliyi",
+    "year": 1521
+  },
+  {
+    "id": "event:ming-event-zhenggong",
+    "year": 1523
+  },
+  {
+    "id": "map-event:ming:26",
+    "year": 1523
+  },
+  {
+    "id": "event:ming-event-daliyi",
+    "year": 1524
+  },
+  {
+    "id": "map-event:ming:24",
+    "year": 1524
+  },
+  {
+    "id": "person:ming-person-zhang-juzheng",
+    "year": 1525,
+    "endYear": 1582
+  },
+  {
+    "id": "person:ming-person-qi-jiguang",
+    "year": 1528,
+    "endYear": 1588
+  },
+  {
+    "id": "bio:ming-emperor-muzong:0",
+    "year": 1537
+  },
+  {
+    "id": "bio:ming-emperor-shizong:3",
+    "year": 1542
+  },
+  {
+    "id": "event:ming-event-jiajing-daojiao",
+    "year": 1542
+  },
+  {
+    "id": "event:ming-event-yansong",
+    "year": 1542
+  },
+  {
+    "id": "event:ming-event-renyin",
+    "year": 1542
+  },
+  {
+    "id": "map-event:ming:25",
+    "year": 1542
+  },
+  {
+    "id": "case:ming-case-renyin",
+    "year": 1542
+  },
+  {
+    "id": "bio:ming-emperor-shizong:4",
+    "year": 1544
+  },
+  {
+    "id": "bio:ming-emperor-shizong:5",
+    "year": 1550
+  },
+  {
+    "id": "event:ming-event-gengxu",
+    "year": 1550
+  },
+  {
+    "id": "map-event:ming:9",
+    "year": 1550
+  },
+  {
+    "id": "person:ming-person-nurgaci",
+    "year": 1559,
+    "endYear": 1626
+  },
+  {
+    "id": "bio:qing-emp-taizu:0",
+    "year": 1559
+  },
+  {
+    "id": "bio:ming-emperor-shizong:6",
+    "year": 1561
+  },
+  {
+    "id": "event:ming-event-taizhou",
+    "year": 1561
+  },
+  {
+    "id": "map-event:ming:10",
+    "year": 1561
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:0",
+    "year": 1563
+  },
+  {
+    "id": "person:ming-person-gao-panlong",
+    "year": 1563,
+    "endYear": 1626
+  },
+  {
+    "id": "person:ming-person-zheng-gueifei",
+    "year": 1565,
+    "endYear": 1630
+  },
+  {
+    "id": "bio:ming-emperor-shizong:7",
+    "year": 1566
+  },
+  {
+    "id": "bio:ming-emperor-shizong:8",
+    "year": 1566
+  },
+  {
+    "id": "bio:ming-emperor-shizong:9",
+    "year": 1567
+  },
+  {
+    "id": "person:ming-emperor-muzong",
+    "year": 1567,
+    "endYear": 1572
+  },
+  {
+    "id": "bio:ming-emperor-muzong:1",
+    "year": 1567
+  },
+  {
+    "id": "event:ming-event-zhongyong-xianchen",
+    "year": 1567
+  },
+  {
+    "id": "event:ming-event-longqing-kaiguan",
+    "year": 1567
+  },
+  {
+    "id": "map-event:ming:35",
+    "year": 1567
+  },
+  {
+    "id": "person:ming-person-wei-zhongxian",
+    "year": 1568,
+    "endYear": 1627
+  },
+  {
+    "id": "bio:ming-emperor-muzong:2",
+    "year": 1570
+  },
+  {
+    "id": "event:ming-event-longqing-heyi",
+    "year": 1571
+  },
+  {
+    "id": "bio:ming-emperor-muzong:3",
+    "year": 1572
+  },
+  {
+    "id": "person:ming-emperor-shenzong",
+    "year": 1572,
+    "endYear": 1620
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:1",
+    "year": 1572
+  },
+  {
+    "id": "person:ming-person-yang-lian",
+    "year": 1572,
+    "endYear": 1625
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:2",
+    "year": 1573
+  },
+  {
+    "id": "event:ming-event-zhangjuzheng",
+    "year": 1573
+  },
+  {
+    "id": "map-event:ming:11",
+    "year": 1573
+  },
+  {
+    "id": "person:ming-person-zuo-guangdou",
+    "year": 1575,
+    "endYear": 1625
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:3",
+    "year": 1582
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:4",
+    "year": 1582
+  },
+  {
+    "id": "bio:ming-emperor-guangzong:0",
+    "year": 1582
+  },
+  {
+    "id": "bio:qing-emp-taizu:1",
+    "year": 1583
+  },
+  {
+    "id": "bio:qing-emp-taizu:2",
+    "year": 1583,
+    "endYear": 1616
+  },
+  {
+    "id": "person:ming-person-yuan-chonghuan",
+    "year": 1584,
+    "endYear": 1630
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:5",
+    "year": 1586
+  },
+  {
+    "id": "event:ming-event-guoben",
+    "year": 1586
+  },
+  {
+    "id": "case:ming-case-guoben",
+    "year": 1586
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:6",
+    "year": 1592
+  },
+  {
+    "id": "event:ming-event-wanli-sanzheng",
+    "year": 1592
+  },
+  {
+    "id": "event:ming-event-ningxia-zhi",
+    "year": 1592
+  },
+  {
+    "id": "map-event:ming:27",
+    "year": 1592
+  },
+  {
+    "id": "person:ming-person-huang-taiji",
+    "year": 1592,
+    "endYear": 1643
+  },
+  {
+    "id": "bio:qing-emp-taizong:0",
+    "year": 1592
+  },
+  {
+    "id": "event:ming-event-kangwo-yuanchao",
+    "year": 1593
+  },
+  {
+    "id": "map-event:ming:12",
+    "year": 1593
+  },
+  {
+    "id": "route:wanco-yuanchao",
+    "year": 1593
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:7",
+    "year": 1600
+  },
+  {
+    "id": "event:ming-event-bozhou-zhi",
+    "year": 1600
+  },
+  {
+    "id": "map-event:ming:28",
+    "year": 1600
+  },
+  {
+    "id": "bio:ming-emperor-guangzong:1",
+    "year": 1601
+  },
+  {
+    "id": "bio:qing-emp-taizu:3",
+    "year": 1601
+  },
+  {
+    "id": "bio:ming-emperor-xizong:0",
+    "year": 1605
+  },
+  {
+    "id": "person:ming-person-li-zicheng",
+    "year": 1606,
+    "endYear": 1645
+  },
+  {
+    "id": "bio:ming-emperor-sizong:0",
+    "year": 1611
+  },
+  {
+    "id": "person:ming-person-wu-sangui",
+    "year": 1612,
+    "endYear": 1678
+  },
+  {
+    "id": "person:qing-p-dorgun",
+    "year": 1612,
+    "endYear": 1650
+  },
+  {
+    "id": "person:qing-p-xiaozhuang",
+    "year": 1613,
+    "endYear": 1688
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:8",
+    "year": 1615
+  },
+  {
+    "id": "bio:ming-emperor-guangzong:2",
+    "year": 1615
+  },
+  {
+    "id": "event:ming-event-tingji-an",
+    "year": 1615
+  },
+  {
+    "id": "case:ming-case-tingji",
+    "year": 1615
+  },
+  {
+    "id": "event:ming-event-hetuala",
+    "year": 1616
+  },
+  {
+    "id": "map-event:ming:29",
+    "year": 1616
+  },
+  {
+    "id": "person:qing-emp-taizu",
+    "year": 1616,
+    "endYear": 1626
+  },
+  {
+    "id": "bio:qing-emp-taizu:4",
+    "year": 1616
+  },
+  {
+    "id": "event:qing-ev-1616",
+    "year": 1616
+  },
+  {
+    "id": "map-event:qing:0",
+    "year": 1616
+  },
+  {
+    "id": "bio:qing-emp-taizu:5",
+    "year": 1618
+  },
+  {
+    "id": "event:ming-event-liaodong",
+    "year": 1619
+  },
+  {
+    "id": "event:ming-event-saerhu",
+    "year": 1619
+  },
+  {
+    "id": "map-event:ming:13",
+    "year": 1619
+  },
+  {
+    "id": "bio:qing-emp-taizu:6",
+    "year": 1619
+  },
+  {
+    "id": "event:qing-ev-1619",
+    "year": 1619
+  },
+  {
+    "id": "map-event:qing:1",
+    "year": 1619
+  },
+  {
+    "id": "bio:ming-emperor-shenzong:9",
+    "year": 1620
+  },
+  {
+    "id": "person:ming-emperor-guangzong",
+    "year": 1620,
+    "endYear": 1620
+  },
+  {
+    "id": "bio:ming-emperor-guangzong:3",
+    "year": 1620
+  },
+  {
+    "id": "bio:ming-emperor-guangzong:4",
+    "year": 1620
+  },
+  {
+    "id": "bio:ming-emperor-guangzong:5",
+    "year": 1620
+  },
+  {
+    "id": "person:ming-emperor-xizong",
+    "year": 1620,
+    "endYear": 1627
+  },
+  {
+    "id": "bio:ming-emperor-xizong:1",
+    "year": 1620
+  },
+  {
+    "id": "event:ming-event-hongwan-an",
+    "year": 1620
+  },
+  {
+    "id": "event:ming-event-yigong-an",
+    "year": 1620
+  },
+  {
+    "id": "case:ming-case-hongwan",
+    "year": 1620
+  },
+  {
+    "id": "case:ming-case-yigong",
+    "year": 1620
+  },
+  {
+    "id": "bio:ming-emperor-xizong:2",
+    "year": 1621
+  },
+  {
+    "id": "event:ming-event-yandang-donglin",
+    "year": 1621
+  },
+  {
+    "id": "event:ming-event-wei-zhongxian",
+    "year": 1621
+  },
+  {
+    "id": "map-event:ming:14",
+    "year": 1621
+  },
+  {
+    "id": "case:ming-case-yandang-donglin",
+    "year": 1621
+  },
+  {
+    "id": "bio:ming-emperor-xizong:3",
+    "year": 1625
+  },
+  {
+    "id": "bio:qing-emp-taizu:7",
+    "year": 1625
+  },
+  {
+    "id": "event:qing-event-shenyang",
+    "year": 1625
+  },
+  {
+    "id": "map-event:qing:2",
+    "year": 1625
+  },
+  {
+    "id": "bio:ming-emperor-xizong:4",
+    "year": 1626
+  },
+  {
+    "id": "event:ming-event-ningyuan",
+    "year": 1626
+  },
+  {
+    "id": "map-event:ming:15",
+    "year": 1626
+  },
+  {
+    "id": "bio:qing-emp-taizu:8",
+    "year": 1626
+  },
+  {
+    "id": "person:qing-emp-taizong",
+    "year": 1626,
+    "endYear": 1643
+  },
+  {
+    "id": "bio:qing-emp-taizong:1",
+    "year": 1626
+  },
+  {
+    "id": "event:qing-event-ningyuan",
+    "year": 1626
+  },
+  {
+    "id": "map-event:qing:3",
+    "year": 1626
+  },
+  {
+    "id": "bio:ming-emperor-xizong:5",
+    "year": 1627
+  },
+  {
+    "id": "person:ming-emperor-sizong",
+    "year": 1627,
+    "endYear": 1644
+  },
+  {
+    "id": "bio:ming-emperor-sizong:1",
+    "year": 1627
+  },
+  {
+    "id": "bio:ming-emperor-sizong:2",
+    "year": 1627
+  },
+  {
+    "id": "event:ming-event-chanchu-weizhongxian",
+    "year": 1627
+  },
+  {
+    "id": "bio:qing-emp-taizong:2",
+    "year": 1627
+  },
+  {
+    "id": "bio:ming-emperor-sizong:3",
+    "year": 1628
+  },
+  {
+    "id": "event:ming-event-chongzhen-kunjv",
+    "year": 1628
+  },
+  {
+    "id": "event:ming-event-nongmin-qiyi",
+    "year": 1628
+  },
+  {
+    "id": "bio:ming-emperor-sizong:4",
+    "year": 1629
+  },
+  {
+    "id": "event:ming-event-jisi",
+    "year": 1629
+  },
+  {
+    "id": "map-event:ming:30",
+    "year": 1629
+  },
+  {
+    "id": "bio:qing-emp-taizong:3",
+    "year": 1629
+  },
+  {
+    "id": "bio:ming-emperor-sizong:5",
+    "year": 1630
+  },
+  {
+    "id": "event:ming-event-yuanchonghuan-an",
+    "year": 1630
+  },
+  {
+    "id": "case:ming-case-yuanchonghuan",
+    "year": 1630
+  },
+  {
+    "id": "event:ming-event-wuqiao",
+    "year": 1631
+  },
+  {
+    "id": "map-event:ming:31",
+    "year": 1631
+  },
+  {
+    "id": "bio:qing-emp-taizong:4",
+    "year": 1635
+  },
+  {
+    "id": "bio:ming-emperor-sizong:6",
+    "year": 1636
+  },
+  {
+    "id": "bio:qing-emp-taizong:5",
+    "year": 1636
+  },
+  {
+    "id": "bio:qing-emp-taizong:6",
+    "year": 1636,
+    "endYear": 1637
+  },
+  {
+    "id": "event:qing-ev-1636",
+    "year": 1636
+  },
+  {
+    "id": "map-event:qing:4",
+    "year": 1636
+  },
+  {
+    "id": "bio:qing-emp-shizu:0",
+    "year": 1638
+  },
+  {
+    "id": "bio:qing-emp-taizong:7",
+    "year": 1641,
+    "endYear": 1642
+  },
+  {
+    "id": "bio:qing-emp-taizong:8",
+    "year": 1643
+  },
+  {
+    "id": "bio:qing-emp-shizu:1",
+    "year": 1643
+  },
+  {
+    "id": "dynasty:qing",
+    "year": 1644,
+    "endYear": 1912
+  },
+  {
+    "id": "bio:ming-emperor-sizong:7",
+    "year": 1644
+  },
+  {
+    "id": "event:ming-event-shanhaiguan",
+    "year": 1644
+  },
+  {
+    "id": "event:ming-event-chongzhen-ziyi",
+    "year": 1644
+  },
+  {
+    "id": "event:ming-event-zhangxianzhong",
+    "year": 1644
+  },
+  {
+    "id": "map-event:ming:16",
+    "year": 1644
+  },
+  {
+    "id": "map-event:ming:17",
+    "year": 1644
+  },
+  {
+    "id": "map-event:ming:32",
+    "year": 1644
+  },
+  {
+    "id": "route:lizicheng-north",
+    "year": 1644
+  },
+  {
+    "id": "route:zhangxianzhong-sichuan",
+    "year": 1644
+  },
+  {
+    "id": "route:qing-ruguan",
+    "year": 1644
+  },
+  {
+    "id": "person:qing-emp-shizu",
+    "year": 1644,
+    "endYear": 1661
+  },
+  {
+    "id": "bio:qing-emp-shizu:2",
+    "year": 1644
+  },
+  {
+    "id": "event:qing-ev-1644",
+    "year": 1644
+  },
+  {
+    "id": "map-event:qing:5",
+    "year": 1644
+  },
+  {
+    "id": "route:qing-ruguan-beijing",
+    "year": 1644
+  },
+  {
+    "id": "event:ming-event-yangzhou",
+    "year": 1645
+  },
+  {
+    "id": "event:ming-event-jiangyin",
+    "year": 1645
+  },
+  {
+    "id": "map-event:ming:33",
+    "year": 1645
+  },
+  {
+    "id": "map-event:ming:34",
+    "year": 1645
+  },
+  {
+    "id": "route:nanmin-liuwang",
+    "year": 1645
+  },
+  {
+    "id": "bio:qing-emp-shizu:3",
+    "year": 1645
+  },
+  {
+    "id": "bio:qing-emp-shizu:4",
+    "year": 1645,
+    "endYear": 1662
+  },
+  {
+    "id": "event:qing-event-yangzhou",
+    "year": 1645
+  },
+  {
+    "id": "event:qing-event-jiading",
+    "year": 1645
+  },
+  {
+    "id": "map-event:qing:6",
+    "year": 1645
+  },
+  {
+    "id": "map-event:qing:7",
+    "year": 1645
+  },
+  {
+    "id": "bio:qing-emp-shizu:5",
+    "year": 1650
+  },
+  {
+    "id": "bio:qing-emp-shizu:6",
+    "year": 1651,
+    "endYear": 1660
+  },
+  {
+    "id": "bio:qing-emp-shengzu:0",
+    "year": 1654
+  },
+  {
+    "id": "bio:qing-emp-shizu:7",
+    "year": 1656
+  },
+  {
+    "id": "bio:qing-emp-shizu:8",
+    "year": 1660
+  },
+  {
+    "id": "bio:qing-emp-shizu:9",
+    "year": 1661
+  },
+  {
+    "id": "person:qing-emp-shengzu",
+    "year": 1661,
+    "endYear": 1722
+  },
+  {
+    "id": "bio:qing-emp-shengzu:1",
+    "year": 1661
+  },
+  {
+    "id": "case:qing-case-shunzhi",
+    "year": 1661
+  },
+  {
+    "id": "bio:qing-emp-shengzu:2",
+    "year": 1669
+  },
+  {
+    "id": "event:qing-ev-1669",
+    "year": 1669
+  },
+  {
+    "id": "bio:qing-emp-shengzu:3",
+    "year": 1673,
+    "endYear": 1681
+  },
+  {
+    "id": "event:qing-event-sanshun",
+    "year": 1673,
+    "approx": "1673-1681"
+  },
+  {
+    "id": "route:qing-pingding-sanfan",
+    "year": 1674
+  },
+  {
+    "id": "bio:qing-emp-shizong:0",
+    "year": 1678
+  },
+  {
+    "id": "person:qing-p-zhongguo",
+    "year": 1679,
+    "endYear": 1726
+  },
+  {
+    "id": "map-event:qing:8",
+    "year": 1681
+  },
+  {
+    "id": "bio:qing-emp-shengzu:4",
+    "year": 1683
+  },
+  {
+    "id": "event:qing-ev-1683",
+    "year": 1683
+  },
+  {
+    "id": "map-event:qing:9",
+    "year": 1683
+  },
+  {
+    "id": "route:qing-taiwan",
+    "year": 1683
+  },
+  {
+    "id": "bio:qing-emp-shengzu:5",
+    "year": 1685,
+    "endYear": 1686
+  },
+  {
+    "id": "event:qing-event-yaksa",
+    "year": 1685,
+    "approx": "1685-1689"
+  },
+  {
+    "id": "map-event:qing:10",
+    "year": 1685
+  },
+  {
+    "id": "bio:qing-emp-shengzu:6",
+    "year": 1688
+  },
+  {
+    "id": "bio:qing-emp-shengzu:7",
+    "year": 1689
+  },
+  {
+    "id": "event:qing-ev-1689",
+    "year": 1689
+  },
+  {
+    "id": "bio:qing-emp-shengzu:8",
+    "year": 1690,
+    "endYear": 1697
+  },
+  {
+    "id": "event:qing-event-gaerdan",
+    "year": 1690,
+    "approx": "1690-1697"
+  },
+  {
+    "id": "map-event:qing:11",
+    "year": 1696
+  },
+  {
+    "id": "route:qing-san-zheng-gaerdan",
+    "year": 1696
+  },
+  {
+    "id": "bio:qing-emp-shizong:1",
+    "year": 1708,
+    "endYear": 1722
+  },
+  {
+    "id": "bio:qing-emp-gaozong:0",
+    "year": 1711
+  },
+  {
+    "id": "bio:qing-emp-shengzu:9",
+    "year": 1712
+  },
+  {
+    "id": "bio:qing-emp-shengzu:10",
+    "year": 1722
+  },
+  {
+    "id": "person:qing-emp-shizong",
+    "year": 1722,
+    "endYear": 1735
+  },
+  {
+    "id": "case:qing-case-kangxi",
+    "year": 1722
+  },
+  {
+    "id": "bio:qing-emp-shizong:2",
+    "year": 1723
+  },
+  {
+    "id": "event:qing-event-tudimuhuan",
+    "year": 1723,
+    "approx": "1723-1729"
+  },
+  {
+    "id": "map-event:qing:12",
+    "year": 1723
+  },
+  {
+    "id": "bio:qing-emp-shizong:3",
+    "year": 1724
+  },
+  {
+    "id": "bio:qing-emp-shizong:4",
+    "year": 1726
+  },
+  {
+    "id": "bio:qing-emp-shizong:5",
+    "year": 1729
+  },
+  {
+    "id": "event:qing-ev-1729",
+    "year": 1729
+  },
+  {
+    "id": "bio:qing-emp-shizong:6",
+    "year": 1730
+  },
+  {
+    "id": "bio:qing-emp-shizong:7",
+    "year": 1735
+  },
+  {
+    "id": "person:qing-emp-gaozong",
+    "year": 1735,
+    "endYear": 1796
+  },
+  {
+    "id": "bio:qing-emp-gaozong:1",
+    "year": 1735
+  },
+  {
+    "id": "case:qing-case-yongzheng",
+    "year": 1735
+  },
+  {
+    "id": "bio:qing-emp-gaozong:2",
+    "year": 1747,
+    "endYear": 1792
+  },
+  {
+    "id": "bio:qing-emp-gaozong:3",
+    "year": 1748
+  },
+  {
+    "id": "person:qing-p-hezhen",
+    "year": 1750,
+    "endYear": 1799
+  },
+  {
+    "id": "bio:qing-emp-gaozong:4",
+    "year": 1751,
+    "endYear": 1784
+  },
+  {
+    "id": "event:qing-event-gaozong",
+    "year": 1755,
+    "approx": "1755-1759"
+  },
+  {
+    "id": "bio:qing-emp-gaozong:5",
+    "year": 1757
+  },
+  {
+    "id": "map-event:qing:13",
+    "year": 1759
+  },
+  {
+    "id": "bio:qing-emp-renzong:0",
+    "year": 1760
+  },
+  {
+    "id": "bio:qing-emp-gaozong:6",
+    "year": 1773,
+    "endYear": 1782
+  },
+  {
+    "id": "bio:qing-emp-gaozong:7",
+    "year": 1773,
+    "endYear": 1799
+  },
+  {
+    "id": "event:qing-ev-1773",
+    "year": 1773,
+    "approx": "1773-1782"
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:0",
+    "year": 1782
+  },
+  {
+    "id": "person:qing-p-linzexu",
+    "year": 1785,
+    "endYear": 1850
+  },
+  {
+    "id": "event:qing-event-kuierbing",
+    "year": 1791,
+    "approx": "1791-1792"
+  },
+  {
+    "id": "map-event:qing:14",
+    "year": 1792
+  },
+  {
+    "id": "bio:qing-emp-gaozong:8",
+    "year": 1793
+  },
+  {
+    "id": "event:qing-ev-1793",
+    "year": 1793
+  },
+  {
+    "id": "bio:qing-emp-gaozong:9",
+    "year": 1796
+  },
+  {
+    "id": "person:qing-emp-renzong",
+    "year": 1796,
+    "endYear": 1820
+  },
+  {
+    "id": "bio:qing-emp-renzong:1",
+    "year": 1796
+  },
+  {
+    "id": "bio:qing-emp-renzong:2",
+    "year": 1796,
+    "endYear": 1804
+  },
+  {
+    "id": "bio:qing-emp-gaozong:10",
+    "year": 1799
+  },
+  {
+    "id": "bio:qing-emp-renzong:3",
+    "year": 1799
+  },
+  {
+    "id": "bio:qing-emp-renzong:4",
+    "year": 1803
+  },
+  {
+    "id": "person:qing-p-zengguofan",
+    "year": 1811,
+    "endYear": 1872
+  },
+  {
+    "id": "bio:qing-emp-renzong:5",
+    "year": 1813
+  },
+  {
+    "id": "bio:qing-emp-renzong:6",
+    "year": 1820
+  },
+  {
+    "id": "person:qing-emp-xuanzong",
+    "year": 1820,
+    "endYear": 1850
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:1",
+    "year": 1820
+  },
+  {
+    "id": "person:qing-p-lihongzhang",
+    "year": 1823,
+    "endYear": 1901
+  },
+  {
+    "id": "bio:qing-emp-wenzong:0",
+    "year": 1831
+  },
+  {
+    "id": "person:qing-p-cixi",
+    "year": 1835,
+    "endYear": 1908
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:2",
+    "year": 1838
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:3",
+    "year": 1839
+  },
+  {
+    "id": "event:qing-ev-1839",
+    "year": 1839
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:4",
+    "year": 1840
+  },
+  {
+    "id": "event:qing-event-yapian",
+    "year": 1840,
+    "approx": "1840-1842"
+  },
+  {
+    "id": "map-event:qing:15",
+    "year": 1840
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:5",
+    "year": 1841
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:6",
+    "year": 1842
+  },
+  {
+    "id": "event:qing-ev-1842",
+    "year": 1842
+  },
+  {
+    "id": "bio:qing-emp-xuanzong:7",
+    "year": 1850
+  },
+  {
+    "id": "person:qing-emp-wenzong",
+    "year": 1850,
+    "endYear": 1861
+  },
+  {
+    "id": "bio:qing-emp-wenzong:1",
+    "year": 1851
+  },
+  {
+    "id": "event:qing-ev-1851",
+    "year": 1851,
+    "approx": "1851-1864"
+  },
+  {
+    "id": "map-event:qing:16",
+    "year": 1851
+  },
+  {
+    "id": "route:qing-taiping",
+    "year": 1851
+  },
+  {
+    "id": "bio:qing-emp-wenzong:2",
+    "year": 1853
+  },
+  {
+    "id": "bio:qing-emp-wenzong:3",
+    "year": 1856
+  },
+  {
+    "id": "bio:qing-emp-muzong:0",
+    "year": 1856
+  },
+  {
+    "id": "bio:qing-emp-wenzong:4",
+    "year": 1858
+  },
+  {
+    "id": "person:qing-p-kangyouwei",
+    "year": 1858,
+    "endYear": 1927
+  },
+  {
+    "id": "bio:qing-emp-wenzong:5",
+    "year": 1860
+  },
+  {
+    "id": "event:qing-ev-1860",
+    "year": 1860
+  },
+  {
+    "id": "map-event:qing:17",
+    "year": 1860
+  },
+  {
+    "id": "bio:qing-emp-wenzong:6",
+    "year": 1861
+  },
+  {
+    "id": "person:qing-emp-muzong",
+    "year": 1861,
+    "endYear": 1875
+  },
+  {
+    "id": "bio:qing-emp-muzong:1",
+    "year": 1861
+  },
+  {
+    "id": "bio:qing-emp-muzong:2",
+    "year": 1861,
+    "endYear": 1874
+  },
+  {
+    "id": "event:qing-ev-1861",
+    "year": 1861
+  },
+  {
+    "id": "bio:qing-emp-muzong:3",
+    "year": 1864
+  },
+  {
+    "id": "bio:qing-emp-dezong:0",
+    "year": 1871
+  },
+  {
+    "id": "bio:qing-emp-muzong:4",
+    "year": 1872
+  },
+  {
+    "id": "bio:qing-emp-muzong:5",
+    "year": 1875
+  },
+  {
+    "id": "person:qing-emp-dezong",
+    "year": 1875,
+    "endYear": 1908
+  },
+  {
+    "id": "bio:qing-emp-dezong:1",
+    "year": 1875
+  },
+  {
+    "id": "bio:qing-emp-dezong:2",
+    "year": 1894,
+    "endYear": 1895
+  },
+  {
+    "id": "event:qing-ev-1895",
+    "year": 1894,
+    "approx": "1894-1895"
+  },
+  {
+    "id": "map-event:qing:18",
+    "year": 1894
+  },
+  {
+    "id": "bio:qing-emp-dezong:3",
+    "year": 1895
+  },
+  {
+    "id": "bio:qing-emp-dezong:4",
+    "year": 1898
+  },
+  {
+    "id": "bio:qing-emp-dezong:5",
+    "year": 1898
+  },
+  {
+    "id": "event:qing-ev-1898",
+    "year": 1898
+  },
+  {
+    "id": "map-event:qing:19",
+    "year": 1898
+  },
+  {
+    "id": "bio:qing-emp-dezong:6",
+    "year": 1900
+  },
+  {
+    "id": "event:qing-ev-1900",
+    "year": 1900,
+    "approx": "1900-1901"
+  },
+  {
+    "id": "map-event:qing:20",
+    "year": 1900
+  },
+  {
+    "id": "route:qing-baguo",
+    "year": 1900
+  },
+  {
+    "id": "bio:qing-emp-xuandi:0",
+    "year": 1906
+  },
+  {
+    "id": "bio:qing-emp-dezong:7",
+    "year": 1908
+  },
+  {
+    "id": "person:qing-emp-xuandi",
+    "year": 1908,
+    "endYear": 1912
+  },
+  {
+    "id": "bio:qing-emp-xuandi:1",
+    "year": 1908
+  },
+  {
+    "id": "case:qing-case-guangxu",
+    "year": 1908
+  },
+  {
+    "id": "bio:qing-emp-xuandi:2",
+    "year": 1911
+  },
+  {
+    "id": "map-event:qing:21",
+    "year": 1911
+  },
+  {
+    "id": "bio:qing-emp-xuandi:3",
+    "year": 1912
+  },
+  {
+    "id": "event:qing-ev-1912",
+    "year": 1912
+  },
+  {
+    "id": "bio:qing-emp-xuandi:4",
+    "year": 1917
+  },
+  {
+    "id": "bio:qing-emp-xuandi:5",
+    "year": 1924
+  },
+  {
+    "id": "bio:qing-emp-xuandi:6",
+    "year": 1932,
+    "endYear": 1945
+  },
+  {
+    "id": "bio:qing-emp-xuandi:7",
+    "year": 1945
+  },
+  {
+    "id": "bio:qing-emp-xuandi:8",
+    "year": 1959
+  },
+  {
+    "id": "bio:qing-emp-xuandi:9",
+    "year": 1967
+  }
+]

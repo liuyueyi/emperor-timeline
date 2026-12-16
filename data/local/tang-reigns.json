@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "moe": {
+      "title": "《重编国语辞典修订本》附录《中国历代帝王年表》",
+      "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=2&la=0&page=2&powerMode=0&ver=0"
+    },
+    "table": {
+      "title": "《唐朝》帝王表",
+      "url": "https://zh.wikipedia.org/wiki/唐朝"
+    }
+  },
+  "checked": "2026-12-15",
+  "records": [
+    {
+      "key": "shang",
+      "title": "殇帝",
+      "name": "李重茂",
+      "year": 710,
+      "endYear": 710,
+      "sources": [
+        "table"
+      ]
+    },
+    {
+      "key": "shun",
+      "title": "顺宗",
+      "name": "李诵",
+      "year": 805,
+      "endYear": 805,
+      "sources": [
+        "moe",
+        "table"
+      ]
+    },
+    {
+      "key": "mu",
+      "title": "穆宗",
+      "name": "李恒",
+      "year": 820,
+      "endYear": 824,
+      "sources": [
+        "moe",
+        "table"
+      ]
+    },
+    {
+      "key": "jing",
+      "title": "敬宗",
+      "name": "李湛",
+      "year": 824,
+      "endYear": 826,
+      "sources": [
+        "moe",
+        "table"
+      ]
+    },
+    {
+      "key": "wen",
+      "title": "文宗",
+      "name": "李昂",
+      "year": 826,
+      "endYear": 840,
+      "sources": [
+        "moe",
+        "table"
+      ]
+    },
+    {
+      "key": "yi",
+      "title": "懿宗",
+      "name": "李漼",
+      "year": 859,
+      "endYear": 873,
+      "sources": [
+        "moe",
+        "table"
+      ]
+    },
+    {
+      "key": "zhao",
+      "title": "昭宗",
+      "name": "李晔",
+      "year": 888,
+      "endYear": 904,
+      "sources": [
+        "moe",
+        "table"
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "哀帝",
+      "name": "李柷",
+      "year": 904,
+      "endYear": 907,
+      "sources": [
+        "moe",
+        "table"
+      ]
+    }
+  ]
+}

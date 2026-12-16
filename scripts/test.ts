@@ -1,0 +1,305 @@
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {atYear,period,ordinal,type Emperor,type Biography,type Entity} from '../src/history.ts'
+const load=(k:string)=>JSON.parse(readFileSync('data/normalized/'+k+'.json','utf8'))
+assert.equal(ordinal(1)-ordinal(-1),1)
+assert.throws(()=>ordinal(0))
+assert.equal(period('-230--221').endYear,-221)
+assert.equal(period('1912-02-12').year,1912)
+assert.equal(period('约前284-前208').approx,true)
+assert.equal(period('早年').year,undefined)
+const rulers:Emperor[]=load('emperors')
+assert(atYear(rulers,755).some(e=>e.name==='李隆基'))
+assert(atYear(rulers,240).length>=3)
+const bios:Biography[]=load('biographies')
+assert(bios.some(x=>x.rawDate==='早年'&&x.year===undefined))
+assert.equal(new Set(rulers.flatMap(x=>x.biographyIds)).size,bios.length)
+console.log('历史时间、并立政权、唐代样例与生平关联测试通过')
+import {supplementTang,tangReigns} from '../src/tang.ts'
+const original=rulers.filter(e=>e.scope==='tang')
+const local=JSON.parse(readFileSync('data/local/tang-reigns.json','utf8'))
+const combined=[...original,...supplementTang(original,local)]
+const spans=tangReigns(combined)
+assert.equal(supplementTang(combined,local).length,0)
+assert.equal(spans.length,24)
+for(let y=618;y<=907;y++)assert(atYear(spans,y).length,'唐代缺年 '+y)
+assert.deepEqual(atYear(spans,805).map(x=>x.name),['李适','李诵','李纯'])
+assert.deepEqual(atYear(spans,710).map(x=>x.name),['李显','李重茂','李旦'])
+for(const [y,n] of [[618,'李渊'],[634,'李世民'],[695,'武曌'],[835,'李昂'],[865,'李漼'],[898,'李晔'],[907,'李柷']] as const)
+ assert.equal(atYear(spans,y).at(-1)?.name,n)
+console.log('唐代 618—907 逐年覆盖、交替年、复位分段与补录去重通过')
+import {nominalAge} from '../src/history.ts'
+assert.equal(nominalAge(685,762),78)
+assert.equal(nominalAge(598,649),52)
+assert.throws(()=>nominalAge(762,685))
+const life=JSON.parse(readFileSync('data/local/tang-lifespans.json','utf8'))
+for(const e of combined){
+ const row=life.records[e.id]
+ const birth=e.birthYear??row?.birthYear, death=e.deathYear??row?.deathYear
+ assert(birth<=e.year!&&death>=e.endYear!,e.name)
+ assert(nominalAge(birth,death)>0)
+}
+console.log('唐代 22 人生卒及虚岁核查通过')
+import {advance,foot,moments} from '../src/motion.ts'
+
+
+
+
+for(const id of Object.keys(moments))assert(load('events').some((x:Entity)=>x.sourceId===id),id)
+for(let i=-24;i<24;i++){
+ const f=foot(i/24)
+ assert(f.lift>=0&&Math.abs(f.x)<19)
+ assert(Math.abs(f.x-foot(i/24+1).x)<.0001)
+}
+console.log('步态循环、重大事件引用、连续播放与末年边界通过')
+
+import {walkFrames,strideFrame} from '../src/xuanzongFrames.ts'
+const sheet=readFileSync('public/xuanzong-walk.png')
+assert.deepEqual([sheet.readUInt32BE(16),sheet.readUInt32BE(20),sheet[25]],[1536,1024,6])
+for(const [i,[left,right,top,bottom,axis,sole]] of walkFrames.entries()){
+ assert.equal(strideFrame(i/8),i)
+ assert.equal(strideFrame(i/8-1),i)
+ assert(left<axis&&axis<right&&top<sole&&sole<bottom)
+ assert(left-axis>=-224&&right-axis<=224)
+ assert(i%4===0||left>walkFrames[i-1][1])
+}
+console.log('玄宗八帧步态、透明通道、锚点与反向循环通过')
+
+
+
+for(const rate of [.5,1,2,4]){
+ for(const year of [713,755,756,757,763,875]){
+  const next=advance(year-.02,100,rate)
+  assert(next>year)
+  assert(advance(next,100,rate)>next)
+ }
+}
+assert.equal(advance(754,1500,4),760)
+assert.equal(advance(906.9,100,4),907)
+assert.equal(advance(755,0,1),755)
+console.log('各倍速跨事件持续前进和末年停止通过')
+
+import {onStage} from '../src/tang.ts'
+import {paintings} from '../src/xuanzongFrames.ts'
+const view=JSON.parse(readFileSync('public/scroll.json','utf8'))
+const segments=tangReigns(view.emperors)
+assert.equal(segments.length,24)
+for(let y=618;y<=907;y++){
+ const current=atYear(segments,y)
+ assert(current.length>0)
+ assert(atYear(view.eras,y).length>0,'缺少纪年 '+y)
+ current.forEach((r,i)=>{
+  assert.equal(onStage(current,y+(i+.5)/current.length,''),r)
+  assert.equal(onStage(current,y,r.id),r)
+ })
+}
+for(const e of view.eras)assert(atYear(segments,e.year).some(r=>r.name===e.focus),e.name)
+for(const r of segments.filter(e=>e.id.startsWith('person:local-'))){
+ assert(r.biographyIds.length>=2)
+ for(const id of r.biographyIds)assert(view.biographies.some((b:Biography)=>b.id===id&&b.personId===r.id&&Array.isArray(b.raw.references)))
+}
+for(const {src,frames} of Object.values(paintings)){
+ const png=readFileSync('public'+src)
+ assert.equal(png.readUInt32BE(16),1536)
+ assert.equal(png.readUInt32BE(20),1024)
+ assert.equal(png[25],6)
+ assert.equal(frames.length,8)
+ for(const [l,r,t,b,x,y] of frames)assert(l<x&&x<r&&t<y&&y<b)
+}
+console.log('唐朝 290 年、24 段在位、纪年定位、补录档案和三套动画锚点通过')
+
+import {indexEvents} from '../src/eventIndex.ts'
+import {leg} from '../src/motion.ts'
+const {links,byYear}=indexEvents(view.events,view.biographies)
+assert.equal(byYear.get(755)?.[0].title,'安史之乱爆发')
+assert.equal(byYear.get(757)?.length,2)
+assert.equal(links.get('bio:tang-emp-xuanzong:10')?.sourceId,'tang-event-anshi-baofa')
+assert.equal(links.get('bio:tang-emp-xuanzong:11')?.sourceId,'tang-event-maweiyi')
+for(const e of view.events)assert(byYear.get(e.year)?.includes(e))
+for(const b of view.biographies){
+ if(b.eventIds?.length===1)assert.equal(links.get(b.id)?.id,b.eventIds[0])
+ if(b.title==='灵武即位')assert(!links.has(b.id))
+}
+for(let i=0;i<1000;i++){
+ const t=i/1000
+ const p=leg(t),other=leg(t+.5)
+ assert(p.lift===0||other.lift===0)
+ if(t<.55)assert(Math.abs(p.x+64*t-17.6)<1e-6)
+ assert(Math.abs(Math.hypot(p.kneeX,p.kneeY-p.hip)-33)<1e-6)
+ assert(Math.abs(Math.hypot(p.x-p.kneeX,p.ankle-p.kneeY)-33)<1e-6)
+ assert(p.lift>=Math.max(-6,21*Math.sign(p.tilt))*Math.sin(p.tilt*Math.PI/180)-1e-6)
+}
+console.log('事件索引、同年分流、连续步态、支撑脚和关节长度通过',links.size)
+
+import {startStride} from '../src/motion.ts'
+assert.equal(startStride(0,0),0)
+assert.equal(startStride(.5,.12),1)
+assert.equal(startStride(1,3),1)
+for(const side of [-6,6]){
+ for(const weight of [0,.1,.3,.5,.8,1]){
+  for(let i=0;i<100;i++){
+   const p=leg(i/100,weight,side)
+   assert(Math.abs(Math.hypot(p.kneeX,p.kneeY-p.hip)-33)<1e-6)
+   if(!weight)assert.deepEqual([p.x,p.tilt,p.lift,p.hip].map(n=>n||0),[side,0,0,106])
+  }
+ }
+}
+console.log('起步过渡与静止姿势检查通过')
+
+import {calendar,tickOf,allReigns} from '../src/centuries.ts'
+import {look} from '../src/looks.ts'
+assert.equal(calendar(0),-1)
+assert.equal(calendar(1),1)
+assert.equal(advance(1911.9,500,1,1912),1912)
+const globalRuns=allReigns(view.roster)
+const missing:number[]=[]
+for(let t=-220;t<=1912;t++){
+ const y=calendar(t)
+ assert(y!==0&&tickOf(y)===t)
+ if(!atYear(globalRuns,y).length)missing.push(y)
+}
+assert.deepEqual(missing,[])
+for(const [y,names] of [[-185,'刘恭'],[-182,'刘弘'],[500,'元恪 萧宝卷'],[1120,'赵佶 耶律延禧 完颜阿骨打 李乾顺']] as const){
+ const present=atYear(globalRuns,y)
+ for(const n of names.split(' '))assert(present.some(r=>r.name===n),y+n)
+}
+const bands=view.polities as import('../src/history.ts').Entity[]
+for(let t=-220;t<=1912;t++)assert(atYear(bands,calendar(t)).length,'无时期 '+calendar(t))
+for(const p of bands){
+ assert(!bands.some(q=>q!==p&&q.raw.lane===p.raw.lane&&q.year!<p.endYear!&&p.year!<q.endYear!),p.title)
+}
+for(const [y,names] of [[-205,'楚汉争霸 西楚 汉王政权'],[-50,'西汉'],[15,'新'],[24,'更始'],[50,'东汉'],[240,'曹魏 蜀汉 东吴'],[300,'西晋'],[350,'东晋 前凉'],[500,'北魏 南齐'],[560,'南陈 北齐 北周'],[585,'南陈 隋'],[1120,'北宋 辽 金 西夏'],[1150,'南宋 金 西夏']] as const){
+ for(const n of names.split(' '))assert(atYear(bands,y).some(p=>p.title===n),y+n)
+}
+assert.equal(new Set(view.roster.map((e:{id:string})=>e.id)).size,view.roster.length)
+for(const e of globalRuns)assert(e.origin&&bands.some(p=>p.id===e.polityId),e.id)
+assert(atYear(globalRuns,240).length>=3)
+assert.equal(new Set(segments.map(r=>paintings[r.name as keyof typeof paintings]?.src??JSON.stringify(look(r.name)))).size,22)
+for(const p of view.emperors){
+ assert(p.biographyIds.length>=3&&p.raw.people.length>0&&p.birthYear&&p.deathYear)
+}
+for(const r of view.routes)assert(r.coordinates.every((xy:number[])=>xy.every(Number.isFinite)))
+console.log('秦至清逐年检查通过，缺在位记录年份数',missing.length,'唐朝 22 套造型、档案与路线坐标通过')
+
+import {bandLayout,extent,firstTick,lastTick,scales,scrollYear} from '../src/rail.ts'
+for(const scale of scales){
+ const layout=bandLayout(view.dynasties,scale)
+ const period=(scope:string)=>layout.find(a=>a.row.scope===scope)!
+ assert.equal(period('qin').width,14*scale)
+ assert.equal(period('tang').width,289*scale)
+ assert.equal(period('han').width,421*scale)
+ assert.equal(period('sanguo').rightOverlap,15*scale)
+ assert.equal(period('yuan').leftOverlap,8*scale)
+ assert.equal(period('jin').gap,161*scale)
+ assert.equal(period('qing').left+period('qing').width,extent*scale)
+ for(const width of [360,768,1440,2000]){
+  const range=extent*scale-width*.46
+  for(let t=firstTick;t<=lastTick;t++)assert.equal(scrollYear((t-firstTick)/extent*range,range),t)
+ }
+}
+console.log('朝代色带比例、并立区间、缺档与七级缩放定位通过')
+
+import {choosePolity} from '../src/centuries.ts'
+for(const [y,key,expected] of [[1120,'辽','耶律延禧'],[1120,'金','完颜阿骨打'],[1120,'北宋','赵佶'],[1120,'西夏','李乾顺'],[312,'西晋',undefined],[-205,'楚汉争霸','项羽']] as const){
+ const rows=atYear(bands,y),present=atYear(globalRuns,y)
+ const chosen=choosePolity(rows,present,rows.find(p=>p.title===key)!.id)
+ assert.equal(present.find(r=>r.polityId===chosen.id)?.name,expected)
+}
+console.log('同年切换、时期导航与单政权缺档隔离通过')
+import {findPolities,queryYear} from '../src/politySearch.ts'
+const lookup=(q:string)=>findPolities(bands,globalRuns,q)
+assert.equal(queryYear('公元前205年'),-205)
+assert.equal(lookup('0').length,0)
+assert.equal(lookup('南北朝').length,9)
+assert.equal(lookup('南朝').length,4)
+assert.equal(lookup('北朝').length,5)
+assert.equal(lookup('辽朝')[0].row.title,'辽')
+assert.equal(lookup('1120年').length,4)
+assert.equal(lookup('1120').find(r=>r.row.title==='金')?.matching[0].name,'完颜阿骨打')
+assert.equal(lookup('李世民')[0].row.title,'唐')
+assert.deepEqual(lookup('700').find(r=>r.row.scope==='tang')?.matching.map(r=>r.name),['武曌'])
+console.log('朝代索引、纪年解析及复位分段检索通过')
+for(const r of globalRuns){
+ assert(r.raw.majorEvents==null||Array.isArray(r.raw.majorEvents)&&r.raw.majorEvents.every(x=>typeof x==='string'),r.name)
+ if(r.deathYear)assert(r.deathYear>=r.endYear,r.name)
+}
+const lifeOf=(name:string)=>globalRuns.find(r=>r.name===name)!
+assert.equal((lifeOf('朱元璋').raw.majorEvents as string[])[0],'废除丞相')
+assert.equal((lifeOf('朱元璋').raw.eventDetails as unknown[]).length,7)
+for(const [name,y] of [['朱元璋',1398],['朱允炆',undefined],['弘历',1799],['妥懽帖睦尔',1370],['刘协',234],['孙皓',284],['赵构',1187],['李煜',978],['溥仪',1967]] as const)assert.equal(lifeOf(name).deathYear,y,name)
+console.log('重大事件格式与生卒依据通过，已知卒年记录',view.roster.filter((r:{deathYear?:number})=>r.deathYear).length)
+
+import {pixels} from '../src/pixels.ts'
+const portraits=new Map<string,string>()
+const identities=new Map<string,string>()
+for(const row of JSON.parse(readFileSync('public/scroll.json','utf8')).roster as Emperor[]){
+ const grid=pixels(row)
+ assert.equal(grid.length,40*44)
+ const key=grid.join(',')
+ assert.equal(portraits.get(key)??row.name,row.name)
+ assert.equal(identities.get(row.name)??key,key)
+ portraits.set(key,row.name)
+ identities.set(row.name,key)
+}
+console.log(identities.size,'distinct pixel portraits')
+
+import {worldAt,depth} from '../src/world.ts'
+const archive=JSON.parse(readFileSync('public/scroll.json','utf8'))
+const living=(year:number)=>worldAt(archive.roster,archive.people,year)
+const snapshot=living(755)
+for(const n of ['李隆基','李白','杜甫','王维','郭子仪','李光弼','杨国忠','杨玉环','安禄山']){
+ assert.equal(snapshot.filter(x=>x.p.name===n).length,1,n)
+}
+assert.deepEqual(snapshot.filter(x=>x.category==='在位帝王').map(x=>x.p.name),['李隆基'])
+for(const y of [751,752,756,757])assert.equal(living(y).some(x=>x.p.name==='杨国忠'),y>=752&&y<=756)
+assert.equal(living(630).filter(x=>x.p.name==='李世民').length,1)
+assert.equal(living(-205).filter(x=>x.p.name==='刘邦').length,1)
+assert.equal(depth(snapshot.find(x=>x.p.name==='李隆基')!.p),'完整档案')
+console.log('此时天下 · 年代边界、去重、在位身份与档案分级通过')
+import {boundaryAt} from '../src/boundary.ts'
+assert.equal(boundaryAt(640)?.[2],'tang-640')
+assert.equal(boundaryAt(669)?.[2],'tang-669')
+assert.equal(boundaryAt(755)?.[2],'tang')
+assert.equal(boundaryAt(1407)?.[2],'ming-1407')
+assert.equal(boundaryAt(300),undefined)
+const shapes=JSON.parse(readFileSync('public/outlines.json','utf8'))
+for(const region of shapes){
+ assert(region.source&&region.rings.length)
+ for(const ring of region.rings)assert(ring.every(([x,y]:number[])=>Number.isFinite(x)&&Number.isFinite(y)))
+}
+console.log('疆域示意图与时段匹配通过',shapes.length)
+for(const p of archive.people)assert(p.raw.bio?.trim(),p.name+' 缺少小传')
+console.log('人物志小传覆盖',archive.people.length)
+import {tangDesign} from '../src/tangDesign.ts'
+assert.deepEqual(Object.keys(tangDesign).sort(),archive.emperors.map((p:Emperor)=>p.name).sort())
+assert.equal(new Set(Object.values(tangDesign).map(c=>JSON.stringify(c))).size,22)
+for(const r of archive.emperors){
+ for(const age of [14,34,60]){
+  const grid=pixels(r,age)
+  for(const index of [1722,1732,1750,459])assert.match(grid[index],/^[a-f0-9]{6}$/)
+ }
+}
+console.log('唐朝 22 人独立服饰与三个年龄段用色通过')
+
+import {lifeNodes} from '../src/lifePath.ts'
+import {gaitFor,eventMood} from '../src/motion.ts'
+for(const r of archive.roster as Emperor[]){
+ assert(r.raw.intro&&!r.raw.chronology&&!String(r.raw.intro).includes('仅收录在位年表'),r.name)
+ const spans=globalRuns.filter(x=>x.id===r.id)
+ const nodes=lifeNodes(r,spans,archive.biographies)
+ assert(nodes.some(n=>n.phase==='在位'),r.name)
+ assert(nodes.every((n,i)=>n.year!==0&&(!i||n.year>nodes[i-1].year)))
+}
+assert.equal(lifeOf('陈顼').year,568)
+assert.equal(lifeOf('耶律隆绪').raw.alternateBirth,972)
+assert.equal(lifeOf('完颜珣').raw.alternateDeath,1224)
+assert.equal(lifeOf('刘恭').birthYear,undefined)
+assert(living(755).some(x=>x.p.name==='陆羽'&&x.category==='医家与格物学者'))
+assert(living(1070).some(x=>x.p.name==='沈括'))
+assert(living(1578).some(x=>x.p.name==='李时珍'))
+assert(!living(1450).some(x=>x.p.name.includes('、')))
+assert(gaitFor('李隆基',70).pace<gaitFor('李隆基',30).pace)
+assert.equal(eventMood(['庆历新政']),'reform')
+assert.equal(eventMood(['赤壁之战']),'smoke')
+assert.equal(eventMood(['宣统退位']),'sunset')
+console.log('帝王小传、独立生平、纪年异说、作者年表及场景联动通过')

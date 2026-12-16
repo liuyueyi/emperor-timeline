@@ -1,0 +1,2 @@
+data/upstream/**/original/** -text
+data/normalized/** -text

@@ -1,0 +1,463 @@
+{
+  "title": "中国历史纪年表 · 唐与武周",
+  "url": "https://www.chengxua.com/lishi/era_names_simp.html",
+  "note": "按年展示，边界年可重叠。focus 仅指定跳转人物。肃宗去号另列，天佑写作天祐。",
+  "records": [
+    {
+      "name": "武德",
+      "year": 618,
+      "endYear": 626,
+      "focus": "李渊"
+    },
+    {
+      "name": "贞观",
+      "year": 627,
+      "endYear": 649,
+      "focus": "李世民"
+    },
+    {
+      "name": "永徽",
+      "year": 650,
+      "endYear": 655,
+      "focus": "李治"
+    },
+    {
+      "name": "显庆",
+      "year": 656,
+      "endYear": 661,
+      "focus": "李治"
+    },
+    {
+      "name": "龙朔",
+      "year": 661,
+      "endYear": 663,
+      "focus": "李治"
+    },
+    {
+      "name": "麟德",
+      "year": 664,
+      "endYear": 665,
+      "focus": "李治"
+    },
+    {
+      "name": "乾封",
+      "year": 666,
+      "endYear": 668,
+      "focus": "李治"
+    },
+    {
+      "name": "总章",
+      "year": 668,
+      "endYear": 670,
+      "focus": "李治"
+    },
+    {
+      "name": "咸亨",
+      "year": 670,
+      "endYear": 674,
+      "focus": "李治"
+    },
+    {
+      "name": "上元",
+      "year": 674,
+      "endYear": 676,
+      "focus": "李治"
+    },
+    {
+      "name": "仪凤",
+      "year": 676,
+      "endYear": 679,
+      "focus": "李治"
+    },
+    {
+      "name": "调露",
+      "year": 679,
+      "endYear": 680,
+      "focus": "李治"
+    },
+    {
+      "name": "永隆",
+      "year": 680,
+      "endYear": 681,
+      "focus": "李治"
+    },
+    {
+      "name": "开耀",
+      "year": 681,
+      "endYear": 682,
+      "focus": "李治"
+    },
+    {
+      "name": "永淳",
+      "year": 682,
+      "endYear": 683,
+      "focus": "李治"
+    },
+    {
+      "name": "弘道",
+      "year": 683,
+      "endYear": 683,
+      "focus": "李治"
+    },
+    {
+      "name": "嗣圣",
+      "year": 684,
+      "endYear": 684,
+      "focus": "李显"
+    },
+    {
+      "name": "文明",
+      "year": 684,
+      "endYear": 684,
+      "focus": "李旦"
+    },
+    {
+      "name": "光宅",
+      "year": 684,
+      "endYear": 684,
+      "focus": "李旦"
+    },
+    {
+      "name": "垂拱",
+      "year": 685,
+      "endYear": 688,
+      "focus": "李旦"
+    },
+    {
+      "name": "永昌",
+      "year": 689,
+      "endYear": 689,
+      "focus": "李旦"
+    },
+    {
+      "name": "载初",
+      "year": 689,
+      "endYear": 690,
+      "focus": "李旦"
+    },
+    {
+      "name": "天授",
+      "year": 690,
+      "endYear": 692,
+      "focus": "武曌"
+    },
+    {
+      "name": "如意",
+      "year": 692,
+      "endYear": 692,
+      "focus": "武曌"
+    },
+    {
+      "name": "长寿",
+      "year": 692,
+      "endYear": 694,
+      "focus": "武曌"
+    },
+    {
+      "name": "延载",
+      "year": 694,
+      "endYear": 695,
+      "focus": "武曌"
+    },
+    {
+      "name": "证圣",
+      "year": 695,
+      "endYear": 695,
+      "focus": "武曌"
+    },
+    {
+      "name": "天册万岁",
+      "year": 695,
+      "endYear": 696,
+      "focus": "武曌"
+    },
+    {
+      "name": "万岁登封",
+      "year": 696,
+      "endYear": 696,
+      "focus": "武曌"
+    },
+    {
+      "name": "万岁通天",
+      "year": 696,
+      "endYear": 697,
+      "focus": "武曌"
+    },
+    {
+      "name": "神功",
+      "year": 697,
+      "endYear": 698,
+      "focus": "武曌"
+    },
+    {
+      "name": "圣历",
+      "year": 698,
+      "endYear": 700,
+      "focus": "武曌"
+    },
+    {
+      "name": "久视",
+      "year": 700,
+      "endYear": 700,
+      "focus": "武曌"
+    },
+    {
+      "name": "大足",
+      "year": 701,
+      "endYear": 701,
+      "focus": "武曌"
+    },
+    {
+      "name": "长安",
+      "year": 701,
+      "endYear": 704,
+      "focus": "武曌"
+    },
+    {
+      "name": "神龙",
+      "year": 705,
+      "endYear": 707,
+      "focus": "李显"
+    },
+    {
+      "name": "景龙",
+      "year": 707,
+      "endYear": 710,
+      "focus": "李显"
+    },
+    {
+      "name": "唐隆",
+      "year": 710,
+      "endYear": 710,
+      "focus": "李重茂"
+    },
+    {
+      "name": "景云",
+      "year": 710,
+      "endYear": 711,
+      "focus": "李旦"
+    },
+    {
+      "name": "太极",
+      "year": 712,
+      "endYear": 712,
+      "focus": "李旦"
+    },
+    {
+      "name": "延和",
+      "year": 712,
+      "endYear": 712,
+      "focus": "李旦"
+    },
+    {
+      "name": "先天",
+      "year": 712,
+      "endYear": 713,
+      "focus": "李隆基"
+    },
+    {
+      "name": "开元",
+      "year": 713,
+      "endYear": 741,
+      "focus": "李隆基"
+    },
+    {
+      "name": "天宝",
+      "year": 742,
+      "endYear": 756,
+      "focus": "李隆基"
+    },
+    {
+      "name": "至德",
+      "year": 756,
+      "endYear": 758,
+      "focus": "李亨"
+    },
+    {
+      "name": "乾元",
+      "year": 758,
+      "endYear": 760,
+      "focus": "李亨"
+    },
+    {
+      "name": "上元",
+      "year": 760,
+      "endYear": 761,
+      "focus": "李亨"
+    },
+    {
+      "name": "去号称元",
+      "year": 761,
+      "endYear": 762,
+      "focus": "李亨"
+    },
+    {
+      "name": "宝应",
+      "year": 762,
+      "endYear": 763,
+      "focus": "李亨"
+    },
+    {
+      "name": "广德",
+      "year": 763,
+      "endYear": 764,
+      "focus": "李豫"
+    },
+    {
+      "name": "永泰",
+      "year": 765,
+      "endYear": 766,
+      "focus": "李豫"
+    },
+    {
+      "name": "大历",
+      "year": 766,
+      "endYear": 779,
+      "focus": "李豫"
+    },
+    {
+      "name": "建中",
+      "year": 780,
+      "endYear": 783,
+      "focus": "李适"
+    },
+    {
+      "name": "兴元",
+      "year": 784,
+      "endYear": 784,
+      "focus": "李适"
+    },
+    {
+      "name": "贞元",
+      "year": 785,
+      "endYear": 805,
+      "focus": "李适"
+    },
+    {
+      "name": "永贞",
+      "year": 805,
+      "endYear": 805,
+      "focus": "李诵"
+    },
+    {
+      "name": "元和",
+      "year": 806,
+      "endYear": 820,
+      "focus": "李纯"
+    },
+    {
+      "name": "长庆",
+      "year": 821,
+      "endYear": 824,
+      "focus": "李恒"
+    },
+    {
+      "name": "宝历",
+      "year": 825,
+      "endYear": 827,
+      "focus": "李湛"
+    },
+    {
+      "name": "大和",
+      "year": 827,
+      "endYear": 835,
+      "focus": "李昂"
+    },
+    {
+      "name": "开成",
+      "year": 836,
+      "endYear": 840,
+      "focus": "李昂"
+    },
+    {
+      "name": "会昌",
+      "year": 841,
+      "endYear": 846,
+      "focus": "李炎"
+    },
+    {
+      "name": "大中",
+      "year": 847,
+      "endYear": 860,
+      "focus": "李忱"
+    },
+    {
+      "name": "咸通",
+      "year": 860,
+      "endYear": 874,
+      "focus": "李漼"
+    },
+    {
+      "name": "乾符",
+      "year": 874,
+      "endYear": 879,
+      "focus": "李儇"
+    },
+    {
+      "name": "广明",
+      "year": 880,
+      "endYear": 881,
+      "focus": "李儇"
+    },
+    {
+      "name": "中和",
+      "year": 881,
+      "endYear": 885,
+      "focus": "李儇"
+    },
+    {
+      "name": "光启",
+      "year": 885,
+      "endYear": 888,
+      "focus": "李儇"
+    },
+    {
+      "name": "文德",
+      "year": 888,
+      "endYear": 888,
+      "focus": "李儇"
+    },
+    {
+      "name": "龙纪",
+      "year": 889,
+      "endYear": 889,
+      "focus": "李晔"
+    },
+    {
+      "name": "大顺",
+      "year": 890,
+      "endYear": 891,
+      "focus": "李晔"
+    },
+    {
+      "name": "景福",
+      "year": 892,
+      "endYear": 893,
+      "focus": "李晔"
+    },
+    {
+      "name": "乾宁",
+      "year": 894,
+      "endYear": 898,
+      "focus": "李晔"
+    },
+    {
+      "name": "光化",
+      "year": 898,
+      "endYear": 901,
+      "focus": "李晔"
+    },
+    {
+      "name": "天复",
+      "year": 901,
+      "endYear": 904,
+      "focus": "李晔"
+    },
+    {
+      "name": "天祐",
+      "year": 904,
+      "endYear": 907,
+      "focus": "李晔"
+    }
+  ]
+}

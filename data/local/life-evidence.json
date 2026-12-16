@@ -1,0 +1,824 @@
+{
+  "person:donghan-emp-guangwu": {
+    "death": 57,
+    "bio": "bio:donghan-emp-guangwu:7",
+    "birthBio": "bio:donghan-emp-guangwu:0"
+  },
+  "person:donghan-emp-mingdi": {
+    "death": 75,
+    "bio": "bio:donghan-emp-mingdi:5",
+    "birthBio": "bio:donghan-emp-mingdi:0"
+  },
+  "person:donghan-emp-zhangdi": {
+    "death": 88,
+    "bio": "bio:donghan-emp-zhangdi:5",
+    "birthBio": "bio:donghan-emp-zhangdi:0"
+  },
+  "person:donghan-emp-hedi": {
+    "death": 106,
+    "bio": "bio:donghan-emp-hedi:7",
+    "birthBio": "bio:donghan-emp-hedi:0"
+  },
+  "person:donghan-emp-shangdi": {
+    "death": 106,
+    "bio": "bio:donghan-emp-shangdi:2",
+    "birthBio": "bio:donghan-emp-shangdi:0"
+  },
+  "person:donghan-emp-andi": {
+    "death": 125,
+    "bio": "bio:donghan-emp-andi:5",
+    "birthBio": "bio:donghan-emp-andi:0"
+  },
+  "person:donghan-emp-yi": {
+    "death": 125,
+    "bio": "bio:donghan-emp-yi:1"
+  },
+  "person:donghan-emp-shundi": {
+    "death": 144,
+    "bio": "bio:donghan-emp-shundi:4",
+    "birthBio": "bio:donghan-emp-shundi:0"
+  },
+  "person:donghan-emp-chongdi": {
+    "death": 145,
+    "bio": "bio:donghan-emp-chongdi:2",
+    "birthBio": "bio:donghan-emp-chongdi:0"
+  },
+  "person:donghan-emp-zhidi": {
+    "death": 146,
+    "bio": "bio:donghan-emp-zhidi:3",
+    "birthBio": "bio:donghan-emp-zhidi:0"
+  },
+  "person:donghan-emp-huandi": {
+    "death": 168,
+    "bio": "bio:donghan-emp-huandi:4",
+    "birthBio": "bio:donghan-emp-huandi:0"
+  },
+  "person:donghan-emp-lingdi": {
+    "death": 189,
+    "bio": "bio:donghan-emp-lingdi:5",
+    "birthBio": "bio:donghan-emp-lingdi:0"
+  },
+  "person:donghan-emp-shaodi": {
+    "death": 190,
+    "bio": "bio:donghan-emp-shaodi:4",
+    "birthBio": "bio:donghan-emp-shaodi:0"
+  },
+  "person:donghan-emp-xiandi": {
+    "death": 234,
+    "bio": "bio:donghan-emp-xiandi:7",
+    "birthBio": "bio:donghan-emp-xiandi:0"
+  },
+  "person:ming-emperor-taizu": {
+    "death": 1398,
+    "bio": "bio:ming-emperor-taizu:11"
+  },
+  "person:ming-emperor-huidi": {
+    "note": "南京城破后下落不明，卒年未定。"
+  },
+  "person:ming-emperor-yingzong": {
+    "death": 1464,
+    "bio": "bio:ming-emperor-yingzong:7"
+  },
+  "person:ming-emperor-daizong": {
+    "death": 1457,
+    "bio": "bio:ming-emperor-daizong:5"
+  },
+  "person:ming-emperor-guangzong": {
+    "death": 1620,
+    "bio": "bio:ming-emperor-guangzong:4"
+  },
+  "person:ming-emperor-sizong": {
+    "death": 1644,
+    "bio": "bio:ming-emperor-sizong:7"
+  },
+  "person:jin-emp-simayan": {
+    "death": 290,
+    "bio": "bio:jin-emp-simayan:7"
+  },
+  "person:jin-emp-simazhong": {
+    "death": 307,
+    "bio": "bio:jin-emp-simazhong:7"
+  },
+  "person:jin-emp-simachi": {
+    "death": 313,
+    "bio": "bio:jin-emp-simachi:5"
+  },
+  "person:jin-emp-simaye": {
+    "death": 318,
+    "bio": "bio:jin-emp-simaye:4"
+  },
+  "person:jin-emp-simarui": {
+    "death": 323,
+    "ref": "晋元帝"
+  },
+  "person:jin-emp-simingshao": {
+    "death": 325,
+    "bio": "bio:jin-emp-simingshao:4"
+  },
+  "person:jin-emp-simayan2": {
+    "death": 342,
+    "bio": "bio:jin-emp-simayan2:6"
+  },
+  "person:jin-emp-simayue": {
+    "death": 344,
+    "bio": "bio:jin-emp-simayue:3"
+  },
+  "person:jin-emp-simadan": {
+    "death": 361,
+    "bio": "bio:jin-emp-simadan:6"
+  },
+  "person:jin-emp-simapi": {
+    "death": 365,
+    "bio": "bio:jin-emp-simapi:4"
+  },
+  "person:jin-emp-simayi": {
+    "death": 386,
+    "bio": "bio:jin-emp-simayi:4"
+  },
+  "person:jin-emp-simayu": {
+    "death": 372,
+    "bio": "bio:jin-emp-simayu:3"
+  },
+  "person:jin-emp-simayao": {
+    "death": 396,
+    "bio": "bio:jin-emp-simayao:5"
+  },
+  "person:jin-emp-simadezong": {
+    "death": 419,
+    "bio": "bio:jin-emp-simadezong:6"
+  },
+  "person:jin-emp-simadewen": {
+    "death": 421,
+    "bio": "bio:jin-emp-simadewen:3"
+  },
+  "person:qin-emp-shihuang": {
+    "death": -210,
+    "bio": "bio:qin-emp-shihuang:13",
+    "birthBio": "bio:qin-emp-shihuang:0"
+  },
+  "person:qin-emp-ershi": {
+    "death": -207,
+    "bio": "bio:qin-emp-ershi:8",
+    "birthBio": "bio:qin-emp-ershi:0"
+  },
+  "person:qin-emp-ziying": {
+    "death": -206,
+    "bio": "bio:qin-emp-ziying:3"
+  },
+  "person:qing-emp-taizu": {
+    "death": 1626,
+    "bio": "bio:qing-emp-taizu:8"
+  },
+  "person:qing-emp-taizong": {
+    "death": 1643,
+    "bio": "bio:qing-emp-taizong:8"
+  },
+  "person:qing-emp-shizu": {
+    "death": 1661,
+    "bio": "bio:qing-emp-shizu:9"
+  },
+  "person:qing-emp-shengzu": {
+    "death": 1722,
+    "bio": "bio:qing-emp-shengzu:10"
+  },
+  "person:qing-emp-shizong": {
+    "death": 1735,
+    "bio": "bio:qing-emp-shizong:7"
+  },
+  "person:qing-emp-gaozong": {
+    "death": 1799,
+    "bio": "bio:qing-emp-gaozong:10"
+  },
+  "person:qing-emp-renzong": {
+    "death": 1820,
+    "bio": "bio:qing-emp-renzong:6"
+  },
+  "person:qing-emp-xuanzong": {
+    "death": 1850,
+    "bio": "bio:qing-emp-xuanzong:7"
+  },
+  "person:qing-emp-wenzong": {
+    "death": 1861,
+    "bio": "bio:qing-emp-wenzong:6"
+  },
+  "person:qing-emp-muzong": {
+    "death": 1875,
+    "bio": "bio:qing-emp-muzong:5"
+  },
+  "person:qing-emp-dezong": {
+    "death": 1908,
+    "bio": "bio:qing-emp-dezong:7"
+  },
+  "person:sanguo-emp-caopi": {
+    "death": 226,
+    "bio": "bio:sanguo-emp-caopi:8"
+  },
+  "person:sanguo-emp-caorui": {
+    "death": 239,
+    "bio": "bio:sanguo-emp-caorui:8"
+  },
+  "person:sanguo-emp-caofang": {
+    "death": 274,
+    "bio": "bio:sanguo-emp-caofang:6"
+  },
+  "person:sanguo-emp-caomao": {
+    "death": 260,
+    "bio": "bio:sanguo-emp-caomao:5"
+  },
+  "person:sanguo-emp-caohuan": {
+    "death": 302,
+    "bio": "bio:sanguo-emp-caohuan:6"
+  },
+  "person:sanguo-emp-liubei": {
+    "death": 223,
+    "bio": "bio:sanguo-emp-liubei:9"
+  },
+  "person:sanguo-emp-liushan": {
+    "death": 271,
+    "bio": "bio:sanguo-emp-liushan:10"
+  },
+  "person:sanguo-emp-sunquan": {
+    "death": 252,
+    "bio": "bio:sanguo-emp-sunquan:8"
+  },
+  "person:sanguo-emp-sunliang": {
+    "death": 260,
+    "bio": "bio:sanguo-emp-sunliang:6"
+  },
+  "person:sanguo-emp-sunxiu": {
+    "death": 264,
+    "bio": "bio:sanguo-emp-sunxiu:5"
+  },
+  "person:sanguo-emp-sunhao": {
+    "death": 284,
+    "bio": "bio:sanguo-emp-sunhao:7"
+  },
+  "person:song-emp-taizu": {
+    "death": 976,
+    "bio": "bio:song-emp-taizu:7"
+  },
+  "person:song-emp-huizong": {
+    "death": 1135,
+    "bio": "bio:song-emp-huizong:7"
+  },
+  "person:song-emp-qinzong": {
+    "death": 1156,
+    "bio": "bio:song-emp-qinzong:4"
+  },
+  "person:song-emp-gaozong": {
+    "death": 1187,
+    "bio": "bio:song-emp-gaozong:8"
+  },
+  "person:song-emp-xiaozong": {
+    "death": 1194,
+    "bio": "bio:song-emp-xiaozong:7"
+  },
+  "person:song-emp-guangzong": {
+    "death": 1200,
+    "ref": "宋光宗",
+    "note": "上游对退位后生存年数的叙述有出入，卒年采用宋光宗条目所列公历年。"
+  },
+  "person:song-emp-gongdi": {
+    "death": 1323,
+    "bio": "bio:song-emp-gongdi:4"
+  },
+  "person:song-emp-bing": {
+    "death": 1279,
+    "bio": "bio:song-emp-bing:3"
+  },
+  "person:sui-emp-wendi": {
+    "death": 604,
+    "bio": "bio:sui-emp-wendi:11"
+  },
+  "person:sui-emp-yangdi": {
+    "death": 618,
+    "bio": "bio:sui-emp-yangdi:11"
+  },
+  "person:wudai-laterliang": {
+    "death": 912,
+    "bio": "bio:wudai-laterliang:5"
+  },
+  "person:wudai-latertang": {
+    "death": 926,
+    "bio": "bio:wudai-latertang:5"
+  },
+  "person:wudai-laterjin": {
+    "death": 942,
+    "bio": "bio:wudai-laterjin:5"
+  },
+  "person:wudai-laterhan": {
+    "death": 948,
+    "bio": "bio:wudai-laterhan:3"
+  },
+  "person:wudai-laterzhou": {
+    "death": 954,
+    "bio": "bio:wudai-laterzhou:4",
+    "birthBio": "bio:wudai-laterzhou:0"
+  },
+  "person:xihan-emp-gaozu": {
+    "death": -195,
+    "bio": "bio:xihan-emp-gaozu:8",
+    "birthBio": "bio:xihan-emp-gaozu:0"
+  },
+  "person:xihan-emp-huidi": {
+    "death": -188,
+    "bio": "bio:xihan-emp-huidi:4",
+    "birthBio": "bio:xihan-emp-huidi:0"
+  },
+  "person:xihan-emp-wendi": {
+    "death": -157,
+    "bio": "bio:xihan-emp-wendi:6",
+    "birthBio": "bio:xihan-emp-wendi:0"
+  },
+  "person:xihan-emp-jingdi": {
+    "death": -141,
+    "bio": "bio:xihan-emp-jingdi:5",
+    "birthBio": "bio:xihan-emp-jingdi:0"
+  },
+  "person:xihan-emp-wudi": {
+    "death": -87,
+    "bio": "bio:xihan-emp-wudi:9",
+    "birthBio": "bio:xihan-emp-wudi:0"
+  },
+  "person:xihan-emp-zhaodi": {
+    "death": -74,
+    "bio": "bio:xihan-emp-zhaodi:4",
+    "birthBio": "bio:xihan-emp-zhaodi:0"
+  },
+  "person:xihan-emp-xuandi": {
+    "death": -49,
+    "bio": "bio:xihan-emp-xuandi:6",
+    "birthBio": "bio:xihan-emp-xuandi:0"
+  },
+  "person:xihan-emp-yuandi": {
+    "death": -33,
+    "bio": "bio:xihan-emp-yuandi:5",
+    "birthBio": "bio:xihan-emp-yuandi:0"
+  },
+  "person:xihan-emp-chengdi": {
+    "death": -7,
+    "bio": "bio:xihan-emp-chengdi:5",
+    "birthBio": "bio:xihan-emp-chengdi:0"
+  },
+  "person:xihan-emp-aidi": {
+    "death": -1,
+    "bio": "bio:xihan-emp-aidi:4",
+    "birthBio": "bio:xihan-emp-aidi:0"
+  },
+  "person:xihan-emp-pingdi": {
+    "death": 5,
+    "bio": "bio:xihan-emp-pingdi:5",
+    "birthBio": "bio:xihan-emp-pingdi:0"
+  },
+  "person:xihan-emp-ruzi": {
+    "death": 25,
+    "ref": "孺子婴",
+    "birth": 5
+  },
+  "person:xin-emp-wangmang": {
+    "death": 23,
+    "bio": "bio:xin-emp-wangmang:11",
+    "birthBio": "bio:xin-emp-wangmang:0"
+  },
+  "person:yuan-emp-yingzong": {
+    "death": 1323,
+    "bio": "bio:yuan-emp-yingzong:2",
+    "birth": 1302,
+    "ref": "元朝君主列表"
+  },
+  "person:yuan-emp-shundi": {
+    "death": 1370,
+    "bio": "bio:yuan-emp-shundi:9",
+    "birth": 1320,
+    "ref": "元朝君主列表"
+  },
+  "person:regime:jin:前凉:301:张轨": {
+    "death": 314,
+    "evidence": "314 年病卒"
+  },
+  "person:regime:jin:前凉:314:张寔": {
+    "death": 320,
+    "evidence": "320 年被部下阎沙所杀"
+  },
+  "person:regime:jin:前凉:320:张茂": {
+    "death": 324,
+    "evidence": "324 年卒"
+  },
+  "person:regime:jin:前凉:324:张骏": {
+    "death": 346,
+    "evidence": "346 年卒"
+  },
+  "person:regime:jin:前凉:346:张重华": {
+    "death": 353,
+    "evidence": "353 年病卒"
+  },
+  "person:regime:jin:前凉:353:张祚": {
+    "death": 355,
+    "evidence": "355 年为部下所杀"
+  },
+  "person:regime:jin:前凉:355:张玄靓": {
+    "death": 363,
+    "evidence": "363 年被叔父张天锡发动政变所杀"
+  },
+  "person:regime:jin:成汉:304:李雄": {
+    "death": 334,
+    "evidence": "334 年卒"
+  },
+  "person:regime:jin:成汉:338:李寿": {
+    "death": 343,
+    "evidence": "343 年卒"
+  },
+  "person:regime:jin:汉赵（前赵）:304:刘渊": {
+    "death": 310,
+    "evidence": "310 年卒"
+  },
+  "person:regime:jin:汉赵（前赵）:310:刘聪": {
+    "death": 318,
+    "evidence": "318 年卒"
+  },
+  "person:regime:jin:汉赵（前赵）:318:刘曜": {
+    "death": 329,
+    "evidence": "329 年与石勒战于洛阳，兵败被俘杀"
+  },
+  "person:regime:jin:后赵:319:石勒": {
+    "death": 333,
+    "evidence": "333 年卒"
+  },
+  "person:regime:jin:后赵:334:石虎": {
+    "death": 349,
+    "evidence": "349 年卒"
+  },
+  "person:regime:jin:后赵:349:石鉴": {
+    "death": 350,
+    "evidence": "350 年被冉闵囚杀"
+  },
+  "person:regime:jin:后赵:350:石祗": {
+    "death": 351,
+    "evidence": "351 年为部下所杀"
+  },
+  "person:regime:jin:前燕:337:慕容皝": {
+    "death": 348,
+    "evidence": "348 年卒"
+  },
+  "person:regime:jin:前燕:348:慕容儁": {
+    "death": 360,
+    "evidence": "360 年卒"
+  },
+  "person:regime:jin:前秦:351:苻健": {
+    "death": 355,
+    "evidence": "355 年卒"
+  },
+  "person:regime:jin:前秦:355:苻生": {
+    "death": 357,
+    "evidence": "357 年被苻坚等发动政变杀死"
+  },
+  "person:regime:jin:前秦:357:苻坚": {
+    "death": 385,
+    "evidence": "385 年被姚苌所杀"
+  },
+  "person:regime:jin:前秦:385:苻丕": {
+    "death": 386,
+    "evidence": "386 年与西燕慕容永交战兵败被杀"
+  },
+  "person:regime:jin:前秦:386:苻登": {
+    "death": 394,
+    "evidence": "394 年被姚兴所杀"
+  },
+  "person:regime:jin:后秦:384:姚苌": {
+    "death": 393,
+    "evidence": "393 年卒"
+  },
+  "person:regime:jin:后秦:394:姚兴": {
+    "death": 416,
+    "evidence": "416 年卒"
+  },
+  "person:regime:jin:后燕:384:慕容垂": {
+    "death": 396,
+    "evidence": "396 年卒"
+  },
+  "person:regime:jin:后燕:398:慕容盛": {
+    "death": 401,
+    "evidence": "401 年被部下段玑等所杀"
+  },
+  "person:regime:jin:后燕:401:慕容熙": {
+    "death": 407,
+    "evidence": "407 年被高云、冯跋攻杀"
+  },
+  "person:regime:jin:西秦:385:乞伏国仁": {
+    "death": 388,
+    "evidence": "388 年卒"
+  },
+  "person:regime:jin:西秦:388:乞伏乾归": {
+    "death": 412,
+    "evidence": "412 年被侄乞伏公府所杀"
+  },
+  "person:regime:jin:西秦:409:乞伏乾归": {
+    "death": 412,
+    "evidence": "412 年被侄乞伏公府所杀"
+  },
+  "person:regime:jin:西秦:412:乞伏炽磐": {
+    "death": 428,
+    "evidence": "428 年卒"
+  },
+  "person:regime:jin:后凉:386:吕光": {
+    "death": 399,
+    "evidence": "399 年卒"
+  },
+  "person:regime:jin:后凉:399:吕纂": {
+    "death": 401,
+    "evidence": "401 年被吕隆、吕超所杀"
+  },
+  "person:regime:jin:南凉:397:秃发乌孤": {
+    "death": 399,
+    "evidence": "399 年卒"
+  },
+  "person:regime:jin:南凉:399:秃发利鹿孤": {
+    "death": 402,
+    "evidence": "402 年卒"
+  },
+  "person:regime:jin:北凉:397:段业": {
+    "death": 401,
+    "evidence": "401 年为沮渠蒙逊所杀"
+  },
+  "person:regime:jin:北凉:401:沮渠蒙逊": {
+    "death": 433,
+    "evidence": "433 年卒"
+  },
+  "person:regime:jin:南燕:398:慕容德": {
+    "death": 405,
+    "evidence": "405 年卒"
+  },
+  "person:regime:jin:南燕:405:慕容超": {
+    "death": 410,
+    "evidence": "410 年东晋刘裕破广固，被俘送至建康斩首"
+  },
+  "person:regime:jin:西凉:400:李暠": {
+    "death": 417,
+    "evidence": "417 年卒"
+  },
+  "person:regime:jin:西凉:417:李歆": {
+    "death": 420,
+    "evidence": "420 年与北凉交战兵败身死"
+  },
+  "person:regime:jin:西凉:420:李恂": {
+    "death": 421,
+    "evidence": "421 年北凉沮渠蒙逊引水灌城，城破自杀"
+  },
+  "person:regime:jin:夏:407:赫连勃勃": {
+    "death": 425,
+    "evidence": "425 年卒"
+  },
+  "person:regime:jin:北燕:407:高云": {
+    "death": 409,
+    "evidence": "409 年被宠臣离班等所杀"
+  },
+  "person:regime:jin:北燕:409:冯跋": {
+    "death": 430,
+    "evidence": "430 年卒"
+  },
+  "person:regime:wudai:吴:902:杨行密": {
+    "death": 905,
+    "evidence": "905 年卒"
+  },
+  "person:regime:wudai:吴:905:杨渥": {
+    "death": 908,
+    "evidence": "908 年被张颢、徐温发动兵变杀死"
+  },
+  "person:regime:wudai:前蜀:907:王建": {
+    "death": 918,
+    "evidence": "918 年卒"
+  },
+  "person:regime:wudai:吴越:907:钱镠": {
+    "death": 932,
+    "evidence": "932 年卒"
+  },
+  "person:regime:wudai:吴越:932:钱元瓘": {
+    "death": 941,
+    "evidence": "941 年因宫室火灾惊惧而卒"
+  },
+  "person:regime:wudai:吴越:941:钱弘佐": {
+    "death": 947,
+    "evidence": "947 年卒"
+  },
+  "person:regime:wudai:楚:907:马殷": {
+    "death": 930,
+    "evidence": "930 年卒"
+  },
+  "person:regime:wudai:楚:930:马希声": {
+    "death": 932,
+    "evidence": "932 年病卒"
+  },
+  "person:regime:wudai:楚:932:马希范": {
+    "death": 947,
+    "evidence": "947 年卒"
+  },
+  "person:regime:wudai:楚:947:马希广": {
+    "death": 950,
+    "evidence": "950 年被兄马希萼自朗州起兵攻杀"
+  },
+  "person:regime:wudai:闽:909:王审知": {
+    "death": 925,
+    "evidence": "925 年卒"
+  },
+  "person:regime:wudai:闽:925:王延翰": {
+    "death": 926,
+    "evidence": "926 年被弟王延钧攻杀"
+  },
+  "person:regime:wudai:闽:926:王延钧": {
+    "death": 935,
+    "evidence": "935 年被其子王继鹏所杀"
+  },
+  "person:regime:wudai:闽:935:王继鹏": {
+    "death": 939,
+    "evidence": "939 年被部下所杀"
+  },
+  "person:regime:wudai:闽:939:王延羲": {
+    "death": 944,
+    "evidence": "944 年被朱文进、连重遇所杀"
+  },
+  "person:regime:wudai:南汉:917:刘岩": {
+    "death": 942,
+    "evidence": "942 年卒"
+  },
+  "person:regime:wudai:南汉:942:刘玢": {
+    "death": 943,
+    "evidence": "943 年被弟刘晟所杀"
+  },
+  "person:regime:wudai:南汉:943:刘晟": {
+    "death": 958,
+    "evidence": "958 年卒"
+  },
+  "person:regime:wudai:南平（荆南）:924:高季兴": {
+    "death": 929,
+    "evidence": "929 年卒"
+  },
+  "person:regime:wudai:南平（荆南）:929:高从诲": {
+    "death": 948,
+    "evidence": "948 年卒"
+  },
+  "person:regime:wudai:南平（荆南）:948:高保融": {
+    "death": 960,
+    "evidence": "960 年卒"
+  },
+  "person:regime:wudai:南平（荆南）:960:高保勖": {
+    "death": 962,
+    "evidence": "962 年卒"
+  },
+  "person:regime:wudai:南唐:937:李昪": {
+    "death": 943,
+    "evidence": "943 年因服丹卒"
+  },
+  "person:regime:wudai:南唐:943:李璟": {
+    "death": 961,
+    "evidence": "961 年卒"
+  },
+  "person:regime:wudai:北汉:954:刘承钧": {
+    "death": 968,
+    "evidence": "968 年卒"
+  },
+  "person:polity:liao:916:耶律阿保机": {
+    "ref": "辽朝君主列表",
+    "birth": 872,
+    "death": 926
+  },
+  "person:polity:liao:927:耶律德光": {
+    "ref": "辽朝君主列表",
+    "birth": 902,
+    "death": 947
+  },
+  "person:polity:liao:947:耶律阮": {
+    "ref": "辽朝君主列表",
+    "birth": 919,
+    "death": 951
+  },
+  "person:polity:liao:951:耶律璟": {
+    "ref": "辽朝君主列表",
+    "birth": 931,
+    "death": 969
+  },
+  "person:polity:liao:969:耶律贤": {
+    "ref": "辽朝君主列表",
+    "birth": 948,
+    "death": 982
+  },
+  "person:polity:liao:982:耶律隆绪": {
+    "ref": "辽朝君主列表",
+    "birth": 971,
+    "death": 1031
+  },
+  "person:polity:liao:1031:耶律宗真": {
+    "ref": "辽朝君主列表",
+    "birth": 1016,
+    "death": 1055
+  },
+  "person:polity:liao:1055:耶律洪基": {
+    "ref": "辽朝君主列表",
+    "birth": 1032,
+    "death": 1101
+  },
+  "person:polity:liao:1101:耶律延禧": {
+    "ref": "辽朝君主列表",
+    "birth": 1075,
+    "death": 1128,
+    "alternateDeath": 1156,
+    "note": "卒年有异说，享年未作推算。"
+  },
+  "person:polity:jurchen:1115:完颜阿骨打": {
+    "ref": "金朝君主列表",
+    "birth": 1068,
+    "death": 1123
+  },
+  "person:polity:jurchen:1123:完颜晟": {
+    "ref": "金朝君主列表",
+    "birth": 1075,
+    "death": 1135
+  },
+  "person:polity:jurchen:1135:完颜亶": {
+    "ref": "金朝君主列表",
+    "birth": 1119,
+    "death": 1150
+  },
+  "person:polity:jurchen:1149:完颜亮": {
+    "ref": "金朝君主列表",
+    "birth": 1122,
+    "death": 1161
+  },
+  "person:polity:jurchen:1161:完颜雍": {
+    "ref": "金朝君主列表",
+    "birth": 1123,
+    "death": 1189
+  },
+  "person:polity:jurchen:1189:完颜璟": {
+    "ref": "金朝君主列表",
+    "birth": 1168,
+    "death": 1208
+  },
+  "person:polity:jurchen:1208:完颜永济": {
+    "ref": "金朝君主列表",
+    "birth": 1168,
+    "death": 1213
+  },
+  "person:polity:jurchen:1213:完颜珣": {
+    "ref": "金朝君主列表",
+    "birth": 1163,
+    "death": 1223
+  },
+  "person:polity:jurchen:1223:完颜守绪": {
+    "ref": "金朝君主列表",
+    "birth": 1198,
+    "death": 1234
+  },
+  "person:polity:xixia:1038:李元昊": {
+    "ref": "西夏君主列表",
+    "birth": 1003,
+    "death": 1048
+  },
+  "person:polity:xixia:1048:李谅祚": {
+    "ref": "西夏君主列表",
+    "birth": 1047,
+    "death": 1067
+  },
+  "person:polity:xixia:1067:李秉常": {
+    "ref": "西夏君主列表",
+    "birth": 1061,
+    "death": 1086
+  },
+  "person:polity:xixia:1086:李乾顺": {
+    "ref": "西夏君主列表",
+    "birth": 1083,
+    "death": 1139
+  },
+  "person:polity:xixia:1139:李仁孝": {
+    "ref": "西夏君主列表",
+    "birth": 1124,
+    "death": 1193
+  },
+  "person:polity:xixia:1193:李纯祐": {
+    "ref": "西夏君主列表",
+    "birth": 1177,
+    "death": 1206
+  },
+  "person:polity:xixia:1206:李安全": {
+    "ref": "西夏君主列表",
+    "birth": 1170,
+    "death": 1211
+  },
+  "person:polity:xixia:1211:李遵顼": {
+    "ref": "西夏君主列表",
+    "birth": 1163,
+    "death": 1226
+  },
+  "person:polity:xixia:1223:李德旺": {
+    "ref": "西夏君主列表",
+    "birth": 1181,
+    "death": 1226
+  },
+  "person:polity:xixia:1226:李睍": {
+    "ref": "西夏君主列表",
+    "death": 1227
+  },
+  "person:regime:wudai:南唐:961:李煜": {
+    "death": 978,
+    "evidence": "978 年被赐死"
+  }
+}

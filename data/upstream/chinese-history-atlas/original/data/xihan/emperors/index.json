@@ -1,0 +1,222 @@
+{
+ "meta": {
+  "title": "西汉帝王索引",
+  "description": "自高祖称帝至孺子婴废，共十二帝（不含吕后称制）",
+  "lineages": {
+      "hanwest": "西汉"
+    },
+    "note": "西汉十二帝（前202-8），都长安，故称西京；与东汉同出汉室，中间隔新莽十五年，故列为汉之西京段。",
+    "updated": "2026-11-21"
+ },
+ "emperors": [
+  {
+   "id": "xihan-emp-gaozu",
+   "lineage": "hanwest",
+    "name": "刘邦",
+   "templeName": "高祖",
+   "eraName": [
+    "高祖"
+   ],
+   "reign": {
+    "start": "-202",
+    "end": "-195"
+   },
+   "file": "gaozu.json",
+   "portrait": "xihan-gaozu.jpg"
+  },
+  {
+   "id": "xihan-emp-huidi",
+   "lineage": "hanwest",
+    "name": "刘盈",
+   "templeName": "惠帝",
+   "eraName": [
+    "惠帝"
+   ],
+   "reign": {
+    "start": "-195",
+    "end": "-188"
+   },
+   "file": "huidi.json",
+   "portrait": "xihan-huidi.jpg"
+  },
+  {
+   "id": "xihan-emp-wendi",
+   "lineage": "hanwest",
+    "name": "刘恒",
+   "templeName": "文帝",
+   "eraName": [
+    "文帝"
+   ],
+   "reign": {
+    "start": "-180",
+    "end": "-157"
+   },
+   "file": "wendi.json",
+   "portrait": "xihan-wendi.jpg"
+  },
+  {
+   "id": "xihan-emp-jingdi",
+   "lineage": "hanwest",
+    "name": "刘启",
+   "templeName": "景帝",
+   "eraName": [
+    "景帝"
+   ],
+   "reign": {
+    "start": "-157",
+    "end": "-141"
+   },
+   "file": "jingdi.json",
+   "portrait": "xihan-jingdi.jpg"
+  },
+  {
+   "id": "xihan-emp-wudi",
+   "lineage": "hanwest",
+    "name": "刘彻",
+   "templeName": "武帝",
+   "eraName": [
+    "建元",
+    "元光",
+    "元朔",
+    "元狩",
+    "元鼎",
+    "元封",
+    "太初",
+    "天汉",
+    "太始",
+    "征和",
+    "后元"
+   ],
+   "reign": {
+    "start": "-141",
+    "end": "-87"
+   },
+   "file": "wudi.json",
+   "portrait": "xihan-wudi.jpg"
+  },
+  {
+   "id": "xihan-emp-zhaodi",
+   "lineage": "hanwest",
+    "name": "刘弗陵",
+   "templeName": "昭帝",
+   "eraName": [
+    "始元",
+    "元凤",
+    "元平"
+   ],
+   "reign": {
+    "start": "-87",
+    "end": "-74"
+   },
+   "file": "zhaodi.json",
+   "portrait": "xihan-zhaodi.jpg"
+  },
+  {
+   "id": "xihan-emp-xuandi",
+   "lineage": "hanwest",
+    "name": "刘询",
+   "templeName": "宣帝",
+   "eraName": [
+    "本始",
+    "地节",
+    "元康",
+    "神爵",
+    "五凤",
+    "甘露",
+    "黄龙"
+   ],
+   "reign": {
+    "start": "-74",
+    "end": "-49"
+   },
+   "file": "xuandi.json",
+   "portrait": "xihan-xuandi.jpg"
+  },
+  {
+   "id": "xihan-emp-yuandi",
+   "lineage": "hanwest",
+    "name": "刘奭",
+   "templeName": "元帝",
+   "eraName": [
+    "初元",
+    "永光",
+    "建昭",
+    "竟宁"
+   ],
+   "reign": {
+    "start": "-49",
+    "end": "-33"
+   },
+   "file": "yuandi.json",
+   "portrait": "xihan-yuandi.jpg"
+  },
+  {
+   "id": "xihan-emp-chengdi",
+   "lineage": "hanwest",
+    "name": "刘骜",
+   "templeName": "成帝",
+   "eraName": [
+    "建始",
+    "河平",
+    "阳朔",
+    "鸿嘉",
+    "永始",
+    "元延",
+    "绥和"
+   ],
+   "reign": {
+    "start": "-33",
+    "end": "-7"
+   },
+   "file": "chengdi.json",
+   "portrait": "xihan-chengdi.jpg"
+  },
+  {
+   "id": "xihan-emp-aidi",
+   "lineage": "hanwest",
+    "name": "刘欣",
+   "templeName": "哀帝",
+   "eraName": [
+    "建平",
+    "元寿"
+   ],
+   "reign": {
+    "start": "-7",
+    "end": "-1"
+   },
+   "file": "aidi.json",
+   "portrait": "xihan-aidi.jpg"
+  },
+  {
+   "id": "xihan-emp-pingdi",
+   "lineage": "hanwest",
+    "name": "刘衎",
+   "templeName": "平帝",
+   "eraName": [
+    "元始"
+   ],
+   "reign": {
+    "start": "-1",
+    "end": "5"
+   },
+   "file": "pingdi.json",
+   "portrait": "xihan-pingdi.jpg"
+  },
+  {
+   "id": "xihan-emp-ruzi",
+   "lineage": "hanwest",
+    "name": "刘婴",
+   "templeName": "孺子婴",
+   "eraName": [
+    "居摄",
+    "初始"
+   ],
+   "reign": {
+    "start": "6",
+    "end": "8"
+   },
+   "file": "ruzi.json",
+   "portrait": "xihan-ruzi.jpg"
+  }
+ ]
+}

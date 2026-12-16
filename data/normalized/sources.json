@@ -1,0 +1,578 @@
+[
+  {
+    "id": "source:mingshi",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/0",
+    "sourceId": "mingshi",
+    "raw": {
+      "id": "mingshi",
+      "title": "《明史》",
+      "type": "正史",
+      "tier": 1,
+      "note": "张廷玉等撰，清乾隆年间成书。内容层皇帝本纪、列传的主要依据。"
+    },
+    "title": "《明史》",
+    "description": "张廷玉等撰，清乾隆年间成书。内容层皇帝本纪、列传的主要依据。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:mingshilu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/1",
+    "sourceId": "mingshilu",
+    "raw": {
+      "id": "mingshilu",
+      "title": "《明实录》",
+      "type": "官修实录",
+      "tier": 1,
+      "note": "明代官修编年体实录，记各朝皇帝一朝史事，含诏令、奏疏、事件。"
+    },
+    "title": "《明实录》",
+    "description": "明代官修编年体实录，记各朝皇帝一朝史事，含诏令、奏疏、事件。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:mingshishuo",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/2",
+    "sourceId": "mingshishuo",
+    "raw": {
+      "id": "mingshishuo",
+      "title": "《明史讲义》",
+      "type": "学术专著",
+      "tier": 2,
+      "note": "孟森著。近代明史研究代表作，对制度与帝系有清晰梳理。"
+    },
+    "title": "《明史讲义》",
+    "description": "孟森著。近代明史研究代表作，对制度与帝系有清晰梳理。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zhongguotongshi",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/3",
+    "sourceId": "zhongguotongshi",
+    "raw": {
+      "id": "zhongguotongshi",
+      "title": "《中国通史》",
+      "type": "学术专著",
+      "tier": 2,
+      "note": "白寿彝主编。明代卷用于交叉验证制度与人物评价。"
+    },
+    "title": "《中国通史》",
+    "description": "白寿彝主编。明代卷用于交叉验证制度与人物评价。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:mingshiqinliang",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/4",
+    "sourceId": "mingshiqinliang",
+    "raw": {
+      "id": "mingshiqinliang",
+      "title": "《明朝那些事儿》",
+      "type": "科普读物",
+      "tier": 2,
+      "note": "当年明月著。语言通俗、流传最广，但属个人叙事，需与一级出处交叉验证。"
+    },
+    "title": "《明朝那些事儿》",
+    "description": "当年明月著。语言通俗、流传最广，但属个人叙事，需与一级出处交叉验证。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:mingdaihuangdi",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/5",
+    "sourceId": "mingdaihuangdi",
+    "raw": {
+      "id": "mingdaihuangdi",
+      "title": "《明代皇帝传》",
+      "type": "科普读物",
+      "tier": 2,
+      "note": "面向大众的十六帝传记合集，用于整理基础生平线。"
+    },
+    "title": "《明代皇帝传》",
+    "description": "面向大众的十六帝传记合集，用于整理基础生平线。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:baike",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/6",
+    "sourceId": "baike",
+    "raw": {
+      "id": "baike",
+      "title": "百度百科（历史词条）",
+      "type": "网络科普",
+      "tier": 3,
+      "note": "仅用于快速交叉验证年份、人名，不作独立依据。"
+    },
+    "title": "百度百科（历史词条）",
+    "description": "仅用于快速交叉验证年份、人名，不作独立依据。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zhongguoditu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/7",
+    "sourceId": "zhongguoditu",
+    "raw": {
+      "id": "zhongguoditu",
+      "title": "《中国历史地图集》",
+      "type": "工具书",
+      "tier": 2,
+      "note": "谭其骧主编。古今地名对照、疆域范围的主要依据。"
+    },
+    "title": "《中国历史地图集》",
+    "description": "谭其骧主编。古今地名对照、疆域范围的主要依据。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:mingtaizu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/8",
+    "sourceId": "mingtaizu",
+    "raw": {
+      "id": "mingtaizu",
+      "title": "《朱元璋传》",
+      "type": "学术专著",
+      "tier": 2,
+      "note": "吴晗著。太祖一朝制度与生平研究，用于太祖条目。"
+    },
+    "title": "《朱元璋传》",
+    "description": "吴晗著。太祖一朝制度与生平研究，用于太祖条目。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zhuanshu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/9",
+    "sourceId": "zhuanshu",
+    "raw": {
+      "id": "zhuanshu",
+      "title": "《永乐皇帝大传》",
+      "type": "学术专著",
+      "tier": 2,
+      "note": "商传著。成祖一朝专传，用于永乐条目。"
+    },
+    "title": "《永乐皇帝大传》",
+    "description": "商传著。成祖一朝专传，用于永乐条目。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:xiaozongji",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/10",
+    "sourceId": "xiaozongji",
+    "raw": {
+      "id": "xiaozongji",
+      "title": "《明孝宗实录》",
+      "type": "官修实录",
+      "tier": 1,
+      "note": "孝宗一朝实录，用于弘治条目。"
+    },
+    "title": "《明孝宗实录》",
+    "description": "孝宗一朝实录，用于弘治条目。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zhangjuzheng",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/11",
+    "sourceId": "zhangjuzheng",
+    "raw": {
+      "id": "zhangjuzheng",
+      "title": "《张居正大传》",
+      "type": "学术专著",
+      "tier": 2,
+      "note": "朱东润著。神宗前期的实际决策者张居正研究，用于万历条目。"
+    },
+    "title": "《张居正大传》",
+    "description": "朱东润著。神宗前期的实际决策者张居正研究，用于万历条目。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:wanli",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/12",
+    "sourceId": "wanli",
+    "raw": {
+      "id": "wanli",
+      "title": "《万历十五年》",
+      "type": "学术专著",
+      "tier": 2,
+      "note": "黄仁宇著。以万历十五年切入明代政治结构，用于万历条目。"
+    },
+    "title": "《万历十五年》",
+    "description": "黄仁宇著。以万历十五年切入明代政治结构，用于万历条目。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:chongzhen",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/13",
+    "sourceId": "chongzhen",
+    "raw": {
+      "id": "chongzhen",
+      "title": "《崇祯皇帝传》",
+      "type": "科普读物",
+      "tier": 2,
+      "note": "樊树志著。明亡前夜的决策困境，用于崇祯条目。"
+    },
+    "title": "《崇祯皇帝传》",
+    "description": "樊树志著。明亡前夜的决策困境，用于崇祯条目。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:suishu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/14",
+    "sourceId": "suishu",
+    "raw": {
+      "id": "suishu",
+      "title": "《隋书》",
+      "type": "正史",
+      "tier": 1,
+      "note": "魏徵等撰，唐初官修。帝纪、列传与志的主要依据。"
+    },
+    "title": "《隋书》",
+    "description": "魏徵等撰，唐初官修。帝纪、列传与志的主要依据。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zitongjian",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/15",
+    "sourceId": "zitongjian",
+    "raw": {
+      "id": "zitongjian",
+      "title": "《资治通鉴》",
+      "type": "编年正史",
+      "tier": 1,
+      "note": "司马光主编。隋纪部分与《隋书》互证，记开皇、仁寿、大业间大事系年。"
+    },
+    "title": "《资治通鉴》",
+    "description": "司马光主编。隋纪部分与《隋书》互证，记开皇、仁寿、大业间大事系年。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:beishi",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/16",
+    "sourceId": "beishi",
+    "raw": {
+      "id": "beishi",
+      "title": "《北史》",
+      "type": "正史",
+      "tier": 1,
+      "note": "李延寿撰。合并魏齐周隋四朝史事，可补《隋书》列传细节。"
+    },
+    "title": "《北史》",
+    "description": "李延寿撰。合并魏齐周隋四朝史事，可补《隋书》列传细节。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:jiutangshu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/17",
+    "sourceId": "jiutangshu",
+    "raw": {
+      "id": "jiutangshu",
+      "title": "《旧唐书》",
+      "type": "正史",
+      "tier": 1,
+      "note": "刘昫等撰。贞观史臣对隋末唐初史事的追记，含王世充、李渊所立傀儡帝的记载。"
+    },
+    "title": "《旧唐书》",
+    "description": "刘昫等撰。贞观史臣对隋末唐初史事的追记，含王世充、李渊所立傀儡帝的记载。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:xintangshu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/18",
+    "sourceId": "xintangshu",
+    "raw": {
+      "id": "xintangshu",
+      "title": "《新唐书》",
+      "type": "正史",
+      "tier": 1,
+      "note": "欧阳修等撰。对隋末唐初史实有考异与补正。"
+    },
+    "title": "《新唐书》",
+    "description": "欧阳修等撰。对隋末唐初史实有考异与补正。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:shitong",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/19",
+    "sourceId": "shitong",
+    "raw": {
+      "id": "shitong",
+      "title": "《史通》",
+      "type": "史评",
+      "tier": 2,
+      "note": "刘知几著。唐初史家对官修史书立场、笔法的反思，用于辨析《隋书》立场。"
+    },
+    "title": "《史通》",
+    "description": "刘知几著。唐初史家对官修史书立场、笔法的反思，用于辨析《隋书》立场。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:sanguozhi",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/20",
+    "sourceId": "sanguozhi",
+    "raw": {
+      "id": "sanguozhi",
+      "title": "《三国志》",
+      "type": "正史",
+      "tier": 1,
+      "note": "陈寿撰，分魏书、蜀书、吴书三志，三国帝王纪传与诏令的第一手依据。"
+    },
+    "title": "《三国志》",
+    "description": "陈寿撰，分魏书、蜀书、吴书三志，三国帝王纪传与诏令的第一手依据。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:peizhu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/21",
+    "sourceId": "peizhu",
+    "raw": {
+      "id": "peizhu",
+      "title": "《三国志》裴松之注",
+      "type": "注疏",
+      "tier": 1,
+      "note": "裴松之奉宋文帝命作注，引汉末魏晋佚史二百余种，补陈寿所略，帝纪细节多赖此存。"
+    },
+    "title": "《三国志》裴松之注",
+    "description": "裴松之奉宋文帝命作注，引汉末魏晋佚史二百余种，补陈寿所略，帝纪细节多赖此存。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:houhanshu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/22",
+    "sourceId": "houhanshu",
+    "raw": {
+      "id": "houhanshu",
+      "title": "《后汉书》",
+      "type": "正史",
+      "tier": 1,
+      "note": "范晔撰。记汉末献帝一朝事，为三国人物在称帝之前的经历提供对照。"
+    },
+    "title": "《后汉书》",
+    "description": "范晔撰。记汉末献帝一朝事，为三国人物在称帝之前的经历提供对照。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:jinshu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/23",
+    "sourceId": "jinshu",
+    "raw": {
+      "id": "jinshu",
+      "title": "《晋书》",
+      "type": "正史",
+      "tier": 1,
+      "note": "房玄龄等撰。记魏晋禅代与灭蜀、平吴的经过，是曹奂、刘禅、孙皓结局的依据。"
+    },
+    "title": "《晋书》",
+    "description": "房玄龄等撰。记魏晋禅代与灭蜀、平吴的经过，是曹奂、刘禅、孙皓结局的依据。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:shiji",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/24",
+    "sourceId": "shiji",
+    "raw": {
+      "id": "shiji",
+      "title": "《史记》",
+      "type": "正史",
+      "tier": 1,
+      "note": "司马迁撰。《夏本纪》《殷本纪》《周本纪》为三代叙事的主干，秦汉以下各朝亦为本站主要依据。"
+    },
+    "title": "《史记》",
+    "description": "司马迁撰。《夏本纪》《殷本纪》《周本纪》为三代叙事的主干，秦汉以下各朝亦为本站主要依据。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zhushu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/25",
+    "sourceId": "zhushu",
+    "raw": {
+      "id": "zhushu",
+      "title": "《竹书纪年》",
+      "type": "古本编年",
+      "tier": 1,
+      "note": "战国魏墓所出编年史，今存辑本。所记三代事与《史记》多有冲突（如「益干启位」「太甲杀伊尹」），是校勘三代史事的关键异文。"
+    },
+    "title": "《竹书纪年》",
+    "description": "战国魏墓所出编年史，今存辑本。所记三代事与《史记》多有冲突（如「益干启位」「太甲杀伊尹」），是校勘三代史事的关键异文。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zuozhuan",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/26",
+    "sourceId": "zuozhuan",
+    "raw": {
+      "id": "zuozhuan",
+      "title": "《左传》",
+      "type": "经传",
+      "tier": 1,
+      "note": "春秋编年史，保存大量三代旧闻（太康失国、少康中兴、孔甲豢龙等），是夏史最系统的先秦叙述来源。"
+    },
+    "title": "《左传》",
+    "description": "春秋编年史，保存大量三代旧闻（太康失国、少康中兴、孔甲豢龙等），是夏史最系统的先秦叙述来源。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:shangshu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/27",
+    "sourceId": "shangshu",
+    "raw": {
+      "id": "shangshu",
+      "title": "《尚书》",
+      "type": "经书",
+      "tier": 1,
+      "note": "含《禹贡》《甘誓》《汤誓》《胤征》等篇；其中若干篇属伪古文，引用时已注明真伪争议。"
+    },
+    "title": "《尚书》",
+    "description": "含《禹贡》《甘誓》《汤誓》《胤征》等篇；其中若干篇属伪古文，引用时已注明真伪争议。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:guoyu",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/28",
+    "sourceId": "guoyu",
+    "raw": {
+      "id": "guoyu",
+      "title": "《国语》",
+      "type": "国别史",
+      "tier": 2,
+      "note": "记周、鲁、齐、晋、郑、楚、吴、越八国之事，多存三代旧闻与制度传说。"
+    },
+    "title": "《国语》",
+    "description": "记周、鲁、齐、晋、郑、楚、吴、越八国之事，多存三代旧闻与制度传说。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:duandai",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/29",
+    "sourceId": "duandai",
+    "raw": {
+      "id": "duandai",
+      "title": "《夏商周断代工程1996—2000年阶段成果报告》",
+      "type": "现代研究",
+      "tier": 1,
+      "note": "夏代约前2070—前1600、商代约前1600—前1046、西周约前1046—前771的推定依据；仅供年代框架，不作精确纪年。"
+    },
+    "title": "《夏商周断代工程1996—2000年阶段成果报告》",
+    "description": "夏代约前2070—前1600、商代约前1600—前1046、西周约前1046—前771的推定依据；仅供年代框架，不作精确纪年。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:erlitou",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/30",
+    "sourceId": "erlitou",
+    "raw": {
+      "id": "erlitou",
+      "title": "《二里头（1999—2006）》考古报告",
+      "type": "考古报告",
+      "tier": 1,
+      "note": "二里头遗址宫城、铸铜作坊与祭祀遗存的正式报告，是讨论「夏都斟鄩」的核心材料。"
+    },
+    "title": "《二里头（1999—2006）》考古报告",
+    "description": "二里头遗址宫城、铸铜作坊与祭祀遗存的正式报告，是讨论「夏都斟鄩」的核心材料。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:jiaguwen",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/31",
+    "sourceId": "jiaguwen",
+    "raw": {
+      "id": "jiaguwen",
+      "title": "《甲骨文合集》及殷墟卜辞",
+      "type": "出土文献",
+      "tier": 1,
+      "note": "商代王室占卜记录，政治、军事、祭祀、历法的一手材料。"
+    },
+    "title": "《甲骨文合集》及殷墟卜辞",
+    "description": "商代王室占卜记录，政治、军事、祭祀、历法的一手材料。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:shijing",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/32",
+    "sourceId": "shijing",
+    "raw": {
+      "id": "shijing",
+      "title": "《诗经》",
+      "type": "经书",
+      "tier": 1,
+      "note": "我国最早的诗歌总集，收西周至春秋中叶诗三百零五篇。「雅」「颂」多涉周室祭祀与征伐，「国风」存各国之俗，是西周春秋史料的重要补充。"
+    },
+    "title": "《诗经》",
+    "description": "我国最早的诗歌总集，收西周至春秋中叶诗三百零五篇。「雅」「颂」多涉周室祭祀与征伐，「国风」存各国之俗，是西周春秋史料的重要补充。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:liji",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/33",
+    "sourceId": "liji",
+    "raw": {
+      "id": "liji",
+      "title": "《礼记》",
+      "type": "经书",
+      "tier": 1,
+      "note": "汉戴圣辑录的先秦礼学文献，含《王制》《檀弓》《明堂位》等篇。所记礼制可与《周礼》《仪礼》互证，但成书较晚，制度细节需谨慎使用。"
+    },
+    "title": "《礼记》",
+    "description": "汉戴圣辑录的先秦礼学文献，含《王制》《檀弓》《明堂位》等篇。所记礼制可与《周礼》《仪礼》互证，但成书较晚，制度细节需谨慎使用。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:xunzi",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/34",
+    "sourceId": "xunzi",
+    "raw": {
+      "id": "xunzi",
+      "title": "《荀子》",
+      "type": "诸子",
+      "tier": 1,
+      "note": "战国荀况撰。《儒效》《议兵》《非十二子》等篇保存了对周初史事与诸子学说的系统评述，是「周公摄政」等问题的关键旁证。"
+    },
+    "title": "《荀子》",
+    "description": "战国荀况撰。《儒效》《议兵》《非十二子》等篇保存了对周初史事与诸子学说的系统评述，是「周公摄政」等问题的关键旁证。",
+    "sourceIds": []
+  },
+  {
+    "id": "source:zhanguoce",
+    "scope": "shared",
+    "origin": "data/sources/sources.json#/sources/35",
+    "sourceId": "zhanguoce",
+    "raw": {
+      "id": "zhanguoce",
+      "title": "《战国策》",
+      "type": "国别史",
+      "tier": 1,
+      "note": "西汉刘向辑录的战国纵横家言，按东周、秦、齐、楚、赵、魏、韩、燕、宋卫、中山分国。记策士游说与列国军政，文辞多夸饰，史事需与《史记》互校。"
+    },
+    "title": "《战国策》",
+    "description": "西汉刘向辑录的战国纵横家言，按东周、秦、齐、楚、赵、魏、韩、燕、宋卫、中山分国。记策士游说与列国军政，文辞多夸饰，史事需与《史记》互校。",
+    "sourceIds": []
+  }
+]

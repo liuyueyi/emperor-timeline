@@ -1,0 +1,57 @@
+{
+  "source": "https://atlas.dezhonger.com/china/tang/",
+  "checked": "2026-12-15",
+  "records": {
+    "person:tang-emp-gaozu": {
+      "deathYear": 635
+    },
+    "person:tang-emp-wu": {
+      "deathYear": 705,
+      "source": "data/tang/emperors/wuzeitian.json · 神龙政变"
+    },
+    "person:tang-emp-zhongzong": {
+      "deathYear": 710
+    },
+    "person:tang-emp-ruizong": {
+      "deathYear": 716
+    },
+    "person:tang-emp-xianzong": {
+      "deathYear": 820
+    },
+    "person:local-tang-shang": {
+      "birthYear": 695,
+      "deathYear": 714,
+      "alternateBirth": 698,
+      "alternateSource": "https://ctext.org/datawiki.pl?if=gb&remap=gb&res=916296"
+    },
+    "person:local-tang-shun": {
+      "birthYear": 761,
+      "deathYear": 806
+    },
+    "person:local-tang-mu": {
+      "birthYear": 795,
+      "deathYear": 824
+    },
+    "person:local-tang-jing": {
+      "birthYear": 809,
+      "deathYear": 827,
+      "note": "在位年表按唐历记至826年，卒年按公历记为827年。"
+    },
+    "person:local-tang-wen": {
+      "birthYear": 809,
+      "deathYear": 840
+    },
+    "person:local-tang-yi": {
+      "birthYear": 833,
+      "deathYear": 873
+    },
+    "person:local-tang-zhao": {
+      "birthYear": 867,
+      "deathYear": 904
+    },
+    "person:local-tang-ai": {
+      "birthYear": 892,
+      "deathYear": 908
+    }
+  }
+}

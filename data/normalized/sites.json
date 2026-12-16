@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "site:ming-emperor-taizu:0",
+    "scope": "ming",
+    "origin": "data/emperors/taizu.json#/places/0",
+    "raw": {
+      "name": "濠州钟离",
+      "modernName": "安徽凤阳",
+      "note": "朱元璋的出生地。",
+      "lat": 32.87,
+      "lng": 117.56
+    },
+    "title": "濠州钟离",
+    "description": "朱元璋的出生地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "濠州钟离",
+    "modernName": "安徽凤阳",
+    "latitude": 32.87,
+    "longitude": 117.56
+  },
+  {
+    "id": "site:ming-emperor-taizu:1",
+    "scope": "ming",
+    "origin": "data/emperors/taizu.json#/places/1",
+    "raw": {
+      "name": "应天府",
+      "modernName": "南京",
+      "note": "明朝开国首都，朱元璋在这里登基。",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "title": "应天府",
+    "description": "明朝开国首都，朱元璋在这里登基。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "应天府",
+    "modernName": "南京",
+    "latitude": 32.06,
+    "longitude": 118.8
+  },
+  {
+    "id": "site:ming-emperor-taizu:2",
+    "scope": "ming",
+    "origin": "data/emperors/taizu.json#/places/2",
+    "raw": {
+      "name": "大都",
+      "modernName": "北京",
+      "note": "元朝首都，1368年被明军攻占，后改名北平（今北京）。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "大都",
+    "description": "元朝首都，1368年被明军攻占，后改名北平（今北京）。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "大都",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-huidi:0",
+    "scope": "ming",
+    "origin": "data/emperors/huidi.json#/places/0",
+    "raw": {
+      "name": "应天府",
+      "modernName": "南京",
+      "note": "建文帝即位和被攻破的首都。",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "title": "应天府",
+    "description": "建文帝即位和被攻破的首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "应天府",
+    "modernName": "南京",
+    "latitude": 32.06,
+    "longitude": 118.8
+  },
+  {
+    "id": "site:ming-emperor-chengzu:0",
+    "scope": "ming",
+    "origin": "data/emperors/yongle.json#/places/0",
+    "raw": {
+      "name": "应天府",
+      "modernName": "南京",
+      "note": "明初首都，朱棣出生和即位的地方。",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "title": "应天府",
+    "description": "明初首都，朱棣出生和即位的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "应天府",
+    "modernName": "南京",
+    "latitude": 32.06,
+    "longitude": 118.8
+  },
+  {
+    "id": "site:ming-emperor-chengzu:1",
+    "scope": "ming",
+    "origin": "data/emperors/yongle.json#/places/1",
+    "raw": {
+      "name": "北平",
+      "modernName": "北京",
+      "note": "燕王封地，后来成为明朝新首都。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北平",
+    "description": "燕王封地，后来成为明朝新首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北平",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-chengzu:2",
+    "scope": "ming",
+    "origin": "data/emperors/yongle.json#/places/2",
+    "raw": {
+      "name": "榆木川",
+      "modernName": "内蒙古自治区多伦县一带",
+      "note": "朱棣最后一次北征回程途中驾崩的地方。",
+      "lat": 42.2,
+      "lng": 116.48
+    },
+    "title": "榆木川",
+    "description": "朱棣最后一次北征回程途中驾崩的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "榆木川",
+    "modernName": "内蒙古自治区多伦县一带",
+    "latitude": 42.2,
+    "longitude": 116.48
+  },
+  {
+    "id": "site:ming-emperor-chengzu:3",
+    "scope": "ming",
+    "origin": "data/emperors/yongle.json#/places/3",
+    "raw": {
+      "name": "紫禁城",
+      "modernName": "北京故宫",
+      "note": "朱棣迁都北京后居住的皇宫。",
+      "lat": 39.91,
+      "lng": 116.4
+    },
+    "title": "紫禁城",
+    "description": "朱棣迁都北京后居住的皇宫。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "紫禁城",
+    "modernName": "北京故宫",
+    "latitude": 39.91,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-renzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/renzong.json#/places/0",
+    "raw": {
+      "name": "北平",
+      "modernName": "北京",
+      "note": "他出生和当燕王世子时生活的地方。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北平",
+    "description": "他出生和当燕王世子时生活的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北平",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-xuanzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/xuanzong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "宣德朝的首都，他在这里登基理政。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "宣德朝的首都，他在这里登基理政。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-yingzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/yingzong.json#/places/0",
+    "raw": {
+      "name": "土木堡",
+      "modernName": "河北怀来县土木堡一带",
+      "note": "1449年明军惨败、英宗被俘的地方。",
+      "lat": 40.4,
+      "lng": 115.52
+    },
+    "title": "土木堡",
+    "description": "1449年明军惨败、英宗被俘的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "土木堡",
+    "modernName": "河北怀来县土木堡一带",
+    "latitude": 40.4,
+    "longitude": 115.52
+  },
+  {
+    "id": "site:ming-emperor-daizong:0",
+    "scope": "ming",
+    "origin": "data/emperors/daizong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "景泰帝即位和保卫战发生的地方。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "景泰帝即位和保卫战发生的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-daizong:1",
+    "scope": "ming",
+    "origin": "data/emperors/daizong.json#/places/1",
+    "raw": {
+      "name": "南宫",
+      "modernName": "北京（故宫以南）",
+      "note": "软禁太上皇英宗的地方。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "南宫",
+    "description": "软禁太上皇英宗的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "南宫",
+    "modernName": "北京（故宫以南）",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-xianzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/xianzong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "成化朝的首都。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "成化朝的首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-xiaozong:0",
+    "scope": "ming",
+    "origin": "data/emperors/xiaozong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "弘治朝的首都。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "弘治朝的首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-wuzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/wuzong.json#/places/0",
+    "raw": {
+      "name": "豹房",
+      "modernName": "北京（西苑一带）",
+      "note": "武宗长期居住玩乐的地方。",
+      "lat": 39.91,
+      "lng": 116.39
+    },
+    "title": "豹房",
+    "description": "武宗长期居住玩乐的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "豹房",
+    "modernName": "北京（西苑一带）",
+    "latitude": 39.91,
+    "longitude": 116.39
+  },
+  {
+    "id": "site:ming-emperor-wuzong:1",
+    "scope": "ming",
+    "origin": "data/emperors/wuzong.json#/places/1",
+    "raw": {
+      "name": "应州",
+      "modernName": "山西应县",
+      "note": "1517年他亲征大捷的地方。",
+      "lat": 39.55,
+      "lng": 113.19
+    },
+    "title": "应州",
+    "description": "1517年他亲征大捷的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "应州",
+    "modernName": "山西应县",
+    "latitude": 39.55,
+    "longitude": 113.19
+  },
+  {
+    "id": "site:ming-emperor-shizong:0",
+    "scope": "ming",
+    "origin": "data/emperors/shizong.json#/places/0",
+    "raw": {
+      "name": "安陆",
+      "modernName": "湖北钟祥",
+      "note": "嘉靖帝的出生地和就藩地。",
+      "lat": 31.17,
+      "lng": 112.59
+    },
+    "title": "安陆",
+    "description": "嘉靖帝的出生地和就藩地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "安陆",
+    "modernName": "湖北钟祥",
+    "latitude": 31.17,
+    "longitude": 112.59
+  },
+  {
+    "id": "site:ming-emperor-shizong:1",
+    "scope": "ming",
+    "origin": "data/emperors/shizong.json#/places/1",
+    "raw": {
+      "name": "西苑",
+      "modernName": "北京中南海一带",
+      "note": "他晚年修道不上朝时居住的地方。",
+      "lat": 39.91,
+      "lng": 116.38
+    },
+    "title": "西苑",
+    "description": "他晚年修道不上朝时居住的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "西苑",
+    "modernName": "北京中南海一带",
+    "latitude": 39.91,
+    "longitude": 116.38
+  },
+  {
+    "id": "site:ming-emperor-muzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/muzong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "隆庆朝的首都。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "隆庆朝的首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-shenzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/shenzong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "万历朝的首都。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "万历朝的首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-shenzong:1",
+    "scope": "ming",
+    "origin": "data/emperors/shenzong.json#/places/1",
+    "raw": {
+      "name": "定陵",
+      "modernName": "北京昌平十三陵",
+      "note": "万历帝的陵墓，1956年被考古发掘。",
+      "lat": 40.29,
+      "lng": 116.22
+    },
+    "title": "定陵",
+    "description": "万历帝的陵墓，1956年被考古发掘。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "定陵",
+    "modernName": "北京昌平十三陵",
+    "latitude": 40.29,
+    "longitude": 116.22
+  },
+  {
+    "id": "site:ming-emperor-guangzong:0",
+    "scope": "ming",
+    "origin": "data/emperors/guangzong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "泰昌朝的首都。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "泰昌朝的首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-xizong:0",
+    "scope": "ming",
+    "origin": "data/emperors/xizong.json#/places/0",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "天启朝的首都。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "天启朝的首都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-sizong:0",
+    "scope": "ming",
+    "origin": "data/emperors/sizong.json#/places/0",
+    "raw": {
+      "name": "煤山",
+      "modernName": "北京景山",
+      "note": "崇祯帝自缢的地方。",
+      "lat": 39.92,
+      "lng": 116.4
+    },
+    "title": "煤山",
+    "description": "崇祯帝自缢的地方。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "煤山",
+    "modernName": "北京景山",
+    "latitude": 39.92,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:ming-emperor-sizong:1",
+    "scope": "ming",
+    "origin": "data/emperors/sizong.json#/places/1",
+    "raw": {
+      "name": "北京",
+      "modernName": "北京",
+      "note": "明末首都，1644年被李自成攻破。",
+      "lat": 39.9,
+      "lng": 116.4
+    },
+    "title": "北京",
+    "description": "明末首都，1644年被李自成攻破。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:ming",
+    "historicalName": "北京",
+    "modernName": "北京",
+    "latitude": 39.9,
+    "longitude": 116.4
+  },
+  {
+    "id": "site:jin-emp-simayan:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayan.json#/places/0",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "受禅设坛、定都于此，西晋四十余年的政治中心。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "受禅设坛、定都于此，西晋四十余年的政治中心。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:jin-emp-simayan:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayan.json#/places/1",
+    "raw": {
+      "name": "温县",
+      "modernName": "河南温县",
+      "note": "司马氏故里，河内世族的根基所在。",
+      "lat": 34.94,
+      "lng": 113.08
+    },
+    "title": "温县",
+    "description": "司马氏故里，河内世族的根基所在。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "温县",
+    "modernName": "河南温县",
+    "latitude": 34.94,
+    "longitude": 113.08
+  },
+  {
+    "id": "site:jin-emp-simayan:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayan.json#/places/2",
+    "raw": {
+      "name": "襄阳",
+      "modernName": "湖北襄阳",
+      "note": "羊祜、杜预镇守十年，伐吴方略在此成形。",
+      "lat": 32.01,
+      "lng": 112.12
+    },
+    "title": "襄阳",
+    "description": "羊祜、杜预镇守十年，伐吴方略在此成形。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "襄阳",
+    "modernName": "湖北襄阳",
+    "latitude": 32.01,
+    "longitude": 112.12
+  },
+  {
+    "id": "site:jin-emp-simayan:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayan.json#/places/3",
+    "raw": {
+      "name": "建业",
+      "modernName": "江苏南京",
+      "note": "280 年王濬楼船至此，孙皓出降。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建业",
+    "description": "280 年王濬楼船至此，孙皓出降。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建业",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simayan:4",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayan.json#/places/4",
+    "raw": {
+      "name": "成都",
+      "modernName": "四川成都",
+      "note": "王濬在此造楼船、练水师，为顺流灭吴之本。",
+      "lat": 30.57,
+      "lng": 104.07
+    },
+    "title": "成都",
+    "description": "王濬在此造楼船、练水师，为顺流灭吴之本。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "成都",
+    "modernName": "四川成都",
+    "latitude": 30.57,
+    "longitude": 104.07
+  },
+  {
+    "id": "site:jin-emp-simazhong:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simazhong.json#/places/0",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "八王之乱的主战场，宫城反复被诸王军队攻入。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "八王之乱的主战场，宫城反复被诸王军队攻入。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:jin-emp-simazhong:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simazhong.json#/places/1",
+    "raw": {
+      "name": "金墉城",
+      "modernName": "河南洛阳东北",
+      "note": "魏晋专门幽禁废帝后妃的小城，贾后、惠帝都曾被囚于此。",
+      "lat": 34.72,
+      "lng": 112.52
+    },
+    "title": "金墉城",
+    "description": "魏晋专门幽禁废帝后妃的小城，贾后、惠帝都曾被囚于此。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "金墉城",
+    "modernName": "河南洛阳东北",
+    "latitude": 34.72,
+    "longitude": 112.52
+  },
+  {
+    "id": "site:jin-emp-simazhong:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simazhong.json#/places/2",
+    "raw": {
+      "name": "荡阴",
+      "modernName": "河南汤阴",
+      "note": "304 年惠帝在此被司马颖部将截击，颊中三矢，侍中嵇绍以身蔽帝而死。",
+      "lat": 35.92,
+      "lng": 114.36
+    },
+    "title": "荡阴",
+    "description": "304 年惠帝在此被司马颖部将截击，颊中三矢，侍中嵇绍以身蔽帝而死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "荡阴",
+    "modernName": "河南汤阴",
+    "latitude": 35.92,
+    "longitude": 114.36
+  },
+  {
+    "id": "site:jin-emp-simazhong:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simazhong.json#/places/3",
+    "raw": {
+      "name": "长安",
+      "modernName": "陕西西安",
+      "note": "305 年司马颙挟惠帝西迁至此，关中被诸王军队反复劫掠。",
+      "lat": 34.27,
+      "lng": 108.94
+    },
+    "title": "长安",
+    "description": "305 年司马颙挟惠帝西迁至此，关中被诸王军队反复劫掠。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "长安",
+    "modernName": "陕西西安",
+    "latitude": 34.27,
+    "longitude": 108.94
+  },
+  {
+    "id": "site:jin-emp-simachi:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simachi.json#/places/0",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "311 年被刘曜等攻破，宫室焚毁，死者三万余人。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "311 年被刘曜等攻破，宫室焚毁，死者三万余人。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:jin-emp-simachi:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simachi.json#/places/1",
+    "raw": {
+      "name": "平阳",
+      "modernName": "山西临汾",
+      "note": "汉赵都城，怀帝被押至此青衣行酒，后遇害。",
+      "lat": 36.09,
+      "lng": 111.52
+    },
+    "title": "平阳",
+    "description": "汉赵都城，怀帝被押至此青衣行酒，后遇害。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "平阳",
+    "modernName": "山西临汾",
+    "latitude": 36.09,
+    "longitude": 111.52
+  },
+  {
+    "id": "site:jin-emp-simachi:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simachi.json#/places/2",
+    "raw": {
+      "name": "宁平城",
+      "modernName": "河南鹿邑",
+      "note": "311 年石勒围歼晋军主力十余万，西晋中央军覆没。",
+      "lat": 33.86,
+      "lng": 115.49
+    },
+    "title": "宁平城",
+    "description": "311 年石勒围歼晋军主力十余万，西晋中央军覆没。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "宁平城",
+    "modernName": "河南鹿邑",
+    "latitude": 33.86,
+    "longitude": 115.49
+  },
+  {
+    "id": "site:jin-emp-simachi:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simachi.json#/places/3",
+    "raw": {
+      "name": "项城",
+      "modernName": "河南项城",
+      "note": "司马越病死于此，其军遂溃。",
+      "lat": 33.44,
+      "lng": 114.9
+    },
+    "title": "项城",
+    "description": "司马越病死于此，其军遂溃。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "项城",
+    "modernName": "河南项城",
+    "latitude": 33.44,
+    "longitude": 114.9
+  },
+  {
+    "id": "site:jin-emp-simaye:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simaye.json#/places/0",
+    "raw": {
+      "name": "长安",
+      "modernName": "陕西西安",
+      "note": "愍帝即位与出降之地，城破时户不盈百。",
+      "lat": 34.27,
+      "lng": 108.94
+    },
+    "title": "长安",
+    "description": "愍帝即位与出降之地，城破时户不盈百。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "长安",
+    "modernName": "陕西西安",
+    "latitude": 34.27,
+    "longitude": 108.94
+  },
+  {
+    "id": "site:jin-emp-simaye:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simaye.json#/places/1",
+    "raw": {
+      "name": "平阳",
+      "modernName": "山西临汾",
+      "note": "愍帝被押至此，318 年遇害。",
+      "lat": 36.09,
+      "lng": 111.52
+    },
+    "title": "平阳",
+    "description": "愍帝被押至此，318 年遇害。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "平阳",
+    "modernName": "山西临汾",
+    "latitude": 36.09,
+    "longitude": 111.52
+  },
+  {
+    "id": "site:jin-emp-simaye:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simaye.json#/places/2",
+    "raw": {
+      "name": "姑臧",
+      "modernName": "甘肃武威",
+      "note": "凉州刺史张寔自此地遣使输粟、遥尊晋室。",
+      "lat": 37.93,
+      "lng": 102.64
+    },
+    "title": "姑臧",
+    "description": "凉州刺史张寔自此地遣使输粟、遥尊晋室。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "姑臧",
+    "modernName": "甘肃武威",
+    "latitude": 37.93,
+    "longitude": 102.64
+  },
+  {
+    "id": "site:jin-emp-simarui:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simarui.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "东晋都城，317 年称晋王、318 年称帝于此。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "东晋都城，317 年称晋王、318 年称帝于此。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simarui:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simarui.json#/places/1",
+    "raw": {
+      "name": "琅琊",
+      "modernName": "山东临沂",
+      "note": "司马睿与琅琊王氏的共同籍贯，南渡前的根基。",
+      "lat": 35.1,
+      "lng": 118.35
+    },
+    "title": "琅琊",
+    "description": "司马睿与琅琊王氏的共同籍贯，南渡前的根基。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "琅琊",
+    "modernName": "山东临沂",
+    "latitude": 35.1,
+    "longitude": 118.35
+  },
+  {
+    "id": "site:jin-emp-simarui:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simarui.json#/places/2",
+    "raw": {
+      "name": "武昌",
+      "modernName": "湖北鄂州",
+      "note": "王敦以荆州、江州之兵自此东下，322 年攻入建康。",
+      "lat": 30.4,
+      "lng": 114.89
+    },
+    "title": "武昌",
+    "description": "王敦以荆州、江州之兵自此东下，322 年攻入建康。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "武昌",
+    "modernName": "湖北鄂州",
+    "latitude": 30.4,
+    "longitude": 114.89
+  },
+  {
+    "id": "site:jin-emp-simarui:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simarui.json#/places/3",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "祖逖北伐的目标，320 年前后黄河以南一度归晋。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "祖逖北伐的目标，320 年前后黄河以南一度归晋。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:jin-emp-simingshao:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simingshao.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "即位与平王敦之乱的都城，324 年朱雀桁一战定局。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "即位与平王敦之乱的都城，324 年朱雀桁一战定局。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simingshao:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simingshao.json#/places/1",
+    "raw": {
+      "name": "武昌",
+      "modernName": "湖北鄂州",
+      "note": "王敦二度起兵之地，军至姑孰而王敦病死。",
+      "lat": 30.4,
+      "lng": 114.89
+    },
+    "title": "武昌",
+    "description": "王敦二度起兵之地，军至姑孰而王敦病死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "武昌",
+    "modernName": "湖北鄂州",
+    "latitude": 30.4,
+    "longitude": 114.89
+  },
+  {
+    "id": "site:jin-emp-simingshao:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simingshao.json#/places/2",
+    "raw": {
+      "name": "姑孰",
+      "modernName": "安徽当涂",
+      "note": "王敦驻军于此，逼近建康上游门户。",
+      "lat": 31.57,
+      "lng": 118.49
+    },
+    "title": "姑孰",
+    "description": "王敦驻军于此，逼近建康上游门户。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "姑孰",
+    "modernName": "安徽当涂",
+    "latitude": 31.57,
+    "longitude": 118.49
+  },
+  {
+    "id": "site:jin-emp-simayan2:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayancheng.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "327-329 年被苏峻攻占，成帝被迁石头城。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "327-329 年被苏峻攻占，成帝被迁石头城。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simayan2:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayancheng.json#/places/1",
+    "raw": {
+      "name": "历阳",
+      "modernName": "安徽和县",
+      "note": "苏峻起兵之地，隔江直逼建康。",
+      "lat": 31.72,
+      "lng": 118.36
+    },
+    "title": "历阳",
+    "description": "苏峻起兵之地，隔江直逼建康。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "历阳",
+    "modernName": "安徽和县",
+    "latitude": 31.72,
+    "longitude": 118.36
+  },
+  {
+    "id": "site:jin-emp-simayan2:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayancheng.json#/places/2",
+    "raw": {
+      "name": "寻阳",
+      "modernName": "江西九江",
+      "note": "温峤驻地，平乱联军自此东下。",
+      "lat": 29.71,
+      "lng": 116
+    },
+    "title": "寻阳",
+    "description": "温峤驻地，平乱联军自此东下。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "寻阳",
+    "modernName": "江西九江",
+    "latitude": 29.71,
+    "longitude": 116
+  },
+  {
+    "id": "site:jin-emp-simayan2:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayancheng.json#/places/3",
+    "raw": {
+      "name": "邾城",
+      "modernName": "湖北黄冈",
+      "note": "339 年庾亮北伐在此失守，毛宝战死。",
+      "lat": 30.45,
+      "lng": 114.87
+    },
+    "title": "邾城",
+    "description": "339 年庾亮北伐在此失守，毛宝战死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "邾城",
+    "modernName": "湖北黄冈",
+    "latitude": 30.45,
+    "longitude": 114.87
+  },
+  {
+    "id": "site:jin-emp-simayue:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayue.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "康帝即位与崩逝之地。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "康帝即位与崩逝之地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simayue:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayue.json#/places/1",
+    "raw": {
+      "name": "襄阳",
+      "modernName": "湖北襄阳",
+      "note": "343 年庾翼移镇于此，筹划北伐。",
+      "lat": 32.01,
+      "lng": 112.12
+    },
+    "title": "襄阳",
+    "description": "343 年庾翼移镇于此，筹划北伐。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "襄阳",
+    "modernName": "湖北襄阳",
+    "latitude": 32.01,
+    "longitude": 112.12
+  },
+  {
+    "id": "site:jin-emp-simayue:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayue.json#/places/2",
+    "raw": {
+      "name": "武昌",
+      "modernName": "湖北鄂州",
+      "note": "庾亮、庾翼先后镇守的上游重镇。",
+      "lat": 30.4,
+      "lng": 114.89
+    },
+    "title": "武昌",
+    "description": "庾亮、庾翼先后镇守的上游重镇。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "武昌",
+    "modernName": "湖北鄂州",
+    "latitude": 30.4,
+    "longitude": 114.89
+  },
+  {
+    "id": "site:jin-emp-simadan:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadan.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "穆帝朝都城，褚太后临朝听政之地。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "穆帝朝都城，褚太后临朝听政之地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simadan:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadan.json#/places/1",
+    "raw": {
+      "name": "成都",
+      "modernName": "四川成都",
+      "note": "347 年桓温克此，成汉灭亡。",
+      "lat": 30.57,
+      "lng": 104.07
+    },
+    "title": "成都",
+    "description": "347 年桓温克此，成汉灭亡。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "成都",
+    "modernName": "四川成都",
+    "latitude": 30.57,
+    "longitude": 104.07
+  },
+  {
+    "id": "site:jin-emp-simadan:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadan.json#/places/2",
+    "raw": {
+      "name": "灞上",
+      "modernName": "陕西西安东",
+      "note": "354 年桓温进抵此地，关中父老牛酒相迎。",
+      "lat": 34.3,
+      "lng": 109.06
+    },
+    "title": "灞上",
+    "description": "354 年桓温进抵此地，关中父老牛酒相迎。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "灞上",
+    "modernName": "陕西西安东",
+    "latitude": 34.3,
+    "longitude": 109.06
+  },
+  {
+    "id": "site:jin-emp-simadan:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadan.json#/places/3",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "356 年桓温收复，修缮晋陵，不久再失。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "356 年桓温收复，修缮晋陵，不久再失。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:jin-emp-simadan:4",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadan.json#/places/4",
+    "raw": {
+      "name": "山阴",
+      "modernName": "浙江绍兴",
+      "note": "353 年兰亭雅集所在，永和年号的文化符号。",
+      "lat": 30,
+      "lng": 120.58
+    },
+    "title": "山阴",
+    "description": "353 年兰亭雅集所在，永和年号的文化符号。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "山阴",
+    "modernName": "浙江绍兴",
+    "latitude": 30,
+    "longitude": 120.58
+  },
+  {
+    "id": "site:jin-emp-simapi:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simapi.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "哀帝朝都城，也是他服食中毒、崩逝之地。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "哀帝朝都城，也是他服食中毒、崩逝之地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simapi:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simapi.json#/places/1",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "362 年桓温请迁都于此，朝廷未从。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "362 年桓温请迁都于此，朝廷未从。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:jin-emp-simayi:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayi.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "被废之地，371 年出宫徙居吴地。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "被废之地，371 年出宫徙居吴地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simayi:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayi.json#/places/1",
+    "raw": {
+      "name": "枋头",
+      "modernName": "河南浚县",
+      "note": "369 年桓温在此被慕容垂击败，退军时襄邑再败。",
+      "lat": 35.67,
+      "lng": 114.55
+    },
+    "title": "枋头",
+    "description": "369 年桓温在此被慕容垂击败，退军时襄邑再败。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "枋头",
+    "modernName": "河南浚县",
+    "latitude": 35.67,
+    "longitude": 114.55
+  },
+  {
+    "id": "site:jin-emp-simayi:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayi.json#/places/2",
+    "raw": {
+      "name": "吴县",
+      "modernName": "江苏苏州",
+      "note": "海西公被废后的居所，深自晦匿十五年。",
+      "lat": 31.3,
+      "lng": 120.62
+    },
+    "title": "吴县",
+    "description": "海西公被废后的居所，深自晦匿十五年。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "吴县",
+    "modernName": "江苏苏州",
+    "latitude": 31.3,
+    "longitude": 120.62
+  },
+  {
+    "id": "site:jin-emp-simayu:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayu.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "简文帝被迎立、崩逝之地，遗诏风波在此发生。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "简文帝被迎立、崩逝之地，遗诏风波在此发生。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simayu:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayu.json#/places/1",
+    "raw": {
+      "name": "姑孰",
+      "modernName": "安徽当涂",
+      "note": "桓温晚年镇此，简文朝的政令多出于此。",
+      "lat": 31.57,
+      "lng": 118.49
+    },
+    "title": "姑孰",
+    "description": "桓温晚年镇此，简文朝的政令多出于此。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "姑孰",
+    "modernName": "安徽当涂",
+    "latitude": 31.57,
+    "longitude": 118.49
+  },
+  {
+    "id": "site:jin-emp-simayao:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayao.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "淝水捷报送达之地，孝武帝亦崩于此。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "淝水捷报送达之地，孝武帝亦崩于此。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simayao:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayao.json#/places/1",
+    "raw": {
+      "name": "寿阳",
+      "modernName": "安徽寿县",
+      "note": "383 年淝水之战前线，苻坚登城望八公山。",
+      "lat": 32.58,
+      "lng": 116.78
+    },
+    "title": "寿阳",
+    "description": "383 年淝水之战前线，苻坚登城望八公山。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "寿阳",
+    "modernName": "安徽寿县",
+    "latitude": 32.58,
+    "longitude": 116.78
+  },
+  {
+    "id": "site:jin-emp-simayao:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayao.json#/places/2",
+    "raw": {
+      "name": "洛涧",
+      "modernName": "安徽淮南",
+      "note": "383 年刘牢之率北府兵渡洛涧破秦军前锋。",
+      "lat": 32.63,
+      "lng": 117
+    },
+    "title": "洛涧",
+    "description": "383 年刘牢之率北府兵渡洛涧破秦军前锋。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "洛涧",
+    "modernName": "安徽淮南",
+    "latitude": 32.63,
+    "longitude": 117
+  },
+  {
+    "id": "site:jin-emp-simayao:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simayao.json#/places/3",
+    "raw": {
+      "name": "广陵",
+      "modernName": "江苏扬州",
+      "note": "谢安晚年出镇于此，385 年卒。",
+      "lat": 32.39,
+      "lng": 119.42
+    },
+    "title": "广陵",
+    "description": "谢安晚年出镇于此，385 年卒。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "广陵",
+    "modernName": "江苏扬州",
+    "latitude": 32.39,
+    "longitude": 119.42
+  },
+  {
+    "id": "site:jin-emp-simadezong:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadezong.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "孙恩、桓玄、刘裕三次兵锋所向，安帝在此被缢。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "孙恩、桓玄、刘裕三次兵锋所向，安帝在此被缢。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simadezong:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadezong.json#/places/1",
+    "raw": {
+      "name": "会稽",
+      "modernName": "浙江绍兴",
+      "note": "399 年孙恩攻陷此郡，八郡响应。",
+      "lat": 30,
+      "lng": 120.58
+    },
+    "title": "会稽",
+    "description": "399 年孙恩攻陷此郡，八郡响应。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "会稽",
+    "modernName": "浙江绍兴",
+    "latitude": 30,
+    "longitude": 120.58
+  },
+  {
+    "id": "site:jin-emp-simadezong:2",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadezong.json#/places/2",
+    "raw": {
+      "name": "京口",
+      "modernName": "江苏镇江",
+      "note": "北府兵基地，404 年刘裕自此起兵讨桓玄。",
+      "lat": 32.2,
+      "lng": 119.42
+    },
+    "title": "京口",
+    "description": "北府兵基地，404 年刘裕自此起兵讨桓玄。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "京口",
+    "modernName": "江苏镇江",
+    "latitude": 32.2,
+    "longitude": 119.42
+  },
+  {
+    "id": "site:jin-emp-simadezong:3",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadezong.json#/places/3",
+    "raw": {
+      "name": "长安",
+      "modernName": "陕西西安",
+      "note": "417 年刘裕灭后秦入此城，关中旋失。",
+      "lat": 34.27,
+      "lng": 108.94
+    },
+    "title": "长安",
+    "description": "417 年刘裕灭后秦入此城，关中旋失。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "长安",
+    "modernName": "陕西西安",
+    "latitude": 34.27,
+    "longitude": 108.94
+  },
+  {
+    "id": "site:jin-emp-simadezong:4",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadezong.json#/places/4",
+    "raw": {
+      "name": "寻阳",
+      "modernName": "江西九江",
+      "note": "桓玄迁安帝于此，刘裕复晋后帝还建康。",
+      "lat": 29.71,
+      "lng": 116
+    },
+    "title": "寻阳",
+    "description": "桓玄迁安帝于此，刘裕复晋后帝还建康。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "寻阳",
+    "modernName": "江西九江",
+    "latitude": 29.71,
+    "longitude": 116
+  },
+  {
+    "id": "site:jin-emp-simadewen:0",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadewen.json#/places/0",
+    "raw": {
+      "name": "建康",
+      "modernName": "江苏南京",
+      "note": "420 年南郊受禅之地，东晋至此灭亡。",
+      "lat": 32.06,
+      "lng": 118.79
+    },
+    "title": "建康",
+    "description": "420 年南郊受禅之地，东晋至此灭亡。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "建康",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.79
+  },
+  {
+    "id": "site:jin-emp-simadewen:1",
+    "scope": "jin",
+    "origin": "data/jin/emperors/simadewen.json#/places/1",
+    "raw": {
+      "name": "秣陵",
+      "modernName": "江苏南京南",
+      "note": "恭帝降为零陵王后的居所，421 年遇害于此。",
+      "lat": 31.95,
+      "lng": 118.85
+    },
+    "title": "秣陵",
+    "description": "恭帝降为零陵王后的居所，421 年遇害于此。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "historicalName": "秣陵",
+    "modernName": "江苏南京南",
+    "latitude": 31.95,
+    "longitude": 118.85
+  },
+  {
+    "id": "site:sanguo-emp-caopi:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caopi.json#/places/0",
+    "raw": {
+      "name": "谯县",
+      "modernName": "安徽亳州",
+      "note": "曹氏故里，曹操、曹丕均出生于此。",
+      "lat": 33.87,
+      "lng": 115.78
+    },
+    "title": "谯县",
+    "description": "曹氏故里，曹操、曹丕均出生于此。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "谯县",
+    "modernName": "安徽亳州",
+    "latitude": 33.87,
+    "longitude": 115.78
+  },
+  {
+    "id": "site:sanguo-emp-caopi:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caopi.json#/places/1",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "曹丕受禅后定都于此，修复汉代旧宫重建洛阳。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "曹丕受禅后定都于此，修复汉代旧宫重建洛阳。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:sanguo-emp-caopi:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caopi.json#/places/2",
+    "raw": {
+      "name": "广陵",
+      "modernName": "江苏扬州",
+      "note": "黄初五年曹丕在此观兵，望江而叹「彼有人焉」。",
+      "lat": 32.39,
+      "lng": 119.42
+    },
+    "title": "广陵",
+    "description": "黄初五年曹丕在此观兵，望江而叹「彼有人焉」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "广陵",
+    "modernName": "江苏扬州",
+    "latitude": 32.39,
+    "longitude": 119.42
+  },
+  {
+    "id": "site:sanguo-emp-caorui:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caorui.json#/places/0",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "明帝朝都城，太极殿、总章观均在此营建。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "明帝朝都城，太极殿、总章观均在此营建。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:sanguo-emp-caorui:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caorui.json#/places/1",
+    "raw": {
+      "name": "街亭",
+      "modernName": "甘肃秦安一带",
+      "note": "228 年张郃破马谡处，诸葛亮首次北伐的关键节点。",
+      "lat": 34.94,
+      "lng": 105.68
+    },
+    "title": "街亭",
+    "description": "228 年张郃破马谡处，诸葛亮首次北伐的关键节点。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "街亭",
+    "modernName": "甘肃秦安一带",
+    "latitude": 34.94,
+    "longitude": 105.68
+  },
+  {
+    "id": "site:sanguo-emp-caorui:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caorui.json#/places/2",
+    "raw": {
+      "name": "五丈原",
+      "modernName": "陕西宝鸡岐山南",
+      "note": "234 年诸葛亮病卒于此，魏蜀最后一次长期对峙的战场。",
+      "lat": 34.28,
+      "lng": 107.63
+    },
+    "title": "五丈原",
+    "description": "234 年诸葛亮病卒于此，魏蜀最后一次长期对峙的战场。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "五丈原",
+    "modernName": "陕西宝鸡岐山南",
+    "latitude": 34.28,
+    "longitude": 107.63
+  },
+  {
+    "id": "site:sanguo-emp-caofang:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caofang.json#/places/0",
+    "raw": {
+      "name": "高平陵",
+      "modernName": "河南洛阳东南",
+      "note": "明帝陵。249 年曹爽在此谒陵，司马懿趁机关闭洛阳城。",
+      "lat": 34.55,
+      "lng": 112.6
+    },
+    "title": "高平陵",
+    "description": "明帝陵。249 年曹爽在此谒陵，司马懿趁机关闭洛阳城。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "高平陵",
+    "modernName": "河南洛阳东南",
+    "latitude": 34.55,
+    "longitude": 112.6
+  },
+  {
+    "id": "site:sanguo-emp-caofang:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caofang.json#/places/1",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "正始年间都城，玄学清谈与两次政变都发生在这里。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "正始年间都城，玄学清谈与两次政变都发生在这里。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:sanguo-emp-caofang:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caofang.json#/places/2",
+    "raw": {
+      "name": "寿春",
+      "modernName": "安徽寿县",
+      "note": "淮南重镇，王凌之叛以此为中心，此后成为淮南三叛的策源地。",
+      "lat": 32.58,
+      "lng": 116.78
+    },
+    "title": "寿春",
+    "description": "淮南重镇，王凌之叛以此为中心，此后成为淮南三叛的策源地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "寿春",
+    "modernName": "安徽寿县",
+    "latitude": 32.58,
+    "longitude": 116.78
+  },
+  {
+    "id": "site:sanguo-emp-caomao:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caomao.json#/places/0",
+    "raw": {
+      "name": "洛阳宫门（云龙门）",
+      "modernName": "河南洛阳",
+      "note": "曹髦率僮仆出云龙门，战死于宫门外，即今洛阳汉魏故城遗址一带。",
+      "lat": 34.72,
+      "lng": 112.62
+    },
+    "title": "洛阳宫门（云龙门）",
+    "description": "曹髦率僮仆出云龙门，战死于宫门外，即今洛阳汉魏故城遗址一带。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "洛阳宫门（云龙门）",
+    "modernName": "河南洛阳",
+    "latitude": 34.72,
+    "longitude": 112.62
+  },
+  {
+    "id": "site:sanguo-emp-caomao:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caomao.json#/places/1",
+    "raw": {
+      "name": "寿春",
+      "modernName": "安徽寿县",
+      "note": "淮南三叛的策源地，诸葛诞在此据城抗司马昭近一年。",
+      "lat": 32.58,
+      "lng": 116.78
+    },
+    "title": "寿春",
+    "description": "淮南三叛的策源地，诸葛诞在此据城抗司马昭近一年。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "寿春",
+    "modernName": "安徽寿县",
+    "latitude": 32.58,
+    "longitude": 116.78
+  },
+  {
+    "id": "site:sanguo-emp-caomao:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caomao.json#/places/2",
+    "raw": {
+      "name": "太学",
+      "modernName": "河南洛阳",
+      "note": "曹髦曾亲赴太学问经义，是魏晋太学讲论之风的代表场景。",
+      "lat": 34.7,
+      "lng": 112.6
+    },
+    "title": "太学",
+    "description": "曹髦曾亲赴太学问经义，是魏晋太学讲论之风的代表场景。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "太学",
+    "modernName": "河南洛阳",
+    "latitude": 34.7,
+    "longitude": 112.6
+  },
+  {
+    "id": "site:sanguo-emp-caohuan:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caohuan.json#/places/0",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "受禅与禅位都在此，司马炎泰始元年即位于洛阳宫。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "受禅与禅位都在此，司马炎泰始元年即位于洛阳宫。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:sanguo-emp-caohuan:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caohuan.json#/places/1",
+    "raw": {
+      "name": "阴平",
+      "modernName": "甘肃文县一带",
+      "note": "邓艾偷渡阴平的起点，七百里无人之地。",
+      "lat": 32.94,
+      "lng": 104.68
+    },
+    "title": "阴平",
+    "description": "邓艾偷渡阴平的起点，七百里无人之地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "阴平",
+    "modernName": "甘肃文县一带",
+    "latitude": 32.94,
+    "longitude": 104.68
+  },
+  {
+    "id": "site:sanguo-emp-caohuan:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/caohuan.json#/places/2",
+    "raw": {
+      "name": "邺城",
+      "modernName": "河北临漳",
+      "note": "曹奂禅位后迁居于此，陈留王国所在。",
+      "lat": 36.31,
+      "lng": 114.6
+    },
+    "title": "邺城",
+    "description": "曹奂禅位后迁居于此，陈留王国所在。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "邺城",
+    "modernName": "河北临漳",
+    "latitude": 36.31,
+    "longitude": 114.6
+  },
+  {
+    "id": "site:sanguo-emp-liubei:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/liubei.json#/places/0",
+    "raw": {
+      "name": "涿县",
+      "modernName": "河北涿州",
+      "note": "刘备故里，少年时与母贩履织席为业。",
+      "lat": 39.49,
+      "lng": 115.97
+    },
+    "title": "涿县",
+    "description": "刘备故里，少年时与母贩履织席为业。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "涿县",
+    "modernName": "河北涿州",
+    "latitude": 39.49,
+    "longitude": 115.97
+  },
+  {
+    "id": "site:sanguo-emp-liubei:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/liubei.json#/places/1",
+    "raw": {
+      "name": "隆中",
+      "modernName": "湖北襄阳西",
+      "note": "三顾茅庐处，隆中对策在此提出。",
+      "lat": 31.98,
+      "lng": 112.02
+    },
+    "title": "隆中",
+    "description": "三顾茅庐处，隆中对策在此提出。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "隆中",
+    "modernName": "湖北襄阳西",
+    "latitude": 31.98,
+    "longitude": 112.02
+  },
+  {
+    "id": "site:sanguo-emp-liubei:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/liubei.json#/places/2",
+    "raw": {
+      "name": "白帝城",
+      "modernName": "重庆奉节",
+      "note": "夷陵败后刘备退守于此，并在此托孤、去世。",
+      "lat": 31.05,
+      "lng": 109.57
+    },
+    "title": "白帝城",
+    "description": "夷陵败后刘备退守于此，并在此托孤、去世。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "白帝城",
+    "modernName": "重庆奉节",
+    "latitude": 31.05,
+    "longitude": 109.57
+  },
+  {
+    "id": "site:sanguo-emp-liushan:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/liushan.json#/places/0",
+    "raw": {
+      "name": "成都",
+      "modernName": "四川成都",
+      "note": "蜀汉都城，刘禅在此即位并最终开城降魏。",
+      "lat": 30.66,
+      "lng": 104.06
+    },
+    "title": "成都",
+    "description": "蜀汉都城，刘禅在此即位并最终开城降魏。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "成都",
+    "modernName": "四川成都",
+    "latitude": 30.66,
+    "longitude": 104.06
+  },
+  {
+    "id": "site:sanguo-emp-liushan:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/liushan.json#/places/1",
+    "raw": {
+      "name": "沓中",
+      "modernName": "甘肃舟曲一带",
+      "note": "姜维后期屯田避祸之地，魏军伐蜀时他从此回援剑阁。",
+      "lat": 33.79,
+      "lng": 104.37
+    },
+    "title": "沓中",
+    "description": "姜维后期屯田避祸之地，魏军伐蜀时他从此回援剑阁。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "沓中",
+    "modernName": "甘肃舟曲一带",
+    "latitude": 33.79,
+    "longitude": 104.37
+  },
+  {
+    "id": "site:sanguo-emp-liushan:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/liushan.json#/places/2",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "刘禅降后被迁居于此，封安乐公并终老。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "刘禅降后被迁居于此，封安乐公并终老。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  },
+  {
+    "id": "site:sanguo-emp-sunquan:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunquan.json#/places/0",
+    "raw": {
+      "name": "建业",
+      "modernName": "江苏南京",
+      "note": "孙权 229 年迁都于此，东吴此后五十余年的都城。",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "title": "建业",
+    "description": "孙权 229 年迁都于此，东吴此后五十余年的都城。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "建业",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.8
+  },
+  {
+    "id": "site:sanguo-emp-sunquan:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunquan.json#/places/1",
+    "raw": {
+      "name": "武昌",
+      "modernName": "湖北鄂州",
+      "note": "孙权称帝之地，黄龙元年即位于此，同年迁建业。",
+      "lat": 30.4,
+      "lng": 114.89
+    },
+    "title": "武昌",
+    "description": "孙权称帝之地，黄龙元年即位于此，同年迁建业。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "武昌",
+    "modernName": "湖北鄂州",
+    "latitude": 30.4,
+    "longitude": 114.89
+  },
+  {
+    "id": "site:sanguo-emp-sunquan:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunquan.json#/places/2",
+    "raw": {
+      "name": "赤壁",
+      "modernName": "湖北赤壁市",
+      "note": "208 年孙刘联军破曹操水军处。",
+      "lat": 29.72,
+      "lng": 113.9
+    },
+    "title": "赤壁",
+    "description": "208 年孙刘联军破曹操水军处。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "赤壁",
+    "modernName": "湖北赤壁市",
+    "latitude": 29.72,
+    "longitude": 113.9
+  },
+  {
+    "id": "site:sanguo-emp-sunquan:3",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunquan.json#/places/3",
+    "raw": {
+      "name": "江陵",
+      "modernName": "湖北荆州",
+      "note": "荆州核心，219 年吕蒙袭取，是吴国上游门户。",
+      "lat": 30.35,
+      "lng": 112.19
+    },
+    "title": "江陵",
+    "description": "荆州核心，219 年吕蒙袭取，是吴国上游门户。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "江陵",
+    "modernName": "湖北荆州",
+    "latitude": 30.35,
+    "longitude": 112.19
+  },
+  {
+    "id": "site:sanguo-emp-sunliang:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunliang.json#/places/0",
+    "raw": {
+      "name": "建业",
+      "modernName": "江苏南京",
+      "note": "孙亮即位与被废之地，宫城被孙綝派兵围住。",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "title": "建业",
+    "description": "孙亮即位与被废之地，宫城被孙綝派兵围住。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "建业",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.8
+  },
+  {
+    "id": "site:sanguo-emp-sunliang:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunliang.json#/places/1",
+    "raw": {
+      "name": "东兴",
+      "modernName": "安徽含山一带",
+      "note": "253 年诸葛恪大破魏军处，吴国后期少有的大捷。",
+      "lat": 31.53,
+      "lng": 118.1
+    },
+    "title": "东兴",
+    "description": "253 年诸葛恪大破魏军处，吴国后期少有的大捷。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "东兴",
+    "modernName": "安徽含山一带",
+    "latitude": 31.53,
+    "longitude": 118.1
+  },
+  {
+    "id": "site:sanguo-emp-sunliang:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunliang.json#/places/2",
+    "raw": {
+      "name": "会稽",
+      "modernName": "浙江绍兴",
+      "note": "孙亮被废后的封地，他卒于徙往侯官途中。",
+      "lat": 30,
+      "lng": 120.58
+    },
+    "title": "会稽",
+    "description": "孙亮被废后的封地，他卒于徙往侯官途中。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "会稽",
+    "modernName": "浙江绍兴",
+    "latitude": 30,
+    "longitude": 120.58
+  },
+  {
+    "id": "site:sanguo-emp-sunxiu:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunxiu.json#/places/0",
+    "raw": {
+      "name": "建业",
+      "modernName": "江苏南京",
+      "note": "孙休即位与诛孙綝之处，永安年间改扩建太学。",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "title": "建业",
+    "description": "孙休即位与诛孙綝之处，永安年间改扩建太学。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "建业",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.8
+  },
+  {
+    "id": "site:sanguo-emp-sunxiu:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunxiu.json#/places/1",
+    "raw": {
+      "name": "永安（巴东）",
+      "modernName": "重庆奉节",
+      "note": "蜀亡后吴魏对峙前线，陆抗据此守三峡；孙休年号亦名永安，两者非一地。",
+      "lat": 31.05,
+      "lng": 109.57
+    },
+    "title": "永安（巴东）",
+    "description": "蜀亡后吴魏对峙前线，陆抗据此守三峡；孙休年号亦名永安，两者非一地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "永安（巴东）",
+    "modernName": "重庆奉节",
+    "latitude": 31.05,
+    "longitude": 109.57
+  },
+  {
+    "id": "site:sanguo-emp-sunhao:0",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunhao.json#/places/0",
+    "raw": {
+      "name": "建业",
+      "modernName": "江苏南京",
+      "note": "吴国都城。280 年王濬舟师抵石头城，孙皓在此出降。",
+      "lat": 32.06,
+      "lng": 118.8
+    },
+    "title": "建业",
+    "description": "吴国都城。280 年王濬舟师抵石头城，孙皓在此出降。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "建业",
+    "modernName": "江苏南京",
+    "latitude": 32.06,
+    "longitude": 118.8
+  },
+  {
+    "id": "site:sanguo-emp-sunhao:1",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunhao.json#/places/1",
+    "raw": {
+      "name": "西陵",
+      "modernName": "湖北宜昌东南",
+      "note": "272 年陆抗破晋军、平步阐之叛处，吴国上游最关键的防线。",
+      "lat": 30.7,
+      "lng": 111.42
+    },
+    "title": "西陵",
+    "description": "272 年陆抗破晋军、平步阐之叛处，吴国上游最关键的防线。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "西陵",
+    "modernName": "湖北宜昌东南",
+    "latitude": 30.7,
+    "longitude": 111.42
+  },
+  {
+    "id": "site:sanguo-emp-sunhao:2",
+    "scope": "sanguo",
+    "origin": "data/sanguo/emperors/sunhao.json#/places/2",
+    "raw": {
+      "name": "洛阳",
+      "modernName": "河南洛阳",
+      "note": "孙皓降后被迁居于此，封归命侯并终老。",
+      "lat": 34.62,
+      "lng": 112.45
+    },
+    "title": "洛阳",
+    "description": "孙皓降后被迁居于此，封归命侯并终老。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "historicalName": "洛阳",
+    "modernName": "河南洛阳",
+    "latitude": 34.62,
+    "longitude": 112.45
+  }
+]

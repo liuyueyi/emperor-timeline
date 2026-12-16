@@ -1,0 +1,6105 @@
+[
+  {
+    "id": "person:donghan-p-banchao",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/0",
+    "sourceId": "donghan-p-banchao",
+    "raw": {
+      "id": "donghan-p-banchao",
+      "name": "班超",
+      "era": "永平",
+      "role": "西域都护",
+      "birthDeath": "32-102",
+      "note": "投笔从戎，经营西域三十一年。",
+      "bio": "扶风安陵人，班彪之子、班固之弟。永平五年为兰台令史，后投笔叹「大丈夫当效傅介子、张骞立功异域」。73年随窦固出击匈奴，以三十六人使鄯善，夜烧匈奴使营；此后三十一年间定西域五十余国，官至西域都护，封定远侯。"
+    },
+    "title": "班超",
+    "description": "投笔从戎，经营西域三十一年。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "班超",
+    "role": "西域都护",
+    "rawDate": "32-102",
+    "year": 32,
+    "endYear": 102
+  },
+  {
+    "id": "person:donghan-p-cailun",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/1",
+    "sourceId": "donghan-p-cailun",
+    "raw": {
+      "id": "donghan-p-cailun",
+      "name": "蔡伦",
+      "era": "永元",
+      "role": "尚方令",
+      "birthDeath": "?-121",
+      "note": "造纸术改进者，蔡侯纸。",
+      "bio": "桂阳人。永平末入宫为宦官，和帝时为中常侍、尚方令，监造器械。105年以树皮、麻头、破布、旧渔网造纸奏上，封龙亭侯。后因曾受窦太后命诬陷宋贵人，安帝亲政后令其自尽。"
+    },
+    "title": "蔡伦",
+    "description": "造纸术改进者，蔡侯纸。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "蔡伦",
+    "role": "尚方令",
+    "rawDate": "?-121"
+  },
+  {
+    "id": "person:donghan-p-zhangheng",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/2",
+    "sourceId": "donghan-p-zhangheng",
+    "raw": {
+      "id": "donghan-p-zhangheng",
+      "name": "张衡",
+      "era": "永初",
+      "role": "太史令",
+      "birthDeath": "78-139",
+      "note": "浑天仪、地动仪的制造者。",
+      "bio": "南阳西鄂人，通五经、善机巧，作《二京赋》《灵宪》。为太史令，造浑天仪、候风地动仪，阳嘉元年（132）地动仪成，验之以事，合契若神。"
+    },
+    "title": "张衡",
+    "description": "浑天仪、地动仪的制造者。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "张衡",
+    "role": "太史令",
+    "rawDate": "78-139",
+    "year": 78,
+    "endYear": 139
+  },
+  {
+    "id": "person:donghan-p-zhengxuan",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/3",
+    "sourceId": "donghan-p-zhengxuan",
+    "raw": {
+      "id": "donghan-p-zhengxuan",
+      "name": "郑玄",
+      "era": "建宁",
+      "role": "大司农·经师",
+      "birthDeath": "127-200",
+      "note": "遍注群经，结束今古文之争。",
+      "bio": "北海高密人，师事马融，游学十余年。党锢之祸中遭禁锢，遂闭门注经，遍注《周易》《尚书》《毛诗》《周礼》《礼记》《论语》，混同今古文，为汉代经学集大成者。"
+    },
+    "title": "郑玄",
+    "description": "遍注群经，结束今古文之争。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "郑玄",
+    "role": "大司农·经师",
+    "rawDate": "127-200",
+    "year": 127,
+    "endYear": 200
+  },
+  {
+    "id": "person:donghan-p-liying",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/4",
+    "sourceId": "donghan-p-liying",
+    "raw": {
+      "id": "donghan-p-liying",
+      "name": "李膺",
+      "era": "延熹",
+      "role": "司隶校尉",
+      "birthDeath": "110-169",
+      "note": "党人领袖，天下模楷。",
+      "bio": "颍川襄城人，性峻直，不与宦官交通。为司隶校尉，诛张让之弟张朔，宦官畏之。党锢起，下狱，后死狱中。太学生称「天下模楷李元礼」。"
+    },
+    "title": "李膺",
+    "description": "党人领袖，天下模楷。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "李膺",
+    "role": "司隶校尉",
+    "rawDate": "110-169",
+    "year": 110,
+    "endYear": 169
+  },
+  {
+    "id": "person:donghan-p-dongzhuo",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/5",
+    "sourceId": "donghan-p-dongzhuo",
+    "raw": {
+      "id": "donghan-p-dongzhuo",
+      "name": "董卓",
+      "era": "中平",
+      "role": "相国·太师",
+      "birthDeath": "?-192",
+      "note": "废少帝、立献帝，焚洛阳。",
+      "bio": "陇西临洮人，以凉州兵马起家。灵帝末拒召入朝，何进召之入洛，遂专朝政，废少帝、立献帝，迁都长安，焚洛阳宫室。192年为吕布所杀。"
+    },
+    "title": "董卓",
+    "description": "废少帝、立献帝，焚洛阳。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "董卓",
+    "role": "相国·太师",
+    "rawDate": "?-192"
+  },
+  {
+    "id": "person:donghan-p-caocao",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/6",
+    "sourceId": "donghan-p-caocao",
+    "raw": {
+      "id": "donghan-p-caocao",
+      "name": "曹操",
+      "era": "建安",
+      "role": "丞相·魏王",
+      "birthDeath": "155-220",
+      "note": "挟天子以令诸侯，魏国奠基。",
+      "bio": "沛国谯人，父曹嵩为宦官曹腾养子。灵帝时为西园八校尉之一，起兵讨董。196年迎献帝都许，官渡破袁绍，北征乌桓，统一北方，封魏王。"
+    },
+    "title": "曹操",
+    "description": "挟天子以令诸侯，魏国奠基。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "曹操",
+    "role": "丞相·魏王",
+    "rawDate": "155-220",
+    "year": 155,
+    "endYear": 220
+  },
+  {
+    "id": "person:donghan-p-yingshao",
+    "scope": "donghan",
+    "origin": "data/donghan/people.json#/people/7",
+    "sourceId": "donghan-p-yingshao",
+    "raw": {
+      "id": "donghan-p-yingshao",
+      "name": "袁绍",
+      "era": "建安",
+      "role": "大将军·冀州牧",
+      "birthDeath": "?-202",
+      "note": "四世三公，官渡败于曹操。",
+      "bio": "汝南汝阳人，四世三公之家。灵帝时为司隶校尉，诛宦官；讨董时为关东盟主。后据冀青幽并四州，官渡之战为曹操所败，两年后病死。"
+    },
+    "title": "袁绍",
+    "description": "四世三公，官渡败于曹操。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "袁绍",
+    "role": "大将军·冀州牧",
+    "rawDate": "?-202"
+  },
+  {
+    "id": "person:ming-person-yao-guangxiao",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/0",
+    "sourceId": "ming-person-yao-guangxiao",
+    "raw": {
+      "id": "ming-person-yao-guangxiao",
+      "name": "姚广孝",
+      "lifespan": "1335-1418",
+      "role": "谋士·和尚",
+      "era": "永乐",
+      "intro": "和尚出身的军师，靖难之役的'总导演'，朱棣最信任的谋士。",
+      "bio": "姚广孝十四岁出家当和尚，却喜欢读兵法。他在北平（今北京）认识了燕王朱棣，劝他起兵'靖难'。靖难期间他运筹帷幄，帮朱棣打赢关键战役。朱棣即位后给他高官厚禄，他依然穿着袈裟住在寺庙，直到去世。",
+      "feats": [
+        "靖难之役的主要谋士，劝朱棣直取南京",
+        "参与修《永乐大典》",
+        "朱棣迁都北京的重要推动者"
+      ],
+      "sources": [
+        "mingshi",
+        "zhuanshu"
+      ]
+    },
+    "title": "姚广孝",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhuanshu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "姚广孝",
+    "role": "谋士·和尚",
+    "rawDate": "1335-1418",
+    "year": 1335,
+    "endYear": 1418
+  },
+  {
+    "id": "person:ming-person-zheng-he",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/1",
+    "sourceId": "ming-person-zheng-he",
+    "raw": {
+      "id": "ming-person-zheng-he",
+      "name": "郑和",
+      "lifespan": "1371-1433",
+      "role": "航海家·宦官",
+      "era": "永乐·宣德",
+      "intro": "七下西洋的船队统帅，把大明船队开到了非洲东海岸。",
+      "bio": "郑和本姓马，云南人，少年时被选入宫中当宦官，因在靖难中表现忠诚，被朱棣赐姓'郑'。1405年起他率船队七下西洋，前后二十八年，最远到达非洲东海岸和红海沿岸，是当时世界上规模最大的远洋航行。",
+      "feats": [
+        "七下西洋，访问三十多个国家和地区",
+        "船队规模史无前例，宝船可容数百人",
+        "促进明朝与亚非各国的交流"
+      ],
+      "sources": [
+        "mingshi",
+        "zhuanshu"
+      ]
+    },
+    "title": "郑和",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhuanshu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "郑和",
+    "role": "航海家·宦官",
+    "rawDate": "1371-1433",
+    "year": 1371,
+    "endYear": 1433
+  },
+  {
+    "id": "person:ming-person-xie-jin",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/2",
+    "sourceId": "ming-person-xie-jin",
+    "raw": {
+      "id": "ming-person-xie-jin",
+      "name": "解缙",
+      "lifespan": "1369-1415",
+      "role": "大臣·才子",
+      "era": "永乐",
+      "intro": "才华横溢的大才子，《永乐大典》主编，最后却结局凄惨。",
+      "bio": "解缙十九岁中进士，是当时有名的才子。朱棣命他主持编纂《永乐大典》，他干得又快又好。但他卷入太子之争，被朱棣贬官，后来又被抓进监狱，最终在雪地里被灌醉冻死。",
+      "feats": [
+        "主编《永乐大典》",
+        "参与朝政机要，永乐初期的红人"
+      ],
+      "sources": [
+        "mingshi",
+        "zhuanshu"
+      ]
+    },
+    "title": "解缙",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhuanshu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "解缙",
+    "role": "大臣·才子",
+    "rawDate": "1369-1415",
+    "year": 1369,
+    "endYear": 1415
+  },
+  {
+    "id": "person:ming-person-qi-tai",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/3",
+    "sourceId": "ming-person-qi-tai",
+    "raw": {
+      "id": "ming-person-qi-tai",
+      "name": "齐泰",
+      "lifespan": "?-1402",
+      "role": "大臣",
+      "era": "建文",
+      "intro": "支持建文帝削藩的大臣，靖难失败后被杀。",
+      "bio": "齐泰是建文帝的兵部尚书，力主削藩，是削藩政策的设计者之一。靖难之役中他随建文帝筹划抵抗，南京城破后，他为建文帝效力到底，被朱棣处死，全家遭株连。",
+      "feats": [
+        "主张并推动削藩",
+        "靖难之役中组织抵抗"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "齐泰",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "齐泰",
+    "role": "大臣",
+    "rawDate": "?-1402"
+  },
+  {
+    "id": "person:ming-person-huang-zicheng",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/4",
+    "sourceId": "ming-person-huang-zicheng",
+    "raw": {
+      "id": "ming-person-huang-zicheng",
+      "name": "黄子澄",
+      "lifespan": "1350-1402",
+      "role": "大臣",
+      "era": "建文",
+      "intro": "建文帝的老师兼削藩谋臣，宁死不降，被杀。",
+      "bio": "黄子澄是建文帝的老师，也是削藩政策的主要策划人。他主张果断削藩，却低估了朱棣。南京城破后，他本想逃出城继续反抗，被捕后宁死不屈，被凌迟处死。",
+      "feats": [
+        "策划削藩",
+        "靖难失败后宁死不屈"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "黄子澄",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "黄子澄",
+    "role": "大臣",
+    "rawDate": "1350-1402",
+    "year": 1350,
+    "endYear": 1402
+  },
+  {
+    "id": "person:ming-person-fang-xiaoru",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/5",
+    "sourceId": "ming-person-fang-xiaoru",
+    "raw": {
+      "id": "ming-person-fang-xiaoru",
+      "name": "方孝孺",
+      "lifespan": "1357-1402",
+      "role": "大臣·大儒",
+      "era": "建文",
+      "intro": "建文帝的老师，朱棣让他写即位诏书，他宁死不肯，全家被杀。",
+      "bio": "方孝孺是当时最有名的大儒，建文帝非常敬重他。朱棣攻入南京后，要他起草即位诏书，他提笔写下'燕贼篡位'四个字，宁死不从。朱棣大怒，将他凌迟处死，并株连其家族和门生，史称'诛十族'。",
+      "feats": [
+        "建文帝的老师，一代大儒",
+        "宁死不写即位诏书，'诛十族'"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshiqinliang"
+      ]
+    },
+    "title": "方孝孺",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshiqinliang"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "方孝孺",
+    "role": "大臣·大儒",
+    "rawDate": "1357-1402",
+    "year": 1357,
+    "endYear": 1402
+  },
+  {
+    "id": "person:ming-person-yu-qian",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/6",
+    "sourceId": "ming-person-yu-qian",
+    "raw": {
+      "id": "ming-person-yu-qian",
+      "name": "于谦",
+      "lifespan": "1398-1457",
+      "role": "大臣·民族英雄",
+      "era": "景泰",
+      "intro": "北京保卫战的大功臣，力挽狂澜保住了明朝，后来含冤而死。",
+      "bio": "于谦是杭州人，为官清廉。土木堡之变后，他力主保卫北京，组织军民死守，打退瓦剌。他拥立景泰帝，让国家有了主心骨。英宗复辟后，他被诬陷处死。后来明朝为他平反，百姓尊他为民族英雄。",
+      "feats": [
+        "指挥北京保卫战击退瓦剌",
+        "土木堡之变后稳住朝局",
+        "清廉为民，千古传颂"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "于谦",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "于谦",
+    "role": "大臣·民族英雄",
+    "rawDate": "1398-1457",
+    "year": 1398,
+    "endYear": 1457
+  },
+  {
+    "id": "person:ming-person-wang-zhen",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/7",
+    "sourceId": "ming-person-wang-zhen",
+    "raw": {
+      "id": "ming-person-wang-zhen",
+      "name": "王振",
+      "lifespan": "?-1449",
+      "role": "宦官",
+      "era": "正统",
+      "intro": "英宗最信任的太监，怂恿皇帝御驾亲征，酿成土木堡惨败。",
+      "bio": "王振是英宗幼年时的太监，英宗即位后对他言听计从，他也权倾朝野。1449年他怂恿英宗御驾亲征蒙古瓦剌，前线失利又指挥明军乱走，最终在土木堡全军覆没。他自己也被愤怒的将士打死。",
+      "feats": [
+        "正统朝权倾朝野",
+        "怂恿亲征，导致土木堡之变"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "王振",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "王振",
+    "role": "宦官",
+    "rawDate": "?-1449"
+  },
+  {
+    "id": "person:ming-person-yexian",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/8",
+    "sourceId": "ming-person-yexian",
+    "raw": {
+      "id": "ming-person-yexian",
+      "name": "也先",
+      "lifespan": "?-1455",
+      "role": "瓦剌首领",
+      "era": "正统·景泰",
+      "intro": "俘虏英宗的瓦剌首领，后来把英宗放回。",
+      "bio": "也先是蒙古瓦剌部的首领，1449年率军南下，在土木堡大败明军并俘虏英宗。他挟持英宗围攻北京，被于谦打败。后来他主动求和，把英宗放回明朝。",
+      "feats": [
+        "土木堡之变俘虏明英宗",
+        "挟英宗攻北京未果，后放回英宗"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "也先",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "也先",
+    "role": "瓦剌首领",
+    "rawDate": "?-1455"
+  },
+  {
+    "id": "person:ming-person-wang-shouren",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/9",
+    "sourceId": "ming-person-wang-shouren",
+    "raw": {
+      "id": "ming-person-wang-shouren",
+      "name": "王守仁（王阳明）",
+      "lifespan": "1472-1529",
+      "role": "思想家·名臣",
+      "era": "正德·嘉靖",
+      "intro": "平定宁王叛乱的大功臣，也是'心学'大师，影响东亚的大思想家。",
+      "bio": "王守仁是浙江余姚人，学问和军事都很出色。1519年宁王叛乱，他用计谋迅速平定。他创立了'心学'，主张'知行合一'，这套学问影响了中国、日本、朝鲜几百年。",
+      "feats": [
+        "平定宁王叛乱",
+        "创立阳明心学，提出'知行合一'",
+        "镇压起义时也办学讲学，文武双全"
+      ],
+      "sources": [
+        "mingshi",
+        "zhongguotongshi"
+      ]
+    },
+    "title": "王守仁（王阳明）",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhongguotongshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "王守仁（王阳明）",
+    "role": "思想家·名臣",
+    "rawDate": "1472-1529",
+    "year": 1472,
+    "endYear": 1529
+  },
+  {
+    "id": "person:ming-person-liu-jin",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/10",
+    "sourceId": "ming-person-liu-jin",
+    "raw": {
+      "id": "ming-person-liu-jin",
+      "name": "刘瑾",
+      "lifespan": "1451-1510",
+      "role": "宦官·权臣",
+      "era": "正德",
+      "intro": "正德初年权倾朝野的太监，人称'立皇帝'，最终被处死。",
+      "bio": "刘瑾是武宗身边的太监，靠讨好武宗得宠，把持朝政，权倾天下。他收取贿赂、打击异己，民间称他'立皇帝'（站着的皇帝）。后来他权势太大引起武宗猜忌，被抄家处死。",
+      "feats": [
+        "正德初年专权",
+        "结党营私，祸乱朝政",
+        "最终被处死"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "刘瑾",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "刘瑾",
+    "role": "宦官·权臣",
+    "rawDate": "1451-1510",
+    "year": 1451,
+    "endYear": 1510
+  },
+  {
+    "id": "person:ming-person-qi-jiguang",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/11",
+    "sourceId": "ming-person-qi-jiguang",
+    "raw": {
+      "id": "ming-person-qi-jiguang",
+      "name": "戚继光",
+      "lifespan": "1528-1588",
+      "role": "名将",
+      "era": "嘉靖·万历",
+      "intro": "抗倭名将，训练'戚家军'，把骚扰东南沿海的倭寇打得服服帖帖。",
+      "bio": "戚继光是山东人，出身武将世家。嘉靖年间倭寇骚扰东南沿海，他调任浙江，训练新军'戚家军'，发明鸳鸯阵，屡战屡胜。后来他又调到北方镇守蓟州，防备蒙古，十几年边境无大战事。",
+      "feats": [
+        "训练戚家军，发明鸳鸯阵",
+        "平定东南倭患",
+        "镇守北边十多年，边境安定"
+      ],
+      "sources": [
+        "mingshi",
+        "zhongguotongshi"
+      ]
+    },
+    "title": "戚继光",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhongguotongshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "戚继光",
+    "role": "名将",
+    "rawDate": "1528-1588",
+    "year": 1528,
+    "endYear": 1588
+  },
+  {
+    "id": "person:ming-person-hai-rui",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/12",
+    "sourceId": "ming-person-hai-rui",
+    "raw": {
+      "id": "ming-person-hai-rui",
+      "name": "海瑞",
+      "lifespan": "1514-1587",
+      "role": "大臣·清官",
+      "era": "嘉靖·万历",
+      "intro": "敢骂皇帝、敢斗贪官的大清官，百姓叫他'海青天'。",
+      "bio": "海瑞是海南人，做官出了名的清廉，穿布衣、吃粗粮，家里穷得叮当响。他任知县时抓贪官、断奇案，百姓拍手称快。1566年他上书骂嘉靖皇帝'家家皆净'，气得皇帝要杀他，却又敬他刚直，最终没杀。",
+      "feats": [
+        "上书直斥嘉靖帝",
+        "任应天巡抚时打击豪强",
+        "一生清廉，被百姓尊为'海青天'"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "海瑞",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "海瑞",
+    "role": "大臣·清官",
+    "rawDate": "1514-1587",
+    "year": 1514,
+    "endYear": 1587
+  },
+  {
+    "id": "person:ming-person-yan-song",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/13",
+    "sourceId": "ming-person-yan-song",
+    "raw": {
+      "id": "ming-person-yan-song",
+      "name": "严嵩",
+      "lifespan": "1480-1567",
+      "role": "大臣·权臣",
+      "era": "嘉靖",
+      "intro": "把持朝政近二十年的大臣，以贪腐闻名，是'奸臣'的代表。",
+      "bio": "严嵩是江西人，写得一手好青词（道教祭文），深得嘉靖欢心。他当了二十年首辅，结党营私、贪污受贿，儿子严世蕃也横行霸道。后来失势，家产被抄没，晚景凄凉。",
+      "feats": [
+        "执掌内阁近二十年",
+        "靠迎合皇帝巩固权势",
+        "家族贪腐，最终被清算"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshiqinliang"
+      ]
+    },
+    "title": "严嵩",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshiqinliang"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "严嵩",
+    "role": "大臣·权臣",
+    "rawDate": "1480-1567",
+    "year": 1480,
+    "endYear": 1567
+  },
+  {
+    "id": "person:ming-person-zhang-juzheng",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/14",
+    "sourceId": "ming-person-zhang-juzheng",
+    "raw": {
+      "id": "ming-person-zhang-juzheng",
+      "name": "张居正",
+      "lifespan": "1525-1582",
+      "role": "大臣·改革家",
+      "era": "万历",
+      "intro": "万历前十年实际掌权者，推行改革让国家财政好转，死后却被清算。",
+      "bio": "张居正是湖北江陵人，万历帝十岁即位时，他任首辅辅政十年。他推行'一条鞭法'改革税制、整顿吏治、重用戚继光镇守边防，国家财政和边防都有起色。但他死后被万历清算，家被抄、改革成果受损。",
+      "feats": [
+        "推行一条鞭法改革",
+        "十年辅政，国家财政好转",
+        "整顿边防，任用戚继光"
+      ],
+      "sources": [
+        "mingshi",
+        "zhangjuzheng"
+      ]
+    },
+    "title": "张居正",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhangjuzheng"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "张居正",
+    "role": "大臣·改革家",
+    "rawDate": "1525-1582",
+    "year": 1525,
+    "endYear": 1582
+  },
+  {
+    "id": "person:ming-person-gao-gong",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/15",
+    "sourceId": "ming-person-gao-gong",
+    "raw": {
+      "id": "ming-person-gao-gong",
+      "name": "高拱",
+      "lifespan": "1513-1578",
+      "role": "大臣",
+      "era": "隆庆",
+      "intro": "隆庆朝的首辅，办事雷厉风行，为隆庆新政立下汗马功劳。",
+      "bio": "高拱是河南新郑人，隆庆帝即位后任首辅。他整顿边防、开通互市、推动俺答封贡，让北方边境安定下来。他还举荐张居正等人才。后来与张居正争权失败，被逐出朝堂。",
+      "feats": [
+        "推动隆庆和议、俺答封贡",
+        "整顿边防，整饬吏治",
+        "举荐张居正等人才"
+      ],
+      "sources": [
+        "mingshi",
+        "zhongguotongshi"
+      ]
+    },
+    "title": "高拱",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhongguotongshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "高拱",
+    "role": "大臣",
+    "rawDate": "1513-1578",
+    "year": 1513,
+    "endYear": 1578
+  },
+  {
+    "id": "person:ming-person-wei-zhongxian",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/16",
+    "sourceId": "ming-person-wei-zhongxian",
+    "raw": {
+      "id": "ming-person-wei-zhongxian",
+      "name": "魏忠贤",
+      "lifespan": "1568-1627",
+      "role": "宦官·权臣",
+      "era": "天启",
+      "intro": "天启朝权倾朝野的太监，人称'九千岁'，被崇祯帝铲除。",
+      "bio": "魏忠贤本是市井无赖，自己净身进宫当太监，靠讨好熹宗和乳母客氏得势。他执掌东厂，打击异己，遍布党羽，被尊称'九千岁'。熹宗死后，崇祯帝一上台就把他贬出宫，他畏罪自缢。",
+      "feats": [
+        "执掌东厂，权倾朝野",
+        "打击东林党等正直官员",
+        "被崇祯清算，畏罪自杀"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "魏忠贤",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "魏忠贤",
+    "role": "宦官·权臣",
+    "rawDate": "1568-1627",
+    "year": 1568,
+    "endYear": 1627
+  },
+  {
+    "id": "person:ming-person-yuan-chonghuan",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/17",
+    "sourceId": "ming-person-yuan-chonghuan",
+    "raw": {
+      "id": "ming-person-yuan-chonghuan",
+      "name": "袁崇焕",
+      "lifespan": "1584-1630",
+      "role": "名将",
+      "era": "天启·崇祯",
+      "intro": "镇守辽东的名将，被崇祯帝以通敌罪名凌迟处死，是明末最大冤案之一。",
+      "bio": "袁崇焕是广东东莞人，投笔从戎镇守辽东。他在宁远用红衣大炮打退后金大军，一战成名。崇祯初年他督师蓟辽，多次击退后金。后金用反间计散布他通敌的消息，多疑的崇祯把他下狱，1630年被凌迟处死。",
+      "feats": [
+        "宁远大捷击退努尔哈赤",
+        "镇守辽东，多次退敌",
+        "被冤杀，成为千古遗憾"
+      ],
+      "sources": [
+        "mingshi",
+        "chongzhen"
+      ]
+    },
+    "title": "袁崇焕",
+    "sourceIds": [
+      "source:mingshi",
+      "source:chongzhen"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "袁崇焕",
+    "role": "名将",
+    "rawDate": "1584-1630",
+    "year": 1584,
+    "endYear": 1630
+  },
+  {
+    "id": "person:ming-person-li-zicheng",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/18",
+    "sourceId": "ming-person-li-zicheng",
+    "raw": {
+      "id": "ming-person-li-zicheng",
+      "name": "李自成",
+      "lifespan": "1606-1645",
+      "role": "起义军领袖",
+      "era": "崇祯",
+      "intro": "推翻明朝的起义军领袖，攻进北京，可当了皇帝没几天就败了。",
+      "bio": "李自成是陕西米脂人，驿卒出身，因裁撤驿站失业，加入起义军。他带兵转战全国，1644年在西安称帝，国号大顺，随后攻入北京。但进城后军纪败坏，吴三桂引清兵入关，大顺军败走，他在逃亡中死去。",
+      "feats": [
+        "建立大顺政权，攻入北京",
+        "推翻明朝统治",
+        "最终败于清军，身死乱军之中"
+      ],
+      "sources": [
+        "mingshi",
+        "chongzhen"
+      ]
+    },
+    "title": "李自成",
+    "sourceIds": [
+      "source:mingshi",
+      "source:chongzhen"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "李自成",
+    "role": "起义军领袖",
+    "rawDate": "1606-1645",
+    "year": 1606,
+    "endYear": 1645
+  },
+  {
+    "id": "person:ming-person-xu-da",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/19",
+    "sourceId": "ming-person-xu-da",
+    "raw": {
+      "id": "ming-person-xu-da",
+      "name": "徐达",
+      "lifespan": "1332-1385",
+      "role": "名将·开国功臣",
+      "era": "洪武",
+      "intro": "明朝开国第一功臣，带兵攻下大都（今北京），结束了元朝统治。",
+      "bio": "徐达是安徽凤阳人，与朱元璋同乡，最早追随他打天下。他屡战屡胜，1368年率军攻占元大都（今北京），灭亡元朝。朱元璋称赞他'破虏平蛮，功贯古今'。他一生谦逊，是少有的善终开国功臣。",
+      "feats": [
+        "攻占大都，灭亡元朝",
+        "开国六王之首",
+        "用兵如神，军纪严明"
+      ],
+      "sources": [
+        "mingshi",
+        "mingtaizu"
+      ]
+    },
+    "title": "徐达",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingtaizu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "徐达",
+    "role": "名将·开国功臣",
+    "rawDate": "1332-1385",
+    "year": 1332,
+    "endYear": 1385
+  },
+  {
+    "id": "person:ming-person-ma-huanghou",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/20",
+    "sourceId": "ming-person-ma-huanghou",
+    "raw": {
+      "id": "ming-person-ma-huanghou",
+      "name": "马皇后",
+      "lifespan": "1332-1382",
+      "role": "皇后",
+      "era": "洪武",
+      "intro": "朱元璋的皇后，常劝丈夫少杀人，民间叫她'大脚马皇后'。",
+      "bio": "马皇后是朱元璋患难与共的妻子，跟他在战乱中成亲。她勤俭持家，多次劝朱元璋宽待臣民、少开杀戒。她病逝后，朱元璋大哭，从此再没立过皇后。",
+      "feats": [
+        "多次劝朱元璋少杀人",
+        "开国皇后，贤德闻名",
+        "与朱元璋相守一生"
+      ],
+      "sources": [
+        "mingshi",
+        "mingtaizu"
+      ]
+    },
+    "title": "马皇后",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingtaizu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "马皇后",
+    "role": "皇后",
+    "rawDate": "1332-1382",
+    "year": 1332,
+    "endYear": 1382
+  },
+  {
+    "id": "person:ming-person-zhu-biao",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/21",
+    "sourceId": "ming-person-zhu-biao",
+    "raw": {
+      "id": "ming-person-zhu-biao",
+      "name": "朱标",
+      "lifespan": "1355-1392",
+      "role": "太子",
+      "era": "洪武",
+      "intro": "朱元璋最器重的儿子，可惜英年早逝，皇位才传给孙子。",
+      "bio": "朱标是朱元璋的长子，从小被精心培养，性格仁厚，深得群臣敬重，朱元璋对他寄予厚望。可惜1392年他病逝，年仅三十七岁。朱元璋悲痛之余，把皇位传给朱标的儿子朱允炆（建文帝）。",
+      "feats": [
+        "被朱元璋立为太子，悉心培养",
+        "仁厚得人心，可惜早逝"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "朱标",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "朱标",
+    "role": "太子",
+    "rawDate": "1355-1392",
+    "year": 1355,
+    "endYear": 1392
+  },
+  {
+    "id": "person:ming-person-yang-shiqi",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/22",
+    "sourceId": "ming-person-yang-shiqi",
+    "raw": {
+      "id": "ming-person-yang-shiqi",
+      "name": "杨士奇、杨荣、杨溥（三杨）",
+      "lifespan": "1365-1446",
+      "role": "大臣",
+      "era": "仁宣·正统",
+      "intro": "三位姓杨的名臣，合称'三杨'，帮仁宣两朝把国家打理得井井有条。",
+      "bio": "杨士奇、杨荣、杨溥都是永乐朝入仕、历经仁宣正统三朝的名臣，史称'三杨'。他们学问好、做事稳，辅佐仁宗、宣宗休养生息，是'仁宣之治'的重要功臣。",
+      "feats": [
+        "辅政仁宣正统三朝",
+        "'仁宣之治'的重要功臣",
+        "历经大难而不倒，善始善终"
+      ],
+      "sources": [
+        "mingshi",
+        "zhongguotongshi"
+      ]
+    },
+    "title": "杨士奇、杨荣、杨溥（三杨）",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhongguotongshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "杨士奇、杨荣、杨溥（三杨）",
+    "role": "大臣",
+    "rawDate": "1365-1446",
+    "year": 1365,
+    "endYear": 1446
+  },
+  {
+    "id": "person:ming-person-li-dongyang",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/23",
+    "sourceId": "ming-person-li-dongyang",
+    "raw": {
+      "id": "ming-person-li-dongyang",
+      "name": "李东阳、谢迁",
+      "lifespan": "1447-1531",
+      "role": "大臣（内阁）",
+      "era": "弘治·正德",
+      "intro": "弘治朝重用的贤臣，帮孝宗开创'弘治中兴'。",
+      "bio": "李东阳是内阁首辅，善写文章，谢迁刚直敢言，两人都是弘治朝的重臣，与刘健合称'弘治三阁老'。他们辅佐孝宗整顿朝政，让弘治朝成为明朝中后期难得的清明时期。",
+      "feats": [
+        "辅佐孝宗开创'弘治中兴'",
+        "'弘治三阁老'之二的两位"
+      ],
+      "sources": [
+        "mingshi",
+        "xiaozongji"
+      ]
+    },
+    "title": "李东阳、谢迁",
+    "sourceIds": [
+      "source:mingshi",
+      "source:xiaozongji"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "李东阳、谢迁",
+    "role": "大臣（内阁）",
+    "rawDate": "1447-1531",
+    "year": 1447,
+    "endYear": 1531
+  },
+  {
+    "id": "person:ming-person-zhang-huanghou",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/24",
+    "sourceId": "ming-person-zhang-huanghou",
+    "raw": {
+      "id": "ming-person-zhang-huanghou",
+      "name": "张皇后",
+      "lifespan": "1470-1541",
+      "role": "皇后",
+      "era": "弘治·正德",
+      "intro": "孝宗唯一的皇后，夫妻感情深厚，后宫安宁。",
+      "bio": "张皇后是孝宗朱祐樘唯一的皇后，两人感情很好，孝宗一生只娶她一人。她生下独子朱厚照（后来的武宗）。她晚年因家族骄纵一度失势，但她在时，明朝难得有安宁的后宫。",
+      "feats": [
+        "孝宗唯一的皇后",
+        "后宫安宁，正宫典范"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "张皇后",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "张皇后",
+    "role": "皇后",
+    "rawDate": "1470-1541",
+    "year": 1470,
+    "endYear": 1541
+  },
+  {
+    "id": "person:ming-person-wan-guifei",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/25",
+    "sourceId": "ming-person-wan-guifei",
+    "raw": {
+      "id": "ming-person-wan-guifei",
+      "name": "万贵妃",
+      "lifespan": "1428-1487",
+      "role": "贵妃",
+      "era": "成化",
+      "intro": "宪宗最宠爱的妃子，比他年长约十七至十九岁，后宫影响力极大。",
+      "bio": "万贵妃（万贞儿）是宪宗幼年时照顾他的宫女，生年有1428年、1430年两说，比宪宗（1447年生）年长约十七至十九岁。宪宗一生独宠她一人，她生子夭折后性情大变，据说迫害过不少怀孕的宫人。她去世后，宪宗哀痛不已，不久也病逝。",
+      "feats": [
+        "宪宗一生专宠",
+        "后宫之争的核心人物"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshiqinliang"
+      ]
+    },
+    "title": "万贵妃",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshiqinliang"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "万贵妃",
+    "role": "贵妃",
+    "rawDate": "1428-1487",
+    "year": 1428,
+    "endYear": 1487
+  },
+  {
+    "id": "person:ming-person-wang-zhi",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/26",
+    "sourceId": "ming-person-wang-zhi",
+    "raw": {
+      "id": "ming-person-wang-zhi",
+      "name": "汪直",
+      "lifespan": "?",
+      "role": "宦官",
+      "era": "成化",
+      "intro": "宪宗宠信的太监，掌管西厂，权力一度很大。",
+      "bio": "汪直是成化年间宪宗宠信的太监，替皇帝设立并掌管西厂，权力一度超过东厂和锦衣卫。他到处抓人查案，官员人人自危，后来失宠被贬。",
+      "feats": [
+        "掌管西厂，权倾一时",
+        "特务政治的又一名太监"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "汪直",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "汪直",
+    "role": "宦官",
+    "rawDate": "?"
+  },
+  {
+    "id": "person:ming-person-zheng-gueifei",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/27",
+    "sourceId": "ming-person-zheng-gueifei",
+    "raw": {
+      "id": "ming-person-zheng-gueifei",
+      "name": "郑贵妃",
+      "lifespan": "1565-1630",
+      "role": "贵妃",
+      "era": "万历",
+      "intro": "万历最宠爱的妃子，'国本之争'和'梃击案'都和她有关。",
+      "bio": "郑贵妃是万历帝最宠爱的妃子，万历想立她儿子为太子，引发'国本之争'僵持十五年。梃击案中有人疑心她指使。她一生争宠争位，留下了不少谜团。",
+      "feats": [
+        "万历帝的宠妃，引发国本之争",
+        "与明宫三大案有牵连"
+      ],
+      "sources": [
+        "mingshi",
+        "wanli"
+      ]
+    },
+    "title": "郑贵妃",
+    "sourceIds": [
+      "source:mingshi",
+      "source:wanli"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "郑贵妃",
+    "role": "贵妃",
+    "rawDate": "1565-1630",
+    "year": 1565,
+    "endYear": 1630
+  },
+  {
+    "id": "person:ming-person-li-xuanshi",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/28",
+    "sourceId": "ming-person-li-xuanshi",
+    "raw": {
+      "id": "ming-person-li-xuanshi",
+      "name": "李选侍",
+      "lifespan": "?",
+      "role": "选侍（妃嫔）",
+      "era": "泰昌·天启",
+      "intro": "光宗的妃子，'移宫案'的主角，赖在乾清宫不肯走。",
+      "bio": "李选侍是光宗的妃子，光宗死后，她带着儿子（后来的熹宗）赖在乾清宫，想挟持小皇帝把持朝政。大臣们联合施压，她被迫搬出宫，史称'移宫案'。",
+      "feats": [
+        "移宫案的主角",
+        "曾想挟持小皇帝干政"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "李选侍",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "李选侍",
+    "role": "选侍（妃嫔）",
+    "rawDate": "?"
+  },
+  {
+    "id": "person:ming-person-ke-shi",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/29",
+    "sourceId": "ming-person-ke-shi",
+    "raw": {
+      "id": "ming-person-ke-shi",
+      "name": "客氏",
+      "lifespan": "?-1627",
+      "role": "乳母",
+      "era": "天启",
+      "intro": "熹宗的乳母，和魏忠贤勾结，把持后宫，被封'奉圣夫人'。",
+      "bio": "客氏是熹宗的乳母，熹宗对她感情很深，封她'奉圣夫人'。她与魏忠贤结成同盟，把持后宫，迫害妃嫔。崇祯帝即位后，客氏被处死。",
+      "feats": [
+        "熹宗乳母，受封'奉圣夫人'",
+        "与魏忠贤勾结把持后宫"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "客氏",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "客氏",
+    "role": "乳母",
+    "rawDate": "?-1627"
+  },
+  {
+    "id": "person:ming-person-nurgaci",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/30",
+    "sourceId": "ming-person-nurgaci",
+    "raw": {
+      "id": "ming-person-nurgaci",
+      "name": "努尔哈赤",
+      "lifespan": "1559-1626",
+      "role": "后金首领",
+      "era": "万历·天启",
+      "intro": "统一女真、建立后金的领袖，是明朝在关外最强大的对手。",
+      "bio": "努尔哈赤是建州女真人，统一女真各部，1616年建立后金。他发布'七大恨'向明朝宣战，在萨尔浒之战中大败明军，夺取辽东大片土地。1626年他围攻宁远不克，同年八月病死；其死因有宁远炮伤、兵败后疽发于背、纯系病死三种说法，史学界尚无定论。",
+      "feats": [
+        "统一女真各部，建立后金",
+        "萨尔浒之战大败明军",
+        "为后来的清朝奠基"
+      ],
+      "sources": [
+        "mingshi",
+        "zhongguotongshi"
+      ]
+    },
+    "title": "努尔哈赤",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhongguotongshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "努尔哈赤",
+    "role": "后金首领",
+    "rawDate": "1559-1626",
+    "year": 1559,
+    "endYear": 1626
+  },
+  {
+    "id": "person:ming-person-huang-taiji",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/31",
+    "sourceId": "ming-person-huang-taiji",
+    "raw": {
+      "id": "ming-person-huang-taiji",
+      "name": "皇太极",
+      "lifespan": "1592-1643",
+      "role": "清（后金）皇帝",
+      "era": "天启·崇祯",
+      "intro": "把后金改国号为大清、建立清朝的皇帝，明朝关外的最终对手。",
+      "bio": "皇太极是努尔哈赤第八子，继承汗位后整顿内政、改革制度，1636年改国号为大清，称帝。他多次率兵入关，重用汉臣，为清朝入主中原打下基础。他病逝后，儿子顺治帝即位，后来清兵入关取代明朝。",
+      "feats": [
+        "改国号为大清，正式建清",
+        "多次率兵入关，削弱明朝",
+        "为清朝入主中原奠定基础"
+      ],
+      "sources": [
+        "mingshi",
+        "zhongguotongshi"
+      ]
+    },
+    "title": "皇太极",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhongguotongshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "皇太极",
+    "role": "清（后金）皇帝",
+    "rawDate": "1592-1643",
+    "year": 1592,
+    "endYear": 1643
+  },
+  {
+    "id": "person:ming-person-liu-ji",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/32",
+    "sourceId": "ming-person-liu-ji",
+    "raw": {
+      "id": "ming-person-liu-ji",
+      "name": "刘基",
+      "lifespan": "1311-1375",
+      "role": "谋臣·文学家",
+      "era": "洪武",
+      "intro": "人称刘伯温，朱元璋的'诸葛亮'，明朝开国第一谋士。",
+      "bio": "刘基是元朝末年进士，后被朱元璋请出山。他为朱元璋筹划灭陈友谅、张士诚、北伐灭元的大计，是明朝开国的头号智囊。他精通天文兵法，民间传说他能掐会算。封诚意伯，晚年被胡惟庸排挤，忧愤而死。",
+      "feats": [
+        "为朱元璋筹划统一大计",
+        "明初典章制度的参与者",
+        "《烧饼歌》传说的作者"
+      ],
+      "sources": [
+        "mingshi",
+        "mingtaizu"
+      ]
+    },
+    "title": "刘基",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingtaizu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "刘基",
+    "role": "谋臣·文学家",
+    "rawDate": "1311-1375",
+    "year": 1311,
+    "endYear": 1375
+  },
+  {
+    "id": "person:ming-person-zhu-gaoxu",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/33",
+    "sourceId": "ming-person-zhu-gaoxu",
+    "raw": {
+      "id": "ming-person-zhu-gaoxu",
+      "name": "朱高煦",
+      "lifespan": "1380-1426",
+      "role": "藩王·叛乱者",
+      "era": "永乐·宣德",
+      "intro": "永乐帝次子，效仿父亲造反，被侄子宣德帝平定。",
+      "bio": "朱高煦在靖难之役中战功赫赫，自以为当立太子，却被封为汉王。宣德帝即位后，他在乐安起兵造反，宣德帝朱瞻基亲征，他出城投降，后被烧死在铜缸里。",
+      "feats": [
+        "靖难之役中屡立战功",
+        "宣德元年起兵造反，兵败被诛"
+      ],
+      "sources": [
+        "mingshi",
+        "zhuanshu"
+      ]
+    },
+    "title": "朱高煦",
+    "sourceIds": [
+      "source:mingshi",
+      "source:zhuanshu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "朱高煦",
+    "role": "藩王·叛乱者",
+    "rawDate": "1380-1426",
+    "year": 1380,
+    "endYear": 1426
+  },
+  {
+    "id": "person:ming-person-shang-lu",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/34",
+    "sourceId": "ming-person-shang-lu",
+    "raw": {
+      "id": "ming-person-shang-lu",
+      "name": "商辂",
+      "lifespan": "1414-1486",
+      "role": "内阁首辅",
+      "era": "成化",
+      "intro": "明朝唯一连中三元（解元、会元、状元）的状元，清廉正直。",
+      "bio": "商辂是浙江人，明朝两百多年里唯一一位乡试、会试、殿试都拿第一的人。他在英宗、代宗、宪宗三朝为官，官至内阁首辅，刚正不阿，曾上疏弹劾汪直，被成化帝罢免。",
+      "feats": [
+        "明朝唯一连中三元者",
+        "三朝元老，弹劾汪直"
+      ],
+      "sources": [
+        "mingshi"
+      ]
+    },
+    "title": "商辂",
+    "sourceIds": [
+      "source:mingshi"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "商辂",
+    "role": "内阁首辅",
+    "rawDate": "1414-1486",
+    "year": 1414,
+    "endYear": 1486
+  },
+  {
+    "id": "person:ming-person-xu-jie",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/35",
+    "sourceId": "ming-person-xu-jie",
+    "raw": {
+      "id": "ming-person-xu-jie",
+      "name": "徐阶",
+      "lifespan": "1503-1583",
+      "role": "内阁首辅",
+      "era": "嘉靖·隆庆",
+      "intro": "隐忍多年，最终扳倒严嵩的首辅，嘉靖末年接班人。",
+      "bio": "徐阶是嘉靖朝后期的内阁次辅，他表面顺从严嵩，暗中布局，借嘉靖帝对严嵩的不满，联合邹应龙弹劾严世蕃，最终扳倒严家。他接任首辅后，平反冤狱、起用高拱、张居正，为隆庆新政铺路。",
+      "feats": [
+        "扳倒严嵩，结束严党专权",
+        "提拔高拱、张居正等后来的名臣"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshiqinliang"
+      ]
+    },
+    "title": "徐阶",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshiqinliang"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "徐阶",
+    "role": "内阁首辅",
+    "rawDate": "1503-1583",
+    "year": 1503,
+    "endYear": 1583
+  },
+  {
+    "id": "person:ming-person-wu-sangui",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/36",
+    "sourceId": "ming-person-wu-sangui",
+    "raw": {
+      "id": "ming-person-wu-sangui",
+      "name": "吴三桂",
+      "lifespan": "1612-1678",
+      "role": "辽东总兵·藩王",
+      "era": "崇祯·清初",
+      "intro": "镇守山海关，引清军入关，后来又造反反清。",
+      "bio": "吴三桂是锦州人，明末辽东总兵，镇守山海关。崇祯自缢后，他先想投降李自成，听说爱妾陈圆圆被抢，'冲冠一怒为红颜'，转身降清，在山海关联合多尔衮击溃李自成。后来被封为平西王，镇守云南，康熙年间起兵反清，建立大周，不久病死。",
+      "feats": [
+        "山海关之战引清军入关",
+        "封平西王，镇守云南",
+        "康熙年间发动三藩之乱"
+      ],
+      "sources": [
+        "mingshi",
+        "chongzhen"
+      ]
+    },
+    "title": "吴三桂",
+    "sourceIds": [
+      "source:mingshi",
+      "source:chongzhen"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "吴三桂",
+    "role": "辽东总兵·藩王",
+    "rawDate": "1612-1678",
+    "year": 1612,
+    "endYear": 1678
+  },
+  {
+    "id": "person:ming-person-yang-lian",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/37",
+    "sourceId": "ming-person-yang-lian",
+    "raw": {
+      "id": "ming-person-yang-lian",
+      "name": "杨涟",
+      "lifespan": "1572-1625",
+      "role": "东林党大臣",
+      "era": "天启",
+      "intro": "弹劾魏忠贤二十四大罪的东林党领袖，被下诏狱折磨致死。",
+      "bio": "杨涟是东林党最重要的领袖之一，天启初年任左副都御史。他与其他大臣上疏弹劾魏忠贤二十四大罪，希望皇帝罢免这个专权太监。熹宗置之不理，魏忠贤反而罗织罪名把他逮捕下狱。1625年，杨涟在诏狱中被严刑拷打，最后受尽折磨而死。",
+      "feats": [
+        "东林党领袖，弹劾魏忠贤二十四大罪",
+        "死于诏狱，成为天启朝冤案代表"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "杨涟",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "杨涟",
+    "role": "东林党大臣",
+    "rawDate": "1572-1625",
+    "year": 1572,
+    "endYear": 1625
+  },
+  {
+    "id": "person:ming-person-zuo-guangdou",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/38",
+    "sourceId": "ming-person-zuo-guangdou",
+    "raw": {
+      "id": "ming-person-zuo-guangdou",
+      "name": "左光斗",
+      "lifespan": "1575-1625",
+      "role": "东林党大臣",
+      "era": "天启",
+      "intro": "东林党骨干，与杨涟一同弹劾魏忠贤，被酷刑致死。",
+      "bio": "左光斗是东林党核心成员，官至都察院左佥都御史。他和杨涟等六位大臣在天启四年（1624年）上疏弹劾魏忠贤二十四大罪。魏忠贤立刻反扑，以'科臣'之名把他逮捕，诬称卖官受贿，最后在诏狱中被虐待到不能说话、不能吃、不能睡，很快死了。",
+      "feats": [
+        "东林党骨干，弹劾魏忠贤",
+        "被阉党诬陷受贿，死于诏狱"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "左光斗",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "左光斗",
+    "role": "东林党大臣",
+    "rawDate": "1575-1625",
+    "year": 1575,
+    "endYear": 1625
+  },
+  {
+    "id": "person:ming-person-gao-panlong",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/39",
+    "sourceId": "ming-person-gao-panlong",
+    "raw": {
+      "id": "ming-person-gao-panlong",
+      "name": "高攀龙",
+      "lifespan": "1563-1626",
+      "role": "东林党大臣·东林书院创始人",
+      "era": "天启",
+      "intro": "东林书院的创始人，被阉党逮捕前投水自尽。",
+      "bio": "高攀龙是东林党的精神领袖，在无锡创办东林书院，讲学的同时议论朝政，吸引了大批士人。天启年间阉党要抓他，他自知难逃一死，在无锡家中投水自尽，保全了气节。",
+      "feats": [
+        "创办东林书院",
+        "被阉党追捕前投水自尽"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "高攀龙",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "高攀龙",
+    "role": "东林党大臣·东林书院创始人",
+    "rawDate": "1563-1626",
+    "year": 1563,
+    "endYear": 1626
+  },
+  {
+    "id": "person:ming-person-zhang-cha",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/40",
+    "sourceId": "ming-person-zhang-cha",
+    "raw": {
+      "id": "ming-person-zhang-cha",
+      "name": "张差",
+      "lifespan": "?",
+      "role": "梃击案行凶者",
+      "era": "万历",
+      "intro": "持木棍闯进太子宫殿的刺客，供词前后矛盾，成了一桩悬案。",
+      "bio": "张差是蓟州井儿峪（今天津蓟州一带）人，小名张五儿，砍柴贩卖为生，据说他曾寄居在郑贵妃宫人庞保、刘成相关的宅中。1615年，他手持木棍闯进太子朱常洛居住的慈庆宫，打伤守门太监，被当场拿下。审讯时他一会儿说自己是疯子，一会儿说受人指使。刑部官员王之寀查出他供词里提到郑贵妃宫中的庞、刘二人，此案震动朝野，最终张差被处死，真相再也无人追究。",
+      "feats": [
+        "梃击案行凶者",
+        "供词矛盾，牵连郑贵妃宫人"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "张差",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "张差",
+    "role": "梃击案行凶者",
+    "rawDate": "?"
+  },
+  {
+    "id": "person:ming-person-wang-zhicao",
+    "scope": "ming",
+    "origin": "data/people/people.json#/people/41",
+    "sourceId": "ming-person-wang-zhicao",
+    "raw": {
+      "id": "ming-person-wang-zhicao",
+      "name": "王之寀",
+      "lifespan": "?-1625",
+      "role": "刑部官员·东林党人",
+      "era": "万历·天启",
+      "intro": "梃击案的主审官，提审张差查出关键线索的官员。",
+      "bio": "王之寀是万历末年刑部官员，他在审讯梃击案犯人张差时，仔细追问张差从哪里来、谁指使他，终于查出张差供词中提到的'庞保、刘氏'正是郑贵妃身边的宫人。他据此向朝廷报告，郑贵妃因此嫌疑大增。后来他在天启朝也因党争被迫害。",
+      "feats": [
+        "主审梃击案，查出张差供词线索",
+        "引出郑贵妃的嫌疑"
+      ],
+      "sources": [
+        "mingshi",
+        "mingshilu"
+      ]
+    },
+    "title": "王之寀",
+    "sourceIds": [
+      "source:mingshi",
+      "source:mingshilu"
+    ],
+    "dynastyId": "dynasty:ming",
+    "name": "王之寀",
+    "role": "刑部官员·东林党人",
+    "rawDate": "?-1625"
+  },
+  {
+    "id": "person:jin-p-wangdao",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/0",
+    "sourceId": "jin-p-wangdao",
+    "raw": {
+      "id": "jin-p-wangdao",
+      "name": "王导",
+      "era": "咸宁至咸康",
+      "role": "丞相·录尚书事",
+      "birthDeath": "276-339",
+      "note": "琅琊王氏之首，东晋立国的实际设计者，历元、明、成三朝。",
+      "bio": "字茂弘，琅琊临沂人。西晋末随司马睿南渡，劝其收揽江东世族、存问风俗。317 年司马睿称晋王、318 年称帝，礼仪多由王导主持。王敦起兵时他留在建康周旋，保全朝臣；成帝朝与庾亮并受遗诏辅政。史称「王与马，共天下」。"
+    },
+    "title": "王导",
+    "description": "琅琊王氏之首，东晋立国的实际设计者，历元、明、成三朝。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "王导",
+    "role": "丞相·录尚书事",
+    "rawDate": "276-339",
+    "year": 276,
+    "endYear": 339
+  },
+  {
+    "id": "person:jin-p-wangdun",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/1",
+    "sourceId": "jin-p-wangdun",
+    "raw": {
+      "id": "jin-p-wangdun",
+      "name": "王敦",
+      "era": "泰始至太宁",
+      "role": "大将军·荆州牧",
+      "birthDeath": "266-324",
+      "note": "王导从兄，掌上游兵权，两次举兵东下，第二次败死军中。",
+      "bio": "字处仲，琅琊临沂人。西晋时为琅琊王司马睿的核心武力，南渡后都督江扬荆湘交广六州诸军事、镇武昌。322 年以诛刘隗、刁协为名攻入建康，遥控朝政；324 年再反，被温峤、郗鉴等击溃，病死军中。"
+    },
+    "title": "王敦",
+    "description": "王导从兄，掌上游兵权，两次举兵东下，第二次败死军中。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "王敦",
+    "role": "大将军·荆州牧",
+    "rawDate": "266-324",
+    "year": 266,
+    "endYear": 324
+  },
+  {
+    "id": "person:jin-p-xiean",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/2",
+    "sourceId": "jin-p-xiean",
+    "raw": {
+      "id": "jin-p-xiean",
+      "name": "谢安",
+      "era": "太兴至太元",
+      "role": "司徒·录尚书事",
+      "birthDeath": "320-385",
+      "note": "淝水之战的总调度者，东晋中期最关键的调和型政治家。",
+      "bio": "字安石，陈郡阳夏人。少有重名，长期隐居会稽东山，四十余岁才出仕。桓温死后主持朝政，调和桓、谢两家；383 年以征讨大都督坐镇建康，遣谢玄、谢石率北府兵破前秦于淝水。战后声望极盛，被孝武帝与司马道子忌惮，出镇广陵，385 年卒。"
+    },
+    "title": "谢安",
+    "description": "淝水之战的总调度者，东晋中期最关键的调和型政治家。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "谢安",
+    "role": "司徒·录尚书事",
+    "rawDate": "320-385",
+    "year": 320,
+    "endYear": 385
+  },
+  {
+    "id": "person:jin-p-xiexuan",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/3",
+    "sourceId": "jin-p-xiexuan",
+    "raw": {
+      "id": "jin-p-xiexuan",
+      "name": "谢玄",
+      "era": "建元至太元",
+      "role": "兖州刺史·北府兵统帅",
+      "birthDeath": "343-388",
+      "note": "北府兵的创建者，淝水之战前线总指挥。",
+      "bio": "字幼度，谢安之侄。377 年监江北诸军事，招募徐兖流民训练成北府兵。383 年率八千精兵渡洛涧破前秦前锋，随后在淝水正面击溃秦军主力。战后镇广陵，北伐收复徐、兖、青、司、豫五州，388 年病卒。"
+    },
+    "title": "谢玄",
+    "description": "北府兵的创建者，淝水之战前线总指挥。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "谢玄",
+    "role": "兖州刺史·北府兵统帅",
+    "rawDate": "343-388",
+    "year": 343,
+    "endYear": 388
+  },
+  {
+    "id": "person:jin-p-huanwen",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/4",
+    "sourceId": "jin-p-huanwen",
+    "raw": {
+      "id": "jin-p-huanwen",
+      "name": "桓温",
+      "era": "永和至太和",
+      "role": "大司马·扬州牧",
+      "birthDeath": "312-373",
+      "note": "东晋中期最强军阀，灭成汉、三度北伐，废海西公，至死未及篡位。",
+      "bio": "字元子，谯国龙亢人，桓温长子。347 年灭成汉，354 年北伐至灞上，356 年收复洛阳，369 年枋头大败。371 年废海西公、立简文帝，权倾一时，求九锡未得，373 年卒。"
+    },
+    "title": "桓温",
+    "description": "东晋中期最强军阀，灭成汉、三度北伐，废海西公，至死未及篡位。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "桓温",
+    "role": "大司马·扬州牧",
+    "rawDate": "312-373",
+    "year": 312,
+    "endYear": 373
+  },
+  {
+    "id": "person:jin-p-liuyu",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/5",
+    "sourceId": "jin-p-liuyu",
+    "raw": {
+      "id": "jin-p-liuyu",
+      "name": "刘裕",
+      "era": "兴宁至永初",
+      "role": "相国·宋王·宋武帝",
+      "birthDeath": "363-422",
+      "note": "北府兵出身的寒门将领，灭南燕、后秦，420 年代晋建宋。",
+      "bio": "字德舆，彭城人。京口北府兵旧部，404 年起兵讨桓玄、复晋室，此后灭南燕（409）、后秦（417），收复黄河以南。420 年受禅建宋，杀晋恭帝，开南朝杀旧君之例。"
+    },
+    "title": "刘裕",
+    "description": "北府兵出身的寒门将领，灭南燕、后秦，420 年代晋建宋。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "刘裕",
+    "role": "相国·宋王·宋武帝",
+    "rawDate": "363-422",
+    "year": 363,
+    "endYear": 422
+  },
+  {
+    "id": "person:jin-p-jiananfeng",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/6",
+    "sourceId": "jin-p-jiananfeng",
+    "raw": {
+      "id": "jin-p-jiananfeng",
+      "name": "贾南风",
+      "era": "泰始至永康",
+      "role": "惠帝皇后",
+      "birthDeath": "257-300",
+      "note": "西晋宫廷政治的中心人物，诛杨骏、专朝政十年，废杀太子引发八王之乱。",
+      "bio": "贾充之女，272 年立为太子妃，290 年惠帝即位后为皇后。291 年联合楚王玮诛杨骏、杀司马亮与卫瓘，此后与张华等共理朝政近十年；300 年废杀愍怀太子，被赵王伦所杀。"
+    },
+    "title": "贾南风",
+    "description": "西晋宫廷政治的中心人物，诛杨骏、专朝政十年，废杀太子引发八王之乱。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "贾南风",
+    "role": "惠帝皇后",
+    "rawDate": "257-300",
+    "year": 257,
+    "endYear": 300
+  },
+  {
+    "id": "person:jin-p-yangjun",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/7",
+    "sourceId": "jin-p-yangjun",
+    "raw": {
+      "id": "jin-p-yangjun",
+      "name": "杨骏",
+      "era": "咸宁至永平",
+      "role": "太傅·辅政",
+      "birthDeath": "?-291",
+      "note": "武帝杨后之父，受遗诏辅政，次年即为贾后所诛。",
+      "bio": "弘农华阴人，以外戚显贵。290 年武帝崩，受遗诏与汝南王亮共辅政，随即独揽大权、多树亲党。291 年被贾后以谋反罪围杀，夷三族。"
+    },
+    "title": "杨骏",
+    "description": "武帝杨后之父，受遗诏辅政，次年即为贾后所诛。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "杨骏",
+    "role": "太傅·辅政",
+    "rawDate": "?-291"
+  },
+  {
+    "id": "person:jin-p-liuyuan",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/8",
+    "sourceId": "jin-p-liuyuan",
+    "raw": {
+      "id": "jin-p-liuyuan",
+      "name": "刘渊",
+      "era": "咸宁至永嘉",
+      "role": "汉赵开国皇帝",
+      "birthDeath": "?-310",
+      "note": "匈奴左贤王之后，304 年在左国城起兵称汉王，开十六国时代。",
+      "bio": "字元海，新兴匈奴人，冒顿单于之后。西晋时为北部都尉、建威将军，304 年以复汉为名起兵，称汉王，后称帝，都平阳。其子刘聪、族子刘曜继续攻晋，终于灭西晋。"
+    },
+    "title": "刘渊",
+    "description": "匈奴左贤王之后，304 年在左国城起兵称汉王，开十六国时代。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "刘渊",
+    "role": "汉赵开国皇帝",
+    "rawDate": "?-310"
+  },
+  {
+    "id": "person:jin-p-shile",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/9",
+    "sourceId": "jin-p-shile",
+    "raw": {
+      "id": "jin-p-shile",
+      "name": "石勒",
+      "era": "泰始至建平",
+      "role": "后赵开国皇帝",
+      "birthDeath": "274-333",
+      "note": "从奴隶到皇帝，宁平城围歼晋军主力，319 年建后赵。",
+      "bio": "字世龙，上党武乡羯人。少年被卖为奴，后投刘渊，311 年在宁平城围歼晋军十余万，319 年称赵王、建后赵，329 年灭前赵，统一北方大部。"
+    },
+    "title": "石勒",
+    "description": "从奴隶到皇帝，宁平城围歼晋军主力，319 年建后赵。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "石勒",
+    "role": "后赵开国皇帝",
+    "rawDate": "274-333",
+    "year": 274,
+    "endYear": 333
+  },
+  {
+    "id": "person:jin-p-zuti",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/10",
+    "sourceId": "jin-p-zuti",
+    "raw": {
+      "id": "jin-p-zuti",
+      "name": "祖逖",
+      "era": "泰始至太兴",
+      "role": "豫州刺史·北伐统帅",
+      "birthDeath": "266-321",
+      "note": "击楫中流、北伐中原，收复黄河以南，死后河南旋失。",
+      "bio": "字士稚，范阳遒县人。与刘琨同寝，「闻鸡起舞」的主角之一。313 年自请北伐，渡江击楫立誓，在河南招抚坞堡、屡破石勒。321 年朝廷派戴渊节制其军，祖逖忧愤病卒。"
+    },
+    "title": "祖逖",
+    "description": "击楫中流、北伐中原，收复黄河以南，死后河南旋失。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "祖逖",
+    "role": "豫州刺史·北伐统帅",
+    "rawDate": "266-321",
+    "year": 266,
+    "endYear": 321
+  },
+  {
+    "id": "person:jin-p-taokan",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/11",
+    "sourceId": "jin-p-taokan",
+    "raw": {
+      "id": "jin-p-taokan",
+      "name": "陶侃",
+      "era": "咸和至咸康",
+      "role": "太尉·荆州刺史",
+      "birthDeath": "259-334",
+      "note": "苏峻之乱的平乱盟主，以「运甓」自励的实干派。",
+      "bio": "字士行，鄱阳人，出身寒门。苏峻之乱时被推为盟主，率西军东下平乱。后镇荆州，治军严整，史称「侃在军四十一年，雄毅有权，明悟善决断」。"
+    },
+    "title": "陶侃",
+    "description": "苏峻之乱的平乱盟主，以「运甓」自励的实干派。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "陶侃",
+    "role": "太尉·荆州刺史",
+    "rawDate": "259-334",
+    "year": 259,
+    "endYear": 334
+  },
+  {
+    "id": "person:jin-p-yuliang",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/12",
+    "sourceId": "jin-p-yuliang",
+    "raw": {
+      "id": "jin-p-yuliang",
+      "name": "庾亮",
+      "era": "太宁至咸康",
+      "role": "中书令·征西将军",
+      "birthDeath": "289-340",
+      "note": "明帝、成帝两朝辅政，削苏峻兵权引发大乱，后北伐失利。",
+      "bio": "字元规，颍川鄢陵人，明帝庾后之兄。325 年受遗诏辅政，327 年征苏峻入朝引发叛乱，出奔寻阳；平乱后自请出镇，339 年北伐邾城失守、毛宝战死。"
+    },
+    "title": "庾亮",
+    "description": "明帝、成帝两朝辅政，削苏峻兵权引发大乱，后北伐失利。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "庾亮",
+    "role": "中书令·征西将军",
+    "rawDate": "289-340",
+    "year": 289,
+    "endYear": 340
+  },
+  {
+    "id": "person:jin-p-fujian",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/13",
+    "sourceId": "jin-p-fujian",
+    "raw": {
+      "id": "jin-p-fujian",
+      "name": "苻坚",
+      "era": "永和至太元",
+      "role": "前秦天王",
+      "birthDeath": "338-385",
+      "note": "统一北方的前秦君主，淝水之战败后两年被杀。",
+      "bio": "字永固，略阳氐人。357 年即位，用王猛改革，370 年灭前燕、376 年灭前凉与代，统一北方。383 年倾国南下，淝水大败，385 年被姚苌所杀。"
+    },
+    "title": "苻坚",
+    "description": "统一北方的前秦君主，淝水之战败后两年被杀。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "苻坚",
+    "role": "前秦天王",
+    "rawDate": "338-385",
+    "year": 338,
+    "endYear": 385
+  },
+  {
+    "id": "person:jin-p-sunen",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/14",
+    "sourceId": "jin-p-sunen",
+    "raw": {
+      "id": "jin-p-sunen",
+      "name": "孙恩",
+      "era": "隆安至元兴",
+      "role": "五斗米道首领",
+      "birthDeath": "?-402",
+      "note": "399 年自海岛起兵，八郡响应，动摇东晋三吴财赋根基。",
+      "bio": "字灵秀，琅琊人，孙泰之侄。399 年因司马元显发「乐属」为兵而起兵，攻陷会稽，众至数十万，此后数年反复登陆沿海。402 年败死，余众由卢循统领。"
+    },
+    "title": "孙恩",
+    "description": "399 年自海岛起兵，八郡响应，动摇东晋三吴财赋根基。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "孙恩",
+    "role": "五斗米道首领",
+    "rawDate": "?-402"
+  },
+  {
+    "id": "person:jin-p-huanxuan",
+    "scope": "jin",
+    "origin": "data/jin/people.json#/people/15",
+    "sourceId": "jin-p-huanxuan",
+    "raw": {
+      "id": "jin-p-huanxuan",
+      "name": "桓玄",
+      "era": "太元至元兴",
+      "role": "荆州刺史·楚帝",
+      "birthDeath": "369-404",
+      "note": "桓温之子，403 年篡晋称帝，次年被刘裕击败身死。",
+      "bio": "字敬道，谯国龙亢人。袭爵南郡公，398 年袭荆州刺史，403 年东下入建康、逼安帝禅位，国号楚。404 年刘裕起兵，桓玄西逃，死于江陵。"
+    },
+    "title": "桓玄",
+    "description": "桓温之子，403 年篡晋称帝，次年被刘裕击败身死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:jin",
+    "name": "桓玄",
+    "role": "荆州刺史·楚帝",
+    "rawDate": "369-404",
+    "year": 369,
+    "endYear": 404
+  },
+  {
+    "id": "person:qin-p-lisi",
+    "scope": "qin",
+    "origin": "data/qin/people.json#/people/0",
+    "sourceId": "qin-p-lisi",
+    "raw": {
+      "id": "qin-p-lisi",
+      "name": "李斯",
+      "era": "始皇",
+      "role": "丞相",
+      "birthDeath": "约前284-前208",
+      "note": "荀子门生，秦制的总设计师之一。",
+      "bio": "楚国上蔡人，少为郡小吏，见厕鼠与仓鼠而叹「人之贤不肖譬如鼠矣，在所自处耳」，遂从荀卿学帝王之术。入秦事吕不韦，后上书谏逐客，官至丞相。力主郡县、书同文、焚诗书，始皇死后与赵高合谋立胡亥，终被赵高构陷，腰斩于咸阳。"
+    },
+    "title": "李斯",
+    "description": "荀子门生，秦制的总设计师之一。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:qin",
+    "name": "李斯",
+    "role": "丞相",
+    "rawDate": "约前284-前208",
+    "year": -284,
+    "endYear": -208
+  },
+  {
+    "id": "person:qin-p-wangjian",
+    "scope": "qin",
+    "origin": "data/qin/people.json#/people/1",
+    "sourceId": "qin-p-wangjian",
+    "raw": {
+      "id": "qin-p-wangjian",
+      "name": "王翦",
+      "era": "始皇",
+      "role": "大将军",
+      "birthDeath": "?-前208",
+      "note": "秦灭六国第一功臣，灭赵、燕、楚。",
+      "bio": "频阳东乡人。灭赵时用反间计除李牧，破邯郸；灭燕追至辽东；灭楚坚持六十万兵，坚壁不战，待楚军东撤而击，虏楚王负刍、杀项燕。子王贲灭魏、燕、齐，父子并称「王氏」。"
+    },
+    "title": "王翦",
+    "description": "秦灭六国第一功臣，灭赵、燕、楚。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qin",
+    "name": "王翦",
+    "role": "大将军",
+    "rawDate": "?-前208"
+  },
+  {
+    "id": "person:qin-p-mengtian",
+    "scope": "qin",
+    "origin": "data/qin/people.json#/people/2",
+    "sourceId": "qin-p-mengtian",
+    "raw": {
+      "id": "qin-p-mengtian",
+      "name": "蒙恬",
+      "era": "始皇",
+      "role": "内史·将军",
+      "birthDeath": "?-前210",
+      "note": "北逐匈奴、筑长城、修直道。",
+      "bio": "蒙武之子，将门出身。始皇三十二年率三十万北击匈奴，收河南地，筑长城因地形、用险制塞，又监修九原至甘泉的直道。始皇崩后，赵高矫诏赐死，蒙恬疑之，囚于阳周，终吞药自杀。相传毛笔为其改良。"
+    },
+    "title": "蒙恬",
+    "description": "北逐匈奴、筑长城、修直道。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qin",
+    "name": "蒙恬",
+    "role": "内史·将军",
+    "rawDate": "?-前210"
+  },
+  {
+    "id": "person:qin-p-zhaogao",
+    "scope": "qin",
+    "origin": "data/qin/people.json#/people/3",
+    "sourceId": "qin-p-zhaogao",
+    "raw": {
+      "id": "qin-p-zhaogao",
+      "name": "赵高",
+      "era": "二世",
+      "role": "中车府令·中丞相",
+      "birthDeath": "?-前207",
+      "note": "沙丘之变主谋，指鹿为马。",
+      "bio": "赵国人，入秦为宦官，通狱法，为胡亥师。始皇崩于沙丘，他说动李斯矫诏立胡亥，又陷害李斯，指鹿为马以试群臣。后弑二世，立子婴，被子婴刺杀于斋宫，三族俱灭。"
+    },
+    "title": "赵高",
+    "description": "沙丘之变主谋，指鹿为马。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qin",
+    "name": "赵高",
+    "role": "中车府令·中丞相",
+    "rawDate": "?-前207"
+  },
+  {
+    "id": "person:qin-p-chensheng",
+    "scope": "qin",
+    "origin": "data/qin/people.json#/people/4",
+    "sourceId": "qin-p-chensheng",
+    "raw": {
+      "id": "qin-p-chensheng",
+      "name": "陈胜",
+      "era": "二世",
+      "role": "张楚王",
+      "birthDeath": "?-前208",
+      "note": "大泽乡起义首领，中国第一次农民大起义。",
+      "bio": "阳城人，字涉，雇农出身，尝语「燕雀安知鸿鹄之志」。二世元年戍渔阳失期，与吴广于大泽乡起兵，诈称扶苏、项燕，攻克陈县后自立为王，号「张楚」。后为车夫庄贾所杀。"
+    },
+    "title": "陈胜",
+    "description": "大泽乡起义首领，中国第一次农民大起义。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qin",
+    "name": "陈胜",
+    "role": "张楚王",
+    "rawDate": "?-前208"
+  },
+  {
+    "id": "person:qin-p-xiangyu",
+    "scope": "qin",
+    "origin": "data/qin/people.json#/people/5",
+    "sourceId": "qin-p-xiangyu",
+    "raw": {
+      "id": "qin-p-xiangyu",
+      "name": "项羽",
+      "era": "二世",
+      "role": "楚霸王",
+      "birthDeath": "前232-前202",
+      "note": "巨鹿破秦主力，后与刘邦争天下。",
+      "bio": "下相人，项燕之孙。巨鹿之战破釜沉舟，九战破秦军，为诸侯上将军。入关杀子婴、烧咸阳，分封十八诸侯，自为西楚霸王。楚汉相争四年，垓下兵败，自刎乌江。"
+    },
+    "title": "项羽",
+    "description": "巨鹿破秦主力，后与刘邦争天下。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qin",
+    "name": "项羽",
+    "role": "楚霸王",
+    "rawDate": "前232-前202",
+    "year": -232,
+    "endYear": -202
+  },
+  {
+    "id": "person:qin-p-liubang",
+    "scope": "qin",
+    "origin": "data/qin/people.json#/people/6",
+    "sourceId": "qin-p-liubang",
+    "raw": {
+      "id": "qin-p-liubang",
+      "name": "刘邦",
+      "era": "子婴",
+      "role": "沛公",
+      "birthDeath": "前256-前195",
+      "note": "率先入关受降，后建立汉朝。",
+      "bio": "沛县丰邑人，字季，曾任泗水亭长。陈胜起兵后据沛，号沛公。用张良、韩信、萧何，先入关中，约法三章；后与项羽争天下，垓下灭楚，建立汉朝。"
+    },
+    "title": "刘邦",
+    "description": "率先入关受降，后建立汉朝。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qin",
+    "name": "刘邦",
+    "role": "沛公",
+    "rawDate": "前256-前195",
+    "year": -256,
+    "endYear": -195
+  },
+  {
+    "id": "person:qing-p-dorgun",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/0",
+    "sourceId": "qing-p-dorgun",
+    "raw": {
+      "id": "qing-p-dorgun",
+      "name": "多尔衮",
+      "era": "清初",
+      "role": "摄政王·和硕睿亲王",
+      "birthDeath": "1612-1650",
+      "note": "努尔哈赤第十四子。率清军入关，定鼎北京，先后封叔父摄政王、皇父摄政王。",
+      "bio": "多尔衮，努尔哈赤第十四子，母大妃阿巴亥。皇太极死后与豪格争位，折中拥立六岁福临（顺治），自为摄政王。顺治元年率清军入山海关，定鼎北京。先后封叔父摄政王、皇父摄政王。顺治七年（1650年）十二月出猎坠马死，年三十九。死后两个月被顺治追夺爵位、掘墓。乾隆四十三年（1778年）平反，复睿亲王爵。"
+    },
+    "title": "多尔衮",
+    "description": "努尔哈赤第十四子。率清军入关，定鼎北京，先后封叔父摄政王、皇父摄政王。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "多尔衮",
+    "role": "摄政王·和硕睿亲王",
+    "rawDate": "1612-1650",
+    "year": 1612,
+    "endYear": 1650
+  },
+  {
+    "id": "person:qing-p-xiaozhuang",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/1",
+    "sourceId": "qing-p-xiaozhuang",
+    "raw": {
+      "id": "qing-p-xiaozhuang",
+      "name": "孝庄太后",
+      "era": "清初",
+      "role": "孝庄文皇后",
+      "birthDeath": "1613-1688",
+      "note": "博尔济吉特氏，顺治生母、康熙祖母。历四朝，稳定清初政局。",
+      "bio": "孝庄文皇后，博尔济吉特氏，科尔沁蒙古人，皇太极永福宫庄妃。顺治即位后尊为皇太后。康熙朝尊为太皇太后。她不预政，但在顺治出家之谜、康熙擒鳌拜等关键节点都起稳定作用。康熙二十六年（1688年）卒，年七十五。民间有「孝庄下嫁多尔衮」的传说，史学界至今无定论。"
+    },
+    "title": "孝庄太后",
+    "description": "博尔济吉特氏，顺治生母、康熙祖母。历四朝，稳定清初政局。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "孝庄太后",
+    "role": "孝庄文皇后",
+    "rawDate": "1613-1688",
+    "year": 1613,
+    "endYear": 1688
+  },
+  {
+    "id": "person:qing-p-zhongguo",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/2",
+    "sourceId": "qing-p-zhongguo",
+    "raw": {
+      "id": "qing-p-zhongguo",
+      "name": "年羹尧",
+      "era": "雍正",
+      "role": "抚远大将军·一等公",
+      "birthDeath": "1679-1726",
+      "note": "汉军镶黄旗，雍正大舅哥。平定青海罗卜藏丹津，后因骄纵被列九十二款大罪赐死。",
+      "bio": "年羹尧，汉军镶黄旗人。康熙三十九年进士。雍正即位后，他以抚远大将军平定青海罗卜藏丹津。他恃功骄纵，私自任用官员被称为「年选」。雍正三年被撤职，四年列九十二款大罪，赐狱中自死，子年富被斩。"
+    },
+    "title": "年羹尧",
+    "description": "汉军镶黄旗，雍正大舅哥。平定青海罗卜藏丹津，后因骄纵被列九十二款大罪赐死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "年羹尧",
+    "role": "抚远大将军·一等公",
+    "rawDate": "1679-1726",
+    "year": 1679,
+    "endYear": 1726
+  },
+  {
+    "id": "person:qing-p-hezhen",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/3",
+    "sourceId": "qing-p-hezhen",
+    "raw": {
+      "id": "qing-p-hezhen",
+      "name": "和珅",
+      "era": "乾隆",
+      "role": "领班军机大臣·一等忠襄公",
+      "birthDeath": "1750-1799",
+      "note": "满洲正红旗。乾隆第一宠臣，专权二十年，抄家财产八亿两，时称「和珅跌倒，嘉庆吃饱」。",
+      "bio": "和珅，钮祜禄氏，满洲正红旗。以官学生袭三等侍卫，因应对称旨得乾隆赏识，二十年间直升领班军机大臣、文华殿大学士。他卖官鬻爵，控制科举。嘉庆四年（1799年）乾隆死后十五天，嘉庆宣布二十款大罪赐自尽，抄没家产约八亿两，相当于朝廷十五年岁入。"
+    },
+    "title": "和珅",
+    "description": "满洲正红旗。乾隆第一宠臣，专权二十年，抄家财产八亿两，时称「和珅跌倒，嘉庆吃饱」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "和珅",
+    "role": "领班军机大臣·一等忠襄公",
+    "rawDate": "1750-1799",
+    "year": 1750,
+    "endYear": 1799
+  },
+  {
+    "id": "person:qing-p-linzexu",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/4",
+    "sourceId": "qing-p-linzexu",
+    "raw": {
+      "id": "qing-p-linzexu",
+      "name": "林则徐",
+      "era": "道光",
+      "role": "钦差大臣·两广总督",
+      "birthDeath": "1785-1850",
+      "note": "福建侯官人。1839年虎门销烟，是近代中国「开眼看世界第一人」。",
+      "bio": "林则徐，字元抚，福建侯官（今福州）人。嘉庆十六年进士。道光十八年（1838年）任钦差赴广东禁烟，1839年六月虎门销烟。鸦片战争爆发后被诬陷革职，流放伊犁。在新疆勘垦屯田。晚年起用为钦差大臣赴广西，1850年病死于潮州途中。他主持编译《四洲志》，是近代中国「开眼看世界第一人」。"
+    },
+    "title": "林则徐",
+    "description": "福建侯官人。1839年虎门销烟，是近代中国「开眼看世界第一人」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "林则徐",
+    "role": "钦差大臣·两广总督",
+    "rawDate": "1785-1850",
+    "year": 1785,
+    "endYear": 1850
+  },
+  {
+    "id": "person:qing-p-zengguofan",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/5",
+    "sourceId": "qing-p-zengguofan",
+    "raw": {
+      "id": "qing-p-zengguofan",
+      "name": "曾国藩",
+      "era": "同治",
+      "role": "两江总督·一等毅勇侯",
+      "birthDeath": "1811-1872",
+      "note": "湘军创建者，1864年克天京灭太平天国。洋务运动领袖，晚清「中兴第一名臣」。",
+      "bio": "曾国藩，字伯涵，湖南湘乡人。道光十八年进士。咸丰二年（1852年）丁忧在籍，奉旨帮办湖南团练，创建湘军。1864年湘军攻破天京，灭太平天国。后与李鸿章办江南制造总局，推动洋务。官至两江总督、直隶总督，封一等毅勇侯。同治十一年（1872年）卒于两江任上，年六十二。"
+    },
+    "title": "曾国藩",
+    "description": "湘军创建者，1864年克天京灭太平天国。洋务运动领袖，晚清「中兴第一名臣」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "曾国藩",
+    "role": "两江总督·一等毅勇侯",
+    "rawDate": "1811-1872",
+    "year": 1811,
+    "endYear": 1872
+  },
+  {
+    "id": "person:qing-p-lihongzhang",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/6",
+    "sourceId": "qing-p-lihongzhang",
+    "raw": {
+      "id": "qing-p-lihongzhang",
+      "name": "李鸿章",
+      "era": "同治/光绪",
+      "role": "直隶总督·北洋大臣·一等肃毅伯",
+      "birthDeath": "1823-1901",
+      "note": "淮军创建者，洋务运动主要执行者。办北洋水师，签《马关条约》《辛丑条约》。",
+      "bio": "李鸿章，字少荃，安徽合肥人。道光二十七年进士。组建淮军，与曾国藩共灭太平天国。后任直隶总督兼北洋大臣二十五年，办江南制造局、轮船招商局、北洋水师。甲午战败后代表清朝签《马关条约》《辛丑条约》。1901年呕血死于北京，年七十八。"
+    },
+    "title": "李鸿章",
+    "description": "淮军创建者，洋务运动主要执行者。办北洋水师，签《马关条约》《辛丑条约》。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "李鸿章",
+    "role": "直隶总督·北洋大臣·一等肃毅伯",
+    "rawDate": "1823-1901",
+    "year": 1823,
+    "endYear": 1901
+  },
+  {
+    "id": "person:qing-p-cixi",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/7",
+    "sourceId": "qing-p-cixi",
+    "raw": {
+      "id": "qing-p-cixi",
+      "name": "慈禧太后",
+      "era": "同治/光绪",
+      "role": "慈禧端佑康颐昭豫庄诚寿恭钦献崇熙皇太后",
+      "birthDeath": "1835-1908",
+      "note": "叶赫那拉氏，咸丰懿贵妃，同治生母。辛酉政变后垂帘听政四十七年。",
+      "bio": "慈禧，叶赫那拉氏，安徽宁池太广道惠徵之女。咸丰二年入宫，封兰贵人，生同治帝载淳，封懿贵妃。1861年咸丰崩，联合恭亲王奕䜣发动辛酉政变，垂帘听政。光绪即位后继续训政。1889年归政光绪，但1898年戊戌政变后再度训政，囚光绪于瀛台。1900年利用义和团向十一国宣战，八国联军破北京后逃西安。1908年十月二十二日崩，年七十四，比光绪晚死一天。"
+    },
+    "title": "慈禧太后",
+    "description": "叶赫那拉氏，咸丰懿贵妃，同治生母。辛酉政变后垂帘听政四十七年。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "慈禧太后",
+    "role": "慈禧端佑康颐昭豫庄诚寿恭钦献崇熙皇太后",
+    "rawDate": "1835-1908",
+    "year": 1835,
+    "endYear": 1908
+  },
+  {
+    "id": "person:qing-p-kangyouwei",
+    "scope": "qing",
+    "origin": "data/qing/people.json#/people/8",
+    "sourceId": "qing-p-kangyouwei",
+    "raw": {
+      "id": "qing-p-kangyouwei",
+      "name": "康有为",
+      "era": "光绪",
+      "role": "工部主事·戊戌变法主将",
+      "birthDeath": "1858-1927",
+      "note": "广东南海人。公车上书、戊戌变法领袖，变法失败后流亡海外。",
+      "bio": "康有为，字广厦，广东南海人。光绪二十一年（1895年）进士。甲午战后联合十八省举人一千三百人「公车上书」。1898年受光绪召见，参与百日维新，任总理衙门章京。戊戌政变后流亡海外十六年，组织保皇会。辛亥革命后回国，主张尊孔复辟。1927年病死于青岛。"
+    },
+    "title": "康有为",
+    "description": "广东南海人。公车上书、戊戌变法领袖，变法失败后流亡海外。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:qing",
+    "name": "康有为",
+    "role": "工部主事·戊戌变法主将",
+    "rawDate": "1858-1927",
+    "year": 1858,
+    "endYear": 1927
+  },
+  {
+    "id": "person:sanguo-p-caocao",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/0",
+    "sourceId": "sanguo-p-caocao",
+    "raw": {
+      "id": "sanguo-p-caocao",
+      "name": "曹操",
+      "era": "建安",
+      "role": "汉丞相·魏武帝（追尊）",
+      "birthDeath": "155-220",
+      "note": "挟天子以令诸侯，统一北方，终身未称帝；其子曹丕受禅后追尊为武帝。",
+      "bio": "字孟德，沛国谯县人。少机警、有权数，任洛阳北部尉时以五色棒肃清吏治。184 年起兵讨黄巾，后收编青州黄巾为「青州兵」。196 年迎汉献帝于许都，「奉天子以令不臣」，先后破吕布、袁术、袁绍，200 年官渡之战以少胜多，208 年南下取荆州却在赤壁大败。此后经营北方、推行屯田、唯才是举，官至丞相、封魏王，220 年崩于洛阳。"
+    },
+    "title": "曹操",
+    "description": "挟天子以令诸侯，统一北方，终身未称帝；其子曹丕受禅后追尊为武帝。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "曹操",
+    "role": "汉丞相·魏武帝（追尊）",
+    "rawDate": "155-220",
+    "year": 155,
+    "endYear": 220
+  },
+  {
+    "id": "person:sanguo-p-zhugeliang",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/1",
+    "sourceId": "sanguo-p-zhugeliang",
+    "raw": {
+      "id": "sanguo-p-zhugeliang",
+      "name": "诸葛亮",
+      "role": "蜀汉丞相",
+      "era": "建兴",
+      "birthDeath": "181-234",
+      "note": "三顾茅庐的「隆中对」作者，蜀汉军政一把手，五次北伐，卒于五丈原。",
+      "bio": "字孔明，琅邪阳都人。少孤，随叔父至荆州，隐居隆中。207 年刘备三顾，提出跨有荆益、外结孙权的隆中对策。赤壁之战前出使东吴促成联盟。221 年任丞相，223 年受刘备托孤，主政十一年：南征平定南中、修都江堰、五次北伐。234 年病卒于五丈原军中，年五十四，葬定军山，谥忠武侯。"
+    },
+    "title": "诸葛亮",
+    "description": "三顾茅庐的「隆中对」作者，蜀汉军政一把手，五次北伐，卒于五丈原。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "诸葛亮",
+    "role": "蜀汉丞相",
+    "rawDate": "181-234",
+    "year": 181,
+    "endYear": 234
+  },
+  {
+    "id": "person:sanguo-p-zhouyu",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/2",
+    "sourceId": "sanguo-p-zhouyu",
+    "raw": {
+      "id": "sanguo-p-zhouyu",
+      "name": "周瑜",
+      "role": "东吴前部大督",
+      "era": "建安",
+      "birthDeath": "175-210",
+      "note": "赤壁之战的实际指挥者，主张抗曹拒质，江东第一名将。",
+      "bio": "字公瑾，庐江舒县人。与孙策同年友善，助其定江东。孙策卒后与张昭共辅孙权。208 年曹操南下，朝中多主降，他与鲁肃力主抗曹，被任为左督，与程普率三万兵联合刘备，火攻破曹军于赤壁。后与曹仁争南郡，中流矢仍督战。210 年病卒于巴丘，年三十六。"
+    },
+    "title": "周瑜",
+    "description": "赤壁之战的实际指挥者，主张抗曹拒质，江东第一名将。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "周瑜",
+    "role": "东吴前部大督",
+    "rawDate": "175-210",
+    "year": 175,
+    "endYear": 210
+  },
+  {
+    "id": "person:sanguo-p-guanyu",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/3",
+    "sourceId": "sanguo-p-guanyu",
+    "raw": {
+      "id": "sanguo-p-guanyu",
+      "name": "关羽",
+      "role": "蜀汉前将军",
+      "era": "建安",
+      "birthDeath": "?-220",
+      "note": "镇守荆州的主将，水淹七军威震华夏，后被孙吴偷袭后方、败走麦城。",
+      "bio": "字云长，河东解县人。早年随刘备起兵，为刘备最倚重的将领。200 年曹操东征，关羽被擒后受厚遇，斩颜良解白马之围，随后封还赏赐、归回刘备。刘备入蜀后，关羽镇守荆州，219 年北伐襄樊，水淹于禁七军、擒于禁、斩庞德，威震华夏；后方被吕蒙袭取，退守麦城，突围时被吴军擒杀。"
+    },
+    "title": "关羽",
+    "description": "镇守荆州的主将，水淹七军威震华夏，后被孙吴偷袭后方、败走麦城。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "关羽",
+    "role": "蜀汉前将军",
+    "rawDate": "?-220"
+  },
+  {
+    "id": "person:sanguo-p-simayi",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/4",
+    "sourceId": "sanguo-p-simayi",
+    "raw": {
+      "id": "sanguo-p-simayi",
+      "name": "司马懿",
+      "role": "魏大将军·晋宣帝（追尊）",
+      "era": "嘉平",
+      "birthDeath": "179-251",
+      "note": "破孟达、拒诸葛亮、平辽东，249 年高平陵之变夺取魏国大权。",
+      "bio": "字仲达，河内温县人。出身世族，早年被曹操辟为文学掾，曹丕朝任抚军大将军。明帝朝破孟达于新城、拒诸葛亮于关中、平公孙渊于辽东，成为魏国西线与东线的支柱。齐王曹芳时与曹爽并受遗诏辅政，249 年趁曹爽出城谒陵发动政变，诛曹爽三族，此后魏国军政尽归司马氏。251 年卒，年七十三。"
+    },
+    "title": "司马懿",
+    "description": "破孟达、拒诸葛亮、平辽东，249 年高平陵之变夺取魏国大权。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "司马懿",
+    "role": "魏大将军·晋宣帝（追尊）",
+    "rawDate": "179-251",
+    "year": 179,
+    "endYear": 251
+  },
+  {
+    "id": "person:sanguo-p-luxun",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/5",
+    "sourceId": "sanguo-p-luxun",
+    "raw": {
+      "id": "sanguo-p-luxun",
+      "name": "陆逊",
+      "role": "东吴大都督·丞相",
+      "era": "黄武",
+      "birthDeath": "183-245",
+      "note": "夷陵之战火烧连营破刘备，后主武昌、掌荆州，晚年死于孙权二宫之争。",
+      "bio": "字伯言，吴郡吴县人。出身江东大族，初为孙权幕府，历屯田都尉、定威校尉。219 年与吕蒙共谋取荆州，以谦辞书信骄纵关羽。222 年任大都督，在猇亭火攻破刘备连营四十余寨。228 年石亭之战大破曹休。后任上大将军、丞相，辅太子孙登守武昌。245 年因二宫之争遭孙权遣使责问，愤恚而卒，年六十三。"
+    },
+    "title": "陆逊",
+    "description": "夷陵之战火烧连营破刘备，后主武昌、掌荆州，晚年死于孙权二宫之争。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "陆逊",
+    "role": "东吴大都督·丞相",
+    "rawDate": "183-245",
+    "year": 183,
+    "endYear": 245
+  },
+  {
+    "id": "person:sanguo-p-jiangwei",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/6",
+    "sourceId": "sanguo-p-jiangwei",
+    "raw": {
+      "id": "sanguo-p-jiangwei",
+      "name": "姜维",
+      "role": "蜀汉大将军",
+      "era": "延熙",
+      "birthDeath": "202-264",
+      "note": "诸葛亮门生，继承北伐方针，蜀亡后诈降钟会图谋复国，事败被杀。",
+      "bio": "字伯约，天水冀县人。原为魏天水郡中郎，228 年诸葛亮首次北伐时归蜀，深受器重。诸葛亮卒后历任中监军、镇西大将军，费祎死后独掌军事，十余年间多次出兵陇西，与郭淮、邓艾周旋。263 年魏伐蜀，他退守剑阁；蜀亡后诈降钟会，劝其据蜀自立，264 年事败被杀。"
+    },
+    "title": "姜维",
+    "description": "诸葛亮门生，继承北伐方针，蜀亡后诈降钟会图谋复国，事败被杀。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "姜维",
+    "role": "蜀汉大将军",
+    "rawDate": "202-264",
+    "year": 202,
+    "endYear": 264
+  },
+  {
+    "id": "person:sanguo-p-dengai",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/7",
+    "sourceId": "sanguo-p-dengai",
+    "raw": {
+      "id": "sanguo-p-dengai",
+      "name": "邓艾",
+      "role": "魏征西将军",
+      "era": "景元",
+      "birthDeath": "197-264",
+      "note": "偷渡阴平七百里直取成都的灭蜀第一功，随后被钟会诬陷、死于押解途中。",
+      "bio": "字士载，义阳棘阳人。少孤贫，为都尉学士，口吃而好学，曾著《济河论》主张屯田淮上。后历任南安太守、安西将军，长期在陇西与姜维对峙。263 年率军从阴平翻摩天岭入蜀，破诸葛瞻于绵竹，迫刘禅出降。入成都后承制拜官，被钟会诬以谋反，槛车押送洛阳，途中被卫瓘遣人杀害。"
+    },
+    "title": "邓艾",
+    "description": "偷渡阴平七百里直取成都的灭蜀第一功，随后被钟会诬陷、死于押解途中。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "邓艾",
+    "role": "魏征西将军",
+    "rawDate": "197-264",
+    "year": 197,
+    "endYear": 264
+  },
+  {
+    "id": "person:sanguo-p-bishi",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/8",
+    "sourceId": "sanguo-p-bishi",
+    "raw": {
+      "id": "sanguo-p-bishi",
+      "name": "张昭",
+      "role": "东吴辅吴将军",
+      "era": "黄武",
+      "birthDeath": "156-236",
+      "note": "孙策托孤的文臣之首，赤壁前主降，此后长期掌江东文事、屡以直言忤旨。",
+      "bio": "字子布，彭城人。汉末避乱江东，受孙策器重，孙策临终托以「内事不决问张昭」。208 年曹操南下时主张迎降，被孙权当面折辱。孙权称吴王后任辅吴将军、封娄侯，主持文教、撰定朝仪。他性格刚直，多次因谏诤触怒孙权，晚年闭门著书，236 年卒，年八十一。"
+    },
+    "title": "张昭",
+    "description": "孙策托孤的文臣之首，赤壁前主降，此后长期掌江东文事、屡以直言忤旨。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "张昭",
+    "role": "东吴辅吴将军",
+    "rawDate": "156-236",
+    "year": 156,
+    "endYear": 236
+  },
+  {
+    "id": "person:sanguo-p-lukang",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/9",
+    "sourceId": "sanguo-p-lukang",
+    "raw": {
+      "id": "sanguo-p-lukang",
+      "name": "陆抗",
+      "role": "东吴大司马·荆州牧",
+      "era": "凤凰",
+      "birthDeath": "226-274",
+      "note": "陆逊之子，西陵之战破晋军，东吴最后一位能撑住上游的统帅。",
+      "bio": "字幼节，吴郡吴县人，陆逊次子。二十岁领父兵，历任立节中郎将、镇军将军。孙皓朝任大司马、荆州牧，与晋将羊祜对峙于荆州，双方以德相待、边境安宁。272 年西陵督步阐降晋，他率军围城、先破晋援，斩步阐，保全上游。274 年病卒，年四十九；他死后吴国再无可用之将守江。"
+    },
+    "title": "陆抗",
+    "description": "陆逊之子，西陵之战破晋军，东吴最后一位能撑住上游的统帅。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "陆抗",
+    "role": "东吴大司马·荆州牧",
+    "rawDate": "226-274",
+    "year": 226,
+    "endYear": 274
+  },
+  {
+    "id": "person:sanguo-p-chensou",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/10",
+    "sourceId": "sanguo-p-chensou",
+    "raw": {
+      "id": "sanguo-p-chensou",
+      "name": "陈寿",
+      "role": "西晋著作郎·《三国志》作者",
+      "era": "太康",
+      "birthDeath": "233-297",
+      "note": "三国归晋后写成《三国志》六十五卷，是后世了解三国最根本的史料。",
+      "bio": "字承祚，巴西安汉人。少受学于同郡谯周，仕蜀为观阁令史。蜀亡入晋，历任著作郎、治书侍御史。他据魏、吴官修史与蜀汉旧闻，撰成《三国志》六十五卷，以魏为正统、分志记事。因叙事简质、取舍谨慎，时人称其「善叙事，有良史之才」。裴松之后为之作注，补入大量佚史。"
+    },
+    "title": "陈寿",
+    "description": "三国归晋后写成《三国志》六十五卷，是后世了解三国最根本的史料。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "陈寿",
+    "role": "西晋著作郎·《三国志》作者",
+    "rawDate": "233-297",
+    "year": 233,
+    "endYear": 297
+  },
+  {
+    "id": "person:sanguo-p-zhaoyun",
+    "scope": "sanguo",
+    "origin": "data/sanguo/people.json#/people/11",
+    "sourceId": "sanguo-p-zhaoyun",
+    "raw": {
+      "id": "sanguo-p-zhaoyun",
+      "name": "赵云",
+      "role": "蜀汉翊军将军",
+      "era": "建兴",
+      "birthDeath": "?-229",
+      "note": "长坂坡护主、汉水空营退敌，蜀汉最稳的一支机动兵力。",
+      "bio": "字子龙，常山真定人。初随公孙瓒，后归刘备，长期掌亲兵。208 年长坂坡之战怀抱刘禅、保护甘夫人脱险。刘备入蜀后任翊军将军，汉中之战以空营计退曹军。刘备欲伐吴时力谏不可，未被采纳。228 年随诸葛亮北伐，于箕谷佯攻失利而军不乱，次年卒。"
+    },
+    "title": "赵云",
+    "description": "长坂坡护主、汉水空营退敌，蜀汉最稳的一支机动兵力。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sanguo",
+    "name": "赵云",
+    "role": "蜀汉翊军将军",
+    "rawDate": "?-229"
+  },
+  {
+    "id": "person:shang-p-yiyin",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/0",
+    "sourceId": "shang-p-yiyin",
+    "raw": {
+      "id": "shang-p-yiyin",
+      "name": "伊尹",
+      "era": "成汤—太甲",
+      "role": "右相·冢宰",
+      "birthDeath": "约前16世纪",
+      "note": "名挚，佐汤灭夏，放太甲于桐宫，后迎归还政。",
+      "bio": "商初第一重臣。传说他本是陪嫁的媵臣，以「负鼎」说汤，以烹调喻治国，「治大国若烹小鲜」的比喻常被追源于此。汤灭夏，伊尹为右相；汤崩后连立外丙、仲壬；太甲失德，他放之于桐宫，摄政三年而还政。《史记》写他「卒，帝沃丁葬以天子之礼」，《竹书纪年》却说他自立七年、被太甲所杀。两种结局并存，正因为「臣摄君政」这件事从头到尾都需要解释。"
+    },
+    "title": "伊尹",
+    "description": "名挚，佐汤灭夏，放太甲于桐宫，后迎归还政。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "伊尹",
+    "role": "右相·冢宰",
+    "rawDate": "约前16世纪"
+  },
+  {
+    "id": "person:shang-p-zhonghui",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/1",
+    "sourceId": "shang-p-zhonghui",
+    "raw": {
+      "id": "shang-p-zhonghui",
+      "name": "仲虺",
+      "era": "成汤",
+      "role": "左相",
+      "birthDeath": "约前16世纪",
+      "note": "奚仲之后，作《仲虺之诰》，为汤解释伐桀的正当性。",
+      "bio": "薛国始祖奚仲的后人，汤以之为左相。汤灭夏后「惭德」——以臣伐君总需要一个说法，仲虺作诰，核心是「改过不吝，从谏如流」，把夏桀的失败归因于拒谏，把汤的胜利归因于纳谏。《尚书》伪古文存其篇名与部分文句，虽非原貌，但把「天命转移」包装成「德」的胜负，这套政治修辞的源头确实在商初。"
+    },
+    "title": "仲虺",
+    "description": "奚仲之后，作《仲虺之诰》，为汤解释伐桀的正当性。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "仲虺",
+    "role": "左相",
+    "rawDate": "约前16世纪"
+  },
+  {
+    "id": "person:shang-p-wuxian",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/2",
+    "sourceId": "shang-p-wuxian",
+    "raw": {
+      "id": "shang-p-wuxian",
+      "name": "巫咸",
+      "era": "太戊",
+      "role": "巫·辅政",
+      "birthDeath": "约前15世纪",
+      "note": "商代著名巫者，以巫术与占卜辅佐太戊。",
+      "bio": "商代的神职重臣，「巫」在商代不是后世的江湖术士，而是能沟通祖先与天神、参与决策的高级职官。太戊时「桑谷共生」，巫咸主持祷祝，与伊陟共劝王修德。《尚书·君奭》把巫咸与伊尹、傅说并列，作为商代贤臣的代表；甲骨卜辞中也有「巫咸」受祭的记录，说明他在商人的祀谱里确有位置。"
+    },
+    "title": "巫咸",
+    "description": "商代著名巫者，以巫术与占卜辅佐太戊。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "巫咸",
+    "role": "巫·辅政",
+    "rawDate": "约前15世纪"
+  },
+  {
+    "id": "person:shang-p-yizhi",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/3",
+    "sourceId": "shang-p-yizhi",
+    "raw": {
+      "id": "shang-p-yizhi",
+      "name": "伊陟",
+      "era": "太戊",
+      "role": "相",
+      "birthDeath": "约前15世纪",
+      "note": "伊尹之子，与巫咸共辅太戊。",
+      "bio": "伊尹之子，承父业为相。太戊时「祥桑谷共生于朝」，一夕暴长，伊陟借机进言：「臣闻妖不胜德，帝之政其有阙与？」劝太戊修德。史称「桑谷消亡，殷复兴」。这句话把灾异解释权从巫者手里分了一半给「德」，是商代政治思想里少见的转折点。"
+    },
+    "title": "伊陟",
+    "description": "伊尹之子，与巫咸共辅太戊。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "伊陟",
+    "role": "相",
+    "rawDate": "约前15世纪"
+  },
+  {
+    "id": "person:shang-p-fuyue",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/4",
+    "sourceId": "shang-p-fuyue",
+    "raw": {
+      "id": "shang-p-fuyue",
+      "name": "傅说",
+      "era": "武丁",
+      "role": "相",
+      "birthDeath": "约前13世纪",
+      "note": "隐于傅岩以版筑为业，武丁举以为相。",
+      "bio": "武丁梦中所得的贤相。传说他隐于傅岩（今山西平陆一带），以「版筑」——用夹板填土筑墙——为业。武丁自称梦见圣人名「说」，让人按梦中所见求之，得于傅岩，举以为相，「殷国大治」。《尚书·说命》三篇记其言论，「非知之艰，行之惟艰」即出自此篇，是中国最早的「知行」之辨。"
+    },
+    "title": "傅说",
+    "description": "隐于傅岩以版筑为业，武丁举以为相。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "傅说",
+    "role": "相",
+    "rawDate": "约前13世纪"
+  },
+  {
+    "id": "person:shang-p-ganpan",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/5",
+    "sourceId": "shang-p-ganpan",
+    "raw": {
+      "id": "shang-p-ganpan",
+      "name": "甘盘",
+      "era": "武丁",
+      "role": "师",
+      "birthDeath": "约前13世纪",
+      "note": "武丁早年之师，《尚书·君奭》与傅说并列。",
+      "bio": "武丁为王子时的老师。《尚书·君奭》记周公之言：「在武丁时，则有若甘盘。」与傅说并列为武丁朝的贤臣。武丁「三年不言」期间，政事多由冢宰与师保处理，甘盘很可能就是那个维持朝局的人；但他的具体事迹在卜辞与文献中都很稀薄，是「有名无传」的典型。"
+    },
+    "title": "甘盘",
+    "description": "武丁早年之师，《尚书·君奭》与傅说并列。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "甘盘",
+    "role": "师",
+    "rawDate": "约前13世纪"
+  },
+  {
+    "id": "person:shang-p-fuhao",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/6",
+    "sourceId": "shang-p-fuhao",
+    "raw": {
+      "id": "shang-p-fuhao",
+      "name": "妇好",
+      "era": "武丁",
+      "role": "王后·女将·祭司",
+      "birthDeath": "约前13世纪",
+      "note": "卜辞屡见其率军征伐，1976 年墓在殷墟发掘。",
+      "bio": "武丁的诸妇之一，也是商代最著名的女性。卜辞记她率军征土方、鬼方、羌方，一次「登妇好三千，登旅万」，动员上万人；她还主持祭祀、受有封邑、向王进贡龟甲。1976 年她的墓在殷墟小屯西北发掘，是唯一未被盗掘的商代王室墓，出土青铜器 468 件、玉器 755 件，其中偶方彝、鸮尊都是国宝级器物。"
+    },
+    "title": "妇好",
+    "description": "卜辞屡见其率军征伐，1976 年墓在殷墟发掘。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "妇好",
+    "role": "王后·女将·祭司",
+    "rawDate": "约前13世纪"
+  },
+  {
+    "id": "person:shang-p-fujing",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/7",
+    "sourceId": "shang-p-fujing",
+    "raw": {
+      "id": "shang-p-fujing",
+      "name": "妇妌",
+      "era": "武丁",
+      "role": "王后",
+      "birthDeath": "约前13世纪",
+      "note": "武丁诸妇之一，后母戊鼎一般认为为其所作。",
+      "bio": "武丁的另一位重要配偶，卜辞称「妇妌」，常见她主持农业与采集、向王贡纳。举世最大的青铜礼器后母戊鼎（旧称司母戊鼎）一般认为即其子为祭她而作，重八百余公斤，需要数十座坩埚同时熔铜才能浇铸。一件鼎把商代的王后、祭祀与青铜工业三件事连在了一起。"
+    },
+    "title": "妇妌",
+    "description": "武丁诸妇之一，后母戊鼎一般认为为其所作。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "妇妌",
+    "role": "王后",
+    "rawDate": "约前13世纪"
+  },
+  {
+    "id": "person:shang-p-zuji",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/8",
+    "sourceId": "shang-p-zuji",
+    "raw": {
+      "id": "shang-p-zuji",
+      "name": "祖己",
+      "era": "武丁—祖庚",
+      "role": "王子·谏臣",
+      "birthDeath": "约前13世纪",
+      "note": "「雉鸣于鼎」时谏武丁修德，一说即孝己。",
+      "bio": "武丁之子，一说即「孝己」，因后母谗毁而被流放，死于父前。文献记「雉鸣于鼎」——祭祀时一只野鸡飞到鼎耳上鸣叫，祖己借此劝武丁修德：「天既孚命正厥德」。这个故事把「灾异—谏诤—修德」写成固定套路，后来《尚书·高宗肜日》即记此事。"
+    },
+    "title": "祖己",
+    "description": "「雉鸣于鼎」时谏武丁修德，一说即孝己。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "祖己",
+    "role": "王子·谏臣",
+    "rawDate": "约前13世纪"
+  },
+  {
+    "id": "person:shang-p-bigan",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/9",
+    "sourceId": "shang-p-bigan",
+    "raw": {
+      "id": "shang-p-bigan",
+      "name": "比干",
+      "era": "帝辛",
+      "role": "王叔·少师",
+      "birthDeath": "?—前1046",
+      "note": "强谏纣王，被剖心而死。",
+      "bio": "帝辛的叔父，官至少师。见帝辛「淫虐无度」，曰「为人臣者不得不以死争」，强谏三日不去。帝辛说：「吾闻圣人心有七窍，信有诸乎？」遂剖其心。比干之死在先秦文献中已有记载，后世不断加码（七窍玲珑心、姜子牙封神），使他成为中国「忠谏」的原型人物。"
+    },
+    "title": "比干",
+    "description": "强谏纣王，被剖心而死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "比干",
+    "role": "王叔·少师",
+    "rawDate": "?—前1046"
+  },
+  {
+    "id": "person:shang-p-jizi",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/10",
+    "sourceId": "shang-p-jizi",
+    "raw": {
+      "id": "shang-p-jizi",
+      "name": "箕子",
+      "era": "帝辛",
+      "role": "王叔·太师",
+      "birthDeath": "约前11世纪",
+      "note": "谏而不听，佯狂为奴，后传封于朝鲜。",
+      "bio": "帝辛的叔父，官太师。见比干被杀，遂「佯狂为奴」，被囚禁。武王克商后释放他，访以治国之道，《尚书·洪范》即记「箕子乃言曰」的「洪范九畴」——中国最早的系统政治哲学文本之一。传说他后来受封于朝鲜，至今朝鲜半岛仍有箕子陵与相关传说。"
+    },
+    "title": "箕子",
+    "description": "谏而不听，佯狂为奴，后传封于朝鲜。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "箕子",
+    "role": "王叔·太师",
+    "rawDate": "约前11世纪"
+  },
+  {
+    "id": "person:shang-p-weizi",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/11",
+    "sourceId": "shang-p-weizi",
+    "raw": {
+      "id": "shang-p-weizi",
+      "name": "微子启",
+      "era": "帝辛",
+      "role": "庶兄",
+      "birthDeath": "约前11世纪",
+      "note": "数谏不听而出走，周封于宋，为宋国始祖。",
+      "bio": "帝辛的庶兄，封于微。见纣「淫乱不止」，与太师、少师谋，遂出走。周公东征平定武庚之乱后，以微子启代殷后，封于宋（今商丘），奉商之祀。宋国因此成为商遗民的政治与文化容器，孔子的先祖即出自宋。"
+    },
+    "title": "微子启",
+    "description": "数谏不听而出走，周封于宋，为宋国始祖。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "微子启",
+    "role": "庶兄",
+    "rawDate": "约前11世纪"
+  },
+  {
+    "id": "person:shang-p-feilian",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/12",
+    "sourceId": "shang-p-feilian",
+    "raw": {
+      "id": "shang-p-feilian",
+      "name": "蜚廉",
+      "era": "帝辛",
+      "role": "将",
+      "birthDeath": "约前11世纪",
+      "note": "商末名将，善走，死于霍太山。",
+      "bio": "亦作飞廉，商末重臣，以「善走」著称，与子恶来同事帝辛。纣亡后，蜚廉在北方为纣求石棺，归而不能报，遂葬于霍太山。秦人自称为蜚廉之后（其另一支脉恶来—女防—秦），所以这位商末将领在秦人的祖先叙事里占着开头的位置。"
+    },
+    "title": "蜚廉",
+    "description": "商末名将，善走，死于霍太山。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "蜚廉",
+    "role": "将",
+    "rawDate": "约前11世纪"
+  },
+  {
+    "id": "person:shang-p-elai",
+    "scope": "shang",
+    "origin": "data/shang/people.json#/people/13",
+    "sourceId": "shang-p-elai",
+    "raw": {
+      "id": "shang-p-elai",
+      "name": "恶来",
+      "era": "帝辛",
+      "role": "力士",
+      "birthDeath": "?—前1046",
+      "note": "蜚廉之子，力大能裂虎兕，为周人所杀。",
+      "bio": "蜚廉之子，以勇力事帝辛，《史记》称其「力大，能裂虎兕」。牧野之战后为周人所杀。秦人追溯祖先时说「恶来之后曰女防」，把这位亡国的力士当成自己的直系先祖——一个王朝的忠臣，成了另一个王朝的起点。"
+    },
+    "title": "恶来",
+    "description": "蜚廉之子，力大能裂虎兕，为周人所杀。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:shang",
+    "name": "恶来",
+    "role": "力士",
+    "rawDate": "?—前1046"
+  },
+  {
+    "id": "person:song-p-zhaokuangyin",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/0",
+    "sourceId": "song-p-zhaokuangyin",
+    "raw": {
+      "id": "song-p-zhaokuangyin",
+      "name": "赵匡胤",
+      "era": "北宋",
+      "role": "宋太祖",
+      "birthDeath": "927-976",
+      "note": "陈桥兵变建宋，杯酒释兵权，重文轻武。"
+    },
+    "title": "赵匡胤",
+    "description": "陈桥兵变建宋，杯酒释兵权，重文轻武。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "赵匡胤",
+    "role": "宋太祖",
+    "rawDate": "927-976",
+    "year": 927,
+    "endYear": 976
+  },
+  {
+    "id": "person:song-p-zhaopu",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/1",
+    "sourceId": "song-p-zhaopu",
+    "raw": {
+      "id": "song-p-zhaopu",
+      "name": "赵普",
+      "era": "北宋",
+      "role": "宰相",
+      "birthDeath": "922-992",
+      "note": "开国谋臣，半部论语治天下，金匮之盟。"
+    },
+    "title": "赵普",
+    "description": "开国谋臣，半部论语治天下，金匮之盟。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "赵普",
+    "role": "宰相",
+    "rawDate": "922-992",
+    "year": 922,
+    "endYear": 992
+  },
+  {
+    "id": "person:song-p-yangye",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/2",
+    "sourceId": "song-p-yangye",
+    "raw": {
+      "id": "song-p-yangye",
+      "name": "杨业",
+      "era": "北宋",
+      "role": "云州观察使",
+      "birthDeath": "?-986",
+      "note": "杨家将原型，雍熙北伐陈家谷（今山西朔州南）战死。"
+    },
+    "title": "杨业",
+    "description": "杨家将原型，雍熙北伐陈家谷（今山西朔州南）战死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "杨业",
+    "role": "云州观察使",
+    "rawDate": "?-986"
+  },
+  {
+    "id": "person:song-p-kouzhun",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/3",
+    "sourceId": "song-p-kouzhun",
+    "raw": {
+      "id": "song-p-kouzhun",
+      "name": "寇准",
+      "era": "北宋",
+      "role": "宰相",
+      "birthDeath": "961-1023",
+      "note": "力劝真宗亲征澶州，订澶渊之盟。"
+    },
+    "title": "寇准",
+    "description": "力劝真宗亲征澶州，订澶渊之盟。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "寇准",
+    "role": "宰相",
+    "rawDate": "961-1023",
+    "year": 961,
+    "endYear": 1023
+  },
+  {
+    "id": "person:song-p-fanzhongyan",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/4",
+    "sourceId": "song-p-fanzhongyan",
+    "raw": {
+      "id": "song-p-fanzhongyan",
+      "name": "范仲淹",
+      "era": "北宋",
+      "role": "参知政事",
+      "birthDeath": "989-1052",
+      "note": "庆历新政主导，《岳阳楼记》先忧后乐。"
+    },
+    "title": "范仲淹",
+    "description": "庆历新政主导，《岳阳楼记》先忧后乐。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "范仲淹",
+    "role": "参知政事",
+    "rawDate": "989-1052",
+    "year": 989,
+    "endYear": 1052
+  },
+  {
+    "id": "person:song-p-baokzheng",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/5",
+    "sourceId": "song-p-baokzheng",
+    "raw": {
+      "id": "song-p-baokzheng",
+      "name": "包拯",
+      "era": "北宋",
+      "role": "开封府尹",
+      "birthDeath": "999-1062",
+      "note": "民间称包青天，铁面无私。"
+    },
+    "title": "包拯",
+    "description": "民间称包青天，铁面无私。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "包拯",
+    "role": "开封府尹",
+    "rawDate": "999-1062",
+    "year": 999,
+    "endYear": 1062
+  },
+  {
+    "id": "person:song-p-wanganshi",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/6",
+    "sourceId": "song-p-wanganshi",
+    "raw": {
+      "id": "song-p-wanganshi",
+      "name": "王安石",
+      "era": "北宋",
+      "role": "同平章事",
+      "birthDeath": "1021-1086",
+      "note": "熙宁变法主导，文学家。"
+    },
+    "title": "王安石",
+    "description": "熙宁变法主导，文学家。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "王安石",
+    "role": "同平章事",
+    "rawDate": "1021-1086",
+    "year": 1021,
+    "endYear": 1086
+  },
+  {
+    "id": "person:song-p-simaguang",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/7",
+    "sourceId": "song-p-simaguang",
+    "raw": {
+      "id": "song-p-simaguang",
+      "name": "司马光",
+      "era": "北宋",
+      "role": "宰相",
+      "birthDeath": "1019-1086",
+      "note": "旧党领袖，《资治通鉴》主编。"
+    },
+    "title": "司马光",
+    "description": "旧党领袖，《资治通鉴》主编。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "司马光",
+    "role": "宰相",
+    "rawDate": "1019-1086",
+    "year": 1019,
+    "endYear": 1086
+  },
+  {
+    "id": "person:song-p-sushi",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/8",
+    "sourceId": "song-p-sushi",
+    "raw": {
+      "id": "song-p-sushi",
+      "name": "苏轼",
+      "era": "北宋",
+      "role": "翰林学士",
+      "birthDeath": "1037-1101",
+      "note": "东坡居士，唐宋八大家，诗书画全才。"
+    },
+    "title": "苏轼",
+    "description": "东坡居士，唐宋八大家，诗书画全才。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "苏轼",
+    "role": "翰林学士",
+    "rawDate": "1037-1101",
+    "year": 1037,
+    "endYear": 1101
+  },
+  {
+    "id": "person:song-p-ouyangxiu",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/9",
+    "sourceId": "song-p-ouyangxiu",
+    "raw": {
+      "id": "song-p-ouyangxiu",
+      "name": "欧阳修",
+      "era": "北宋",
+      "role": "翰林学士",
+      "birthDeath": "1007-1072",
+      "note": "文坛领袖，《新唐书》《新五代史》。"
+    },
+    "title": "欧阳修",
+    "description": "文坛领袖，《新唐书》《新五代史》。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "欧阳修",
+    "role": "翰林学士",
+    "rawDate": "1007-1072",
+    "year": 1007,
+    "endYear": 1072
+  },
+  {
+    "id": "person:song-p-ligang",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/10",
+    "sourceId": "song-p-ligang",
+    "raw": {
+      "id": "song-p-ligang",
+      "name": "李纲",
+      "era": "北宋",
+      "role": "尚书右丞",
+      "birthDeath": "1083-1140",
+      "note": "靖康时主持东京保卫战。"
+    },
+    "title": "李纲",
+    "description": "靖康时主持东京保卫战。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "李纲",
+    "role": "尚书右丞",
+    "rawDate": "1083-1140",
+    "year": 1083,
+    "endYear": 1140
+  },
+  {
+    "id": "person:song-p-huizong",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/11",
+    "sourceId": "song-p-huizong",
+    "raw": {
+      "id": "song-p-huizong",
+      "name": "赵佶",
+      "era": "北宋",
+      "role": "宋徽宗",
+      "birthDeath": "1082-1135",
+      "note": "书画天才创瘦金体，靖康之变被掳。"
+    },
+    "title": "赵佶",
+    "description": "书画天才创瘦金体，靖康之变被掳。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "赵佶",
+    "role": "宋徽宗",
+    "rawDate": "1082-1135",
+    "year": 1082,
+    "endYear": 1135
+  },
+  {
+    "id": "person:song-p-gaozong",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/12",
+    "sourceId": "song-p-gaozong",
+    "raw": {
+      "id": "song-p-gaozong",
+      "name": "赵构",
+      "era": "南宋",
+      "role": "宋高宗",
+      "birthDeath": "1107-1187",
+      "note": "南京应天府即位，偏安临安，杀岳飞。"
+    },
+    "title": "赵构",
+    "description": "南京应天府即位，偏安临安，杀岳飞。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "赵构",
+    "role": "宋高宗",
+    "rawDate": "1107-1187",
+    "year": 1107,
+    "endYear": 1187
+  },
+  {
+    "id": "person:song-p-qinhui",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/13",
+    "sourceId": "song-p-qinhui",
+    "raw": {
+      "id": "song-p-qinhui",
+      "name": "秦桧",
+      "era": "南宋",
+      "role": "宰相",
+      "birthDeath": "1090-1155",
+      "note": "主和派，杀岳飞，千古奸臣。"
+    },
+    "title": "秦桧",
+    "description": "主和派，杀岳飞，千古奸臣。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "秦桧",
+    "role": "宰相",
+    "rawDate": "1090-1155",
+    "year": 1090,
+    "endYear": 1155
+  },
+  {
+    "id": "person:song-p-yuefei",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/14",
+    "sourceId": "song-p-yuefei",
+    "raw": {
+      "id": "song-p-yuefei",
+      "name": "岳飞",
+      "era": "南宋",
+      "role": "枢密副使",
+      "birthDeath": "1103-1142",
+      "note": "岳家军统帅，郾城（今河南漯河）大捷，风波亭遇害。"
+    },
+    "title": "岳飞",
+    "description": "岳家军统帅，郾城（今河南漯河）大捷，风波亭遇害。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "岳飞",
+    "role": "枢密副使",
+    "rawDate": "1103-1142",
+    "year": 1103,
+    "endYear": 1142
+  },
+  {
+    "id": "person:song-p-hanshizhong",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/15",
+    "sourceId": "song-p-hanshizhong",
+    "raw": {
+      "id": "song-p-hanshizhong",
+      "name": "韩世忠",
+      "era": "南宋",
+      "role": "宣抚使",
+      "birthDeath": "1089-1151",
+      "note": "黄天荡（今江苏南京东北）围困金军四十八天。"
+    },
+    "title": "韩世忠",
+    "description": "黄天荡（今江苏南京东北）围困金军四十八天。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "韩世忠",
+    "role": "宣抚使",
+    "rawDate": "1089-1151",
+    "year": 1089,
+    "endYear": 1151
+  },
+  {
+    "id": "person:song-p-luyou",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/16",
+    "sourceId": "song-p-luyou",
+    "raw": {
+      "id": "song-p-luyou",
+      "name": "陆游",
+      "era": "南宋",
+      "role": "诗人",
+      "birthDeath": "1125-1210",
+      "note": "《示儿》'王师北定中原日，家祭无忘告乃翁'。"
+    },
+    "title": "陆游",
+    "description": "《示儿》'王师北定中原日，家祭无忘告乃翁'。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "陆游",
+    "role": "诗人",
+    "rawDate": "1125-1210",
+    "year": 1125,
+    "endYear": 1210
+  },
+  {
+    "id": "person:song-p-xinqiji",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/17",
+    "sourceId": "song-p-xinqiji",
+    "raw": {
+      "id": "song-p-xinqiji",
+      "name": "辛弃疾",
+      "era": "南宋",
+      "role": "安抚使",
+      "birthDeath": "1140-1207",
+      "note": "词中之龙，《破阵子》《永遇乐·京口北固亭怀古》。"
+    },
+    "title": "辛弃疾",
+    "description": "词中之龙，《破阵子》《永遇乐·京口北固亭怀古》。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "辛弃疾",
+    "role": "安抚使",
+    "rawDate": "1140-1207",
+    "year": 1140,
+    "endYear": 1207
+  },
+  {
+    "id": "person:song-p-zhuxi",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/18",
+    "sourceId": "song-p-zhuxi",
+    "raw": {
+      "id": "song-p-zhuxi",
+      "name": "朱熹",
+      "era": "南宋",
+      "role": "理学家",
+      "birthDeath": "1130-1200",
+      "note": "闽学集大成，《四书章句集注》。"
+    },
+    "title": "朱熹",
+    "description": "闽学集大成，《四书章句集注》。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "朱熹",
+    "role": "理学家",
+    "rawDate": "1130-1200",
+    "year": 1130,
+    "endYear": 1200
+  },
+  {
+    "id": "person:song-p-wentianxiang",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/19",
+    "sourceId": "song-p-wentianxiang",
+    "raw": {
+      "id": "song-p-wentianxiang",
+      "name": "文天祥",
+      "era": "南宋",
+      "role": "右丞相",
+      "birthDeath": "1236-1283",
+      "note": "《正气歌》《过零丁洋》，柴市就义。"
+    },
+    "title": "文天祥",
+    "description": "《正气歌》《过零丁洋》，柴市就义。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "文天祥",
+    "role": "右丞相",
+    "rawDate": "1236-1283",
+    "year": 1236,
+    "endYear": 1283
+  },
+  {
+    "id": "person:song-p-luxiufu",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/20",
+    "sourceId": "song-p-luxiufu",
+    "raw": {
+      "id": "song-p-luxiufu",
+      "name": "陆秀夫",
+      "era": "南宋",
+      "role": "丞相",
+      "birthDeath": "1236-1279",
+      "note": "崖山负帝昺投海。"
+    },
+    "title": "陆秀夫",
+    "description": "崖山负帝昺投海。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "陆秀夫",
+    "role": "丞相",
+    "rawDate": "1236-1279",
+    "year": 1236,
+    "endYear": 1279
+  },
+  {
+    "id": "person:song-p-zhangshijie",
+    "scope": "song",
+    "origin": "data/song/people.json#/people/21",
+    "sourceId": "song-p-zhangshijie",
+    "raw": {
+      "id": "song-p-zhangshijie",
+      "name": "张世杰",
+      "era": "南宋",
+      "role": "大将",
+      "birthDeath": "?-1279",
+      "note": "崖山统帅，飓风覆舟殉国。"
+    },
+    "title": "张世杰",
+    "description": "崖山统帅，飓风覆舟殉国。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:song",
+    "name": "张世杰",
+    "role": "大将",
+    "rawDate": "?-1279"
+  },
+  {
+    "id": "person:sui-p-dugu",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/0",
+    "sourceId": "sui-p-dugu",
+    "raw": {
+      "id": "sui-p-dugu",
+      "name": "独孤皇后",
+      "era": "开皇",
+      "role": "文献皇后",
+      "birthDeath": "553-602",
+      "note": "北周大司马独孤信第七女，与隋文帝并称「二圣」。",
+      "bio": "独孤伽罗，河南洛阳人，北周大司马独孤信第七女。十四岁嫁杨坚。周宣帝崩，她劝杨坚「大势既得，必不得止」，促其代周。她与杨坚同坐朝阁，太监传事，宫中并称「二圣」。开皇二年（582）建青瓷白瓷制。她性妒忌，后宫虚设。仁寿二年（602）崩，年五十九。"
+    },
+    "title": "独孤皇后",
+    "description": "北周大司马独孤信第七女，与隋文帝并称「二圣」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "独孤皇后",
+    "role": "文献皇后",
+    "rawDate": "553-602",
+    "year": 553,
+    "endYear": 602
+  },
+  {
+    "id": "person:sui-p-gaojiong",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/1",
+    "sourceId": "sui-p-gaojiong",
+    "raw": {
+      "id": "sui-p-gaojiong",
+      "name": "高颎",
+      "era": "开皇",
+      "role": "尚书左仆射·渤海郡公",
+      "birthDeath": "?-607",
+      "note": "隋朝第一功臣，平陈长史，开皇名相。",
+      "bio": "高颎，字昭玄，渤海蓨（今河北景县）人。杨坚招入相府，任司录。伐陈为晋王杨广长史，实际决策。入隋后为尚书左仆射，执政近二十年，与苏威同心辅政。开皇末年因反对废太子杨勇被免。炀帝即位，拜太常卿，因议论太奢侈被诛。"
+    },
+    "title": "高颎",
+    "description": "隋朝第一功臣，平陈长史，开皇名相。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "高颎",
+    "role": "尚书左仆射·渤海郡公",
+    "rawDate": "?-607"
+  },
+  {
+    "id": "person:sui-p-yangsu",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/2",
+    "sourceId": "sui-p-yangsu",
+    "raw": {
+      "id": "sui-p-yangsu",
+      "name": "杨素",
+      "era": "开皇/大业",
+      "role": "尚书右仆射·越国公",
+      "birthDeath": "?-606",
+      "note": "北周名将之后，平陈功臣，助杨广夺嫡。",
+      "bio": "杨素，字处道，弘农华阴人。北周时仕至车骑大将军。入隋后以行军元帅平陈，封越国公。又平江南李棱、高智慧。助杨广夺嫡，构陷高颎、杨勇。大业初迁司徒，封楚公。大业二年（606）病卒，一说被炀帝毒死。"
+    },
+    "title": "杨素",
+    "description": "北周名将之后，平陈功臣，助杨广夺嫡。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "杨素",
+    "role": "尚书右仆射·越国公",
+    "rawDate": "?-606"
+  },
+  {
+    "id": "person:sui-p-yuhuaji",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/3",
+    "sourceId": "sui-p-yuhuaji",
+    "raw": {
+      "id": "sui-p-yuhuaji",
+      "name": "宇文化及",
+      "era": "大业末",
+      "role": "右屯卫将军·许帝",
+      "birthDeath": "?-619",
+      "note": "江都之变主谋，缢杀炀帝后自立为许帝。",
+      "bio": "宇文化及，代郡武川（今内蒙古武川）人，宇文述长子。炀帝为太子时，他为千牛备身。大业末从驾江都，与司马德勘合谋，率骁果兵变，缢杀炀帝。立秦王杨浩为帝，自为丞相。后北归被李密击败，走魏县，鸩杀杨浩，自立为许帝，国号许。次年被窦建德擒斩于聊城。"
+    },
+    "title": "宇文化及",
+    "description": "江都之变主谋，缢杀炀帝后自立为许帝。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "宇文化及",
+    "role": "右屯卫将军·许帝",
+    "rawDate": "?-619"
+  },
+  {
+    "id": "person:sui-p-limi",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/4",
+    "sourceId": "sui-p-limi",
+    "raw": {
+      "id": "sui-p-limi",
+      "name": "李密",
+      "era": "大业末",
+      "role": "魏公·瓦岗军首领",
+      "birthDeath": "582-618",
+      "note": "北周八柱国李弼之后，瓦岗军后期首领，作《移郡县书》数炀帝十罪。",
+      "bio": "李密，字玄邃，辽东襄平人。北周八柱国李弼之孙。大业九年（613）参杨玄感黎阳起兵，败后被捕，押送途中逃脱。加入瓦岗军翟让部，设计杀张须陀，威望日盛。后杀翟让，自为首领，称魏公。作《移郡县书》数炀帝十罪，「罄南山之竹，书罪未穷；决东海之波，流恶难尽」即出此。武德元年（618）降唐，后叛唐被杀。"
+    },
+    "title": "李密",
+    "description": "北周八柱国李弼之后，瓦岗军后期首领，作《移郡县书》数炀帝十罪。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "李密",
+    "role": "魏公·瓦岗军首领",
+    "rawDate": "582-618",
+    "year": 582,
+    "endYear": 618
+  },
+  {
+    "id": "person:sui-p-xiao",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/5",
+    "sourceId": "sui-p-xiao",
+    "raw": {
+      "id": "sui-p-xiao",
+      "name": "萧皇后",
+      "era": "大业",
+      "role": "愍皇后",
+      "birthDeath": "566-647",
+      "note": "后梁明帝萧岿之女，炀帝皇后，江都之变后辗转突厥，贞观四年归长安。",
+      "bio": "萧氏，后梁明帝萧岿之女。开皇十三年（593）立为晋王妃，炀帝即位立为皇后。炀帝失德，她不敢直言，作《述志赋》自寄。江都之变后，她被宇文化及挟持北归，后没入窦建德处。突厥处罗可汗迎入东突厥。贞观四年（630）唐灭东突厥，归长安，太宗以礼相待。二十一年（647）崩，年八十二，合葬炀帝扬州陵。"
+    },
+    "title": "萧皇后",
+    "description": "后梁明帝萧岿之女，炀帝皇后，江都之变后辗转突厥，贞观四年归长安。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "萧皇后",
+    "role": "愍皇后",
+    "rawDate": "566-647",
+    "year": 566,
+    "endYear": 647
+  },
+  {
+    "id": "person:sui-p-hanqinhu",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/6",
+    "sourceId": "sui-p-hanqinhu",
+    "raw": {
+      "id": "sui-p-hanqinhu",
+      "name": "韩擒虎",
+      "era": "开皇",
+      "role": "庐州总管·上柱国",
+      "birthDeath": "538-592",
+      "note": "灭陈先锋，589年率五百精兵夜渡横江，从井里拉出陈后主。",
+      "bio": "韩擒虎，字子通，河南东垣（今河南新安东）人，北周大将军韩雄之子。以胆略见称。开皇初拜庐州总管，镇江北，潜经略江南。开皇九年（589）正月初一，乘陈军宴乐，率五百人夜渡横江（今安徽和县），袭采石，半日攻姑孰。亲率二百骑入朱雀门，俘陈后主于景阳井。进位上柱国。隋文帝时人说他死后做了阎罗王。"
+    },
+    "title": "韩擒虎",
+    "description": "灭陈先锋，589年率五百精兵夜渡横江，从井里拉出陈后主。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "韩擒虎",
+    "role": "庐州总管·上柱国",
+    "rawDate": "538-592",
+    "year": 538,
+    "endYear": 592
+  },
+  {
+    "id": "person:sui-p-heruobi",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/7",
+    "sourceId": "sui-p-heruobi",
+    "raw": {
+      "id": "sui-p-heruobi",
+      "name": "贺若弼",
+      "era": "开皇",
+      "role": "吴州总管·上柱国",
+      "birthDeath": "544-607",
+      "note": "灭陈东路统帅，589年自广陵渡江，蒋山破陈主力军。后因口出怨言被炀帝杀。",
+      "bio": "贺若弼，字辅伯，河南洛阳人。父贺若敦为北周金州总管，因口怨被逼自杀，死前以锥刺其舌出血，诫其慎言。弼历仕北周。入隋献《平陈十策》，拜吴州总管，镇广陵。开皇九年渡江，在蒋山（今南京紫金山）白土冈破陈主力军。灭陈后自谓功高，与韩擒虎争功。后因议论炀帝太奢侈，与高颎同被诛。"
+    },
+    "title": "贺若弼",
+    "description": "灭陈东路统帅，589年自广陵渡江，蒋山破陈主力军。后因口出怨言被炀帝杀。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "贺若弼",
+    "role": "吴州总管·上柱国",
+    "rawDate": "544-607",
+    "year": 544,
+    "endYear": 607
+  },
+  {
+    "id": "person:sui-p-ywenkui",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/8",
+    "sourceId": "sui-p-ywenkui",
+    "raw": {
+      "id": "sui-p-ywenkui",
+      "name": "宇文恺",
+      "era": "开皇/大业",
+      "role": "将作大匠·工部尚书",
+      "birthDeath": "555-612",
+      "note": "中国古代最伟大的城市规划师。大兴城、洛阳城、龙舟、运河工程的总设计师。",
+      "bio": "宇文恺，字安乐，鲜卑人，北周大司徒宇文贵之子。好学博览，多伎艺。隋文帝营建新都，以恺为营新都副监，规划大兴城——按乾卦六爻布局，面积84平方公里，是古罗马城的7倍。大业元年又营东京洛阳。又造观风行殿（可拆装的流动宫殿），上容侍卫数百人，离合为之，下施轮轴，推移倏忽。撰有《东都图记》《明堂图议》。"
+    },
+    "title": "宇文恺",
+    "description": "中国古代最伟大的城市规划师。大兴城、洛阳城、龙舟、运河工程的总设计师。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "宇文恺",
+    "role": "将作大匠·工部尚书",
+    "rawDate": "555-612",
+    "year": 555,
+    "endYear": 612
+  },
+  {
+    "id": "person:sui-p-yangxuangan",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/9",
+    "sourceId": "sui-p-yangxuangan",
+    "raw": {
+      "id": "sui-p-yangxuangan",
+      "name": "杨玄感",
+      "era": "大业",
+      "role": "礼部尚书·楚公",
+      "birthDeath": "?-613",
+      "note": "杨素之子。大业九年黎阳起兵反隋，围洛阳三月。兵败身死，但开了贵族反隋第一枪。",
+      "bio": "杨玄感，弘农华阴人，杨素长子。体貌雄伟，好读书，喜宾客。袭爵楚公。大业九年炀帝二征高句丽，命玄感督运黎阳。时天下骚乱，玄感与蒲山公李密谋，于黎阳（今河南浚县）起兵，众至十万，进围洛阳。炀帝在辽东闻讯，仓皇班师。玄感不听李密西取关中之计，顿于洛阳城下，为宇文述、来护儿所败。死，传首东都。炀帝恨之，改其姓为「枭氏」。"
+    },
+    "title": "杨玄感",
+    "description": "杨素之子。大业九年黎阳起兵反隋，围洛阳三月。兵败身死，但开了贵族反隋第一枪。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "杨玄感",
+    "role": "礼部尚书·楚公",
+    "rawDate": "?-613"
+  },
+  {
+    "id": "person:sui-p-doujiande",
+    "scope": "sui",
+    "origin": "data/sui/people.json#/people/10",
+    "sourceId": "sui-p-doujiande",
+    "raw": {
+      "id": "sui-p-doujiande",
+      "name": "窦建德",
+      "era": "大业末",
+      "role": "夏王",
+      "birthDeath": "573-621",
+      "note": "贝州漳南人，河北义军首领。建夏国。武德四年虎牢关之战被李世民击败，斩于长安。",
+      "bio": "窦建德，贝州漳南（今河北故城）人。世为农家，尚然诺。大业七年募人伐高句丽，建德为二百人长。因助孙安祖起义，家属被隋杀，遂率部投高士达。高士达死，建德领其众，众至十余万。武德元年（618）称夏王，都乐寿（今河北献县），后陷洺州（今河北永年），建为都。任用隋朝官僚魏征、裴矩。武德四年虎牢关之战，李世民东击王世充，建德出兵相救，在汜水被李世民击败，被俘，斩于长安。"
+    },
+    "title": "窦建德",
+    "description": "贝州漳南人，河北义军首领。建夏国。武德四年虎牢关之战被李世民击败，斩于长安。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:sui",
+    "name": "窦建德",
+    "role": "夏王",
+    "rawDate": "573-621",
+    "year": 573,
+    "endYear": 621
+  },
+  {
+    "id": "person:tang-p-lishimin",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/0",
+    "sourceId": "tang-p-lishimin",
+    "raw": {
+      "id": "tang-p-lishimin",
+      "name": "李世民",
+      "era": "初唐",
+      "role": "唐太宗",
+      "birthDeath": "598-649",
+      "note": "贞观天子，千古明君"
+    },
+    "title": "李世民",
+    "description": "贞观天子，千古明君",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "李世民",
+    "role": "唐太宗",
+    "rawDate": "598-649",
+    "year": 598,
+    "endYear": 649
+  },
+  {
+    "id": "person:tang-p-weizheng",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/1",
+    "sourceId": "tang-p-weizheng",
+    "raw": {
+      "id": "tang-p-weizheng",
+      "name": "魏征",
+      "era": "初唐",
+      "role": "谏议大夫",
+      "birthDeath": "580-643",
+      "note": "以人为镜可以明得失"
+    },
+    "title": "魏征",
+    "description": "以人为镜可以明得失",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "魏征",
+    "role": "谏议大夫",
+    "rawDate": "580-643",
+    "year": 580,
+    "endYear": 643
+  },
+  {
+    "id": "person:tang-p-fangxuanling",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/2",
+    "sourceId": "tang-p-fangxuanling",
+    "raw": {
+      "id": "tang-p-fangxuanling",
+      "name": "房玄龄",
+      "era": "初唐",
+      "role": "尚书左仆射",
+      "birthDeath": "579-648",
+      "note": "贞观贤相，房谋杜断"
+    },
+    "title": "房玄龄",
+    "description": "贞观贤相，房谋杜断",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "房玄龄",
+    "role": "尚书左仆射",
+    "rawDate": "579-648",
+    "year": 579,
+    "endYear": 648
+  },
+  {
+    "id": "person:tang-p-duruhui",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/3",
+    "sourceId": "tang-p-duruhui",
+    "raw": {
+      "id": "tang-p-duruhui",
+      "name": "杜如晦",
+      "era": "初唐",
+      "role": "尚书右仆射",
+      "birthDeath": "585-630",
+      "note": "房谋杜断"
+    },
+    "title": "杜如晦",
+    "description": "房谋杜断",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "杜如晦",
+    "role": "尚书右仆射",
+    "rawDate": "585-630",
+    "year": 585,
+    "endYear": 630
+  },
+  {
+    "id": "person:tang-p-wu",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/4",
+    "sourceId": "tang-p-wu",
+    "raw": {
+      "id": "tang-p-wu",
+      "name": "武曌",
+      "era": "武周",
+      "role": "则天大圣皇帝",
+      "birthDeath": "624-705",
+      "note": "中国唯一女皇帝"
+    },
+    "title": "武曌",
+    "description": "中国唯一女皇帝",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "武曌",
+    "role": "则天大圣皇帝",
+    "rawDate": "624-705",
+    "year": 624,
+    "endYear": 705
+  },
+  {
+    "id": "person:tang-p-direnjie",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/5",
+    "sourceId": "tang-p-direnjie",
+    "raw": {
+      "id": "tang-p-direnjie",
+      "name": "狄仁杰",
+      "era": "武周",
+      "role": "宰相",
+      "birthDeath": "630-700",
+      "note": "北斗以南一人而已"
+    },
+    "title": "狄仁杰",
+    "description": "北斗以南一人而已",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "狄仁杰",
+    "role": "宰相",
+    "rawDate": "630-700",
+    "year": 630,
+    "endYear": 700
+  },
+  {
+    "id": "person:tang-p-yaochong",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/6",
+    "sourceId": "tang-p-yaochong",
+    "raw": {
+      "id": "tang-p-yaochong",
+      "name": "姚崇",
+      "era": "盛唐",
+      "role": "宰相",
+      "birthDeath": "650-721",
+      "note": "救时宰相"
+    },
+    "title": "姚崇",
+    "description": "救时宰相",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "姚崇",
+    "role": "宰相",
+    "rawDate": "650-721",
+    "year": 650,
+    "endYear": 721
+  },
+  {
+    "id": "person:tang-p-songjing",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/7",
+    "sourceId": "tang-p-songjing",
+    "raw": {
+      "id": "tang-p-songjing",
+      "name": "宋璟",
+      "era": "盛唐",
+      "role": "宰相",
+      "birthDeath": "663-737",
+      "note": "有脚阳春"
+    },
+    "title": "宋璟",
+    "description": "有脚阳春",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "宋璟",
+    "role": "宰相",
+    "rawDate": "663-737",
+    "year": 663,
+    "endYear": 737
+  },
+  {
+    "id": "person:tang-p-yangguifei",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/8",
+    "sourceId": "tang-p-yangguifei",
+    "raw": {
+      "id": "tang-p-yangguifei",
+      "name": "杨玉环",
+      "era": "盛唐",
+      "role": "贵妃",
+      "birthDeath": "719-756",
+      "note": "一骑红尘妃子笑"
+    },
+    "title": "杨玉环",
+    "description": "一骑红尘妃子笑",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "杨玉环",
+    "role": "贵妃",
+    "rawDate": "719-756",
+    "year": 719,
+    "endYear": 756
+  },
+  {
+    "id": "person:tang-p-anshan",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/9",
+    "sourceId": "tang-p-anshan",
+    "raw": {
+      "id": "tang-p-anshan",
+      "name": "安禄山",
+      "era": "盛唐",
+      "role": "范阳节度使",
+      "birthDeath": "703-757",
+      "note": "胡人，安史之乱发动者"
+    },
+    "title": "安禄山",
+    "description": "胡人，安史之乱发动者",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "安禄山",
+    "role": "范阳节度使",
+    "rawDate": "703-757",
+    "year": 703,
+    "endYear": 757
+  },
+  {
+    "id": "person:tang-p-guoziyi",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/10",
+    "sourceId": "tang-p-guoziyi",
+    "raw": {
+      "id": "tang-p-guoziyi",
+      "name": "郭子仪",
+      "era": "中唐",
+      "role": "汾阳王",
+      "birthDeath": "697-781",
+      "note": "再造唐朝，功高不震主"
+    },
+    "title": "郭子仪",
+    "description": "再造唐朝，功高不震主",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "郭子仪",
+    "role": "汾阳王",
+    "rawDate": "697-781",
+    "year": 697,
+    "endYear": 781
+  },
+  {
+    "id": "person:tang-p-liguangbi",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/11",
+    "sourceId": "tang-p-liguangbi",
+    "raw": {
+      "id": "tang-p-liguangbi",
+      "name": "李光弼",
+      "era": "中唐",
+      "role": "临淮王",
+      "birthDeath": "708-764",
+      "note": "与郭子仪齐名"
+    },
+    "title": "李光弼",
+    "description": "与郭子仪齐名",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "李光弼",
+    "role": "临淮王",
+    "rawDate": "708-764",
+    "year": 708,
+    "endYear": 764
+  },
+  {
+    "id": "person:tang-p-lihuai",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/12",
+    "sourceId": "tang-p-lihuai",
+    "raw": {
+      "id": "tang-p-lihuai",
+      "name": "李愬",
+      "era": "中唐",
+      "role": "唐邓节度使",
+      "birthDeath": "773-821",
+      "note": "雪夜入蔡州"
+    },
+    "title": "李愬",
+    "description": "雪夜入蔡州",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "李愬",
+    "role": "唐邓节度使",
+    "rawDate": "773-821",
+    "year": 773,
+    "endYear": 821
+  },
+  {
+    "id": "person:tang-p-huangchao",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/13",
+    "sourceId": "tang-p-huangchao",
+    "raw": {
+      "id": "tang-p-huangchao",
+      "name": "黄巢",
+      "era": "晚唐",
+      "role": "大齐皇帝",
+      "birthDeath": "?-884",
+      "note": "满城尽带黄金甲"
+    },
+    "title": "黄巢",
+    "description": "满城尽带黄金甲",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "黄巢",
+    "role": "大齐皇帝",
+    "rawDate": "?-884"
+  },
+  {
+    "id": "person:tang-p-zhuanhuan",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/14",
+    "sourceId": "tang-p-zhuanhuan",
+    "raw": {
+      "id": "tang-p-zhuanhuan",
+      "name": "玄奘",
+      "era": "初唐",
+      "role": "三藏法师",
+      "birthDeath": "602-664",
+      "note": "西行取经，著《大唐西域记》"
+    },
+    "title": "玄奘",
+    "description": "西行取经，著《大唐西域记》",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "玄奘",
+    "role": "三藏法师",
+    "rawDate": "602-664",
+    "year": 602,
+    "endYear": 664
+  },
+  {
+    "id": "person:tang-p-dufu",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/15",
+    "sourceId": "tang-p-dufu",
+    "raw": {
+      "id": "tang-p-dufu",
+      "name": "杜甫",
+      "era": "盛唐/中唐",
+      "role": "诗人",
+      "birthDeath": "712-770",
+      "note": "诗圣，三吏三别"
+    },
+    "title": "杜甫",
+    "description": "诗圣，三吏三别",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "杜甫",
+    "role": "诗人",
+    "rawDate": "712-770",
+    "year": 712,
+    "endYear": 770
+  },
+  {
+    "id": "person:tang-p-libai",
+    "scope": "tang",
+    "origin": "data/tang/people.json#/people/16",
+    "sourceId": "tang-p-libai",
+    "raw": {
+      "id": "tang-p-libai",
+      "name": "李白",
+      "era": "盛唐",
+      "role": "诗人",
+      "birthDeath": "701-762",
+      "note": "诗仙，斗酒诗百篇"
+    },
+    "title": "李白",
+    "description": "诗仙，斗酒诗百篇",
+    "sourceIds": [],
+    "dynastyId": "dynasty:tang",
+    "name": "李白",
+    "role": "诗人",
+    "rawDate": "701-762",
+    "year": 701,
+    "endYear": 762
+  },
+  {
+    "id": "person:wudai-p-liyu",
+    "scope": "wudai",
+    "origin": "data/wudai/people.json#/people/0",
+    "sourceId": "wudai-p-liyu",
+    "raw": {
+      "id": "wudai-p-liyu",
+      "name": "李煜",
+      "era": "南唐",
+      "role": "南唐后主",
+      "birthDeath": "937-978",
+      "note": "南唐最后一位国主，词中之帝，亡国后被宋太宗毒杀。",
+      "bio": "李煜，字重光，南唐元宗李璟第六子。961年继位，对宋称臣纳贡。975年宋军破金陵（今南京），李煜出降，被俘至汴京，封违命侯。他是五代第一词人，作《虞美人·春花秋月何时了》《浪淘沙·帘外雨潺潺》。978年七夕生日，宋太宗赵光义赐牵机药毒死，年四十二。"
+    },
+    "title": "李煜",
+    "description": "南唐最后一位国主，词中之帝，亡国后被宋太宗毒杀。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:wudai",
+    "name": "李煜",
+    "role": "南唐后主",
+    "rawDate": "937-978",
+    "year": 937,
+    "endYear": 978
+  },
+  {
+    "id": "person:wudai-p-qianliu",
+    "scope": "wudai",
+    "origin": "data/wudai/people.json#/people/1",
+    "sourceId": "wudai-p-qianliu",
+    "raw": {
+      "id": "wudai-p-qianliu",
+      "name": "钱镠",
+      "era": "吴越",
+      "role": "吴越王",
+      "birthDeath": "852-932",
+      "note": "吴越国开国君主。修筑钱塘江石塘，保境安民，纳土归宋。",
+      "bio": "钱镠，字具美，杭州临安人。私盐贩子出身，唐末平董昌之乱，任镇海、镇东军节度使。907年后梁封吴越王。他修筑钱塘江石塘（钱氏海塘），治理太湖，兴修水利。钱国道历三世五王，86年。其孙钱俶978年纳土归宋，避免了战祸。"
+    },
+    "title": "钱镠",
+    "description": "吴越国开国君主。修筑钱塘江石塘，保境安民，纳土归宋。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:wudai",
+    "name": "钱镠",
+    "role": "吴越王",
+    "rawDate": "852-932",
+    "year": 852,
+    "endYear": 932
+  },
+  {
+    "id": "person:wudai-p-mengchang",
+    "scope": "wudai",
+    "origin": "data/wudai/people.json#/people/2",
+    "sourceId": "wudai-p-mengchang",
+    "raw": {
+      "id": "wudai-p-mengchang",
+      "name": "孟昶",
+      "era": "后蜀",
+      "role": "后蜀后主",
+      "birthDeath": "919-965",
+      "note": "后蜀最后一位国主。花蕊夫人之夫。被宋所灭。",
+      "bio": "孟昶，初名孟仁赞，孟知祥第三子。934年继位。在位三十二年，后蜀国富。965年宋师伐蜀，孟昶降，被俘至汴京，封秦国公，数日卒。他是春联发明者之一——「新年纳余庆，嘉节号长春」传为他所作。"
+    },
+    "title": "孟昶",
+    "description": "后蜀最后一位国主。花蕊夫人之夫。被宋所灭。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:wudai",
+    "name": "孟昶",
+    "role": "后蜀后主",
+    "rawDate": "919-965",
+    "year": 919,
+    "endYear": 965
+  },
+  {
+    "id": "person:wudai-p-zhaopu",
+    "scope": "wudai",
+    "origin": "data/wudai/people.json#/people/3",
+    "sourceId": "wudai-p-zhaopu",
+    "raw": {
+      "id": "wudai-p-zhaopu",
+      "name": "赵普",
+      "era": "宋",
+      "role": "枢密直学士·宰相",
+      "birthDeath": "922-992",
+      "note": "陈桥兵变谋主，「半部论语治天下」。",
+      "bio": "赵普，字则平，幽州蓟人。赵匡胤幕僚。陈桥兵变主要策划者。宋初任枢密直学士、枢密使，策划杯酒释兵权。他少时为吏，寡学术，宋太祖劝他读书，他晚年手不释卷。传说他自称「半部论语佐太祖定天下，半部论语佐陛下致太平」。"
+    },
+    "title": "赵普",
+    "description": "陈桥兵变谋主，「半部论语治天下」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:wudai",
+    "name": "赵普",
+    "role": "枢密直学士·宰相",
+    "rawDate": "922-992",
+    "year": 922,
+    "endYear": 992
+  },
+  {
+    "id": "person:xia-p-boyi",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/0",
+    "sourceId": "xia-p-boyi",
+    "raw": {
+      "id": "xia-p-boyi",
+      "name": "伯益",
+      "era": "禹—启",
+      "role": "禹之辅·继承人",
+      "birthDeath": "约前21世纪",
+      "note": "佐禹治水、掌山泽之利，禹举以为嗣，启即位后被杀（一说退让）。",
+      "bio": "东夷嬴姓部落的首领，传说佐禹治水、为舜掌山泽之利（《尚书·舜典》「益掌虞」）。禹晚年举益为嗣，禹崩后诸侯却去益而朝启，《竹书纪年》记为「益干启位，启杀之」，《史记》则说益让位于启。两种说法指向同一件事：禅让在这一代走到了尽头。"
+    },
+    "title": "伯益",
+    "description": "佐禹治水、掌山泽之利，禹举以为嗣，启即位后被杀（一说退让）。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "伯益",
+    "role": "禹之辅·继承人",
+    "rawDate": "约前21世纪"
+  },
+  {
+    "id": "person:xia-p-gaoyao",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/1",
+    "sourceId": "xia-p-gaoyao",
+    "raw": {
+      "id": "xia-p-gaoyao",
+      "name": "皋陶",
+      "era": "舜—禹",
+      "role": "掌刑狱",
+      "birthDeath": "约前21世纪",
+      "note": "偃姓东夷首领，作刑律，禹曾举以为嗣，先禹而卒。",
+      "bio": "偃姓，东夷集团的重要首领，与禹、契、后稷并称「四岳」式的辅臣。《尚书》有《皋陶谟》，记其与禹论「九德」与刑政；相传五刑之制出自其手。禹曾以皋陶为继承人，皋陶先卒，才轮到伯益。"
+    },
+    "title": "皋陶",
+    "description": "偃姓东夷首领，作刑律，禹曾举以为嗣，先禹而卒。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "皋陶",
+    "role": "掌刑狱",
+    "rawDate": "约前21世纪"
+  },
+  {
+    "id": "person:xia-p-nvjiao",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/2",
+    "sourceId": "xia-p-nvjiao",
+    "raw": {
+      "id": "xia-p-nvjiao",
+      "name": "女娇",
+      "era": "禹",
+      "role": "涂山氏女·禹妻",
+      "birthDeath": "约前21世纪",
+      "note": "涂山氏之女，启之母；《吕氏春秋》载其待禹于涂山之阳，作歌「候人兮猗」。",
+      "bio": "涂山氏（今安徽蚌埠一带）之女，嫁禹。禹治水在外十三年，三过家门而不入，女娇在涂山之阳候望，作歌「候人兮猗」——这句四字歌词被认为是中国现存最古老的情歌之一。其族涂山氏是禹立国的重要盟友，涂山之会即在其地。"
+    },
+    "title": "女娇",
+    "description": "涂山氏之女，启之母；《吕氏春秋》载其待禹于涂山之阳，作歌「候人兮猗」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "女娇",
+    "role": "涂山氏女·禹妻",
+    "rawDate": "约前21世纪"
+  },
+  {
+    "id": "person:xia-p-houyi",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/3",
+    "sourceId": "xia-p-houyi",
+    "raw": {
+      "id": "xia-p-houyi",
+      "name": "后羿",
+      "era": "太康—仲康",
+      "role": "有穷氏首领",
+      "birthDeath": "约前21世纪",
+      "note": "东夷有穷氏之君，趁太康失德入居斟鄩，「因夏民以代夏政」。",
+      "bio": "东夷有穷氏的首领，善射。太康沉于游猎、久不返都，后羿自鉏迁于穷石，拒太康于河，使其不得归国（《尚书·五子之歌》《左传·襄公四年》）。此后羿立仲康、相为傀儡，夏政尽归有穷氏。他与神话中「射日」的羿常被混为一谈，实为两个系统的形象。"
+    },
+    "title": "后羿",
+    "description": "东夷有穷氏之君，趁太康失德入居斟鄩，「因夏民以代夏政」。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "后羿",
+    "role": "有穷氏首领",
+    "rawDate": "约前21世纪"
+  },
+  {
+    "id": "person:xia-p-hanzhuo",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/4",
+    "sourceId": "xia-p-hanzhuo",
+    "raw": {
+      "id": "xia-p-hanzhuo",
+      "name": "寒浞",
+      "era": "相—少康",
+      "role": "伯明氏之子·羿之相",
+      "birthDeath": "约前20世纪",
+      "note": "为羿相而杀羿，夺其国、娶其室，使子浇灭二斟、杀夏后相。",
+      "bio": "寒氏（伯明氏）之子，因进谗被逐，投奔后羿，被羿任为相。他「行媚于内而施赂于外」，收买羿的家众，趁羿田猎归来杀而烹之，夺其妻室与国政（《左传·襄公四年》）。随后使子浇伐斟灌、斟鄩，杀夏后相，夏统至此中断。"
+    },
+    "title": "寒浞",
+    "description": "为羿相而杀羿，夺其国、娶其室，使子浇灭二斟、杀夏后相。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "寒浞",
+    "role": "伯明氏之子·羿之相",
+    "rawDate": "约前20世纪"
+  },
+  {
+    "id": "person:xia-p-hanjiao",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/5",
+    "sourceId": "xia-p-hanjiao",
+    "raw": {
+      "id": "xia-p-hanjiao",
+      "name": "寒浇",
+      "era": "相—少康",
+      "role": "寒浞之子·过之君",
+      "birthDeath": "约前20世纪",
+      "note": "封于过，多力善水战，灭斟灌、杀夏后相，后被少康所灭。",
+      "bio": "寒浞之子，封于过（今山东莱州一带）。《左传》称其「多力，能陆地行舟」，率军灭斟灌、斟鄩并杀夏后相。少康复国时，派女艾潜入其处为谍，又使季杼诱其弟豷，最终灭过、杀浇。"
+    },
+    "title": "寒浇",
+    "description": "封于过，多力善水战，灭斟灌、杀夏后相，后被少康所灭。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "寒浇",
+    "role": "寒浞之子·过之君",
+    "rawDate": "约前20世纪"
+  },
+  {
+    "id": "person:xia-p-mi",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/6",
+    "sourceId": "xia-p-mi",
+    "raw": {
+      "id": "xia-p-mi",
+      "name": "靡",
+      "era": "相—少康",
+      "role": "夏之遗臣",
+      "birthDeath": "约前20世纪",
+      "note": "夏后相之臣，事羿而阴结旧部，逃奔有鬲氏，收二斟余烬以助少康复国。",
+      "bio": "夏后相的旧臣。相被杀后，靡曾事于后羿，后逃奔有鬲氏（今山东德州一带），收聚斟灌、斟鄩二国的遗民，组成复国的基本武力。少康自纶邑起兵时，靡率有鬲之众与之会合，是「少康中兴」里最关键的一支外力（《左传·哀公元年》）。"
+    },
+    "title": "靡",
+    "description": "夏后相之臣，事羿而阴结旧部，逃奔有鬲氏，收二斟余烬以助少康复国。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "靡",
+    "role": "夏之遗臣",
+    "rawDate": "约前20世纪"
+  },
+  {
+    "id": "person:xia-p-nvai",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/7",
+    "sourceId": "xia-p-nvai",
+    "raw": {
+      "id": "xia-p-nvai",
+      "name": "女艾",
+      "era": "少康",
+      "role": "少康之谍",
+      "birthDeath": "约前20世纪",
+      "note": "中国史书上有名可考的第一位间谍：少康「使女艾谍浇」，由内而破过。",
+      "bio": "少康的臣属。据《左传·哀公元年》，少康「使女艾谍浇，使季杼诱豷」——女艾潜入寒浇所在的过，充当内应，为灭过提供了情报与内线。这是中国传世文献中最早、也最明确的一次用谍记录，女艾因此常被称为「中国第一位女间谍」。"
+    },
+    "title": "女艾",
+    "description": "中国史书上有名可考的第一位间谍：少康「使女艾谍浇」，由内而破过。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "女艾",
+    "role": "少康之谍",
+    "rawDate": "约前20世纪"
+  },
+  {
+    "id": "person:xia-p-meixi",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/8",
+    "sourceId": "xia-p-meixi",
+    "raw": {
+      "id": "xia-p-meixi",
+      "name": "妹喜",
+      "era": "桀",
+      "role": "桀之妃",
+      "birthDeath": "约前17世纪",
+      "note": "有施氏之女，桀宠之，与之「倾宫瑶台」；后世列为「女祸」叙事的第一人。",
+      "bio": "有施氏之女。夏桀伐有施，有施献妹喜以和。《国语·晋语》说「妹喜有宠，于是乎与伊尹比而亡夏」，把夏亡的部分原因系于她与商臣伊尹的勾连；《竹书纪年》则记桀为她筑倾宫、饰瑶台。无论细节如何，她成了后世「女祸亡国」叙事的第一个标本，这一点本身值得警惕。"
+    },
+    "title": "妹喜",
+    "description": "有施氏之女，桀宠之，与之「倾宫瑶台」；后世列为「女祸」叙事的第一人。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "妹喜",
+    "role": "桀之妃",
+    "rawDate": "约前17世纪"
+  },
+  {
+    "id": "person:xia-p-guanlongpang",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/9",
+    "sourceId": "xia-p-guanlongpang",
+    "raw": {
+      "id": "xia-p-guanlongpang",
+      "name": "关龙逄",
+      "era": "桀",
+      "role": "大夫",
+      "birthDeath": "约前17世纪",
+      "note": "以「手执皇图」强谏夏桀，被杀；与商之王子比干并为后世谏臣典范。",
+      "bio": "夏桀时的大夫。相传他手捧「皇图」（一说为绘有先王功业的图卷）进谏，指桀奢侈虐民、国将不国，桀怒而焚图、杀之。《韩非子》《博物志》等均有记载。后世常以「龙逄、比干」并举，作为「杀谏臣而国亡」的双例。"
+    },
+    "title": "关龙逄",
+    "description": "以「手执皇图」强谏夏桀，被杀；与商之王子比干并为后世谏臣典范。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "关龙逄",
+    "role": "大夫",
+    "rawDate": "约前17世纪"
+  },
+  {
+    "id": "person:xia-p-xihe",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/10",
+    "sourceId": "xia-p-xihe",
+    "raw": {
+      "id": "xia-p-xihe",
+      "name": "羲和",
+      "era": "仲康",
+      "role": "掌天文历法之官",
+      "birthDeath": "约前21世纪",
+      "note": "沉湎于酒、废时乱日，被胤侯奉仲康之命征讨，事见《尚书·胤征》。",
+      "bio": "夏代掌天文历法之官，本为世袭的观象授时之职。仲康时，羲和酗酒废职，「废时乱日」，以致历法与天象脱节、农事失序。仲康命胤国之君前往征讨，《尚书》有《胤征》一篇记其事。此篇属伪古文尚书，真伪历来有争议，但「以王命讨天官」这一情节，是理解夏代王权与神权关系的重要线索。"
+    },
+    "title": "羲和",
+    "description": "沉湎于酒、废时乱日，被胤侯奉仲康之命征讨，事见《尚书·胤征》。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "羲和",
+    "role": "掌天文历法之官",
+    "rawDate": "约前21世纪"
+  },
+  {
+    "id": "person:xia-p-feichang",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/11",
+    "sourceId": "xia-p-feichang",
+    "raw": {
+      "id": "xia-p-feichang",
+      "name": "费昌",
+      "era": "桀",
+      "role": "夏之太史·后归商",
+      "birthDeath": "约前17世纪",
+      "note": "「去夏归商，为汤御」——夏廷技术官僚流向商的一个标本。",
+      "bio": "《史记·秦本纪》记其先「费昌当夏桀之时，去夏归商，为汤御，以败桀于鸣条」。他出身嬴姓（与后来的秦同源），在夏廷任职，见夏政不可为而投商，并在鸣条之战中为商汤驾车。这类「技术官僚择主而事」的记载，比道德叙事更能说明夏末的真实政治生态。"
+    },
+    "title": "费昌",
+    "description": "「去夏归商，为汤御」——夏廷技术官僚流向商的一个标本。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "费昌",
+    "role": "夏之太史·后归商",
+    "rawDate": "约前17世纪"
+  },
+  {
+    "id": "person:xia-p-liulei",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/12",
+    "sourceId": "xia-p-liulei",
+    "raw": {
+      "id": "xia-p-liulei",
+      "name": "刘累",
+      "era": "孔甲",
+      "role": "豢龙氏之后·御龙氏",
+      "birthDeath": "约前19世纪",
+      "note": "为孔甲养龙，受赐「御龙氏」；龙死，他逃奔鲁县。",
+      "bio": "陶唐氏之后，传说学「扰龙」之术于豢龙氏。孔甲好方术鬼神，得龙（一说为鳄、一说为异兽），命刘累饲养，赐氏「御龙」。后龙死，刘累惧诛，携余肉逃奔鲁县（今河南鲁山），其族遂居鲁。此事见《左传·昭公二十九年》，是「孔甲乱政」最具体的一条注脚。"
+    },
+    "title": "刘累",
+    "description": "为孔甲养龙，受赐「御龙氏」；龙死，他逃奔鲁县。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "刘累",
+    "role": "豢龙氏之后·御龙氏",
+    "rawDate": "约前19世纪"
+  },
+  {
+    "id": "person:xia-p-zhonggu",
+    "scope": "xia",
+    "origin": "data/xia/people.json#/people/13",
+    "sourceId": "xia-p-zhonggu",
+    "raw": {
+      "id": "xia-p-zhonggu",
+      "name": "终古",
+      "era": "桀",
+      "role": "夏之太史令",
+      "birthDeath": "约前17世纪",
+      "note": "以图法谏桀不听，「出其图法，执而泣之」，后奔商。",
+      "bio": "夏桀的太史令。《吕氏春秋·先识览》记：桀暴乱愈甚，终古「出其图法，执而泣之」，劝谏不听，遂奔商。与费昌一样，他的出走是夏廷中枢失能的信号——掌管典籍与图法的人先跑了，国家的记忆也就跟着走了。"
+    },
+    "title": "终古",
+    "description": "以图法谏桀不听，「出其图法，执而泣之」，后奔商。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:xia",
+    "name": "终古",
+    "role": "夏之太史令",
+    "rawDate": "约前17世纪"
+  },
+  {
+    "id": "person:xihan-p-xiaohe",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/0",
+    "sourceId": "xihan-p-xiaohe",
+    "raw": {
+      "id": "xihan-p-xiaohe",
+      "name": "萧何",
+      "era": "高祖",
+      "role": "丞相",
+      "birthDeath": "?-前193",
+      "note": "汉初三杰之一，定汉律、收图籍。",
+      "bio": "沛县主吏。刘邦入关，诸将争金帛，萧何独收秦丞相府图籍，因而知天下户口、要塞。楚汉相争，他守关中、转漕给军，使刘邦屡败而不溃。汉立，定律令、建未央宫，死谥文终。"
+    },
+    "title": "萧何",
+    "description": "汉初三杰之一，定汉律、收图籍。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "萧何",
+    "role": "丞相",
+    "rawDate": "?-前193"
+  },
+  {
+    "id": "person:xihan-p-hanxin",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/1",
+    "sourceId": "xihan-p-hanxin",
+    "raw": {
+      "id": "xihan-p-hanxin",
+      "name": "韩信",
+      "era": "高祖",
+      "role": "大将军",
+      "birthDeath": "?-前196",
+      "note": "汉初三杰之一，定三秦、破齐赵、垓下灭楚。",
+      "bio": "淮阴人，少贫，受胯下之辱。萧何荐之，刘邦登坛拜大将。定三秦、破魏、灭赵、下齐，潍水之战杀龙且；垓下十面埋伏灭项羽。后徙楚王、淮阴侯，被吕后诱杀于长乐宫钟室。"
+    },
+    "title": "韩信",
+    "description": "汉初三杰之一，定三秦、破齐赵、垓下灭楚。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "韩信",
+    "role": "大将军",
+    "rawDate": "?-前196"
+  },
+  {
+    "id": "person:xihan-p-zhangliang",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/2",
+    "sourceId": "xihan-p-zhangliang",
+    "raw": {
+      "id": "xihan-p-zhangliang",
+      "name": "张良",
+      "era": "高祖",
+      "role": "留侯",
+      "birthDeath": "?-前186",
+      "note": "汉初三杰之一，运筹帷幄。",
+      "bio": "韩国贵族，博浪沙刺秦始皇未中。遇黄石公于圯上，受《太公兵法》。鸿门宴解危、下邑画策、阻复立六国、定都关中，皆出其谋。功成后学辟谷，曰「愿弃人间事，从赤松子游」。"
+    },
+    "title": "张良",
+    "description": "汉初三杰之一，运筹帷幄。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "张良",
+    "role": "留侯",
+    "rawDate": "?-前186"
+  },
+  {
+    "id": "person:xihan-p-weiqing",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/3",
+    "sourceId": "xihan-p-weiqing",
+    "raw": {
+      "id": "xihan-p-weiqing",
+      "name": "卫青",
+      "era": "武帝",
+      "role": "大将军",
+      "birthDeath": "?-前106",
+      "note": "七战匈奴，收河南地。",
+      "bio": "平阳公主家骑奴，因姊卫子夫入宫而显。前129年首次出塞，前127年收河南地置朔方郡，前119年漠北之战围单于。为人仁善退让，不养士，位极人臣而无骄色。"
+    },
+    "title": "卫青",
+    "description": "七战匈奴，收河南地。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "卫青",
+    "role": "大将军",
+    "rawDate": "?-前106"
+  },
+  {
+    "id": "person:xihan-p-huogubing",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/4",
+    "sourceId": "xihan-p-huogubing",
+    "raw": {
+      "id": "xihan-p-huogubing",
+      "name": "霍去病",
+      "era": "武帝",
+      "role": "骠骑将军",
+      "birthDeath": "前140-前117",
+      "note": "封狼居胥，二十四岁卒。",
+      "bio": "卫青外甥。十八岁为剽姚校尉，率八百骑深入，封冠军侯。河西之战破浑邪、休屠，漠北之战封狼居胥。武帝为其治第，他说「匈奴未灭，无以家为也」。"
+    },
+    "title": "霍去病",
+    "description": "封狼居胥，二十四岁卒。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "霍去病",
+    "role": "骠骑将军",
+    "rawDate": "前140-前117",
+    "year": -140,
+    "endYear": -117
+  },
+  {
+    "id": "person:xihan-p-zhangqian",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/5",
+    "sourceId": "xihan-p-zhangqian",
+    "raw": {
+      "id": "xihan-p-zhangqian",
+      "name": "张骞",
+      "era": "武帝",
+      "role": "博望侯",
+      "birthDeath": "?-前114",
+      "note": "凿空西域第一人。",
+      "bio": "汉中成固人，郎官出身。前138年出使大月氏，被匈奴扣留十余年，前126年归汉，具言西域诸国。前119年再使西域，至乌孙，遣副使至大宛、康居、大月氏、安息。"
+    },
+    "title": "张骞",
+    "description": "凿空西域第一人。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "张骞",
+    "role": "博望侯",
+    "rawDate": "?-前114"
+  },
+  {
+    "id": "person:xihan-p-dongzhongshu",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/6",
+    "sourceId": "xihan-p-dongzhongshu",
+    "raw": {
+      "id": "xihan-p-dongzhongshu",
+      "name": "董仲舒",
+      "era": "武帝",
+      "role": "江都相·博士",
+      "birthDeath": "前179-前104",
+      "note": "罢黜百家、独尊儒术的提出者。",
+      "bio": "广川人，治《公羊春秋》。武帝举贤良，对策「天人三策」，主张「诸不在六艺之科、孔子之术者，皆绝其道」，又倡「天人感应」「大一统」。此后儒学成为官学。"
+    },
+    "title": "董仲舒",
+    "description": "罢黜百家、独尊儒术的提出者。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "董仲舒",
+    "role": "江都相·博士",
+    "rawDate": "前179-前104",
+    "year": -179,
+    "endYear": -104
+  },
+  {
+    "id": "person:xihan-p-simaqian",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/7",
+    "sourceId": "xihan-p-simaqian",
+    "raw": {
+      "id": "xihan-p-simaqian",
+      "name": "司马迁",
+      "era": "武帝",
+      "role": "太史令",
+      "birthDeath": "约前145-约前86",
+      "note": "《史记》作者。",
+      "bio": "龙门人，父司马谈为太史令。继父职，遍游天下。李陵之祸受宫刑，发愤著《史记》一百三十篇，欲「究天人之际，通古今之变，成一家之言」。"
+    },
+    "title": "司马迁",
+    "description": "《史记》作者。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "司马迁",
+    "role": "太史令",
+    "rawDate": "约前145-约前86"
+  },
+  {
+    "id": "person:xihan-p-huoguang",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/8",
+    "sourceId": "xihan-p-huoguang",
+    "raw": {
+      "id": "xihan-p-huoguang",
+      "name": "霍光",
+      "era": "昭帝",
+      "role": "大司马·大将军",
+      "birthDeath": "?-前68",
+      "note": "受遗诏辅政二十年，废昌邑王、立宣帝。",
+      "bio": "霍去病异母弟，出入禁闼二十余年，小心谨慎。武帝临终属以后事，与金日磾、上官桀辅昭帝。昭帝崩，立昌邑王刘贺，二十七日而废，改立宣帝，秉政至死。"
+    },
+    "title": "霍光",
+    "description": "受遗诏辅政二十年，废昌邑王、立宣帝。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "霍光",
+    "role": "大司马·大将军",
+    "rawDate": "?-前68"
+  },
+  {
+    "id": "person:xihan-p-wangmang",
+    "scope": "xihan",
+    "origin": "data/xihan/people.json#/people/9",
+    "sourceId": "xihan-p-wangmang",
+    "raw": {
+      "id": "xihan-p-wangmang",
+      "name": "王莽",
+      "era": "孺子婴",
+      "role": "大司马·安汉公",
+      "birthDeath": "前45-23",
+      "note": "代汉建新，托古改制。",
+      "bio": "魏郡元城人，王政君之侄。成帝时为大司马，哀帝时罢就国，平帝时复起，加安汉公、宰衡。孺子婴时称假皇帝，最终受禅建新。"
+    },
+    "title": "王莽",
+    "description": "代汉建新，托古改制。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "王莽",
+    "role": "大司马·安汉公",
+    "rawDate": "前45-23",
+    "year": -45,
+    "endYear": 23
+  },
+  {
+    "id": "person:xin-p-wangmang",
+    "scope": "xin",
+    "origin": "data/xin/people.json#/people/0",
+    "sourceId": "xin-p-wangmang",
+    "raw": {
+      "id": "xin-p-wangmang",
+      "name": "王莽",
+      "era": "始建国",
+      "role": "皇帝",
+      "birthDeath": "前45-23",
+      "note": "新朝建立者，托古改制。",
+      "bio": "魏郡元城人，王政君之侄。成帝时为大司马，哀帝时罢就国，平帝时复起，加安汉公、宰衡。孺子婴时称假皇帝，9年受禅建新。改制屡变，23年被杀于渐台。"
+    },
+    "title": "王莽",
+    "description": "新朝建立者，托古改制。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "王莽",
+    "role": "皇帝",
+    "rawDate": "前45-23",
+    "year": -45,
+    "endYear": 23
+  },
+  {
+    "id": "person:xin-p-liuxin",
+    "scope": "xin",
+    "origin": "data/xin/people.json#/people/1",
+    "sourceId": "xin-p-liuxin",
+    "raw": {
+      "id": "xin-p-liuxin",
+      "name": "刘歆",
+      "era": "始建国",
+      "role": "国师·嘉新公",
+      "birthDeath": "约前50-23",
+      "note": "古文经学大师，为王莽制礼。",
+      "bio": "刘向之子，继父校书，撰《七略》。为王莽建立古文经学官学，改定官名、律历。后与王涉、董忠谋诛王莽，事泄自杀。"
+    },
+    "title": "刘歆",
+    "description": "古文经学大师，为王莽制礼。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:han",
+    "name": "刘歆",
+    "role": "国师·嘉新公",
+    "rawDate": "约前50-23",
+    "year": -50,
+    "endYear": 23
+  },
+  {
+    "id": "person:xin-p-wangkuang",
+    "scope": "xin",
+    "origin": "data/xin/people.json#/people/2",
+    "sourceId": "xin-p-wangkuang",
+    "raw": {
+      "id": "xin-p-wangkuang",
+      "name": "王匡",
+      "era": "天凤",
+      "role": "绿林军首领",
+      "birthDeath": "?-26",
+      "note": "绿林兵首领，拥立更始帝。",
+      "bio": "新市人，与王凤聚饥民于绿林山。23年拥立刘玄为更始帝，攻入常安。后为刘秀部将所败，降而复叛，被杀。"
+    },
+    "title": "王匡",
+    "description": "绿林兵首领，拥立更始帝。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "王匡",
+    "role": "绿林军首领",
+    "rawDate": "?-26"
+  },
+  {
+    "id": "person:xin-p-fanchong",
+    "scope": "xin",
+    "origin": "data/xin/people.json#/people/3",
+    "sourceId": "xin-p-fanchong",
+    "raw": {
+      "id": "xin-p-fanchong",
+      "name": "樊崇",
+      "era": "天凤",
+      "role": "赤眉军首领",
+      "birthDeath": "?-27",
+      "note": "赤眉军领袖，攻入长安。",
+      "bio": "琅琊莒人，起兵时以朱染眉。25年立刘盆子为帝，攻入长安，后为刘秀所败，降后谋反被杀。"
+    },
+    "title": "樊崇",
+    "description": "赤眉军领袖，攻入长安。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "樊崇",
+    "role": "赤眉军首领",
+    "rawDate": "?-27"
+  },
+  {
+    "id": "person:xin-p-liuxiu",
+    "scope": "xin",
+    "origin": "data/xin/people.json#/people/4",
+    "sourceId": "xin-p-liuxiu",
+    "raw": {
+      "id": "xin-p-liuxiu",
+      "name": "刘秀",
+      "era": "地皇",
+      "role": "偏将军",
+      "birthDeath": "前5-57",
+      "note": "昆阳之战成名，后建立东汉。",
+      "bio": "南阳蔡阳人，汉高祖九世孙。昆阳之战以少胜多，后巡河北，25年称帝，建立东汉。"
+    },
+    "title": "刘秀",
+    "description": "昆阳之战成名，后建立东汉。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:han",
+    "name": "刘秀",
+    "role": "偏将军",
+    "rawDate": "前5-57",
+    "year": -5,
+    "endYear": 57
+  },
+  {
+    "id": "person:yuan-p-liubingzhong",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/0",
+    "sourceId": "yuan-p-liubingzhong",
+    "raw": {
+      "id": "yuan-p-liubingzhong",
+      "name": "刘秉忠",
+      "era": "元初",
+      "role": "太保·参领中书省事",
+      "birthDeath": "1216-1274",
+      "note": "和尚出身，忽必烈最重要的谋士。建国号、定都邑、立官制、规划大都城。原名刘侃，自号藏春散人。",
+      "bio": "刘秉忠，邢州（今河北邢台）人。早年为僧，后被忽必烈召入幕府。他建议忽必烈取《易经》「大哉乾元」之意建国号「大元」，并主持设计了元大都（今北京）的城垣、街道、宫阙。他还参领中书省事，参与制定元朝官制。至元十一年（1274年）卒，年五十九，赠太傅，封赵国公。"
+    },
+    "title": "刘秉忠",
+    "description": "和尚出身，忽必烈最重要的谋士。建国号、定都邑、立官制、规划大都城。原名刘侃，自号藏春散人。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "刘秉忠",
+    "role": "太保·参领中书省事",
+    "rawDate": "1216-1274",
+    "year": 1216,
+    "endYear": 1274
+  },
+  {
+    "id": "person:yuan-p-boyan",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/1",
+    "sourceId": "yuan-p-boyan",
+    "raw": {
+      "id": "yuan-p-boyan",
+      "name": "伯颜",
+      "era": "元初",
+      "role": "中书右丞相·灭宋统帅",
+      "birthDeath": "1236-1295",
+      "note": "八邻部蒙古人，1274-1276年任灭宋元军主帅，兵不血刃入临安。",
+      "bio": "伯颜，八邻部人。生长于伊儿汗国，奉旭烈兀命出使大汗廷，被忽必烈留下。至元十一年（1274年）任统帅，率军伐宋。十二年入临安，宋恭帝奉降表。伯颜入城，封存府库，按档案图籍，秋毫无犯。南归后拜中书右丞相。忽必烈死时受顾命，成宗朝手握兵权。"
+    },
+    "title": "伯颜",
+    "description": "八邻部蒙古人，1274-1276年任灭宋元军主帅，兵不血刃入临安。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "伯颜",
+    "role": "中书右丞相·灭宋统帅",
+    "rawDate": "1236-1295",
+    "year": 1236,
+    "endYear": 1295
+  },
+  {
+    "id": "person:yuan-p-makeluo",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/2",
+    "sourceId": "yuan-p-makeluo",
+    "raw": {
+      "id": "yuan-p-makeluo",
+      "name": "马可·波罗",
+      "era": "元初",
+      "role": "威尼斯旅行家",
+      "birthDeath": "1254-1324",
+      "note": "1275年随叔父到上都，在元朝做官十七年，回国口述《马可波罗行纪》。",
+      "bio": "马可·波罗，威尼斯商人家庭出身。1271年随父亲和叔父东行，1275年抵达上都，受忽必烈赏识。他在元朝十七年，自称奉使各地，做过扬州总管三年。1291年随阔阔真公主远嫁伊利汗，从泉州海路西归。1295年回威尼斯，次年在与热那亚海战中被俘，狱中口述东方见闻，由作家鲁斯蒂谦笔录成《马可波罗行纪》。此书让欧洲人第一次知道东方的富庶。"
+    },
+    "title": "马可·波罗",
+    "description": "1275年随叔父到上都，在元朝做官十七年，回国口述《马可波罗行纪》。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "马可·波罗",
+    "role": "威尼斯旅行家",
+    "rawDate": "1254-1324",
+    "year": 1254,
+    "endYear": 1324
+  },
+  {
+    "id": "person:yuan-p-tuotuo",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/3",
+    "sourceId": "yuan-p-tuotuo",
+    "raw": {
+      "id": "yuan-p-tuotuo",
+      "name": "脱脱",
+      "era": "元末",
+      "role": "中书右丞相",
+      "birthDeath": "1314-1356",
+      "note": "权臣伯颜之侄，助顺帝扳倒伯颜。至正更化主导者，主修宋辽金三史。1354年出师高邮被劾，贬死。",
+      "bio": "脱脱，字大用，蔑儿乞部人。他是权臣伯颜之侄，但不满伯颜专横。1340年，他与元顺帝合作，趁伯颜出猎之机废黜伯颜。脱脱任中书右丞相，推行「至正更化」：恢复科举，雪冤狱，开马禁，减盐税。至正三年（1343年）主持修宋、辽、金三史，任都总裁。1354年出师高邮，围城将下，被哈麻进谗，临阵被罢。先贬淮南，再贬云南，1356年被哈麻假诏毒死，年四十二。"
+    },
+    "title": "脱脱",
+    "description": "权臣伯颜之侄，助顺帝扳倒伯颜。至正更化主导者，主修宋辽金三史。1354年出师高邮被劾，贬死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "脱脱",
+    "role": "中书右丞相",
+    "rawDate": "1314-1356",
+    "year": 1314,
+    "endYear": 1356
+  },
+  {
+    "id": "person:yuan-p-bayan",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/4",
+    "sourceId": "yuan-p-bayan",
+    "raw": {
+      "id": "yuan-p-bayan",
+      "name": "伯颜（权臣）",
+      "era": "元中期",
+      "role": "中书右丞相",
+      "birthDeath": "1280-1340",
+      "note": "前期权臣，排斥汉人，甚至想杀张王刘李赵五姓汉人。1340年被顺帝和脱脱贬黜。",
+      "bio": "伯颜，蔑儿乞部人。明宗、文宗时旧臣。顺帝即位后，他以翊戴功拜中书右丞相，封秦王。他独揽朝政，变乱祖宗成宪，排斥汉人，甚至提议杀张、王、刘、李、赵五姓汉人。顺帝日益不满。1340年二月，顺帝趁伯颜出猎柳林，命脱脱等拒之城外，下诏贬伯颜为河南行省左丞相，再贬南恩州阳春县（今广东）安置。伯颜中途病死于龙兴路（今江西南昌）。"
+    },
+    "title": "伯颜（权臣）",
+    "description": "前期权臣，排斥汉人，甚至想杀张王刘李赵五姓汉人。1340年被顺帝和脱脱贬黜。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "伯颜（权臣）",
+    "role": "中书右丞相",
+    "rawDate": "1280-1340",
+    "year": 1280,
+    "endYear": 1340
+  },
+  {
+    "id": "person:yuan-p-zhangshicheng",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/5",
+    "sourceId": "yuan-p-zhangshicheng",
+    "raw": {
+      "id": "yuan-p-zhangshicheng",
+      "name": "张士诚",
+      "era": "元末",
+      "role": "大周诚王",
+      "birthDeath": "1321-1367",
+      "note": "盐贩出身，1353年在高邮起义，建大周。1357年降元，割据平江。1367年被朱元璋擒，自缢死。",
+      "bio": "张士诚，泰州白驹场（今江苏大丰）人，以驾运盐船为业。1353年率盐丁起义，攻克泰州、高邮。1354年在高邮称诚王，国号大周。脱脱率百万大军来围，临阵被罢，张士诚绝处逢生。1356年南下攻克平江（今苏州），以为都城。1357年降元，割据一方。1367年，朱元璋围城十月，城破被俘，押至应天，自缢死，年四十七。"
+    },
+    "title": "张士诚",
+    "description": "盐贩出身，1353年在高邮起义，建大周。1357年降元，割据平江。1367年被朱元璋擒，自缢死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "张士诚",
+    "role": "大周诚王",
+    "rawDate": "1321-1367",
+    "year": 1321,
+    "endYear": 1367
+  },
+  {
+    "id": "person:yuan-p-chenyouliang",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/6",
+    "sourceId": "yuan-p-chenyouliang",
+    "raw": {
+      "id": "yuan-p-chenyouliang",
+      "name": "陈友谅",
+      "era": "元末",
+      "role": "汉帝",
+      "birthDeath": "1320-1363",
+      "note": "原徐寿辉部将，1360年杀徐寿辉称帝，建汉，据长江上游。1363年鄱阳湖之战败于朱元璋，中箭死。",
+      "bio": "陈友谅，沔阳（今湖北仙桃）人，渔家出身。初为县小吏，后投奔徐寿辉天完政权，隶倪文俊麾下。1357年杀倪文俊，兼并其众。1360年杀徐寿辉，采石五通庙即皇帝位，国号汉，改元大义。他占据长江上游，是朱元璋最强劲的对手。1363年，两军在鄱阳湖决战，陈友谅兵六十万、巨舰数百，朱元璋兵二十万、小船。陈友谅船连锁不利，朱元璋用火攻，焚其巨舰数百。陈友谅突围时中箭毙命，年四十四。"
+    },
+    "title": "陈友谅",
+    "description": "原徐寿辉部将，1360年杀徐寿辉称帝，建汉，据长江上游。1363年鄱阳湖之战败于朱元璋，中箭死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "陈友谅",
+    "role": "汉帝",
+    "rawDate": "1320-1363",
+    "year": 1320,
+    "endYear": 1363
+  },
+  {
+    "id": "person:yuan-p-zhuyuanzhang",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/7",
+    "sourceId": "yuan-p-zhuyuanzhang",
+    "raw": {
+      "id": "yuan-p-zhuyuanzhang",
+      "name": "朱元璋",
+      "era": "元末",
+      "role": "明太祖",
+      "birthDeath": "1328-1398",
+      "note": "元末红巾军出身，1368年在应天称帝建明，北伐克大都。",
+      "bio": "朱元璋，濠州钟离（今安徽凤阳）人。出身贫农，17岁入皇觉寺为僧。1352年投奔郭子兴红巾军，娶郭子兴养女马氏。郭子兴死，朱元璋代领其众。1356年克集庆（改名应天），采纳朱升「高筑墙、广积粮、缓称王」之策。先后灭陈友谅（1363）、张士诚（1367）。1368年正月在应天称帝，国号明。同年徐达北伐克大都，元亡。"
+    },
+    "title": "朱元璋",
+    "description": "元末红巾军出身，1368年在应天称帝建明，北伐克大都。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "朱元璋",
+    "role": "明太祖",
+    "rawDate": "1328-1398",
+    "year": 1328,
+    "endYear": 1398
+  },
+  {
+    "id": "person:yuan-p-yeluchucai",
+    "scope": "yuan",
+    "origin": "data/yuan/people.json#/people/8",
+    "sourceId": "yuan-p-yeluchucai",
+    "raw": {
+      "id": "yuan-p-yeluchucai",
+      "name": "耶律楚材",
+      "era": "元初",
+      "role": "中书令",
+      "birthDeath": "1190-1244",
+      "note": "契丹人，辽皇室后裔，成吉思汗、窝阔台两朝大臣，劝蒙古人放弃「变汉地为牧场」的想法，改收税赋。",
+      "bio": "耶律楚材，字晋卿，契丹皇族耶律倍八世孙。他在金朝做过尚书右司员外郎。1215年蒙古克中都，成吉思汗召用。他随成吉思汗西征，常劝以「天下虽得之马上，不可以马上治之」。窝阔台汗时，近臣别迭提议「汉人无补于国，可悉空其人以为牧地」，耶律楚材力谏不可，建议设立十路征收课税所，以税赋代替掠夺。1231年任中书令。他为元朝立国规模奠定基础。1244年卒，年五十五。"
+    },
+    "title": "耶律楚材",
+    "description": "契丹人，辽皇室后裔，成吉思汗、窝阔台两朝大臣，劝蒙古人放弃「变汉地为牧场」的想法，改收税赋。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:yuan",
+    "name": "耶律楚材",
+    "role": "中书令",
+    "rawDate": "1190-1244",
+    "year": 1190,
+    "endYear": 1244
+  },
+  {
+    "id": "person:zhou-p-zhougong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/0",
+    "sourceId": "zhou-p-zhougong",
+    "raw": {
+      "id": "zhou-p-zhougong",
+      "name": "周公旦",
+      "era": "武王—成王",
+      "role": "摄政·制礼作乐",
+      "birthDeath": "生卒不详，约前11世纪",
+      "note": "文王之子、武王之弟，摄政七年，东征平三监，营成周，还政成王。",
+      "bio": "名旦，文王之子、武王之弟，采邑在周（今陕西岐山），故称周公。武王克商二年而崩，成王年幼，周公摄政当国，管叔、蔡叔流言「公将不利于孺子」，与武庚同叛。周公东征三年，诛武庚、杀管叔、放蔡叔，封建亲戚以蕃屏周；又营成周于洛邑，天下诸侯来会。前后七年，还政成王，「北面就臣位」。相传《周礼》《仪礼》出自其手，「制礼作乐」遂成后世对周代制度的代称；孔子「久矣吾不复梦见周公」，梦见的就是这套秩序。"
+    },
+    "title": "周公旦",
+    "description": "文王之子、武王之弟，摄政七年，东征平三监，营成周，还政成王。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "周公旦",
+    "role": "摄政·制礼作乐",
+    "rawDate": "生卒不详，约前11世纪"
+  },
+  {
+    "id": "person:zhou-p-jiangshang",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/1",
+    "sourceId": "zhou-p-jiangshang",
+    "raw": {
+      "id": "zhou-p-jiangshang",
+      "name": "姜尚（太公望）",
+      "era": "文王—武王",
+      "role": "师尚父·齐之祖",
+      "birthDeath": "生卒不详，约前11世纪",
+      "note": "东海上人，钓于渭滨遇文王，号太公望；牧野决胜，封于齐。",
+      "bio": "姜姓吕氏，名尚，一说字子牙，东海上人。年七十余钓于渭滨，文王出猎遇之，曰「吾太公望子久矣」，故号太公望。武王尊为师尚父，牧野之战率虎贲与战车冲商阵，《诗经·大明》「维师尚父，时维鹰扬」。周初封于齐营丘，因俗简礼、通商工之业、便鱼盐之利，为齐国始祖。《六韬》托其名而传，是先秦兵学托古的典型。"
+    },
+    "title": "姜尚（太公望）",
+    "description": "东海上人，钓于渭滨遇文王，号太公望；牧野决胜，封于齐。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "姜尚（太公望）",
+    "role": "师尚父·齐之祖",
+    "rawDate": "生卒不详，约前11世纪"
+  },
+  {
+    "id": "person:zhou-p-zhaogong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/2",
+    "sourceId": "zhou-p-zhaogong",
+    "raw": {
+      "id": "zhou-p-zhaogong",
+      "name": "召公奭",
+      "era": "武王—康王",
+      "role": "太保·燕之祖",
+      "birthDeath": "生卒不详，约前11世纪",
+      "note": "文王庶子，与周公「分陕而治」，封于燕，听讼甘棠之下。",
+      "bio": "姬姓，名奭，文王庶子（一说族子），封于北燕。成王时官太保，与周公「分陕而治」：自陕以西召公主之，以东周公主之。他巡行乡邑，听讼于甘棠之下，不扰民而去，后人作《召棠》之歌，《诗经·召南·甘棠》「蔽芾甘棠，勿剪勿伐，召伯所茇」即咏其事。康王时与毕公同受顾命，是周初政治里与周公并立的另一根支柱。"
+    },
+    "title": "召公奭",
+    "description": "文王庶子，与周公「分陕而治」，封于燕，听讼甘棠之下。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "召公奭",
+    "role": "太保·燕之祖",
+    "rawDate": "生卒不详，约前11世纪"
+  },
+  {
+    "id": "person:zhou-p-yinjifu",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/3",
+    "sourceId": "zhou-p-yinjifu",
+    "raw": {
+      "id": "zhou-p-yinjifu",
+      "name": "尹吉甫",
+      "era": "宣王",
+      "role": "太师·《诗经》作者之一",
+      "birthDeath": "生卒不详，约前9世纪",
+      "note": "宣王时太师，北伐猃狁至太原；旧说《六月》《崧高》《烝民》出其手。",
+      "bio": "兮氏，名甲，字伯吉父（一作吉甫），封于尹，故称尹吉甫。宣王时为大将，率师北伐猃狁至于太原，《诗经·小雅·六月》「薄伐猃狁，至于大原」「吉甫燕喜，既多受祉」，是西周晚期对戎战争最完整的一份诗体记录。旧说《大雅》中《崧高》《烝民》《韩奕》《江汉》诸篇为其所作，是中国文学史上最早有姓名可考的诗人之一；今人多认为诗成于乐官之手，作者归属仍可讨论。"
+    },
+    "title": "尹吉甫",
+    "description": "宣王时太师，北伐猃狁至太原；旧说《六月》《崧高》《烝民》出其手。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "尹吉甫",
+    "role": "太师·《诗经》作者之一",
+    "rawDate": "生卒不详，约前9世纪"
+  },
+  {
+    "id": "person:zhou-p-gongbohe",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/4",
+    "sourceId": "zhou-p-gongbohe",
+    "raw": {
+      "id": "zhou-p-gongbohe",
+      "name": "共伯和",
+      "era": "厉王—宣王",
+      "role": "共和执政者（一说）",
+      "birthDeath": "生卒不详，约前9世纪",
+      "note": "共国之君，名和；厉王奔彘后摄行王政十四年，「共和」二字由此而来。",
+      "bio": "共国（今河南辉县一带）的国君，名和。前841年厉王奔彘，王室无主，诸侯「摄行天子事」：《竹书纪年》记为「共伯和干王位」，即由他一人摄政；《史记·周本纪》则说「召公、周公二相行政，号曰共和」。同一段十四年，两种记载——一个人摄政，还是两位卿士联合执政，正是「共和」一词至今未能定谳的歧义。宣王即位后，共伯和归于其国（《竹书》另说被杀）。"
+    },
+    "title": "共伯和",
+    "description": "共国之君，名和；厉王奔彘后摄行王政十四年，「共和」二字由此而来。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "共伯和",
+    "role": "共和执政者（一说）",
+    "rawDate": "生卒不详，约前9世纪"
+  },
+  {
+    "id": "person:zhou-p-bigonggao",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/5",
+    "sourceId": "zhou-p-bigonggao",
+    "raw": {
+      "id": "zhou-p-bigonggao",
+      "name": "毕公高",
+      "era": "武王—康王",
+      "role": "太师·毕之祖",
+      "birthDeath": "生卒不详，约前11世纪",
+      "note": "文王之子，封于毕；康王时命其「保厘东郊」，与召公同受顾命。",
+      "bio": "姬姓，名高，文王之子（一说文王庶子），封于毕（今陕西咸阳北）。武王克商后为「执戈」之臣，成王时与周公、召公同列三公。康王即位，作《毕命》命其「保厘东郊」，即治理成周一带的殷遗民，是周初「以周治殷」的执行者。其后人以「毕」为氏，战国时毕万之后即魏国之祖。"
+    },
+    "title": "毕公高",
+    "description": "文王之子，封于毕；康王时命其「保厘东郊」，与召公同受顾命。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "毕公高",
+    "role": "太师·毕之祖",
+    "rawDate": "生卒不详，约前11世纪"
+  },
+  {
+    "id": "person:zhou-p-jigongmoufu",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/6",
+    "sourceId": "zhou-p-jigongmoufu",
+    "raw": {
+      "id": "zhou-p-jigongmoufu",
+      "name": "祭公谋父",
+      "era": "穆王",
+      "role": "卿士·谏止西征",
+      "birthDeath": "生卒不详，约前10世纪",
+      "note": "穆王卿士，以「先王不勤远略」谏伐犬戎，不听，荒服自此不至。",
+      "bio": "周公之后，封于祭（今河南郑州东北），世为周之卿士。《国语·周语上》保存了他谏穆王的一段长论：先王「耀德不观兵」，对戎狄「有威让之令、有文告之辞」，征伐只是最后手段；「勤远略」则民力疲、荒服不至。穆王不听，果如其言。这段议论是先秦「慎战」思想最完整的一篇。"
+    },
+    "title": "祭公谋父",
+    "description": "穆王卿士，以「先王不勤远略」谏伐犬戎，不听，荒服自此不至。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "祭公谋父",
+    "role": "卿士·谏止西征",
+    "rawDate": "生卒不详，约前10世纪"
+  },
+  {
+    "id": "person:zhou-p-lvhou",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/7",
+    "sourceId": "zhou-p-lvhou",
+    "raw": {
+      "id": "zhou-p-lvhou",
+      "name": "吕侯（甫侯）",
+      "era": "穆王",
+      "role": "司寇·作《吕刑》",
+      "birthDeath": "生卒不详，约前10世纪",
+      "note": "穆王时任司寇，受命作刑，五刑之属三千，赎刑有等。",
+      "bio": "姜姓，封于吕（今河南南阳西），故称吕侯，一作甫侯。穆王命其「作刑」，《尚书·吕刑》即其法典的序言：墨、劓、剕、宫、大辟五刑共三千条，疑罪可以赎免（墨百锾至大辟千锾）。全篇反复申明「祥刑」「恤刑」，把刑罚的正当性挂在「德」上，是周代「礼刑并用」的纲领性文献。"
+    },
+    "title": "吕侯（甫侯）",
+    "description": "穆王时任司寇，受命作刑，五刑之属三千，赎刑有等。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "吕侯（甫侯）",
+    "role": "司寇·作《吕刑》",
+    "rawDate": "生卒不详，约前10世纪"
+  },
+  {
+    "id": "person:zhou-p-mikanggong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/8",
+    "sourceId": "zhou-p-mikanggong",
+    "raw": {
+      "id": "zhou-p-mikanggong",
+      "name": "密康公",
+      "era": "共王",
+      "role": "密国之君",
+      "birthDeath": "卒于约前910",
+      "note": "从共王游泾水，得三女而不献王，其母谏之不听，一年后密亡。",
+      "bio": "密国（今甘肃灵台一带）之君，姬姓。据《国语·周语》，共王游于泾水之上，密康公随行，「有三女奔之」。其母曰：「必致之王……夫兽三为群，人三为众，女三为粲。王田不取群，公行下众，王御不参一族。夫粲，美之物也。众以美物归女，而何德以堪之？」康公不听，一年后共王灭密。这个故事讲的不是美色，而是诸侯越礼的代价。"
+    },
+    "title": "密康公",
+    "description": "从共王游泾水，得三女而不献王，其母谏之不听，一年后密亡。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "密康公",
+    "role": "密国之君",
+    "rawDate": "卒于约前910"
+  },
+  {
+    "id": "person:zhou-p-feizi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/9",
+    "sourceId": "zhou-p-feizi",
+    "raw": {
+      "id": "zhou-p-feizi",
+      "name": "非子",
+      "era": "孝王",
+      "role": "秦之始封君",
+      "birthDeath": "生卒不详，约前9世纪",
+      "note": "居犬丘，善养马；孝王召主马于汧渭之间，邑之秦，号秦嬴。",
+      "bio": "嬴姓，大骆之子，居于犬丘（今甘肃礼县、西和一带）。「好马及畜，善养息之」，犬丘人把他的本事报给周孝王，孝王召他主持汧水、渭水之间的王室马政，「马大蕃息」。因功得封为「附庸」，「邑之秦，使复续嬴氏祀，号曰秦嬴」——秦国六百年的历史，从这一小块封地开始。"
+    },
+    "title": "非子",
+    "description": "居犬丘，善养马；孝王召主马于汧渭之间，邑之秦，号秦嬴。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "非子",
+    "role": "秦之始封君",
+    "rawDate": "生卒不详，约前9世纪"
+  },
+  {
+    "id": "person:zhou-p-qiaigong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/10",
+    "sourceId": "zhou-p-qiaigong",
+    "raw": {
+      "id": "zhou-p-qiaigong",
+      "name": "齐哀公",
+      "era": "夷王",
+      "role": "齐国之君",
+      "birthDeath": "卒于约前876",
+      "note": "纪侯谮之于周，周夷王烹之，立其弟静（胡公）。",
+      "bio": "姜姓，名不辰，齐之国君，太公望之后。据《史记·齐太公世家》，纪侯向周王进谗，周夷王遂「烹哀公而立其弟静，是为胡公」。以烹刑处死一国之君，是西周对诸侯最酷烈的一次处置；齐人对此记恨很久，后来齐灭纪，被视为报此仇（《公羊传》「齐襄公复九世之仇」）。"
+    },
+    "title": "齐哀公",
+    "description": "纪侯谮之于周，周夷王烹之，立其弟静（胡公）。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "齐哀公",
+    "role": "齐国之君",
+    "rawDate": "卒于约前876"
+  },
+  {
+    "id": "person:zhou-p-rongyigong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/11",
+    "sourceId": "zhou-p-rongyigong",
+    "raw": {
+      "id": "zhou-p-rongyigong",
+      "name": "荣夷公",
+      "era": "厉王",
+      "role": "卿士·专利之谋主",
+      "birthDeath": "生卒不详，约前9世纪",
+      "note": "劝厉王「专利」，把山林川泽之利尽归王室，为国人暴动之导火索。",
+      "bio": "荣国（今陕西户县一带）之君，名终，厉王时为卿士。《史记·周本纪》记他「好专利」，教厉王把原本「与民同之」的山林川泽之利收归王室。芮良夫谏曰：「夫利，百物之所生也，天地之所载也，而有专之，其害多矣……匹夫专利，犹谓之盗，王而行之，其归鲜矣。」厉王不听，终至国人暴动。"
+    },
+    "title": "荣夷公",
+    "description": "劝厉王「专利」，把山林川泽之利尽归王室，为国人暴动之导火索。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "荣夷公",
+    "role": "卿士·专利之谋主",
+    "rawDate": "生卒不详，约前9世纪"
+  },
+  {
+    "id": "person:zhou-p-zhaomugong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/12",
+    "sourceId": "zhou-p-zhaomugong",
+    "raw": {
+      "id": "zhou-p-zhaomugong",
+      "name": "召穆公",
+      "era": "厉王—宣王",
+      "role": "卿士·共和执政之一",
+      "birthDeath": "生卒不详，约前9世纪",
+      "note": "名虎，谏「防民之口甚于防川」；国人暴动时以己子代太子静死。",
+      "bio": "名虎，召公奭之后，谥穆，故称召穆公（召虎）。厉王专利监谤，他谏以「防民之口，甚于防川：川壅而溃，伤人必多」，是先秦最著名的一段舆论论。国人围攻王宫，他把太子静藏于家中，以己子冒充太子交给国人，太子因此得活。共和行政期间与周定公共同执政（一说），宣王时又率师平淮南之夷，《诗经·大雅·江汉》即咏其事。"
+    },
+    "title": "召穆公",
+    "description": "名虎，谏「防民之口甚于防川」；国人暴动时以己子代太子静死。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "召穆公",
+    "role": "卿士·共和执政之一",
+    "rawDate": "生卒不详，约前9世纪"
+  },
+  {
+    "id": "person:zhou-p-baosi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/13",
+    "sourceId": "zhou-p-baosi",
+    "raw": {
+      "id": "zhou-p-baosi",
+      "name": "褒姒",
+      "era": "幽王",
+      "role": "幽王之后",
+      "birthDeath": "生卒不详，约前8世纪",
+      "note": "褒人所献，「不好笑」；幽王废申后而立之，其子伯服为太子。",
+      "bio": "褒国（今陕西汉中一带）之女，褒人得罪于周，献之以赎。幽王嬖之，生子伯服，遂废申后及太子宜臼。《史记》说她「不好笑」，幽王百计求其笑而不得；「烽火戏诸侯」的故事即由此生发。需要说明的是：先秦文献只记她受宠、废嫡立庶，「烽火」之事出于汉代追述。她的形象是「女祸亡国」叙事最典型的一次构造。"
+    },
+    "title": "褒姒",
+    "description": "褒人所献，「不好笑」；幽王废申后而立之，其子伯服为太子。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "褒姒",
+    "role": "幽王之后",
+    "rawDate": "生卒不详，约前8世纪"
+  },
+  {
+    "id": "person:zhou-p-shenhou",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/14",
+    "sourceId": "zhou-p-shenhou",
+    "raw": {
+      "id": "zhou-p-shenhou",
+      "name": "申侯",
+      "era": "幽王",
+      "role": "申国之君·申后之父",
+      "birthDeath": "生卒不详，约前8世纪",
+      "note": "女为申后、外孙为宜臼；幽王废后，他联缯与犬戎攻周，杀幽王于骊山。",
+      "bio": "姜姓，申国（今河南南阳一带）之君。其女为幽王后，生子宜臼（平王）。幽王废申后、立褒姒之子伯服，宜臼奔申，申侯怒，联合缯国与西夷犬戎攻镐京，杀幽王于骊山之下，西周由此灭亡。他随后拥立宜臼为平王，是东周建立的实际推手——也是「引外兵入王室之争」的第一例。"
+    },
+    "title": "申侯",
+    "description": "女为申后、外孙为宜臼；幽王废后，他联缯与犬戎攻周，杀幽王于骊山。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "申侯",
+    "role": "申国之君·申后之父",
+    "rawDate": "生卒不详，约前8世纪"
+  },
+  {
+    "id": "person:zhou-p-jinwenhou",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/15",
+    "sourceId": "zhou-p-jinwenhou",
+    "raw": {
+      "id": "zhou-p-jinwenhou",
+      "name": "晋文侯",
+      "era": "平王",
+      "role": "晋国之君·护送东迁",
+      "birthDeath": "前780—前746在位",
+      "note": "名仇，与郑武公、卫武公、秦襄公护送平王东迁；前750年杀携王。",
+      "bio": "姬姓，名仇，晋穆侯之子。犬戎破镐后，他与郑武公、卫武公、秦襄公共同护送平王东迁洛邑，因功受赐；前750年又攻杀与平王并立的「携王」余臣，结束二王并立的局面。《尚书·文侯之命》即平王赐命之辞，是东周初年王室依赖诸侯的最直接证据。"
+    },
+    "title": "晋文侯",
+    "description": "名仇，与郑武公、卫武公、秦襄公护送平王东迁；前750年杀携王。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "晋文侯",
+    "role": "晋国之君·护送东迁",
+    "rawDate": "前780—前746在位"
+  },
+  {
+    "id": "person:zhou-p-zhengzhuanggong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/16",
+    "sourceId": "zhou-p-zhengzhuanggong",
+    "raw": {
+      "id": "zhou-p-zhengzhuanggong",
+      "name": "郑庄公",
+      "era": "平王—桓王",
+      "role": "周卿士·郑国之君",
+      "birthDeath": "前757—前701",
+      "note": "名寤生，为周卿士而兼郑伯；繻葛败王师，祝聃射王中肩。",
+      "bio": "姬姓，名寤生，郑武公之子，生而逆生（脚先出），故名「寤生」。继位后平定共叔段之乱，又以周卿士的身份「以王命讨不庭」，兼并周边小国。平王欲分政于虢公，他质问王室，遂有「周郑交质」——天子与诸侯交换人质，是王权跌落的一个标志。前707年繻葛之战败王师，祝聃射王中肩。他是春秋第一位「小霸」。"
+    },
+    "title": "郑庄公",
+    "description": "名寤生，为周卿士而兼郑伯；繻葛败王师，祝聃射王中肩。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "郑庄公",
+    "role": "周卿士·郑国之君",
+    "rawDate": "前757—前701",
+    "year": -757,
+    "endYear": -701
+  },
+  {
+    "id": "person:zhou-p-wangzichao",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/17",
+    "sourceId": "zhou-p-wangzichao",
+    "raw": {
+      "id": "zhou-p-wangzichao",
+      "name": "王子朝",
+      "era": "景王—敬王",
+      "role": "景王庶长子·争立者",
+      "birthDeath": "卒于约前505",
+      "note": "景王崩后与王子猛、匄争立，据王城五年；前516年奉周之典籍奔楚。",
+      "bio": "姬姓，名朝，周景王之长庶子，有宠于景王。景王崩，他与王子猛（悼王）、王子匄（敬王）争立，王室内战五年。前516年晋师纳敬王，他率召氏之族「奉周之典籍以奔楚」，王室档案随之南迁。前505年被杀于楚。他的一生是东周王位继承失序的极端样本，也是先秦文献史上一次关键的转移。"
+    },
+    "title": "王子朝",
+    "description": "景王崩后与王子猛、匄争立，据王城五年；前516年奉周之典籍奔楚。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "王子朝",
+    "role": "景王庶长子·争立者",
+    "rawDate": "卒于约前505"
+  },
+  {
+    "id": "person:zhou-p-weiwenhou",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/18",
+    "sourceId": "zhou-p-weiwenhou",
+    "raw": {
+      "id": "zhou-p-weiwenhou",
+      "name": "魏文侯",
+      "era": "威烈王—显王",
+      "role": "魏国之君·战国首霸",
+      "birthDeath": "前472—前396",
+      "note": "名斯，前403年受周威烈王册命为诸侯；用李悝、吴起、西门豹，魏为战国首强。",
+      "bio": "名斯（一作都），魏桓子之孙。前403年与赵籍、韩虔同受周威烈王册命为诸侯，三家分晋至此名实俱备。他师事卜子夏、田子方、段干木，用李悝行「尽地力之教」、著《法经》，用吴起为西河守，用西门豹治邺，又引漳水灌邺。战国初年魏为天下首强，秦不敢东向者数十年。"
+    },
+    "title": "魏文侯",
+    "description": "名斯，前403年受周威烈王册命为诸侯；用李悝、吴起、西门豹，魏为战国首强。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "魏文侯",
+    "role": "魏国之君·战国首霸",
+    "rawDate": "前472—前396",
+    "year": -472,
+    "endYear": -396
+  },
+  {
+    "id": "person:zhou-p-guanzhong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/19",
+    "sourceId": "zhou-p-guanzhong",
+    "raw": {
+      "id": "zhou-p-guanzhong",
+      "name": "管仲",
+      "era": "春秋·齐桓公",
+      "role": "齐相·改革内政",
+      "birthDeath": "约前723—前645",
+      "note": "名夷吾，相齐四十年，作内政而寄军令，通货积财，助桓公首霸。",
+      "bio": "姬姓管氏，名夷吾，字仲，颍上人。少与鲍叔牙游，鲍叔知其贤；后辅公子纠，与桓公（小白）为敌，一箭射中其带钩。桓公即位，鲍叔荐之，遂相齐。改革分四民、作内政而寄军令，「相地而衰征」，通货积财、设盐铁之利；对外尊王攘夷，存邢救卫，九合诸侯。孔子评「管仲相桓公，霸诸侯，一匡天下，民到于今受其赐」，又讥其「器小」。前645年卒，齐之霸业随之而衰。"
+    },
+    "title": "管仲",
+    "description": "名夷吾，相齐四十年，作内政而寄军令，通货积财，助桓公首霸。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "管仲",
+    "role": "齐相·改革内政",
+    "rawDate": "约前723—前645",
+    "year": -723,
+    "endYear": -645
+  },
+  {
+    "id": "person:zhou-p-qihuangong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/20",
+    "sourceId": "zhou-p-qihuangong",
+    "raw": {
+      "id": "zhou-p-qihuangong",
+      "name": "齐桓公",
+      "era": "春秋",
+      "role": "首霸",
+      "birthDeath": "前685—前643在位",
+      "note": "名小白，用管仲，九合诸侯、一匡天下；葵丘之会受天子赐胙。",
+      "bio": "姜姓，名小白。襄公乱政时出奔莒，襄公被杀后与公子纠争位，先入临淄而立。用管仲为相，四十余年间尊王攘夷：北救燕、存邢卫、南遏楚，前651年葵丘之会，周襄王赐胙，命「无下拜」，霸业至此为极。晚年信用易牙、竖刁、开方，五公子争立，他被闭于宫中饿死，尸虫出于户，霸业随之中断。首霸的兴亡，成了「霸」这一制度最早的一份教材。"
+    },
+    "title": "齐桓公",
+    "description": "名小白，用管仲，九合诸侯、一匡天下；葵丘之会受天子赐胙。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "齐桓公",
+    "role": "首霸",
+    "rawDate": "前685—前643在位"
+  },
+  {
+    "id": "person:zhou-p-jinwengong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/21",
+    "sourceId": "zhou-p-jinwengong",
+    "raw": {
+      "id": "zhou-p-jinwengong",
+      "name": "晋文公",
+      "era": "春秋",
+      "role": "霸主·城濮",
+      "birthDeath": "前636—前628在位",
+      "note": "名重耳，流亡十九年；城濮退避三舍败楚，践土受策命为侯伯。",
+      "bio": "姬姓，名重耳，献公之子。骊姬之乱后流亡十九年，历狄、卫、齐、曹、宋、郑、楚、秦，饿而乞食、醉而遣行之辱皆尝。前636年由秦穆公护送归国即位，前635年纳周襄王、杀王子带，前632年城濮之战退避三舍而败楚，践土之盟受策命为侯伯。他确立的「霸主」模式——以尊王为名、以会盟为制——此后百余年中原政治皆循此轨。"
+    },
+    "title": "晋文公",
+    "description": "名重耳，流亡十九年；城濮退避三舍败楚，践土受策命为侯伯。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "晋文公",
+    "role": "霸主·城濮",
+    "rawDate": "前636—前628在位"
+  },
+  {
+    "id": "person:zhou-p-chuzhuangwang",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/22",
+    "sourceId": "zhou-p-chuzhuangwang",
+    "raw": {
+      "id": "zhou-p-chuzhuangwang",
+      "name": "楚庄王",
+      "era": "春秋",
+      "role": "问鼎·邲之战",
+      "birthDeath": "前613—前591在位",
+      "note": "名侣，三年不鸣而一鸣惊人；前606问鼎于周，前597邲之战败晋。",
+      "bio": "芈姓，名侣（一作旅）。即位初三年不出号令，自谓「三年不蜚（飞）又不鸣」，后用伍举、苏从之谏而振作，「一鸣惊人」。前606年伐陆浑之戎，观兵于周疆，问九鼎之大小轻重，王孙满答「在德不在鼎」，他遂退兵——这句话也成了「问鼎」一词的出处。前597年邲之战大败晋师，饮马黄河，成为春秋第三位霸主。"
+    },
+    "title": "楚庄王",
+    "description": "名侣，三年不鸣而一鸣惊人；前606问鼎于周，前597邲之战败晋。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "楚庄王",
+    "role": "问鼎·邲之战",
+    "rawDate": "前613—前591在位"
+  },
+  {
+    "id": "person:zhou-p-wuzixu",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/23",
+    "sourceId": "zhou-p-wuzixu",
+    "raw": {
+      "id": "zhou-p-wuzixu",
+      "name": "伍子胥",
+      "era": "春秋末",
+      "role": "吴相·伐楚",
+      "birthDeath": "卒于前484",
+      "note": "名员，父兄死于楚，奔吴佐阖闾破郢，掘平王墓而鞭尸。",
+      "bio": "名员，字子胥，楚之椒邑人。父伍奢、兄伍尚被楚平王所杀，他出昭关奔吴，传说一夜白头。佐公子光（阖闾）夺位，荐孙武于吴王，前506年吴师破楚入郢，他「掘楚平王墓，出其尸，鞭之三百」。后谏夫差勿许越和、勿北伐齐，被赐属镂之剑自刎，临终曰「抉吾眼县吴东门之上，以观越寇之入灭吴也」。九年后越果灭吴。"
+    },
+    "title": "伍子胥",
+    "description": "名员，父兄死于楚，奔吴佐阖闾破郢，掘平王墓而鞭尸。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "伍子胥",
+    "role": "吴相·伐楚",
+    "rawDate": "卒于前484"
+  },
+  {
+    "id": "person:zhou-p-fanli",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/24",
+    "sourceId": "zhou-p-fanli",
+    "raw": {
+      "id": "zhou-p-fanli",
+      "name": "范蠡",
+      "era": "春秋末",
+      "role": "越相·去越经商",
+      "birthDeath": "生卒不详",
+      "note": "字少伯，佐勾践灭吴；功成身退，泛舟五湖，世称陶朱公。",
+      "bio": "字少伯，楚宛人，入越为大夫。越败于会稽，随勾践入吴为质三年。归国后与文种定「十年生聚、十年教训」之策：垦草、练兵、赂吴，前473年灭吴。功成之后「乘扁舟浮于江湖」，改名鸱夷子皮，至陶（今山东定陶）经商，三致千金而三散之，世称陶朱公。他与文种「可与其患难，不可与其安乐」的判断，成为后世功成身退的典型。"
+    },
+    "title": "范蠡",
+    "description": "字少伯，佐勾践灭吴；功成身退，泛舟五湖，世称陶朱公。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "范蠡",
+    "role": "越相·去越经商",
+    "rawDate": "生卒不详"
+  },
+  {
+    "id": "person:zhou-p-shangyang",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/25",
+    "sourceId": "zhou-p-shangyang",
+    "raw": {
+      "id": "zhou-p-shangyang",
+      "name": "商鞅",
+      "era": "战国·秦孝公",
+      "role": "秦变法",
+      "birthDeath": "约前390—前338",
+      "note": "卫之庶孙，入秦说孝公变法，两次改革；秦强而身车裂。",
+      "bio": "姬姓公孙氏，名鞅，卫国人，故称卫鞅；封于商於十五邑，故称商鞅。入秦三说孝公，前两次说「帝道」「王道」而不听，第三次说「霸道」而见用。前356年第一次变法：编什伍、行连坐、定军功爵、重农抑商；前350年第二次：废井田、开阡陌，普遍设县，迁都咸阳。「行之十年，秦民大说，道不拾遗，山无盗贼」。孝公卒，被诬谋反，战死于彤地，尸车裂、族灭——法存而人亡。"
+    },
+    "title": "商鞅",
+    "description": "卫之庶孙，入秦说孝公变法，两次改革；秦强而身车裂。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "商鞅",
+    "role": "秦变法",
+    "rawDate": "约前390—前338",
+    "year": -390,
+    "endYear": -338
+  },
+  {
+    "id": "person:zhou-p-zhangyi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/26",
+    "sourceId": "zhou-p-zhangyi",
+    "raw": {
+      "id": "zhou-p-zhangyi",
+      "name": "张仪",
+      "era": "战国·秦",
+      "role": "连横",
+      "birthDeath": "生卒不详，约前4世纪",
+      "note": "魏人，以连横破合纵；欺楚绝齐，两度为秦相。",
+      "bio": "魏国人，与苏秦同出鬼谷（传说）。入秦为相，倡「连横」以破六国「合纵」：恃秦之强，各个击破。前313年欺楚怀王，许商於六百里之地使楚绝齐，事后只给六里，怀王怒而发兵，丹阳、蓝田两败。又游说魏、韩、赵、燕，使秦「不战而取地」。秦武王即位后失势，去秦相魏，终老于魏。一纵一横，是战国最锋利的两张嘴。"
+    },
+    "title": "张仪",
+    "description": "魏人，以连横破合纵；欺楚绝齐，两度为秦相。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "张仪",
+    "role": "连横",
+    "rawDate": "生卒不详，约前4世纪"
+  },
+  {
+    "id": "person:zhou-p-lianpo",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/27",
+    "sourceId": "zhou-p-lianpo",
+    "raw": {
+      "id": "zhou-p-lianpo",
+      "name": "廉颇",
+      "era": "战国·赵",
+      "role": "赵将",
+      "birthDeath": "生卒不详",
+      "note": "赵之良将，长平固守三年，后为赵括所代；破燕攻齐，老而弥坚。",
+      "bio": "赵之名将。前260年长平之役，他筑垒固守、以逸待劳，秦军久攻不下；秦使反间于赵，赵王以赵括代之，四十余万赵卒降而被坑。后又破燕将栗腹、围燕都，封信平君。晚年奔魏、之楚，赵王遣使者视其尚可用否，郭开贿使者，报曰「廉将军虽老，尚善饭，然与臣坐，顷之三遗矢矣」，遂不复召——「一饭三遗矢」典出于此。"
+    },
+    "title": "廉颇",
+    "description": "赵之良将，长平固守三年，后为赵括所代；破燕攻齐，老而弥坚。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "廉颇",
+    "role": "赵将",
+    "rawDate": "生卒不详"
+  },
+  {
+    "id": "person:zhou-p-linxiangru",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/28",
+    "sourceId": "zhou-p-linxiangru",
+    "raw": {
+      "id": "zhou-p-linxiangru",
+      "name": "蔺相如",
+      "era": "战国·赵",
+      "role": "赵相·完璧归赵",
+      "birthDeath": "生卒不详",
+      "note": "赵之宦者令舍人，完璧归赵、渑池之会；以「先国家之急」让廉颇。",
+      "bio": "赵人，初为宦者令缪贤舍人。前283年秦以十五城请易和氏璧，他奉璧入秦，见秦无意偿城，「持璧睨柱」欲撞碎之，终完璧归赵。前279年渑池之会，逼秦王击缶，「五步之内，相如请得以颈血溅大王矣」，以死争赵之尊严。归国拜上卿，位在廉颇之上，廉颇不服，他屡次引避，曰「先国家之急而后私仇也」，遂有「负荆请罪」与「将相和」。"
+    },
+    "title": "蔺相如",
+    "description": "赵之宦者令舍人，完璧归赵、渑池之会；以「先国家之急」让廉颇。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "蔺相如",
+    "role": "赵相·完璧归赵",
+    "rawDate": "生卒不详"
+  },
+  {
+    "id": "person:zhou-p-xinlingjun",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/29",
+    "sourceId": "zhou-p-xinlingjun",
+    "raw": {
+      "id": "zhou-p-xinlingjun",
+      "name": "信陵君",
+      "era": "战国·魏",
+      "role": "魏·窃符救赵",
+      "birthDeath": "卒于前243",
+      "note": "名无忌，魏安釐王弟；窃符矫杀晋鄙，夺军救邯郸。",
+      "bio": "魏昭王少子、安釐王之弟，封信陵，养食客三千。前257年秦围邯郸，平原君求救，魏王使晋鄙将兵十万观望不进。他纳侯生之谋，请如姬窃兵符，至军矫杀晋鄙、夺其军以救赵，秦军退。此后留赵十年，归魏后为上将军，合五国之兵破秦于河外，追至函谷关。秦行反间，魏王夺其兵权，遂「病酒而卒」。"
+    },
+    "title": "信陵君",
+    "description": "名无忌，魏安釐王弟；窃符矫杀晋鄙，夺军救邯郸。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "信陵君",
+    "role": "魏·窃符救赵",
+    "rawDate": "卒于前243"
+  },
+  {
+    "id": "person:zhou-p-mengchangjun",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/30",
+    "sourceId": "zhou-p-mengchangjun",
+    "raw": {
+      "id": "zhou-p-mengchangjun",
+      "name": "孟尝君",
+      "era": "战国·齐",
+      "role": "齐·养士",
+      "birthDeath": "生卒不详",
+      "note": "名田文，养客三千；「鸡鸣狗盗」脱秦，相齐、相魏。",
+      "bio": "田婴之子，名文，封于薛，号孟尝君。养食客数千人，不分贵贱，「食客三千」之名自此始。入秦为相，被囚，靠「狗盗」取狐白裘赂幸姬、靠「鸡鸣」骗开函谷关门而脱。相齐时权倾天下，后被齐王疑而废，转相魏，率诸侯破齐。王安石《读孟尝君传》讥其「特鸡鸣狗盗之雄耳」，是「养士」政治最经典的一条反面评论。"
+    },
+    "title": "孟尝君",
+    "description": "名田文，养客三千；「鸡鸣狗盗」脱秦，相齐、相魏。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "孟尝君",
+    "role": "齐·养士",
+    "rawDate": "生卒不详"
+  },
+  {
+    "id": "person:zhou-p-baiqi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/31",
+    "sourceId": "zhou-p-baiqi",
+    "raw": {
+      "id": "zhou-p-baiqi",
+      "name": "白起",
+      "era": "战国·秦",
+      "role": "秦将·长平",
+      "birthDeath": "卒于前257",
+      "note": "郿人，善用兵；伊阙、鄢郢、长平，战国死伤之最由其一手造成。",
+      "bio": "郿（今陕西眉县）人。秦昭王时为大将三十余年，拔城七十余：伊阙斩首二十四万，鄢、郢之战水灌鄢城，华阳破赵魏，长平围赵四十六日、降卒四十余万尽坑。欲乘胜攻邯郸，应侯范雎忌之而罢兵；后称病不行，被赐死于杜邮。临终曰「我固当死，长平之战，赵卒降者数十万人，我诈而尽坑之，是足以死」。"
+    },
+    "title": "白起",
+    "description": "郿人，善用兵；伊阙、鄢郢、长平，战国死伤之最由其一手造成。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "白起",
+    "role": "秦将·长平",
+    "rawDate": "卒于前257"
+  },
+  {
+    "id": "person:zhou-p-yueyi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/32",
+    "sourceId": "zhou-p-yueyi",
+    "raw": {
+      "id": "zhou-p-yueyi",
+      "name": "乐毅",
+      "era": "战国·燕",
+      "role": "燕将·伐齐",
+      "birthDeath": "生卒不详",
+      "note": "魏将乐羊之后，合五国之师伐齐，下七十余城，唯莒、即墨未拔。",
+      "bio": "中山灵寿人，魏将乐羊之后。燕昭王筑黄金台招贤，他自魏入燕，任亚卿。前284年合赵、楚、韩、魏、燕五国之兵伐齐，济西一战破齐主力，长驱入临淄，下齐七十余城，独莒、即墨未下。昭王死，惠王疑之，他奔赵。后燕军败于田单火牛阵，尽失齐地。《报燕惠王书》为其辩白之作，「善作者不必善成，善始者不必善终」，文章与功业并传。"
+    },
+    "title": "乐毅",
+    "description": "魏将乐羊之后，合五国之师伐齐，下七十余城，唯莒、即墨未拔。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "乐毅",
+    "role": "燕将·伐齐",
+    "rawDate": "生卒不详"
+  },
+  {
+    "id": "person:zhou-p-tiandan",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/33",
+    "sourceId": "zhou-p-tiandan",
+    "raw": {
+      "id": "zhou-p-tiandan",
+      "name": "田单",
+      "era": "战国·齐",
+      "role": "齐·火牛阵",
+      "birthDeath": "生卒不详",
+      "note": "临淄市掾出身，即墨守将；火牛阵破燕复齐，迎襄王于莒。",
+      "bio": "齐之远支，初为临淄市掾，不显。燕军围即墨，即墨大夫战死，众人推田单为将。他先以反间使燕王疑乐毅，再用「神师」之说、诱燕军劓降卒、掘齐人坟墓以激怒齐人；前279年夜以火牛阵突袭燕营——牛披五彩、束兵刃于角、灌脂束苇于尾——杀骑劫，追亡逐北，尽复齐七十余城，迎襄王入临淄，封安平君。"
+    },
+    "title": "田单",
+    "description": "临淄市掾出身，即墨守将；火牛阵破燕复齐，迎襄王于莒。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "田单",
+    "role": "齐·火牛阵",
+    "rawDate": "生卒不详"
+  },
+  {
+    "id": "person:zhou-p-kongzi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/34",
+    "sourceId": "zhou-p-kongzi",
+    "raw": {
+      "id": "zhou-p-kongzi",
+      "name": "孔子",
+      "era": "春秋·鲁",
+      "role": "儒家",
+      "birthDeath": "前551—前479",
+      "note": "名丘，字仲尼；删《诗》《书》，定《礼》《乐》，作《春秋》，弟子三千。",
+      "bio": "名丘，字仲尼，鲁国陬邑人。少贱而多能，五十余岁由中都宰至大司寇，摄相事；去鲁周游列国十四年，厄于陈蔡而不改其志。归鲁后删《诗》《书》，定《礼》《乐》，作《春秋》，弟子三千、身通六艺者七十二人。他一生「述而不作」，把周代的礼乐秩序抽象为「仁」与「礼」的普遍要求，遂成此后两千年士人的共同语言。"
+    },
+    "title": "孔子",
+    "description": "名丘，字仲尼；删《诗》《书》，定《礼》《乐》，作《春秋》，弟子三千。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "孔子",
+    "role": "儒家",
+    "rawDate": "前551—前479",
+    "year": -551,
+    "endYear": -479
+  },
+  {
+    "id": "person:zhou-p-laozi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/35",
+    "sourceId": "zhou-p-laozi",
+    "raw": {
+      "id": "zhou-p-laozi",
+      "name": "老子",
+      "era": "春秋·周",
+      "role": "道家",
+      "birthDeath": "生卒不详，约前6—前5世纪",
+      "note": "周守藏室之史，著《道德经》五千言；孔子适周问礼于他。",
+      "bio": "据《史记》，姓李名耳，字聃，楚国苦县厉乡曲仁里人，为周守藏室之史。孔子适周问礼，他答「良贾深藏若虚，君子盛德，容貌若愚」。后见周衰，西出函谷关，关令尹喜请其著书，乃著上下篇五千余言，言「道」与「德」，然后莫知所终。也有太史儋、老莱子等异说，其人其书的关系至今聚讼。"
+    },
+    "title": "老子",
+    "description": "周守藏室之史，著《道德经》五千言；孔子适周问礼于他。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "老子",
+    "role": "道家",
+    "rawDate": "生卒不详，约前6—前5世纪"
+  },
+  {
+    "id": "person:zhou-p-sunwu",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/36",
+    "sourceId": "zhou-p-sunwu",
+    "raw": {
+      "id": "zhou-p-sunwu",
+      "name": "孙武",
+      "era": "春秋末·吴",
+      "role": "兵家",
+      "birthDeath": "生卒不详，约前6—前5世纪",
+      "note": "齐人，以《兵法》十三篇见吴王阖闾，佐吴破楚入郢。",
+      "bio": "字长卿，齐国乐安人，以《孙子兵法》十三篇见吴王阖闾，吴王试以宫中美女百八十人列阵，他三令五申而斩队长二人以立威，「将在军，君命有所不受」。后佐吴西破强楚、入郢，北威齐晋。十三篇以「不战而屈人之兵」为至境，把战争还原为计算：道、天、地、将、法，多算胜少算。"
+    },
+    "title": "孙武",
+    "description": "齐人，以《兵法》十三篇见吴王阖闾，佐吴破楚入郢。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "孙武",
+    "role": "兵家",
+    "rawDate": "生卒不详，约前6—前5世纪"
+  },
+  {
+    "id": "person:zhou-p-mozi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/37",
+    "sourceId": "zhou-p-mozi",
+    "raw": {
+      "id": "zhou-p-mozi",
+      "name": "墨子",
+      "era": "战国·宋",
+      "role": "墨家",
+      "birthDeath": "约前468—前376",
+      "note": "名翟，倡兼爱、非攻、尚贤、节用；止楚攻宋，善守御之器。",
+      "bio": "名翟，一说宋人，一说鲁人，曾为宋大夫。创墨家，主张「兼相爱、交相利」，反对攻伐（非攻）、反对厚葬久丧（节葬、节用），尊贤任能（尚贤），并信「天志」「明鬼」。他不仅是论者，也是工匠与守城专家：闻公输般为楚造云梯攻宋，行十日十夜至郢，解带为城、以牒为械，九距公输之攻。墨家组织严密，首领称「巨子」，是先秦唯一的纪律性团体。"
+    },
+    "title": "墨子",
+    "description": "名翟，倡兼爱、非攻、尚贤、节用；止楚攻宋，善守御之器。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "墨子",
+    "role": "墨家",
+    "rawDate": "约前468—前376",
+    "year": -468,
+    "endYear": -376
+  },
+  {
+    "id": "person:zhou-p-mengzi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/38",
+    "sourceId": "zhou-p-mengzi",
+    "raw": {
+      "id": "zhou-p-mengzi",
+      "name": "孟子",
+      "era": "战国·邹",
+      "role": "儒家",
+      "birthDeath": "约前372—前289",
+      "note": "名轲，受业子思之门人；倡性善、仁政、民贵君轻，游齐梁而不遇。",
+      "bio": "名轲，邹人，受业于子思之门人。游说齐宣王、梁惠王，倡「仁政」「王道」，主张「制民之产」「不违农时」，又言「民为贵，社稷次之，君为轻」「闻诛一夫纣矣，未闻弑君也」。其时诸侯方务攻伐，以为「迂远而阔于事情」，不用。退而与万章之徒作《孟子》七篇。宋代以后升为「亚圣」，性善论成为儒学的正统心性基础。"
+    },
+    "title": "孟子",
+    "description": "名轲，受业子思之门人；倡性善、仁政、民贵君轻，游齐梁而不遇。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "孟子",
+    "role": "儒家",
+    "rawDate": "约前372—前289",
+    "year": -372,
+    "endYear": -289
+  },
+  {
+    "id": "person:zhou-p-zhuangzi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/39",
+    "sourceId": "zhou-p-zhuangzi",
+    "raw": {
+      "id": "zhou-p-zhuangzi",
+      "name": "庄子",
+      "era": "战国·宋",
+      "role": "道家",
+      "birthDeath": "约前369—前286",
+      "note": "名周，蒙漆园吏；著《庄子》，以寓言写「齐物」「逍遥」。",
+      "bio": "名周，宋国蒙人，尝为漆园吏。楚威王闻其贤，使厚币迎为相，他笑谓「宁游戏污渎之中自快，无为有国者所羁」。著书十余万言，大抵寓言：鲲鹏、蝴蝶、庖丁、混沌，把「道」写成可感的形象。他质疑是非的绝对性（齐物），追求「无待」的自由（逍遥），也对死亡作「鼓盆而歌」的坦然。"
+    },
+    "title": "庄子",
+    "description": "名周，蒙漆园吏；著《庄子》，以寓言写「齐物」「逍遥」。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "庄子",
+    "role": "道家",
+    "rawDate": "约前369—前286",
+    "year": -369,
+    "endYear": -286
+  },
+  {
+    "id": "person:zhou-p-liezi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/40",
+    "sourceId": "zhou-p-liezi",
+    "raw": {
+      "id": "zhou-p-liezi",
+      "name": "列子",
+      "era": "战国·郑",
+      "role": "道家",
+      "birthDeath": "约前450—前375",
+      "note": "名御寇，郑人；贵虚静、顺自然，《列子》八篇多寓言。",
+      "bio": "名御寇（一作圄寇），郑国人，家贫而拒郑相子阳之粟。主张「贵虚」，以为万物「自生自化」，人当顺任自然、不以人助天。《列子》八篇（天瑞、黄帝、周穆王、仲尼、汤问、力命、杨朱、说符）多存寓言：愚公移山、杞人忧天、夸父逐日皆出其书。今本经晋人张湛整理，杂有后世成分，其与先秦原本的关系仍有争议。"
+    },
+    "title": "列子",
+    "description": "名御寇，郑人；贵虚静、顺自然，《列子》八篇多寓言。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "列子",
+    "role": "道家",
+    "rawDate": "约前450—前375",
+    "year": -450,
+    "endYear": -375
+  },
+  {
+    "id": "person:zhou-p-xunzi",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/41",
+    "sourceId": "zhou-p-xunzi",
+    "raw": {
+      "id": "zhou-p-xunzi",
+      "name": "荀子",
+      "era": "战国·赵",
+      "role": "儒家",
+      "birthDeath": "约前313—前238",
+      "note": "名况，赵人，三为稷下祭酒；倡性恶、隆礼重法，弟子李斯、韩非。",
+      "bio": "名况，时人尊称荀卿，赵人。五十岁始游齐，三为稷下学宫祭酒；后遭谗适楚，春申君以为兰陵令；春申君死而废，著书终老。他批评子思、孟轲「案往旧造说」，主张「性恶」，以为善在人为（「化性起伪」），故须「隆礼重法」；又说「天行有常，不为尧存，不为桀亡」，把天还原为自然。弟子李斯、韩非皆法家，其学为战国学术的总汇与转折。"
+    },
+    "title": "荀子",
+    "description": "名况，赵人，三为稷下祭酒；倡性恶、隆礼重法，弟子李斯、韩非。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "荀子",
+    "role": "儒家",
+    "rawDate": "约前313—前238",
+    "year": -313,
+    "endYear": -238
+  },
+  {
+    "id": "person:zhou-p-hanfei",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/42",
+    "sourceId": "zhou-p-hanfei",
+    "raw": {
+      "id": "zhou-p-hanfei",
+      "name": "韩非",
+      "era": "战国·韩",
+      "role": "法家",
+      "birthDeath": "约前280—前233",
+      "note": "韩之公子，师事荀卿；综合法、术、势，著《韩非子》，死于秦狱。",
+      "bio": "韩之诸公子，口吃而善著书，与李斯同师荀卿。见韩国削弱，屡上书韩王不用，乃作《孤愤》《五蠹》《说难》等篇。秦王政读其书而叹「嗟乎，寡人得见此人与之游，死不恨矣」，遂急攻韩而得之。入秦未及见用，因李斯、姚贾之谗下狱，自杀于云阳。他把商鞅之「法」、申不害之「术」、慎到之「势」合成一套君主技术，是秦制最直接的理论来源。"
+    },
+    "title": "韩非",
+    "description": "韩之公子，师事荀卿；综合法、术、势，著《韩非子》，死于秦狱。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "韩非",
+    "role": "法家",
+    "rawDate": "约前280—前233",
+    "year": -280,
+    "endYear": -233
+  },
+  {
+    "id": "person:zhou-p-suqin",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/43",
+    "sourceId": "zhou-p-suqin",
+    "raw": {
+      "id": "zhou-p-suqin",
+      "name": "苏秦",
+      "era": "战国·周",
+      "role": "合纵",
+      "birthDeath": "卒于前284",
+      "note": "洛阳人，游说六国合纵，佩六国相印；后为燕行间于齐而被杀。",
+      "bio": "洛阳人，初说秦惠王连横不用，归家「妻不下纴，嫂不为炊」，乃闭门读《阴符》，期年揣摩而成。改说六国合纵以摈秦，一度佩六国相印，秦兵不敢窥函谷关十五年。后为燕入齐行反间，被齐大夫刺杀，临死请齐王车裂其尸以捕刺客。《战国策》《史记》所记与马王堆帛书《纵横家书》互有出入，其年代与事迹仍有争议。"
+    },
+    "title": "苏秦",
+    "description": "洛阳人，游说六国合纵，佩六国相印；后为燕行间于齐而被杀。",
+    "sourceIds": [],
+    "dynastyId": "dynasty:zhou",
+    "name": "苏秦",
+    "role": "合纵",
+    "rawDate": "卒于前284"
+  },
+  {
+    "id": "person:zhou-p-quyuan",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/44",
+    "sourceId": "zhou-p-quyuan",
+    "raw": {
+      "id": "zhou-p-quyuan",
+      "name": "屈原",
+      "era": "战国·楚",
+      "role": "楚辞",
+      "birthDeath": "约前340—前278",
+      "note": "名平，楚之同姓，官左徒、三闾大夫；作《离骚》《天问》，自沉汨罗。",
+      "bio": "名平，字原，楚国贵族，与王同姓。初为左徒，「入则与王图议国事，出则接遇宾客」，主张联齐抗秦、举贤授能；为上官大夫所谗，疏而见黜，作《离骚》。顷襄王时再遭放逐，行吟泽畔，问天、问地、问古，作《天问》。前278年秦将白起拔郢，他自沉汨罗江。楚辞以「兮」字句与神话想象另立一系，与《诗经》并称「风骚」。"
+    },
+    "title": "屈原",
+    "description": "名平，楚之同姓，官左徒、三闾大夫；作《离骚》《天问》，自沉汨罗。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "屈原",
+    "role": "楚辞",
+    "rawDate": "约前340—前278",
+    "year": -340,
+    "endYear": -278
+  },
+  {
+    "id": "person:zhou-p-gongsunlong",
+    "scope": "zhou",
+    "origin": "data/zhou/people.json#/people/45",
+    "sourceId": "zhou-p-gongsunlong",
+    "raw": {
+      "id": "zhou-p-gongsunlong",
+      "name": "公孙龙",
+      "era": "战国·赵",
+      "role": "名家",
+      "birthDeath": "约前320—前250",
+      "note": "赵人，平原君客；倡「白马非马」「离坚白」，以逻辑辩难名家。",
+      "bio": "字子秉，赵人，为平原君门下客。主张「白马非马」：白者言色，马者言形，色加于形则非其本体；又倡「离坚白」，以为石之坚与白可由触、视分知，故可离。其说以概念分析见长，是先秦逻辑学的尖端，也被时人讥为「苛察缴绕」。曾与孔穿辩论于平原君所，孔穿不能对；邹衍过赵，以「烦文以相假，饰辞以相惇」折之。"
+    },
+    "title": "公孙龙",
+    "description": "赵人，平原君客；倡「白马非马」「离坚白」，以逻辑辩难名家。",
+    "sourceIds": [],
+    "approx": true,
+    "dynastyId": "dynasty:zhou",
+    "name": "公孙龙",
+    "role": "名家",
+    "rawDate": "约前320—前250",
+    "year": -320,
+    "endYear": -250
+  }
+]

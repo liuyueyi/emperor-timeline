@@ -1,0 +1,11 @@
+{
+ "person:polity:chu:-206:项羽":"person:qin-p-xiangyu",
+ "person:polity:hanwang:-206:刘邦":"person:qin-p-liubang",
+ "person:polity:liusong:420:刘裕":"person:jin-p-liuyu",
+ "person:regime:jin:汉赵（前赵）:304:刘渊":"person:jin-p-liuyuan",
+ "person:regime:jin:后赵:319:石勒":"person:jin-p-shile",
+ "person:regime:jin:前秦:357:苻坚":"person:jin-p-fujian",
+ "person:regime:wudai:吴越:907:钱镠":"person:wudai-p-qianliu",
+ "person:regime:wudai:后蜀:934:孟昶":"person:wudai-p-mengchang",
+ "person:regime:wudai:南唐:961:李煜":"person:wudai-p-liyu"
+}

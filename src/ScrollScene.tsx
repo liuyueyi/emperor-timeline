@@ -13,8 +13,8 @@ import {Walker} from './Walker.tsx'
 import {ArrowRight,MapPin} from 'lucide-react'
 import './scene.css'
 
-type Props={measure:(steps:number)=>void,walkCycle:number,polity:string,progress:number,dragging:boolean,atmosphere:string,portrait?:import('./history.ts').Emperor,scope?:string,world:boolean,dynasty:string,events:Map<number,string>,width:number,seek:(year:number)=>void,startDrag:()=>void,endDrag:()=>void,time:number,cycles:number,stage:string,person?:string,caption:string,interval:string,
-  scenes:{row:Entity,place?:Place}[],inspect:()=>void,read:(row:Entity)=>void,reduced:boolean,weight:number}
+type Props={subtitles:ReactNode,measure:(steps:number)=>void,walkCycle:number,polity:string,progress:number,dragging:boolean,atmosphere:string,portrait?:import('./history.ts').Emperor,scope?:string,world:boolean,dynasty:string,events:Map<number,string>,width:number,seek:(year:number)=>void,startDrag:()=>void,endDrag:()=>void,time:number,cycles:number,stage:string,person?:string,caption:string,interval:string,
+  scenes:{row:Entity,place?:Place}[],allEvents:()=>void,inspect:()=>void,read:(row:Entity)=>void,reduced:boolean,weight:number}
 
 // The nameplate and feet share the year pointer, including narrow screens.
 const anchor=(p:number)=>'calc(var(--first-step) + (100% - var(--first-step) - var(--last-step)) * '+p+')'
@@ -57,10 +57,13 @@ export function ScrollScene(props:Props){
   data-progress={progress.toFixed(4)} data-turn={transition?.kind} data-reverse={transition?.reverse||undefined}
   {...gesture} onPointerDown={e=>{if((e.target as Element).closest('.scroll-paper'))gesture.onPointerDown(e)}}>
   <div className="runway" ref={runway} aria-hidden="true"/>
+ <div className="paper-window">
  <svg className="paper-shadow" aria-hidden="true" viewBox="0 0 1 1" preserveAspectRatio="none"><path d="M0 1 C.16 .922 .33 .922 .5 .922 S.84 .922 1 1" fill="none" stroke="#53240f" strokeWidth="9" vectorEffect="non-scaling-stroke"/></svg>
   <Plate key={polity} {...props}/>
   {previous&&<Farewell key={'old-'+previous.polity} old={previous}/>}
+ </div>
  <Spindle phase={reduced?0:time}/><Spindle phase={reduced?0:time} right/>
+ <div className="subtitle-track">{props.subtitles}</div>
  <YearRuler world={world} events={events} time={time} position={position} width={width} reduced={reduced} seek={seek} startDrag={startDrag} endDrag={endDrag}/>
  </section>
 }
@@ -80,7 +83,7 @@ function Farewell({old}:{old:Props}){
  return <Plate {...old} retired walkCycle={old.walkCycle+elapsed*.83} cycles={old.cycles+elapsed*.83} weight={Math.min(1,old.weight+elapsed*5)}/>
 }
 
-function Plate({progress,walkCycle,retired=false,atmosphere,portrait,scope,world,dynasty,time,cycles,stage,person,caption,interval,scenes,inspect,read,reduced,weight}:Props&{retired?:boolean}){
+function Plate({progress,walkCycle,retired=false,atmosphere,portrait,scope,world,dynasty,time,cycles,stage,person,caption,interval,scenes,allEvents,inspect,read,reduced,weight}:Props&{retired?:boolean}){
  const paperId=useId()
  const kind=landscape(scope??''),mood=weather(scope??'',calendar(time))||atmosphere
  const backdrop=kind&&kind!=='tang'?'ranges/'+kind:time<713?'early':time<836?'panorama':'late'
@@ -146,11 +149,12 @@ function Plate({progress,walkCycle,retired=false,atmosphere,portrait,scope,world
 
  {!retired&&moment&&<div key={moment.id} className="moment" data-side={progress>.54?"left":"right"}>
  <span>{dateText(moment.year)} 年 · {scenes.length>1?scenes.length+' 条纪事':'personId' in moment?'生平纪事':'历史事件'}</span>
- {scenes.map(({row,place},i)=><button key={row.id} onClick={()=>read(row)}>
- {i>0&&'personId' in row&&<small>生平</small>}
- <strong>{row.title}</strong>
- <small className="location">{place?.historicalName&&<><MapPin/>{place.historicalName}</>} <ArrowRight/></small>
- </button>)}
+ <button onClick={()=>read(moment)}>
+
+ <strong>{moment.title}</strong>
+ <small className="location">{scenes[0].place?.historicalName&&<><MapPin/>{scenes[0].place.historicalName}</>} <ArrowRight/></small>
+ </button>
+ {scenes.length>1&&<button onClick={allEvents}>查看同年纪事 ›</button>}
  </div>}
  </div>
 }
@@ -167,7 +171,7 @@ const Weather=memo(function Weather({mood,reduced}:{mood:string,reduced:boolean}
 
 // Both the clip and trim follow the same curve so the gold lines meet
 // the wooden spindles at any aspect ratio.
-const outline='M0 0 C.16 .078 .33 .078 .5 .078 S.84 .078 1 0 V1 C.84 .922 .67 .922 .5 .922 S.16 .922 0 1 Z'
+const outline='M0 0 C.12 .032 .33 .032 .5 .032 S.88 .032 1 0 V1 C.88 .968 .67 .968 .5 .968 S.12 .968 0 1 Z'
 const PaperEdges=memo(function PaperEdges({id}:{id:string}){
  return <svg aria-hidden="true" className="paper-trim" viewBox="0 0 1 1" preserveAspectRatio="none">
   <defs><clipPath id={id} clipPathUnits="objectBoundingBox"><path d={outline}/></clipPath></defs>
@@ -180,9 +184,9 @@ const PaperEdges=memo(function PaperEdges({id}:{id:string}){
 function Spindle({phase,right=false}:{phase:number,right?:boolean}){
  const angle=(phase%6)*Math.PI/3+(right?.82:0)
  return <div className={right?'roller right':'roller'} aria-hidden="true">
-  <div className="roll-surface">{[0,2.25,4.1].map((offset,i)=>{
+  <div className="roll-surface">{[0,.14,1.5,2.9,3.04,4.6].map((offset,i)=>{
    const a=angle+offset,depth=Math.max(0,Math.cos(a))
-   return <i key={i} style={{left:50-50*Math.sin(a)+'%',opacity:depth*(i===0?.58:.23),transform:'scaleX('+depth+')'}}/>
+   return <i key={i} style={{left:50-50*Math.sin(a)+'%',opacity:depth*(i%3===0?.52:.22),transform:'scaleX('+depth+')'}}/>
   })}</div>
   <div className="roll-band"/><div className="roll-band lower"/>
  </div>

@@ -24,6 +24,7 @@ export function Sound({guide,startGuide,kind,mood,person,step,walking,playing,ci
  const [opened,open]=useState(false),[failed,fail]=useState(false)
  const engine=useRef<ReturnType<typeof soundtrack>|null>(null)
  const root=useRef<HTMLDivElement>(null)
+ const soundToggle=useRef<HTMLButtonElement>(null)
  const color=soundscape(kind,mood)
  const [hidden,hide]=useState(document.hidden)
  const audible=on&&!modal&&!hidden&&(!cinema||playing)
@@ -40,7 +41,7 @@ export function Sound({guide,startGuide,kind,mood,person,step,walking,playing,ci
  useEffect(()=>{
   if(!pending)return
   const unlock=(event:Event)=>{
-   if(root.current?.contains(event.target as Node))return
+   if(soundToggle.current?.contains(event.target as Node))return
    void start()
   }
   window.addEventListener('click',unlock)
@@ -61,9 +62,8 @@ export function Sound({guide,startGuide,kind,mood,person,step,walking,playing,ci
  },[])
  useEffect(()=>{
   if(!pending)try{localStorage.setItem(key,JSON.stringify({...levels,enabled:on}))}catch{}
-  engine.current?.levels(guide.line&&playing&&guide.volume>0?
-   {music:levels.music*.23,nature:levels.nature*.25,action:levels.action*.36}:levels)
- },[levels,on,pending,guide.line,playing,guide.volume>0])
+  engine.current?.levels(levels)
+ },[levels,on,pending])
  useEffect(()=>engine.current?.scene(kind,color),[kind,color,on])
  useEffect(()=>{
   engine.current?.listen(audible)
@@ -85,7 +85,7 @@ export function Sound({guide,startGuide,kind,mood,person,step,walking,playing,ci
   if(e.key==='Escape'&&opened){open(false);e.stopPropagation()}
  }}>
   <GuideButton guide={guide} start={startGuide}/>
-  <button aria-pressed={on} aria-label={on?'静音':'开启声音'} title={on?'静音':'开启声音'}
+  <button ref={soundToggle} aria-pressed={on} aria-label={on?'静音':'开启声音'} title={on?'静音':'开启声音'}
    onClick={()=>on?enable(false):void start()}>{on?<Volume2/>:<VolumeX/>}</button>
   <button aria-label="声音设置" aria-expanded={opened} onClick={()=>open(!opened)}><SlidersHorizontal/></button>
   {opened&&<div className="mixer">

@@ -154,7 +154,7 @@ export function useGuide({ruler,events,year,film,playing}:Props){
    player.pause()
   }
  },[enabled,playing,key,voice,profile])
- return {profile,configure,voice,changeVoice,loading,enabled,setEnabled:manual,autoStart,clearError:()=>report(''),rate,speed,volume,level,busy,line,error,
+ return {audio,profile,configure,voice,changeVoice,loading,enabled,setEnabled:manual,autoStart,clearError:()=>report(''),rate,speed,volume,level,busy,line,error,
   text:line?lines[line.id].text:'',skip:()=>advance.current()}
 }
 export type Guide=ReturnType<typeof useGuide>
@@ -176,11 +176,34 @@ export function GuideSettings({guide:g}:{guide:Guide}){
 
  </div>
 }
+
+function Subtitles({guide:g}:{guide:Guide}){
+ const [index,setIndex]=useState(0)
+ const chunks:string[]=[]
+ for(const part of g.text.match(/[^，。！？；、：]{1,16}[，。！？；、：]*/gu)??[]){
+  if(chunks.length&&chunks.at(-1)!.length+part.length<=20)chunks[chunks.length-1]+=part
+  else chunks.push(part)
+ }
+ useLayoutEffect(()=>{
+  const player=g.audio.current
+  if(!player)return
+  function update(){
+   if(!player||!Number.isFinite(player.duration)||!player.duration)return
+   let offset=player.currentTime/player.duration*g.text.length
+   const i=chunks.findIndex(chunk=>(offset-=chunk.length)<0)
+   setIndex(i<0?chunks.length-1:i)
+  }
+  update()
+  player.addEventListener('timeupdate',update)
+  return ()=>player.removeEventListener('timeupdate',update)
+ },[g.text,g.audio])
+ return <span key={index}>{chunks[index]??g.text}</span>
+}
 export function Commentary({guide:g,playing}:{guide:Guide,playing:boolean}){
  if(!g.enabled&&g.error)return <div className="spoken" role="alert">{g.error}<button onClick={g.clearError}>知道了</button></div>
  if(!g.enabled||(!g.line&&!g.error))return null
  return <div className="spoken" aria-live="polite">
-  <b>{g.loading?'正在准备旁白…':g.line?.heading??'讲解'}</b><span>{g.text||g.error}</span>
+  <b>{g.loading?'正在准备旁白…':g.line?.heading??'讲解'}</b>{g.text?<Subtitles key={g.line?.id} guide={g}/>:<span>{g.error||g.text}</span>}
   {playing&&g.line&&<button aria-label="跳过本段讲解" title="跳过本段讲解" onClick={g.skip}><SkipForward/></button>}
  </div>
 }

@@ -69,7 +69,7 @@
 .year-focus:before{top:-4px}.year-focus:after{bottom:-4px}
 [data-tone] .year-focus{color:var(--ink)}
 [data-tone] .year-focus:before,[data-tone] .year-focus:after{background:var(--ink)}
-@media(max-height:745px) and (min-width:851px){main .scene{height:23vh}main .profile{min-height:210px;margin:1.2vh 0}main header{height:10vh}}
+@media(max-height:745px) and (min-width:851px){main .scene{height:26vh}main .profile{min-height:210px;margin:1.2vh 0}main header{height:10vh}}
 @media(max-width:650px){.year-focus{font-size:21px}.year-ruler{font-size:14px}}
 .scene .moment{top:50%;translate:0 -50%;max-width:29%;max-height:86%;overflow:auto;scrollbar-width:thin}
 .moment button{display:flex;justify-content:space-between;gap:.4em;text-align:left;align-items:center}
@@ -150,7 +150,7 @@
 @media(prefers-reduced-motion:reduce){.art{transition:none}}
 
 /* A rolled sheet with a narrower opening at its centre. */
-main .scene{--paper-gap:clamp(14px,2vh,30px);margin-top:clamp(41px,5.8vh,85px);margin-bottom:calc(44px + var(--paper-gap))}
+main .scene{--caption-height:38px;--paper-gap:calc(6% + var(--caption-height));margin-top:clamp(41px,5.8vh,85px);margin-bottom:calc(44px + var(--caption-height) + 2.2vh)}
 .paper-shadow,.paper-trim,.scroll-paper:after{position:absolute;pointer-events:none}
 .scroll-paper{position:absolute;inset:-9% 1%;background:#efd4a5;touch-action:pan-y pinch-zoom;user-select:none;cursor:grab}
 .scroll-paper:active{cursor:grabbing}
@@ -303,4 +303,30 @@ main:not(.cinema)>.tools{
 @media(max-width:650px){
  .scene .moment[data-side=right]{width:28%;right:3%}
  .scene .moment[data-side=left]{width:26%;left:13%}
+}
+/* The track stays mounted between the paper edge and the year ticks. */
+.subtitle-track{
+ position:absolute;top:106%;inset-inline:5%;height:var(--caption-height);
+ display:grid;place-items:center;text-align:center;color:#573119;
+ font-size:clamp(15px,1.15vw,21px);line-height:1.35;text-wrap:balance;
+}
+.subtitle-track .spoken{
+ position:relative;width:100%;max-height:100%;overflow:auto;
+ font:inherit;color:inherit;background:none;border:0;padding:0 36px;
+}
+.subtitle-track .spoken button{position:absolute;right:0;top:50%;transform:translateY(-50%)}
+.subtitle-track .spoken b{display:none}
+main.cinema .scene{--caption-height:clamp(48px,7dvh,76px)}
+.cinema .subtitle-track{color:#fff0d2;text-shadow:0 2px 5px #000;font-size:clamp(16px,2.35dvh,26px)}
+.cinema .subtitle-track .spoken{scrollbar-width:none}
+.cinema .subtitle-track .spoken::-webkit-scrollbar{display:none}
+@media(max-width:760px){
+ main .scene,main.cinema .scene{--caption-height:64px}
+ .subtitle-track{inset-inline:2%;font-size:14px}
+ .cinema .subtitle-track{font-size:15px}
+ .subtitle-track .spoken{padding-inline:26px}
+}
+@media(max-height:540px){
+ main.cinema .scene{--caption-height:38px}
+ .cinema .subtitle-track{font-size:13px}
 }

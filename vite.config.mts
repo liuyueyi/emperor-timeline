@@ -36,6 +36,7 @@ function install(server:{middlewares:Connect.Server}){
  })
 }
 export default defineConfig({
+ build:{rollupOptions:{input:['index.html','about.html']}},
  plugins:[{
   name:'local-mimo-audio',
   configureServer:install,

@@ -1,3 +1,7 @@
+import {KnowledgeCard} from './KnowledgeCard.tsx'
+import {SelectionCard,type Draft} from './SelectionCard.tsx'
+import {createPortal} from 'react-dom'
+import {Share2,Bookmark} from 'lucide-react'
 import {captionLines} from './captions.ts'
 import {Parallel} from './Parallel.tsx'
 import {Discover} from './Discover.tsx'
@@ -123,6 +127,8 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const [kind,filterKind]=useState('')
  const listScroll=useRef(0)
  const drawer=useRef<HTMLElement>(null)
+ const [card,setCard]=useState<Draft>()
+ function makeCard(row?:Entity,quote?:string){play(false);setCard({row,quote})}
  const modal=!!(tab||item)
  const yearly=useMemo(()=>(byYear.get(year)??[]).filter(e=>e.scope===ruler?.scope),[byYear,year,ruler?.scope])
  const guide=useGuide({ruler,events:yearly,year,film:story?film:undefined,playing:playing&&!modal})
@@ -213,7 +219,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  },[])
  useEffect(()=>{
   const hide=()=>{if(document.hidden)play(false)}
-  const key=(e:KeyboardEvent)=>{
+  const key=(e:KeyboardEvent)=>{if(e.target instanceof Element&&e.target.closest(".card-maker"))return;
    if(e.key==='Escape'&&cinema&&!modal){leave();return}
    if(e.key==='Escape')open(0)
    if(modal||e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement||e.defaultPrevented)return
@@ -279,12 +285,15 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const atmosphere=eventMood(yearly.map(e=>e.title??''))
  return <main className={cinema?'cinema':''}>
  {cinema&&<Cinema atlas={()=>open(3)} {...{film,story,playing,rate,speed,chapter,leave,togglePlay,year}} date={dateText(year)} name={actor?label(actor)+' '+actor.name:dynName}/>}
+ {card?createPortal(<KnowledgeCard {...card} close={()=>setCard(undefined)}/>,document.body):
+  <SelectionCard open={(text,element)=>makeCard(element.closest("article")?item:element.closest(".profile")?ruler:undefined,text)}/>}
  <header><button className="logo" onClick={()=>{seek(755,'',false);zoom(1)}}><img src={import.meta.env.BASE_URL+"seal.svg"} alt=""/>帝王纪</button>
  <div className="subtitle"><b>中国历代皇帝时间轴</b><small>{world?'秦至清 · 历代长卷':'唐朝 · 人物长卷'}</small></div>
  <nav aria-label="主导航">{tabs.slice(0,5).map((t,i)=>{const Icon=icons[i];return <button key={t} aria-current={tab===i?"page":undefined} className={tab===i?'on':''} onClick={()=>open(i)}><Icon/>{t}</button>})}</nav>
  <form className="search" onSubmit={e=>{e.preventDefault();open(5);search(String(new FormData(e.currentTarget).get('q')??''))}}><input name="q" placeholder="搜索皇帝、朝代或事件…" aria-label="搜索"/><button aria-label="搜索档案"><Search/></button></form><div className="site-links"><a href={import.meta.env.BASE_URL+"about.html"}>关于帝王纪</a><a className="project-link" href="https://github.com/liuyueyi/emperor-timeline" target="_blank" rel="noreferrer">项目地址</a></div></header>
  <div className="chapter">
  <button className="mode" aria-pressed={world} onClick={switchMode}>{world?'返回唐朝专卷':'历代长卷 · 秦至清'}</button>
+ {ruler&&<button className="make-card" onClick={()=>makeCard(ruler)}><Share2/>知识卡</button>}
  <button className="parallel-toggle" aria-pressed={world&&parallel} onClick={()=>{if(!world)seek(time,'',true);compareRuns(!(world&&parallel))}}>{world&&parallel?'收起并览':'政权并览'}</button>
  <button className="cinema-entry" onClick={()=>{view(true);if(time<end)play(true)}}>纯享画卷</button>
  <button onClick={()=>chapter(712,true,films[0])}>历史剧场</button>
@@ -353,8 +362,11 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   else go(y,id)
   open(0)
  }}/> :item?<article key={item.id}><RecordHeader row={item}/>
- <button className="read save-record" aria-pressed={shelf.saved.includes(item.id)} onClick={()=>shelf.toggle(item.id)}>{shelf.saved.includes(item.id)?'★ 已收藏':'☆ 收藏'}</button>
- {item.year&&item.year>=-221&&item.year<=1912&&<button className="read" onClick={()=>{go(item.year!,"personId" in item?String(item.personId):item.id);open(0)}}>定位到 {dateText(item.year)} 年 <ChevronRight size={16}/></button>}
+ <div className="record-actions">
+ <button onClick={()=>makeCard(item)}><Share2/>制作知识卡</button>
+ <button className="save-record" aria-pressed={shelf.saved.includes(item.id)} onClick={()=>shelf.toggle(item.id)}><Bookmark/>{shelf.saved.includes(item.id)?'已收藏':'收藏'}</button>
+ {item.year&&item.year>=-221&&item.year<=1912&&<button title="定位到该年份" onClick={()=>{go(item.year!,"personId" in item?String(item.personId):item.id);open(0)}}><MapPin/>{dateText(item.year)} 年</button>}
+ </div>
 
  {person&&<div className="chapter-links">{[['生平纪事',timeline.length],['相关人物',Array.isArray(details?.people)&&details.people.length],['关联事件与疑案',linked.length],['史料出处',1]].map(([t,n])=>n?<button key={String(t)} onClick={()=>Array.from(drawer.current?.querySelectorAll('h3')??[]).find(h=>h.textContent===t)?.scrollIntoView({block:'start'})}>{t}</button>:null)}</div>}
  {d.polities.includes(item)&&<><h3>在位人物</h3>{membersOf(item,all).map(r=><button className="entry" key={r.id+r.year} onClick={()=>show(d.roster.find(e=>e.id===r.id)??r)}>{dateText(r.year)} — {dateText(r.endYear)}　{r.restored?'复位 · ':''}{r.title} {r.name}</button>)}</>}
@@ -424,10 +436,13 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  </aside></div>}
  </main>
 }
-if(typeof document!=='undefined')fetch(import.meta.env.BASE_URL+'scroll.json').then(r=>r.json()).then(data=>{
+if(typeof document!=='undefined')fetch(import.meta.env.BASE_URL+'scroll.json').then(r=>r.json()).then((data:Data)=>{
+ const id=new URLSearchParams(location.search).get('record')
+ const collections:[number,Entity[]][]=[[1,data.roster],[1,data.people],[2,data.events],[4,data.cases],[8,data.biographies],[6,data.polities],[3,data.routes],[3,data.markers],[6,data.dynasties]]
+ const match=id?collections.find(([,rows])=>rows.some(row=>row.id===id)):undefined
  const year=Number(new URLSearchParams(location.search).get('year'))
  const linked=Number.isInteger(year)&&year!==0&&year>=-221&&year<=1912
  createRoot(document.getElementById('root')!).render(
-  <App data={data} wide={linked} initialYear={linked?year:undefined} autoPlay={!linked}/>
+  <App data={data} initialTab={match?.[0]} initialRecord={match?.[1].find(row=>row.id===id)} wide={linked} initialYear={linked?year:undefined} autoPlay={!linked}/>
  )
 })

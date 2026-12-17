@@ -41,6 +41,7 @@ const pairs=[
  ['李隆基','杨玉环','帝妃'],['李隆基','杨国忠','君臣'],['李隆基','李白','召入长安'],['李隆基','李亨','父子'],
  ['李亨','李豫','父子'],['李豫','李适','父子'],['李世民','李渊','父子'],['李世民','李治','父子']
 ]
+import {family} from './lineage.ts'
 export function Connections({data,p,read}:Props&{p:Person}){
  const pool=[...data.roster,...data.people]
  const aliases=names(p)
@@ -53,6 +54,7 @@ export function Connections({data,p,read}:Props&{p:Person}){
  for(const event of events)for(const n of event.raw.participants as string[])add(n,'同见于《'+event.title+'》')
  for(const r of data.roster)if(r.scope===p.scope&&Array.isArray(r.raw.people)&&r.raw.people.some(x=>aliases.includes(x.name)))add(r.name,'见于其人物档案')
  if(p.scope==='tang')for(const [a,b,label] of pairs)if(a===p.name||b===p.name)add(a===p.name?b:a,label)
+ for(const link of family(p.scope).get(p.name)??[])add(link.name,link.role)
  const routes=data.routes.filter(r=>r.scope===p.scope&&(aliases.some(n=>r.title?.includes(n))||events.some(e=>e.title&&r.title?.includes(e.title))))
  const places=data.markers.filter(m=>m.sourceId&&events.some(e=>e.sourceId===m.sourceId))
  return <>

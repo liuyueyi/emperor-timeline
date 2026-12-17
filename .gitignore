@@ -8,3 +8,14 @@ data/candidates/
 
 public/scroll.json
 dist/
+
+# Local secrets and generated MiMo audio
+.env
+.env.*
+!.env.example
+.mimo-cache/
+
+docs/*.png
+docs/*.wav
+docs/*.mp3
+docs/bk

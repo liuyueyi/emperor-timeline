@@ -1,0 +1,53 @@
+import {preview} from 'vite'
+import {createRequire} from 'node:module'
+import assert from 'node:assert/strict'
+const {chromium}=createRequire(import.meta.url)('playwright')
+const server=await preview({preview:{host:'127.0.0.1',port:4188}})
+let browser
+try{
+ browser=await chromium.launch({channel:process.env.BROWSER_CHANNEL||'msedge',headless:true})
+ const page=await browser.newPage({viewport:{width:1440,height:960}})
+ const errors=[]
+ page.on('pageerror',e=>errors.push(e.message))
+ page.setDefaultTimeout(6000)
+ await page.goto(server.resolvedUrls.local[0])
+ const click=text=>page.getByText(text,{exact:true}).first().click()
+ const close=()=>page.getByRole('button',{name:'关闭'}).click()
+ await click('人物关系')
+ const pick=async name=>{
+  const sel=page.getByLabel('选择帝王',{exact:true})
+  await sel.selectOption(await sel.locator('option').filter({hasText:name}).first().getAttribute('value'))
+ }
+ const trace=n=>page.getByLabel('查找亲属路径').selectOption(n)
+ const drawer=page.locator('aside')
+ await pick('李治')
+ await trace('李隆基')
+ await drawer.screenshot({path:'docs/family-tang.png'})
+ await page.locator('.relatives button').filter({hasText:'武曌'}).click()
+ await page.locator('.family-center b').getByText('武曌').waitFor()
+ await pick('朱元璋')
+ await trace('朱允炆')
+ await page.locator('.family-route button').filter({hasText:'朱标'}).click()
+ await page.locator('.family-center b').getByText('朱标').waitFor()
+ await pick('朱祁镇')
+ await click('皇位传承')
+ await page.locator('.succession').getByText(/朱祁镇 · 复位/).waitFor()
+ await page.locator('.succession').getByText(/朱祁镇 · 复位/).scrollIntoViewIfNeeded()
+ await drawer.screenshot({path:'docs/succession.png'})
+ await page.setViewportSize({width:390,height:844})
+ await click('皇室家谱')
+ await pick('溥仪')
+ await trace('载湉')
+ await drawer.screenshot({path:'docs/family-qing.png'})
+ await click('人物往来')
+ await page.locator('.kin').waitFor()
+ await pick('李世民')
+ await page.locator('.contacts').getByText('文臣谋士').click()
+ await page.getByLabel('筛选档案人物').fill('魏征')
+ assert.equal(await page.locator('.kin>div button').count(),1)
+ await pick('嬴政')
+ await click('皇室家谱')
+ await page.locator('.family-missing').waitFor()
+ assert.deepEqual(errors,[])
+ console.log('lineage passed')
+}finally{await browser?.close();await server.close()}

@@ -4,7 +4,7 @@ export function landscape(scope:string){
  if(['donghan','xihan','xin','hanwang','gengshi','chu'].includes(scope))return 'han'
  if(['jin','liusong','nanqi','liang','chen','beiwei','dongwei','xiwei','beizhou','beiqi'].includes(scope))return 'jin'
  if(['liao','jurchen','xixia'].includes(scope))return 'yuan'
- if(scope==='sui')return 'tang'
+ if(['houliang','houtang','houjin','houhan','houzhou'].includes(scope))return 'wudai'
  return scope
 }
 export function weather(scope:string,year:number){
@@ -27,14 +27,43 @@ function Hall({x,y,size=1}:{x:number,y:number,size?:number}){
  <path fill="#e7bb76" d="M-35 27h70v5h-70zM-13 -20h26v2h-26z"/>
  </g>
 }
+// Sample the same crest for both masonry and battlements.
+const ridge=[[0,132],[221,89],[427,149],[680,114],[928,95],[1200,132]]
+function crest(x:number){
+ const i=ridge.findIndex(([u])=>u>x)
+ const [a,b]=ridge[i-1], [c,d]=ridge[i]
+ return b+(d-b)*(x-a)/(c-a)
+}
+const parapet='M'+ridge.map(([x,y])=>x+' '+y).join('L')
 export const Epoch=memo(function Epoch({kind,mood}:{kind:string,mood:string}){
- const wall=kind==='qin'||kind==='ming',river=['song','ming','sanguo'].includes(kind)
+ const wall=['qin','ming','wudai'].includes(kind),river=['sui','song','ming','sanguo'].includes(kind)
  return <svg className="epoch" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
  {river&&<><path fill="#70979a" d="M0 156Q200 129 460 156T910 148L1200 150V220H0Z"/>
  <g className="ripples">{Array.from({length:28},(_,i)=><path key={i} stroke="#f7e7bc" d={'M'+i*45+' '+(165+i*13%41)+'h32'}/>)}</g></>}
+ {['song','sui'].includes(kind)&&[298,939].map(x=><g key={x} transform={'translate('+x+' 168)'}>
+  <path d="M-116 0Q0 -98 116 0H74Q0 -65 -74 0Z" fill={kind==='song'?'#924730':'#84796a'} stroke="#604737" strokeWidth="3"/>
+  <path d="M-115 -12Q0 -110 115 -12" fill="none" stroke="#6f4934" strokeWidth="3"/>
+  {Array.from({length:13},(_,i)=><path key={i} transform={'translate('+((i-6)*18)+' '+(1.2*(i-6)**2-48)+')'} d="M0 1v-18" stroke="#735334" strokeWidth="3"/>)}
+ </g>)}
+ {kind==='tang'&&[172,872].map(x=><g key={x} transform={'translate('+x+' 158)'}>
+  <path d="M0 -101v-31" stroke="#7e572a" strokeWidth="4"/>
+  {[4,3,2,1,0].map(i=><Hall key={i} x={0} y={-25-i*20} size={1-i*.107}/>)}
+ </g>)}
+ {kind==='yuan'&&[432,1040].map(x=><g key={x} transform={'translate('+x+' 174)'}>
+  <path fill="#e5d6ad" stroke="#836950" d="M-53 0v-35Q0 -84 53 -35V0Z"/>
+  <path stroke="#744837" strokeWidth="5" d="M-53 -32H53M-53 -7H53M-11 -58h22"/>
+  <path fill="#684335" d="M-10 0v-26h20V0Z"/>
+ </g>)}
  {wall&&<g fill={kind==='qin'?'#413c34':'#8b5541'}>
- <path d="M0 132L221 89L427 149L680 114L928 95L1200 132V184H0Z"/>
- {Array.from({length:60},(_,i)=><rect key={i} x={i*20} y={i<11?125-i*4:i<22?82+(i-11)*5.4:i<46?141-(i-22)*2.2:88+(i-46)*2.7} width="12" height="10"/>)}
+ <path d={parapet+'V214H0Z'}/>
+ {[4,10,18,26,34,42,50,58,66].map(y=><path key={y} transform={'translate(0 '+y+')'} d={parapet} fill="none" stroke={y===4?'#e8c385':'#241b14'} opacity={y===4?.5:.17} strokeWidth={y===4?3:1}/>)}
+ {[220,924].map(x=><g key={x} transform={'translate('+x+' '+(crest(x)-3)+')'}>
+ <path d="M-33 0H33L41 104H-41Z" stroke="#422d21" strokeWidth="2"/>
+ <path fill="#201f1e" d="M-12 81V41a12 12 0 0 1 24 0V81Z"/>
+ <path stroke="#d5ac78" strokeWidth="3" d="M-35 1H35M-35 7H35"/>
+ <path fill="#f2c681" opacity=".16" d="M-33 0h11l-6 100h-13Z"/>
+ </g>)}
+ {Array.from({length:60},(_,i)=><rect key={i} x={i*20} y={crest(i*20+6)-7} width="12" height="11"/>)}
  <Hall x={220} y={57}/><Hall x={924} y={64}/>
  </g>}
  {kind==='han'&&[270,430,855,1015].map(x=><g key={x}><path fill="#80604b" d={'M'+x+' 80l-12 105h52L'+(x+27)+' 80Z'}/><Hall x={x+13} y={66} size={.72}/></g>)}
@@ -61,10 +90,30 @@ export const Epoch=memo(function Epoch({kind,mood}:{kind:string,mood:string}){
 
 export const Travelers=memo(function Travelers({kind,mood}:{kind:string,mood:string}){
  return <svg className="epoch" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
- {['ming','song'].includes(kind)&&<g className="ship" transform="translate(810 179)" fill="#5d3725">
+ {['ming','song','sui'].includes(kind)&&<g className="ship" transform="translate(810 179)" fill="#5d3725">
  <path d="M-94 -10Q0 2 104 -15L78 11H-65Z"/>
  {[-42,14,56].map(x=><g key={x} transform={'translate('+x+' 0)'}><path d="M0 -4V-93" stroke="#54372d" strokeWidth="3"/><path fill="#eac692" d="M2 -88Q40 -61 32 -21L2 -16Z"/></g>)}</g>}
  {!['rain','smoke','embers','dusk'].includes(mood)&&(['han','tang','yuan'].includes(kind))&&<g className="caravan">{Array.from({length:mood==='market'?12:5},(_,i)=><g key={i} transform={'translate('+(305+i*32+(i%3)*6)+' '+(195+i%3*4)+')'} fill="#533421">
  <circle cy="-13" r="3"/><path d="M-6 0L-3 -10H3L6 0ZM-2 -15L0 -19L6 -15Z"/><path d="M-2 0l-2 5M2 0l2 5" stroke="#533421" strokeWidth="2"/></g>)}</g>}
+ </svg>
+})
+
+export const Fleet=memo(function Fleet(){
+ return <svg aria-hidden="true" className="voyage" viewBox="0 0 440 150">
+  {[[65,99,.48],[359,105,.6],[204,128,1]].map(([x,y,s])=>
+   <g key={x} transform={'translate('+x+' '+y+') scale('+s+')'}>
+    <g className="ship">
+     <path d="M-97 -19Q-24 -5 98 -21L77 1Q0 10 -75 1Z" fill="#603826"/>
+     <path d="M-90 -13Q0 1 92 -16" stroke="#edb962" strokeWidth="4" fill="none"/>
+     <path d="M-78 -17v-15h35v18" fill="#893c27"/><path d="M-85 -32h50l-9 -7h-33Z" fill="#443431"/>
+     {[-54,-4,46].map((v,i)=><g key={v} transform={'translate('+v+' -17) scale(1 '+(i===1?1:.7)+')'}>
+      <path d="M0 0V-105" stroke="#543429" strokeWidth="3"/>
+      <path d="M0 -104l-28 4 28 6" fill="#aa361c"/>
+      <path d="M-8 -90L24 -97Q46 -57 30 -13L-8 -6Z" fill="#f5d598" stroke="#87502d" strokeWidth="2"/>
+      {[0,1,2,3,4].map(n=><path key={n} d={'M-8 '+(-78+n*16)+'l'+(40+5*Math.sin(n*.7))+' -7'} stroke="#ae7044" strokeWidth="2"/>)}
+     </g>)}
+     <path d="M-120 6h190m-92 5h131M-73 13h28" stroke="#fff2c9" strokeWidth="2"/>
+    </g>
+   </g>)}
  </svg>
 })

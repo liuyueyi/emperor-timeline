@@ -1,0 +1,31 @@
+.family{font-size:14px;color:#68472f}
+.family-tabs{display:flex;margin:16px 0;background:#f2e3c8;border-radius:6px;padding:4px}
+.family-tabs button{flex:1;border-radius:4px;padding:7px 0}
+.family-tabs button[aria-pressed=true]{background:#864126;color:#fff3d5}
+.family-tree{background:radial-gradient(ellipse,#edd8ac75,transparent 70%),linear-gradient(#ba915b,#ba915b) center/1px calc(100% - 64px) no-repeat;padding:4px 0}
+.family-tree small,.succession small{display:block;font-size:12px}
+.family-tree .pixel-portrait,.succession .pixel-portrait{width:40px;height:44px;image-rendering:pixelated}
+.relatives{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;position:relative}
+.relatives+.relatives,.family-center+.relatives,.relatives+.family-center{margin-top:22px}
+.relatives button,.family-center,.succession button{display:flex;align-items:center;justify-content:center;gap:6px;line-height:1.5}
+.relatives button{border:1px solid #c9a573;background:#fff6e2;padding:7px 12px;border-radius:6px;min-width:96px}
+.relatives button:hover{background:#f8e5b8}
+.relatives button b{font-size:16px}
+.family-center{margin:auto;background:linear-gradient(115deg,#67321e,#9a522e);color:#ffeebe;border:3px double #f4d492;max-width:248px;border-radius:9px;padding:10px;gap:12px}
+.family-center .pixel-portrait{width:60px;height:66px}
+.family-center b{font-size:20px;letter-spacing:.1em}
+.family-center button{font-size:13px;border-bottom:1px solid #f9dcad}
+.family-route{border-block:1px solid #dec399;padding:12px 0;margin:17px 0 10px}
+.family-route select{margin-left:12px;border:1px solid #c49a66;padding:5px 10px;background:#fff5de;color:#713e24;border-radius:4px}
+.family-route button{margin:6px 4px 0 0;color:#853e22;font-weight:bold}
+.family-route button small{color:#866749;font-weight:400}
+.family a{color:#884523;font-size:13px}
+.succession>div{display:flex;justify-content:space-between;border-bottom:1px solid #e7d2ae;padding:7px;gap:4px}
+.succession button{text-align:left}
+.succession button+button{font-size:13px;color:#894727}
+.succession>div[data-current=true]{background:#f6e5bc}
+@media(max-width:420px){.relatives button{padding:6px;min-width:78px;gap:3px}.relatives .pixel-portrait{width:30px;height:33px}.relatives button b{font-size:14px}}
+.contacts button{padding:4px 7px;background:#f3e4c9;border-radius:4px;margin:0 4px 5px 0;font-size:13px}
+.contacts button[aria-pressed=true]{background:#814427;color:#fff4dc}
+.family-route label{display:flex;align-items:center;white-space:nowrap}
+.family-route select{flex:1;width:auto}

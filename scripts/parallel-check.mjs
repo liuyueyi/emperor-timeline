@@ -1,0 +1,51 @@
+import {preview} from 'vite'
+import {createRequire} from 'node:module'
+import assert from 'node:assert/strict'
+const {chromium}=createRequire(import.meta.url)('playwright')
+const server=await preview({preview:{host:'127.0.0.1',port:4188}})
+let browser
+try{
+ browser=await chromium.launch({channel:process.env.BROWSER_CHANNEL||'msedge',headless:true})
+ const page=await browser.newPage({viewport:{width:1440,height:960}})
+ const errors=[]
+ page.on('pageerror',e=>errors.push(e.message))
+ page.setDefaultTimeout(6000)
+ await page.goto(server.resolvedUrls.local[0])
+ const jump=async y=>{
+  const input=page.getByLabel('跳转年份')
+  await input.fill(String(y));await input.press('Enter')
+ }
+ await page.locator('.parallel-toggle').click()
+ await jump(245)
+ const panel=page.locator('.parallel')
+ await panel.getByText('蜀汉',{exact:true}).click()
+ await page.locator('.walker[data-person="刘禅"]').waitFor()
+ assert.equal(await page.locator('.departing').count(),0)
+ await panel.getByText('东吴',{exact:true}).click()
+ await page.locator('.walker[data-person="孙权"]').waitFor()
+ assert.equal(await page.locator('.departing').count(),0)
+ await page.waitForTimeout(950)
+ await panel.screenshot({path:'docs/parallel.png'})
+ await page.getByLabel('并览跨度').selectOption('3')
+ await page.getByLabel('下一年',{exact:true}).first().click()
+ await panel.getByText('246 年',{exact:true}).waitFor()
+ await jump(756)
+ await panel.locator('.dyn-label').getByText('李隆基').click()
+ await panel.locator('.dyn-label').getByText('李亨').click()
+ await page.locator('.departing').waitFor({state:'attached'})
+ await page.waitForTimeout(320)
+ await page.locator('.scene').screenshot({path:'docs/transfer.png'})
+ await page.locator('.departing').waitFor({state:'detached'})
+ await page.setViewportSize({width:390,height:844})
+ await jump(1043)
+ await panel.getByText('西夏',{exact:true}).click()
+ await page.locator('.walker[data-person="李元昊"]').waitFor()
+ await panel.screenshot({path:'docs/parallel-phone.png'})
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=390))
+ const menu=page.getByLabel('查找并览任期')
+ const song=await menu.locator('option').filter({hasText:'赵祯'}).getAttribute('value')
+ await menu.selectOption(song)
+ await page.locator('.walker[data-person="赵祯"]').waitFor()
+ assert.deepEqual(errors,[])
+ console.log('parallel passed')
+}finally{await browser?.close();await server.close()}

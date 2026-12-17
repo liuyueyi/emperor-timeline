@@ -19,7 +19,7 @@ export function supplementTang(existing:Emperor[],local:Supplement):Emperor[]{
 // 根据李旦“第一次即位”、两次复位记录拆分。年内短期在位排在继任者之前。
 export function tangReigns(emperors:Emperor[]){
  return emperors.flatMap(e=>{
-  const spans=e.name==='李显'?[[683,684],[705,710]]:e.name==='李旦'?[[684,690],[710,712]]:[[e.year!,e.endYear!]]
+  const spans=e.name==='李显'?[[683,684],[705,710]]:e.name==='李旦'?[[684,690],[710,712]]:e.scope==='ming'&&e.name==='朱祁镇'?[[1435,1449],[1457,1464]]:[[e.year!,e.endYear!]]
   return spans.map(([year,endYear],i)=>({...e,year,endYear,restored:i>0,rawDate:year===endYear?String(year):year+'—'+endYear}))
  }).sort((a,b)=>a.year-b.year||a.endYear-b.endYear)
 }

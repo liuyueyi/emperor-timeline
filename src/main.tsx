@@ -1,3 +1,4 @@
+import {Parallel} from './Parallel.tsx'
 import {Discover} from './Discover.tsx'
 import {LifePath} from './LifePath.tsx'
 import {Shelf,useShelf} from './Shelf.tsx'
@@ -10,12 +11,18 @@ import {PolityIndex} from './PolityIndex.tsx'
 import {membersOf} from './politySearch.ts'
 import {DynastyRail} from './DynastyRail.tsx'
 import {scales} from './rail.ts'
-import {calendar,tickOf,dateText,allReigns,rulerTitle,choosePolity} from './centuries.ts'
+import {calendar,tickOf,dateText,dynastyProgress,allReigns,rulerTitle,choosePolity} from './centuries.ts'
 import {Explore} from './Explore.tsx'
 import './explore.css'
 import {Eras,type Era} from './Eras.tsx'
 import {PixelPortrait} from './PixelPortrait.tsx'
+import {films} from './films.ts'
+import {Cinema} from './Cinema.tsx'
+import './cinema.css'
 import {memo,useCallback} from 'react'
+import {Commentary,useGuide} from './Narrator.tsx'
+import {Sound} from './Sound.tsx'
+import {landscape,weather} from './Epoch.tsx'
 import {ScrollScene} from './ScrollScene.tsx'
 import {indexEvents} from './eventIndex.ts'
 import {advance,startStride,eventMood,gaitFor} from './motion.ts'
@@ -54,7 +61,24 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const {byYear:allYears,links}=useMemo(()=>indexEvents(d.events,d.biographies),[d])
  const byYear=useMemo(()=>world?allYears:indexEvents(visibleEvents,[]).byYear,[world,allYears,visibleEvents])
  
+ const [pathSteps,measure]=useState(0)
+ const dock=useRef<HTMLDivElement>(null)
+ useEffect(()=>{
+  const bar=dock.current!
+  const resize=()=>bar.parentElement?.style.setProperty('--dock-height',bar.offsetHeight+'px')
+  const watch=new ResizeObserver(resize)
+  watch.observe(bar);resize()
+  return ()=>watch.disconnect()
+ },[])
+ const [parallel,compareRuns]=useState(false)
  const [pixelMode,setPixelMode]=useState(true)
+ const [film,chooseFilm]=useState(films[0])
+ const finish=tickOf(film.chapters.at(-1)![0])
+ const [cinema,view]=useState(false),[story,narrate]=useState(false)
+ function leave(){
+  if(document.fullscreenElement)void document.exitFullscreen().catch(()=>{})
+  play(false);view(false);narrate(false)
+ }
  const [playing,play]=useState(false),[rate,speed]=useState(1)
  const [level,zoom]=useState(1),[tab,select]=useState(initialTab),[item,show]=useState<Entity|undefined>(initialRecord),[query,search]=useState('')
  const shelf=useShelf(item)
@@ -77,7 +101,8 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  },[world,d,preferred,concurrent,present])
  const barRuns=useMemo(()=>runs.filter(r=>r.polityId===activeDyn?.id),[runs,activeDyn])
  const current=useMemo(()=>atYear(barRuns,year),[barRuns,year])
- const ruler=current.every(r=>r.scope==="tang")?onStage(current,time,focus):current.find(r=>r.id===focus)??current.at(-1)
+ const accession=story&&((year===712&&film.title==='大唐盛衰')||(year===626&&film.title==='贞观风云'))
+ const ruler=accession?current.at(-1):current.every(r=>r.scope==="tang")?onStage(current,time,focus):current.find(r=>r.id===focus)??current.at(-1)
  const [replay,review]=useState<Emperor>()
  const actor=replay??ruler
  const gait=gaitFor(ruler?.name??'',ruler?.birthYear?tickOf(year)-tickOf(ruler.birthYear):undefined)
@@ -98,16 +123,19 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const listScroll=useRef(0)
  const drawer=useRef<HTMLElement>(null)
  const modal=!!(tab||item)
+ const yearly=useMemo(()=>(byYear.get(year)??[]).filter(e=>e.scope===ruler?.scope),[byYear,year,ruler?.scope])
+ const guide=useGuide({ruler,events:yearly,year,film:story?film:undefined,playing:playing&&!modal})
+ const slots=!story&&current.every(r=>r.scope==='tang')?Math.max(1,current.length):1
  const seek=useCallback((v:number,id='',wide=world)=>{
   const value=clamp(v,wide?-220:618,wide?1912:907)
-  review(undefined);play(false);expand(wide);pick(id)
+  narrate(false);review(undefined);play(false);expand(wide);pick(id)
   const target=all.find(r=>r.id===id)?.polityId??d.polities.find(p=>p.id===id)?.id
   prefer(prev=>!wide?'':target??(atYear(d.polities,calendar(value)).some(p=>p.id===prev)?prev:''))
   setClock({time:value,cycles:(value-755)*.82,weight:dragging.current?1:0})
   edit(String(calendar(value)))
  },[world,all,d])
  const go=useCallback((year:number,id='')=>seek(tickOf(year),id,world||year<618||year>907||d.polities.some(p=>p.id===id&&p.scope!=='tang')||all.some(r=>r.id===id&&r.scope!=='tang')),[seek,world,d,all])
- function switchMode(){seek(world&&(time<618||time>907)?755:time,'',!world)}
+ function switchMode(){compareRuns(false);seek(world&&(time<618||time>907)?755:time,'',!world)}
  function open(i:number,row?:Entity){
   if(i!==tab||!row){filterKind('');listScroll.current=0}
   if(i===tab&&row&&!item)listScroll.current=drawer.current?.scrollTop??0
@@ -127,17 +155,26 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   if(!playing)return
   let frame=0,prev=performance.now(),cursor=time
   function tick(t:number){
-   const next=advance(cursor,t-prev,rate,end)
+   const keyYear=story&&film.chapters.some(([y])=>y===calendar(cursor))
+   const tempo=keyYear ? .25*rate : rate
+   const limit=story?finish:end
+   if(cursor>=limit&&!guide.busy.current){play(false);return}
+   const dt=Math.min(guide.enabled||story?150:Infinity,t-prev)
+   const boundary=Math.floor(cursor)+(Math.floor((cursor-Math.floor(cursor))*slots)+1)/slots
+   const next=guide.busy.current
+    ? Math.min(limit,cursor+(boundary-cursor)*(1-Math.exp(-dt/8500)))
+    : advance(cursor,dt,tempo,limit)
    prev=t
    const distance=next-cursor
    cursor=next
-   setClock(c=>({time:next,weight:startStride(c.weight,distance/rate),cycles:c.cycles+distance*.82*pace.current/Math.sqrt(rate)}))
-   if(cursor>=end)return
+   const stride=guide.busy.current?dt*.00068:distance/Math.sqrt(rate)
+   setClock(c=>({time:next,weight:startStride(c.weight,dt/1000),cycles:c.cycles+stride*.82*pace.current}))
+   if(!guide.enabled&&cursor>=limit){play(false);return}
    frame=requestAnimationFrame(tick)
   }
   frame=requestAnimationFrame(tick)
   return ()=>cancelAnimationFrame(frame)
- },[playing,rate,end])
+ },[playing,rate,end,story,film,finish,guide.enabled,slots])
  useEffect(()=>{
   if(playing||moving||!weight)return
   const begin=performance.now()
@@ -150,7 +187,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   frame=requestAnimationFrame(settle)
   return ()=>cancelAnimationFrame(frame)
  },[playing,moving,weight>0])
- useEffect(()=>{if(time>=end)play(false)},[time,end])
+ useEffect(()=>{if(time>=end&&!guide.enabled)play(false)},[time,end,guide.enabled])
  useEffect(()=>{
   const media=matchMedia('(prefers-reduced-motion: reduce)')
   const update=()=>reduce(media.matches)
@@ -160,6 +197,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  useEffect(()=>{
   const hide=()=>{if(document.hidden)play(false)}
   const key=(e:KeyboardEvent)=>{
+   if(e.key==='Escape'&&cinema&&!modal){leave();return}
    if(e.key==='Escape')open(0)
    if(modal||e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement||e.defaultPrevented)return
    if(e.code==='Space'&&!(e.target instanceof HTMLButtonElement)){e.preventDefault();togglePlay()}
@@ -168,7 +206,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   document.addEventListener('visibilitychange',hide)
   window.addEventListener('keydown',key)
   return ()=>{document.removeEventListener('visibilitychange',hide);window.removeEventListener('keydown',key)}
- },[year,modal,world,playing,focus,time>=end])
+ },[year,modal,world,playing,focus,time>=end,cinema,story])
 
 
  function readRecord(row:Entity){
@@ -210,36 +248,55 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const selectTick=useCallback((t:number,id?:string)=>{
   seek(t,id,world||t<618||t>907||!!id&&id!=="dynasty:tang"&&!all.some(r=>r.id===id&&r.scope==="tang"))
  },[world,seek,all])
+ function chapter(y:number,run=false,next=film){
+  chooseFilm(next)
+  seek(tickOf(y),next.title==='秦朝兴亡'?'dynasty:qin':'',next.wide)
+  view(true);narrate(true);play(run&&y<next.chapters.at(-1)![0])
+ }
  function togglePlay(){
+  if(!playing&&!story)guide.autoStart()
+  if(story){if(playing){play(false);return}if(time>=finish&&!guide.line)chapter(film.chapters[0][0],true);else play(!playing);return}
   review(undefined)
   if(!playing){
-   if(time>=end)setClock({time:start,cycles:0,weight:0})
+   if(time>=end&&!guide.line)setClock({time:start,cycles:0,weight:0})
    else if(focus&&ruler&&current.length>1&&current.every(r=>r.scope==="tang"))setClock(c=>({...c,time:year+current.indexOf(ruler)/current.length+.00001}))
    if(!world||current.every(r=>r.scope==="tang"))pick('')
   }
   play(!playing)
  }
- return <main>
+ const progress=dynastyProgress(time,activeDyn)
+ // Footfalls include both the motion of the road and travel across it.
+ const walkCycle=cycles+progress*pathSteps
+ const atmosphere=eventMood(yearly.map(e=>e.title??''))
+ return <main className={cinema?'cinema':''}>
+ {cinema&&<Cinema atlas={()=>open(3)} {...{film,story,playing,rate,speed,chapter,leave,togglePlay,year}} date={dateText(year)} name={actor?.name??dynName} event={scenes.find(s=>s.row.scope===ruler?.scope)?.row.title}/>}
  <header><button className="logo" onClick={()=>{seek(755,'',false);zoom(1)}}>帝王纪<b>纪</b></button>
  <div className="subtitle"><b>中国历代皇帝时间轴</b><small>{world?'秦至清 · 历代长卷':'唐朝 · 人物长卷'}</small></div>
  <nav>{tabs.slice(0,5).map((t,i)=>{const Icon=icons[i];return <button key={t} className={tab===i?'on':''} onClick={()=>open(i)}><Icon/>{t}</button>})}</nav>
  <form className="search" onSubmit={e=>{e.preventDefault();open(5);search(String(new FormData(e.currentTarget).get('q')??''))}}><input name="q" placeholder="搜索皇帝、朝代或事件…" aria-label="搜索"/><button aria-label="搜索档案"><Search/></button></form></header>
  <div className="chapter">
  <button className="mode" aria-pressed={world} onClick={switchMode}>{world?'返回唐朝专卷':'历代长卷 · 秦至清'}</button>
+ <button className="parallel-toggle" aria-pressed={world&&parallel} onClick={()=>{if(!world)seek(time,'',true);compareRuns(!(world&&parallel))}}>{world&&parallel?'收起并览':'政权并览'}</button>
+ <button className="cinema-entry" onClick={()=>view(true)}>纯享画卷</button>
+ <button onClick={()=>chapter(712,true,films[0])}>历史剧场</button>
  <button className="world-trigger" onClick={()=>open(11)}>此时天下 · {dateText(year)}年</button>
  <button onClick={()=>open(6)}>朝代谱系</button>
  <button onClick={()=>open(9)}>人物关系</button>
  <button onClick={()=>open(10)}>帝王对比</button>
  <button onClick={()=>open(12)}>专题与收藏</button>
+ <Sound guide={guide} startGuide={()=>{if(!playing){review(undefined);play(true)}}} kind={landscape(ruler?.scope??'')} mood={weather(ruler?.scope??'',year)||atmosphere} person={actor?.id}
+  step={Math.floor(walkCycle*2)} walking={!reduced&&!!actor&&weight>.25&&(playing||moving)} playing={playing} cinema={cinema} modal={modal}/>
  </div>
+ <Commentary guide={guide} playing={playing}/>
  {replay&&<div className="replay-note">生平回看 · {replay.name}　{dateText(year)} 年
  <button onClick={()=>review(undefined)}>返回当年在位者 ›</button></div>}
- <ScrollScene atmosphere={eventMood((byYear.get(year)??[]).filter(e=>e.scope===ruler?.scope).map(e=>e.title??''))} portrait={pixelMode||replay?actor:undefined} scope={ruler?.scope} world={world} dynasty={dynName} events={eventLabels} weight={weight} width={width} seek={seek} startDrag={startDrag} endDrag={endDrag} time={time} cycles={cycles} stage={stage} person={actor?.name}
+ <ScrollScene polity={activeDyn?.id??'gap'} progress={progress} measure={measure} walkCycle={walkCycle} dragging={moving} atmosphere={atmosphere} portrait={pixelMode||replay?actor:undefined} scope={ruler?.scope} world={world} dynasty={dynName} events={eventLabels} weight={weight} width={width} seek={seek} startDrag={startDrag} endDrag={endDrag} time={time} cycles={cycles} stage={stage} person={actor?.name}
   caption={replay?'生平 · '+replay.name:ruler?label(ruler)+' '+ruler.name:'暂无在位档案'} interval={replay?dateText(year)+' 年':ruler?ruler.rawDate+' 年':dateText(year)+' 年'}
-  inspect={()=>actor?open(1,actor):open(7)} reduced={reduced} scenes={showEvents?scenes:[]} read={readRecord}/>
+  inspect={()=>cinema?play(false):actor?open(1,actor):open(7)} reduced={reduced} scenes={!cinema&&showEvents?scenes:[]} read={readRecord}/>
  <DynastyRail time={time} scale={scales[level]} active={activeDyn?.id} rows={d.polities} runs={all} events={d.events}
   select={selectTick} pause={()=>play(false)} zoom={changeScale}/>
- {world&&concurrent.length>0&&<section className="concurrent" aria-label="同年政权">
+ {world&&parallel&&<Parallel year={year} rows={concurrent} runs={all} current={ruler} active={activeDyn?.id} go={(y,id)=>seek(tickOf(y),id,true)}/>}
+ {world&&!parallel&&concurrent.length>0&&<section className="concurrent" aria-label="同年政权">
  <button className="lookup" onClick={()=>open(6)}>按朝代查帝王 ›</button>
  <span>{year>=-207&&year<=-202?'楚汉争霸':year>=420&&year<589?'南北朝':concurrent.length>1?'同年政权':'当前朝代'}</span>
  <div ref={chipStrip}>{concurrent.filter(p=>p.scope!=="chuhan").map(p=>{
@@ -248,7 +305,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  })}</div>
  <button className="lookup" onClick={()=>open(6,activeDyn)}>{dynName}谱系 ›</button>
  </section>}
- {barRuns.length>0&&<Reigns runs={barRuns} current={ruler} go={go}/>}
+ {!(world&&parallel)&&barRuns.length>0&&<Reigns runs={barRuns} current={ruler} go={go}/>}
  {(!world||ruler?.scope==="tang")&&<Eras eras={d.eras} year={year} runs={runs} go={go}/>}
  <section className="profile">
   {ruler?<><button className="portrait" title="查看人物档案" onClick={()=>open(1,ruler)}><PixelPortrait row={ruler}/></button>
@@ -267,7 +324,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  <button className="evaluation" onClick={()=>open(1,ruler)}><h2>{ruler.raw.chronology?"年表说明":ruler.description?"历史评价":"人物简传"}</h2><i>“</i><p>{profile?'开元年间国势强盛，晚年由盛转衰。':ruler.description??String(ruler.raw.intro)}</p><small>—— 人物档案概述</small></button>
  </>:<div className="empty"><h2>公元{dateText(year)}年</h2>{dynName} · 本年暂无在位记录。<button onClick={()=>open(6,activeDyn)}>查看年表 →</button></div>}
  </section>
- <div className="tools">
+ <div ref={dock} className="tools" role="region" aria-label="时间轴播放控制">
  <button className="play" onClick={togglePlay}>{playing?<Pause/>:<Play/>}{playing?'暂停播放':'自动播放'}</button>
  <button title="切换播放速度" onClick={()=>speed(rate===4?.5:rate*2)}>{rate}×</button>
  <button onClick={()=>changeScale(-1)} disabled={level>=scales.length-1}><Plus/>放大</button>
@@ -279,7 +336,11 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  </div>
  {modal&&<div className="shade" onClick={()=>open(0)}><aside className="archive" ref={drawer} aria-label={tabs[tab]} role="dialog" aria-modal="true" onClick={e=>e.stopPropagation()}>
  <div className="heading">{item?<button onClick={()=>show(tab===6&&person?d.polities.find(p=>p.id===person.polityId):undefined)}>‹　{tabs[tab]}</button>:<strong>{tabs[tab]}</strong>}<button aria-label="关闭" onClick={()=>open(0)}><X/></button></div>
- {!item&&[3,9,10].includes(tab)?<Explore tab={tab} year={mapDate??year} current={ruler} data={d} read={readRecord} go={(y,id)=>{go(y,id);open(0)}}/>:item?<article key={item.id}><RecordHeader row={item}/>
+ {!item&&[3,9,10].includes(tab)?<Explore tab={tab} year={mapDate??year} current={ruler} data={d} read={readRecord} go={(y,id)=>{
+  if(cinema&&story&&!id&&y>=film.chapters[0][0]&&tickOf(y)<=finish)chapter(y)
+  else go(y,id)
+  open(0)
+ }}/> :item?<article key={item.id}><RecordHeader row={item}/>
  <button className="read save-record" aria-pressed={shelf.saved.includes(item.id)} onClick={()=>shelf.toggle(item.id)}>{shelf.saved.includes(item.id)?'★ 已收藏':'☆ 收藏'}</button>
  {item.year&&item.year>=-221&&item.year<=1912&&<button className="read" onClick={()=>{go(item.year!,"personId" in item?String(item.personId):item.id);open(0)}}>定位到 {dateText(item.year)} 年 <ChevronRight size={16}/></button>}
 

@@ -1,0 +1,20 @@
+.chapter .cinema-entry{border:1px solid #ac794a;border-radius:4px}
+body:has(main.cinema){overflow:hidden}
+main.cinema{position:fixed;inset:0;max-width:none;z-index:50;padding:0;background:radial-gradient(ellipse,#563e2c,#201914 75%);color:#f8e1b5;overflow:hidden}
+main.cinema>:not(.scene,.screen-ui,.shade),main.cinema .year-ruler{display:none}
+main.cinema .scene{position:absolute;inset:47% 3% auto;margin:0;height:min(50dvh,41vw);transform:translateY(-50%);color:#4b2716}
+.film-title,.film-caption,.film-tools{position:absolute;left:50%;transform:translateX(-50%);text-align:center}
+.film-title{top:7%;width:100%;letter-spacing:.18em;color:#d5ae75}
+.film-title strong{display:block;font-size:clamp(21px,3.3vh,38px);color:#fff1d1;margin-top:.45em;font-weight:500}
+.film-caption{top:80%;width:92%;font-size:clamp(16px,2.15vh,23px);letter-spacing:.1em;text-wrap:balance}
+.film-tools{bottom:4%;display:flex;white-space:nowrap;border-block:1px solid #cda67166;transition:opacity .45s;align-items:center}
+.film-tools button,.film-tools select{padding:10px 15px;color:#f6d598;background:transparent;border:none;font:inherit;cursor:pointer}
+.film-tools option{background:#302317}
+.film-tools button:hover{color:white;background:#fff1}
+.film-tools[data-idle=true]:not(:has(:focus-visible)){opacity:0}
+@media(max-width:700px){main.cinema .scene{height:min(43dvh,85vw);inset-inline:4%}.film-tools button,.film-tools select{font-size:13px;padding:10px 5px}.film-title{top:11%}.film-caption{top:75%}}
+@media(max-height:540px){.film-title{top:2%}.film-title small{display:none}.film-caption{top:77%;font-size:13px}.film-tools{bottom:1%}.film-tools button,.film-tools select{padding:5px;font-size:13px}}
+main.cinema>.shade{color:#53371e;z-index:90}
+.film-title select{font:inherit;color:#f7d48b;background:#34231a;border:1px solid #dfba7659;border-radius:4px;padding:.22em .45em;letter-spacing:.08em}
+@media(max-height:540px){.film-title small{display:inline;font-size:12px}.film-title strong{display:inline;margin-left:10px;font-size:16px}}
+@media(max-width:389px){.film-tools{font-size:12px}.film-tools button,.film-tools select{font-size:12px;padding-inline:3px}.film-tools select{max-width:32vw}}

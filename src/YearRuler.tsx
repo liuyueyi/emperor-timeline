@@ -48,21 +48,21 @@ export function YearRuler({world,events,time,position,width,reduced,seek,startDr
 export function useScrollGesture({time,width,seek,startDrag,endDrag}:Pick<Props,'time'|'width'|'seek'|'startDrag'|'endDrag'>,ticks=false){
  const drag=useRef<{id:number,x:number,y:number,origin:number,target:number,moved:boolean}|null>(null)
  const spacing=64+20*(289-width)/249
- function release(e:PointerEvent<HTMLDivElement>){
+ function release(e:PointerEvent<HTMLElement>){
   const d=drag.current
   if(!d||e.pointerId!==d.id)return
   drag.current=null
   if(ticks||d.moved)endDrag()
  }
  return {spacing,gesture:{
-  onPointerDown(e:PointerEvent<HTMLDivElement>){
+  onPointerDown(e:PointerEvent<HTMLElement>){
    if(e.button!==0||!e.isPrimary||drag.current)return
    const tick=(e.target as HTMLElement).closest<HTMLElement>('[data-year]')
    drag.current={id:e.pointerId,x:e.clientX,y:e.clientY,origin:time,target:Number(tick?.dataset.year??Math.floor(time)),moved:false}
    e.currentTarget.setPointerCapture(e.pointerId)
    if(ticks)startDrag()
   },
-  onPointerMove(e:PointerEvent<HTMLDivElement>){
+  onPointerMove(e:PointerEvent<HTMLElement>){
    const d=drag.current
    if(!d||e.pointerId!==d.id)return
    const dx=d.x-e.clientX
@@ -73,7 +73,7 @@ export function useScrollGesture({time,width,seek,startDrag,endDrag}:Pick<Props,
    }
    seek(d.origin+dx/spacing)
   },
-  onPointerUp(e:PointerEvent<HTMLDivElement>){
+  onPointerUp(e:PointerEvent<HTMLElement>){
    const d=drag.current
    if(ticks&&d&&d.id===e.pointerId&&!d.moved)seek(d.target)
    release(e)

@@ -65,3 +65,14 @@ aside details small{overflow-wrap:anywhere}
 .world-person .world-event{padding:5px 9px;background:#f1dfbf;border-radius:4px}
 .replay-note{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;background:#f9e5c2;color:#68351c;padding:7px;font-size:14px}
 .replay-note button{font-weight:bold;text-decoration:underline}
+.atlas-years{width:100%;accent-color:#974421;cursor:pointer}
+.atlas-actions,.atlas-links{display:flex;gap:6px;align-items:center;margin:9px 0}
+.atlas-actions select,.atlas-actions button,.atlas-links button{color:#783918;background:#f4e5cc;border:1px solid #d6ba90;border-radius:4px;padding:5px 8px;font-size:14px}
+.atlas-actions select{min-width:0;flex:1;height:34px}
+.atlas-actions button{min-width:34px}
+.atlas-actions button:disabled{opacity:.45}
+.atlas-links{flex-wrap:wrap}
+.atlas-links .atlas-event{background:#e1eadc;color:#334b40;border-color:#acbaa4}
+.geo{aspect-ratio:1.55;overflow:hidden}
+.geo:not([data-zoom="1"]){touch-action:none;cursor:grab}
+.geo:not([data-zoom="1"]):active{cursor:grabbing}

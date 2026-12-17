@@ -1,10 +1,10 @@
-import {Epoch,Travelers,landscape,weather} from './Epoch.tsx'
+import {Epoch,Fleet,Travelers,landscape,weather} from './Epoch.tsx'
 import {Procession} from './PixelWalker.tsx'
 import type {ReactNode} from 'react'
 import {calendar} from './centuries.ts'
 import {dateText} from './centuries.ts'
 import {YearRuler,useScrollGesture} from './YearRuler.tsx'
-import {memo,useId,useState} from 'react'
+import {memo,useId,useState,useRef,useLayoutEffect} from 'react'
 import {painted} from './xuanzongFrames.ts'
 import {PaintedWalker} from './Xuanzong.tsx'
 import type {Entity,Place} from './history.ts'
@@ -13,34 +13,104 @@ import {Walker} from './Walker.tsx'
 import {ArrowRight,MapPin} from 'lucide-react'
 import './scene.css'
 
-type Props={atmosphere:string,portrait?:import('./history.ts').Emperor,scope?:string,world:boolean,dynasty:string,events:Map<number,string>,width:number,seek:(year:number)=>void,startDrag:()=>void,endDrag:()=>void,time:number,cycles:number,stage:string,person?:string,caption:string,interval:string,
+type Props={measure:(steps:number)=>void,walkCycle:number,polity:string,progress:number,dragging:boolean,atmosphere:string,portrait?:import('./history.ts').Emperor,scope?:string,world:boolean,dynasty:string,events:Map<number,string>,width:number,seek:(year:number)=>void,startDrag:()=>void,endDrag:()=>void,time:number,cycles:number,stage:string,person?:string,caption:string,interval:string,
   scenes:{row:Entity,place?:Place}[],inspect:()=>void,read:(row:Entity)=>void,reduced:boolean,weight:number}
 
-export function ScrollScene({atmosphere,portrait,scope,world,dynasty,events,width,seek,startDrag,endDrag,time,cycles,stage,person,caption,interval,scenes,inspect,read,reduced,weight}:Props){
- const paperId=useId()
+// The nameplate and feet share the year pointer, including narrow screens.
+const anchor=(p:number)=>'calc(var(--first-step) + (100% - var(--first-step) - var(--last-step)) * '+p+')'
+
+export function ScrollScene(props:Props){
+ const {time,world,events,width,reduced,seek,startDrag,endDrag,stage,scope,progress,polity}=props
+ const position=anchor(progress)
+ // Capture on the persistent section so changing the keyed artwork never
+ // interrupts a pointer drag across the end of a dynasty.
  const {gesture}=useScrollGesture({time,width,seek,startDrag,endDrag})
+ const runway=useRef<HTMLDivElement>(null)
+ useLayoutEffect(()=>{
+  const observer=new ResizeObserver(([{contentRect:r}])=>{
+   if(r.height)props.measure(r.width/(r.height*.23652174))
+  })
+  observer.observe(runway.current!)
+  return ()=>observer.disconnect()
+ },[props.measure])
+ const last=useRef(props)
+ const [transition,keep]=useState<{previous:Props,kind:'pass'|'jump'|'drag',reverse:boolean}>()
+ const previous=transition?.previous
+ useLayoutEffect(()=>{
+  const before=last.current
+  last.current=props
+  if(reduced){if(previous)keep(undefined);return}
+  if(before.polity!==polity){
+   const kind=props.dragging?'drag':Math.abs(before.time-time)<6&&Math.abs(before.progress-progress)>.55?'pass':'jump'
+   keep({previous:before,kind,reverse:before.time>time})
+  }
+ })
+ useLayoutEffect(()=>{
+  if(!transition)return
+  const timer=setTimeout(()=>keep(undefined),{pass:1250,drag:320,jump:550}[transition.kind])
+  return ()=>clearTimeout(timer)
+ },[transition])
+ const kind=landscape(scope??''),mood=weather(scope??'',calendar(time))||props.atmosphere
+ const first=props.scenes[0]?.row
+ const tone=first&&(moments[first.sourceId!]??'gold')
+ return <section className="scene" data-kind={kind} data-stage={stage} data-world={world} data-mood={mood} data-tone={tone}
+  data-progress={progress.toFixed(4)} data-turn={transition?.kind} data-reverse={transition?.reverse||undefined}
+  {...gesture} onPointerDown={e=>{if((e.target as Element).closest('.scroll-paper'))gesture.onPointerDown(e)}}>
+  <div className="runway" ref={runway} aria-hidden="true"/>
+ <svg className="paper-shadow" aria-hidden="true" viewBox="0 0 1 1" preserveAspectRatio="none"><path d="M0 1 C.16 .922 .33 .922 .5 .922 S.84 .922 1 1" fill="none" stroke="#53240f" strokeWidth="9" vectorEffect="non-scaling-stroke"/></svg>
+  <Plate key={polity} {...props}/>
+  {previous&&<Farewell key={'old-'+previous.polity} old={previous}/>}
+ <Spindle phase={reduced?0:time}/><Spindle phase={reduced?0:time} right/>
+ <YearRuler world={world} events={events} time={time} position={position} width={width} reduced={reduced} seek={seek} startDrag={startDrag} endDrag={endDrag}/>
+ </section>
+}
+
+function Farewell({old}:{old:Props}){
+ const [elapsed,advance]=useState(0)
+ useLayoutEffect(()=>{
+  const start=performance.now()
+  let id=0
+  function animate(now:number){
+   advance(Math.max(0,(now-start)/1000))
+   if(now-start<1100)id=requestAnimationFrame(animate)
+  }
+  id=requestAnimationFrame(animate)
+  return ()=>cancelAnimationFrame(id)
+ },[])
+ return <Plate {...old} retired walkCycle={old.walkCycle+elapsed*.83} cycles={old.cycles+elapsed*.83} weight={Math.min(1,old.weight+elapsed*5)}/>
+}
+
+function Plate({progress,walkCycle,retired=false,atmosphere,portrait,scope,world,dynasty,time,cycles,stage,person,caption,interval,scenes,inspect,read,reduced,weight}:Props&{retired?:boolean}){
+ const paperId=useId()
  const kind=landscape(scope??''),mood=weather(scope??'',calendar(time))||atmosphere
- const backdrop=time<713?'early':time<836?'panorama':'late'
+ const backdrop=kind&&kind!=='tang'?'ranges/'+kind:time<713?'early':time<836?'panorama':'late'
  const [visible,reveal]=useState(backdrop)
- const [loaded,keep]=useState([backdrop])
+ const layers=visible===backdrop?[visible]:[visible,backdrop]
  const travel=reduced?0:(time-755)*.82*23.652174
  const moment=scenes[0]?.row
  const tone=moment&&(moments[moment.sourceId!]??"gold")
- const position='36%'
- const stride=reduced?0:cycles
+ const position=anchor(progress)
+ const stride=reduced?0:walkCycle
  const air=reduced?0:(time-618)
- return <section className="scene" data-kind={kind} data-mood={mood} data-stage={stage} data-tone={tone} data-world={world}>
- <svg className="paper-shadow" aria-hidden="true" viewBox="0 0 1 1" preserveAspectRatio="none"><path d="M0 1 C.16 .922 .33 .922 .5 .922 S.84 .922 1 1" fill="none" stroke="#53240f" strokeWidth="9" vectorEffect="non-scaling-stroke"/></svg>
- <div className="scroll-paper" {...gesture} style={{clipPath:'url(#'+paperId+')'}}>
+ return <div className={retired?'scene-layer outgoing':'scene-layer incoming'} inert={retired} aria-hidden={retired||undefined} data-kind={kind} data-mood={mood} data-tone={tone}>
+
+ <div className="scroll-paper" style={{clipPath:'url(#'+paperId+')'}}>
  <div className="art">
  <Ribbon layer="mountain" distance={travel*.15}>
- {['early','panorama','late'].map(bg=>(loaded.includes(bg)||bg===backdrop)&&
+ {layers.map(bg=>
  <img key={bg} className="mountains" src={import.meta.env.BASE_URL+bg+'.png'} alt="" draggable={false} decoding="async"
- onLoad={()=>{if(bg===backdrop){keep(list=>list.includes(bg)?list:[...list,bg]);reveal(bg)}}} style={{opacity:bg===visible?1:0}}/> )}
+ onLoad={e=>{
+  if(bg===visible)return
+  const image=e.currentTarget
+  if(reduced){reveal(bg);return}
+  const fade=image.animate([{opacity:0},{opacity:1}],{duration:580,easing:'ease-out',fill:'forwards'})
+  fade.onfinish=()=>{if(image.isConnected)reveal(bg)}
+ }} style={{opacity:bg===visible?1:0}}/> )}
  </Ribbon>
  <Ribbon layer="sky" distance={travel*.05}><div className="high-cloud"/></Ribbon>
  <Ribbon layer="architecture" distance={travel*.35}><Epoch key={kind} kind={kind} mood={mood}/></Ribbon>
  <Ribbon layer="travelers" distance={travel*.6}><Travelers kind={kind} mood={mood}/></Ribbon>
+ {kind==='ming'&&calendar(time)===1405&&<Fleet/>}
  <div className="wash"/>
  {mood==='dusk'&&<div className="memorial" aria-hidden="true">玄宗辞世</div>}
  {(mood==='rain'||kind==='qing')&&<Weather mood={mood} reduced={reduced}/>}
@@ -62,19 +132,19 @@ export function ScrollScene({atmosphere,portrait,scope,world,dynasty,events,widt
    transform:'rotate('+(angle*1.2+i)+'rad) scaleY('+Math.cos(angle*2+i)+')'}}/>
  })}
  </div>
- <div className="promenade" style={{backgroundPositionX:`${-stride*23.652174}cqh`}}/>
+ <div className="promenade" style={{backgroundPositionX:`${reduced?0:-cycles*23.652174}cqh`}}/>
  <Ribbon layer="close" distance={travel*1.3}><img className="pine" src={import.meta.env.BASE_URL+"foreground.png"} alt="" draggable={false}/></Ribbon>
  </div>
 
  <div className="plaque"><b>{world?dynasty:"唐朝"}</b>{world?"历代":<>618<br/>907</>}<i>{world?"纪":"唐"}</i></div>
  <PaperEdges id={paperId}/>
  </div>
- <Spindle phase={reduced?0:time}/><Spindle phase={reduced?0:time} right/>
- <button className="walker" data-person={person} style={{left:position}} onClick={inspect}>
- <span key={'caption-'+person}>{caption}<small>{interval}</small></span>
+
+ <button className={retired?"old-walker":"walker"} data-person={person} style={{left:position}} onClick={inspect}>
+ {!retired&&<span key={'caption-'+person}>{caption}<small>{interval}</small></span>}
  {portrait?<Procession reduced={reduced} row={portrait} year={calendar(time)} cycle={stride} weight={reduced?0:weight}/>:painted(person)?<PaintedWalker key={person} person={person} cycle={stride} weight={reduced?0:weight}/>:person&&<Walker key={person} scope={scope} time={stride} weight={reduced?0:weight} empress={person==='武曌'} person={person}/>}</button>
- <YearRuler world={world} events={events} time={time} position={position} width={width} reduced={reduced} seek={seek} startDrag={startDrag} endDrag={endDrag}/>
- {moment&&<div key={moment.id} className="moment" data-side="right">
+
+ {!retired&&moment&&<div key={moment.id} className="moment" data-side={progress>.54?"left":"right"}>
  <span>{dateText(moment.year)} 年 · {scenes.length>1?scenes.length+' 条纪事':'personId' in moment?'生平纪事':'历史事件'}</span>
  {scenes.map(({row,place},i)=><button key={row.id} onClick={()=>read(row)}>
  {i>0&&'personId' in row&&<small>生平</small>}
@@ -82,7 +152,7 @@ export function ScrollScene({atmosphere,portrait,scope,world,dynasty,events,widt
  <small className="location">{place?.historicalName&&<><MapPin/>{place.historicalName}</>} <ArrowRight/></small>
  </button>)}
  </div>}
- </section>
+ </div>
 }
 
 const Weather=memo(function Weather({mood,reduced}:{mood:string,reduced:boolean}){

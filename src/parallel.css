@@ -1,0 +1,24 @@
+.parallel{background:#fff8e67d;border-block:1px solid #b37e4955;padding:7px 1%;font-size:14px;color:#653d26}
+.parallel-head,.axis-lane>div,.dyn-label{display:flex;align-items:center;gap:8px}
+.parallel-head strong{margin-right:auto;letter-spacing:.12em}
+.parallel-head button,.parallel-head select{background:#eed7b4;color:#733f26;border:0;border-radius:4px;font:inherit;padding:4px 10px}
+.parallel-head button{font:bold 18px Georgia;line-height:1}
+.parallel small{color:#805e41;font-size:12px}
+.dyn-lane{display:grid;grid-template-columns:clamp(116px,17%,235px) 1fr;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid #a77b4b26}
+.axis-lane>div{display:grid;grid-template-columns:1fr 1fr 1fr}
+.axis-lane small:nth-child(2){text-align:center;color:#a13c22}
+.axis-lane small:last-child{text-align:right}
+.dyn-label{flex-wrap:wrap;gap:2px 8px}
+.dyn-label button:first-child{font-weight:bold}
+.dyn-label button[aria-current=true],.dyn-label button[aria-pressed=true]{color:#a33a19;text-decoration:underline;text-underline-offset:3px}
+.dyn-track{position:relative;background:#9b693210;border-radius:4px}
+.dyn-track:after{content:"";position:absolute;left:50%;inset-block:-5px;width:2px;background:#ba4128;box-shadow:0 0 0 1px #fff4d999;pointer-events:none}
+.dyn-track button{position:absolute;overflow:hidden;white-space:nowrap;background:#dfcfab;border:1px solid #faf1dc;height:26px;font-size:13px;color:#4c341e;border-radius:4px;padding:0;text-overflow:ellipsis}
+.dyn-lane:nth-child(even) .dyn-track button{background:#c6d3bb}
+.parallel .dyn-track button:is(:hover,:focus-visible,[aria-current=true]){background:#8f4225;color:#fff3d3}
+.parallel>small{display:block;margin-top:6px}
+@media(max-width:600px){.parallel{font-size:12px}.parallel-head{gap:5px}.parallel-head select{padding:4px}.dyn-label{gap:4px}.dyn-lane{grid-template-columns:96px 1fr}}
+.chapter .parallel-toggle[aria-pressed=true]{background:#764327;color:#fff1d2;border-radius:4px}
+.dyn-track:after{background:linear-gradient(#9a331a 6px,#bd57292e 6px calc(100% - 6px),#9a331a calc(100% - 6px));box-shadow:none}
+.parallel-head select[aria-label="查找并览任期"]{width:6.7em}
+@media(max-width:420px){.parallel-head{flex-wrap:wrap}.parallel-head select[aria-label="查找并览任期"]{width:5.5em}}

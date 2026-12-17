@@ -71,3 +71,43 @@ data/local/tang-profiles.json 收录八位人物的简传和纪事，逐人附�
 ## GitHub Pages 部署
 
 将代码推送至 GitHub 仓库的 `main` 分支，并在仓库 Settings → Pages 中将 Build and deployment 的 Source 设为 **GitHub Actions**。工作流会构建并发布站点，之后每次推送到 `main` 都会自动更新；也可以在 Actions 中手动运行。预计地址为 https://liuyueyi.github.io/emperor-timeline/。
+
+## MiMo 中文讲解
+
+使用 Node 22.18 或更新版本。项目根目录的 .env 仅供本地 Node 服务和生成脚本读取，请勿提交，也不要加 VITE_ 前缀。
+
+```dotenv
+MIMO_API_KEY=
+MIMO_TTS_MODEL=mimo-v2.5-tts
+```
+
+### 讲解来源
+
+在「声音设置」选择「官方 MiMo」或「自配 AI TTS」。默认使用官方苏打音色。官方音频先从 public/mimo/v1/音色编号/文本摘要.mp3 读取，再查本机合成缓存。个人服务单独使用浏览器 Cache Storage，按接口地址、模型、音色和讲解内容区分。点击「清空个人缓存」不会删除官方音频。
+
+自配模式支持填写完整的 OpenAI 兼容语音接口地址（如 https://example.com/v1/audio/speech）、模型、音色和个人密钥，也可选择个人 MiMo。点击「应用个人配置」后生效。密钥仅保存在当前页面内存中，刷新后恢复官方模式。浏览器直接访问用户指定的服务，需允许当前站点跨域请求，可能产生服务费用。仅向可信服务提供密钥。自配服务失败时不会自动改用官方账号。
+
+运行 `npm run dev`，使用 localhost 或 127.0.0.1 打开。点击「讲解」开始播报，在「声音设置」中切换音色。默认苏打。音色选择保存在当前浏览器中。切换时从当前段落开头重播，首次请求可能等待几秒。
+
+本地开发和 `npm run preview` 通过 Vite 的本机中间件调用[小米官方语音合成接口](https://mimo.mi.com/docs/zh-CN/api/audio/tts-post)。仅发送预设的讲解正文和历史纪录片风格提示。缓存命中时不请求 API。未缓存的合成将消耗账号额度。声音文件按风格版本、音色与文本摘要存放在 .mimo-cache/mimo 中。修改模型或提示词后，请同步更新 src/voices.ts 和 vite.config.mts 的路径版本。
+
+### 生成及静态发布
+
+```sh
+# 若修改了档案或剧场文案，先更新讲解目录
+node scripts/scroll.ts
+node scripts/voice-lines.ts
+# 补齐默认苏打音色，直接写入 public/mimo/v1/soda，跳过已有文件
+npm run mimo:batch
+# 使用 FFmpeg 解码检查所有苏打音频，无 API 请求
+npm run mimo:audit
+# 按指定的音色和目录 ID 生成
+npm run mimo:render -- soda 大唐盛衰755
+npm run mimo:render -- birch 大唐盛衰755
+# 将缓存中的成品复制到 public/mimo
+npm run mimo:export
+```
+
+音色编号见 src/voices.ts。额外使用 `npm run mimo:render -- soda --all` 可逐条补齐此音色，产生相应 API 费用。遇到接口错误时停止，重跑会复用本地缓存。脚本只接受 src/voiceLines.json 中的条目 ID。
+
+本地构建会把已有缓存一并打入 dist。GitHub Pages 上的官方模式只播放已发布的静态音频。自配模式可直接请求支持跨域的个人服务。部署时需将要使用的 public/mimo 音频纳入版本控制，或在受信的构建环境预生成并导出。未预生成的音色和段落无法在纯静态站点播放。不要在前端提供 API 密钥。

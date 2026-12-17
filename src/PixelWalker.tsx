@@ -5,11 +5,28 @@ import {leg,hipRise,gaitFor} from './motion.ts'
 import type {Emperor} from './history.ts'
 import {tickOf} from './centuries.ts'
 
-export function PixelWalker({row,year,cycle,weight,reduced}:{reduced:boolean,row:Emperor,year:number,cycle:number,weight:number}){
+export function PixelWalker({row,year,cycle,weight,reduced,bow=0,entered=false}:{entered?:boolean,bow?:number,reduced:boolean,row:Emperor,year:number,cycle:number,weight:number}){
  const ref=useRef<HTMLCanvasElement>(null)
  const age=row.birthYear?tickOf(year)-tickOf(row.birthYear):undefined
  const child=age!==undefined&&age<18
  const head=useMemo(()=>pixels(row,age),[row.name,row.scope,age])
+ const [adjust,lift]=useState(0)
+ useLayoutEffect(()=>{
+  if(reduced||weight>0)return
+  // Bring the near cuff to the sash, pause, then let the sleeve settle.
+  let frame=0
+  const timer=setTimeout(()=>{
+   const start=performance.now()
+   function gesture(now:number){
+    const t=Math.max(0,(now-start)/1400)
+    const amount=Math.min(1,t*2.7,(1-t)*2.7)
+    lift(Math.round(12*Math.max(0,amount)**2*(3-2*Math.max(0,amount)))/12)
+    if(t<1)frame=requestAnimationFrame(gesture)
+   }
+   frame=requestAnimationFrame(gesture)
+  },900)
+  return ()=>{clearTimeout(timer);cancelAnimationFrame(frame);lift(0)}
+ },[reduced,weight>0])
  const [blink,setBlink]=useState(false)
  useLayoutEffect(()=>{
   if(reduced||weight)return
@@ -53,15 +70,16 @@ export function PixelWalker({row,year,cycle,weight,reduced}:{reduced:boolean,row
   function sleeve(near:boolean){
    const side=near?-1:1
    const shoulder=x+(near?-3:5)
-   const arc=side*reach*turn
+   const fold=near?adjust:0
+   const arc=side*reach*turn+fold*8
    const hand=shoulder+6+arc
-   const rise=Math.round(arc*arc/34)
+   const rise=Math.round(arc*arc/34+fold*8)
    const handY=y+55-rise
    block(hand-2,handY,7,6,ink)
    block(hand-1,handY+1,5,4,near?skin:shade)
    for(let i=0;i<=22;i++){
     const t=i/22
-    const bend=6*t*t+side*reach*t*weight*Math.cos(phase-.14*t)
+    const bend=(6+8*fold)*t*t+side*reach*t*weight*Math.cos(phase-.14*t)
     const cx=shoulder+bend
     const top=y+35+i-Math.round(rise*t)
     const radius=5+Math.round((cuff-4)*t+2*Math.sin(t*Math.PI))
@@ -111,7 +129,7 @@ export function PixelWalker({row,year,cycle,weight,reduced}:{reduced:boolean,row
   sleeve(true)
   // A single visible cheek, ear, eye and stepped nose. Only the crown
   // uses rows from the archive portrait, with the clasp moved forward.
-  const hx=x+2,hy=y+1
+  const hx=x+2+Math.round(adjust+bow*2),hy=y+1+Math.round(adjust+bow*3)
   function mark(dx:number,dy:number,w:number,h:number,c:string){
    block(hx+dx,hy+dy,w,h,c)
   }
@@ -161,28 +179,48 @@ export function PixelWalker({row,year,cycle,weight,reduced}:{reduced:boolean,row
   if(['qin','donghan','xihan','sanguo','jin','xin','chu','hanwang','gengshi'].includes(row.scope)){
    for(let j=0;j<16;j++)mark(14+sway(j*.08),6+j,1,1,j%3?'e8b660':ink)
   }
- },[step,weight,head,row.name,row.scope,age,blink])
- return <canvas ref={ref} width="72" height="88" aria-hidden="true" className="pixel-walker" data-idle={!weight} style={{height:child?'82%':'100%'}}/>
+ },[step,weight,head,row.name,row.scope,age,blink,adjust,bow])
+ return <canvas ref={ref} width="72" height="88" aria-hidden="true" className="pixel-walker" data-entered={entered} data-idle={!weight} data-adjusting={adjust>0} style={{height:child?'82%':'100%'}}/>
 }
 
 type WalkerProps=Parameters<typeof PixelWalker>[0]
 export function Procession(props:WalkerProps){
  const last=useRef(props)
  const [leaving,setLeaving]=useState<WalkerProps>()
+ const [entered,finish]=useState(false)
+ const [progress,step]=useState(0)
  useLayoutEffect(()=>{
   const previous=last.current
   last.current=props
-  if(previous.row.id!==props.row.id){
-   setLeaving(!props.reduced&&Math.abs(props.year-previous.year)<=1?previous:undefined)
-  }
+  if(props.reduced){if(leaving)setLeaving(undefined);return}
+  if(previous.row.id===props.row.id)return
+  const from=previous.row,to=props.row
+  const adjacent=from.endYear!=null&&to.year!=null&&Math.abs(tickOf(from.endYear)-tickOf(to.year))<=1
+  const forward=tickOf(props.year)-tickOf(previous.year)
+  const transfer=from.polityId===to.polityId&&adjacent&&forward>=0&&forward<=1&&
+   (to.year===props.year||from.endYear===previous.year)&&
+   (from.year??0)<=(to.year??0)&&(from.endYear??0)<=(to.endYear??0)
+  finish(false)
+  step(0)
+  setLeaving(transfer?previous:undefined)
  })
  useLayoutEffect(()=>{
   if(!leaving)return
-  const handle=setTimeout(()=>setLeaving(undefined),340)
-  return ()=>clearTimeout(handle)
+  const start=performance.now()
+  let frame=0
+  function tick(t:number){
+   const phase=Math.max(0,(t-start)/820)
+   if(phase>=1){finish(true);setLeaving(undefined);return}
+   step(phase)
+   frame=requestAnimationFrame(tick)
+  }
+  frame=requestAnimationFrame(tick)
+  return ()=>cancelAnimationFrame(frame)
  },[leaving])
  return <>
- {leaving&&!props.reduced&&<i key={'exit'+leaving.row.id} className="departing"><PixelWalker {...leaving} cycle={props.cycle}/></i>}
- <PixelWalker key={props.row.id} {...props}/>
+ {leaving&&!props.reduced&&<i key={'exit'+leaving.row.id} className="departing">
+  <PixelWalker {...leaving} weight={Math.min(1,progress*4)} cycle={leaving.cycle+progress*.8} bow={Math.sin(Math.PI*Math.min(1,progress*2))}/>
+ </i>}
+ <PixelWalker key={props.row.id} {...props} entered={entered} bow={leaving?Math.sin(Math.PI*progress):0}/>
  </>
 }

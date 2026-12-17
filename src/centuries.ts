@@ -25,3 +25,12 @@ export function choosePolity(rows:Entity[],present:Emperor[],preferred:string){
   ??eligible.find(p=>present.some(r=>r.polityId===p.id))
   ??eligible[0]??rows[0]
 }
+
+// Both endpoints are calendar years. Tick arithmetic skips the absent year zero.
+export function dynastyProgress(time:number,polity?:Pick<Entity,'year'|'endYear'>){
+ if(polity?.year==null||polity.endYear==null)return .5
+ const start=Math.max(tickOf(-221),tickOf(polity.year))
+ const end=Math.min(1912,tickOf(polity.endYear))
+ if(end<start)return .5
+ return Math.max(0,Math.min(1,(time-start)/Math.max(1,end-start)))
+}

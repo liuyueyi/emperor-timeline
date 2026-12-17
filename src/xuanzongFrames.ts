@@ -23,10 +23,11 @@ function grid(x:number[],y:number[],axis:number[],sole:number[]){
  })
 }
 export const paintings={
- 李隆基:{src:import.meta.env.BASE_URL+'xuanzong-walk.png',frames:walkFrames},
- 李世民:{src:import.meta.env.BASE_URL+'taizong-walk.png',frames:grid([26,404,755,1120,1510],[16,498,520,995],[246,598,950,1334],[474,475,475,474,980,980,980,980])},
- 武曌:{src:import.meta.env.BASE_URL+'wu-walk.png',frames:grid([2,386,768,1140,1532],[3,498,516,1004],[205,589,973,1357],[476,476,477,474,991,991,991,991])}
+ 李隆基:{src:(import.meta.env?.BASE_URL??'/')+'xuanzong-walk.png',frames:walkFrames},
+ 李世民:{src:(import.meta.env?.BASE_URL??'/')+'taizong-walk.png',frames:grid([26,404,755,1120,1510],[16,498,520,995],[246,598,950,1334],[474,475,475,474,980,980,980,980])},
+ 武曌:{src:(import.meta.env?.BASE_URL??'/')+'wu-walk.png',frames:grid([2,386,768,1140,1532],[3,498,516,1004],[205,589,973,1357],[476,476,477,474,991,991,991,991])}
 }
 export function painted(name?:string):name is keyof typeof paintings{
  return !!name&&Object.hasOwn(paintings,name)
 }
+

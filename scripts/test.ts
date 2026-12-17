@@ -55,7 +55,8 @@ console.log('步态循环、重大事件引用、连续播放与末年边界通�
 
 import {walkFrames,strideFrame} from '../src/xuanzongFrames.ts'
 const sheet=readFileSync('public/xuanzong-walk.png')
-assert.deepEqual([sheet.readUInt32BE(16),sheet.readUInt32BE(20),sheet[25]],[1536,1024,6])
+assert.deepEqual([sheet.readUInt32BE(16),sheet.readUInt32BE(20)],[1536,1024])
+assert(sheet[25]===6 || (sheet[25]===3 && sheet.includes(Buffer.from('tRNS'))), '步态图片需要透明通道')
 for(const [i,[left,right,top,bottom,axis,sole]] of walkFrames.entries()){
  assert.equal(strideFrame(i/8),i)
  assert.equal(strideFrame(i/8-1),i)
@@ -102,7 +103,7 @@ for(const {src,frames} of Object.values(paintings)){
  const png=readFileSync('public'+src)
  assert.equal(png.readUInt32BE(16),1536)
  assert.equal(png.readUInt32BE(20),1024)
- assert.equal(png[25],6)
+ assert(png[25]===6 || (png[25]===3 && png.includes(Buffer.from('tRNS'))), '步态图片需要透明通道')
  assert.equal(frames.length,8)
  for(const [l,r,t,b,x,y] of frames)assert(l<x&&x<r&&t<y&&y<b)
 }
@@ -303,3 +304,74 @@ assert.equal(eventMood(['庆历新政']),'reform')
 assert.equal(eventMood(['赤壁之战']),'smoke')
 assert.equal(eventMood(['宣统退位']),'sunset')
 console.log('帝王小传、独立生平、纪年异说、作者年表及场景联动通过')
+import {reignLanes} from '../src/parallel.ts'
+const tracks=(year:number,polity:string)=>reignLanes(globalRuns,polity,tickOf(year),10)
+const handover=tracks(756,'dynasty:tang').filter(b=>b.r.year<=756&&b.r.endYear>=756)
+assert.deepEqual(handover.map(b=>b.r.name),['李隆基','李亨'])
+assert.notEqual(handover[0].lane,handover[1].lane)
+assert(tracks(705,'dynasty:tang').some(b=>b.r.name==='李显'&&b.r.restored))
+const crossing=tracks(1,'polity:xihan')
+assert(crossing.some(b=>b.r.year<=1&&b.r.endYear>=1))
+for(const b of crossing)assert(b.x>=0&&b.width>0&&b.x+b.width<=100.001)
+console.log('并览交替年分行、复位与跨纪元范围通过')
+import {family,chain} from '../src/lineage.ts'
+for(const scope of ['tang','ming','qing']){
+ const graph=family(scope)
+ for(const p of archive.roster.filter((r:Emperor)=>r.scope===scope)){
+  assert(graph.has(p.name),p.name)
+  for(const name of graph.keys())assert(chain(graph,p.name,name).length)
+ }
+}
+assert.deepEqual(chain(family('ming'),'朱元璋','朱允炆').map(v=>v.name),['朱元璋','朱标','朱允炆'])
+assert.deepEqual(chain(family('qing'),'溥仪','载湉').map(v=>v.role),['','父亲','兄弟'])
+assert.equal(family('tang').get('李旦')?.find(p=>p.name==='武曌')?.role,'母亲')
+assert.deepEqual(atYear(globalRuns,1450).filter(r=>r.scope==='ming').map(r=>r.name),['朱祁钰'])
+assert(globalRuns.some(r=>r.name==='朱祁镇'&&r.restored&&r.year===1457))
+console.log('唐明清亲属路径、明英宗复位分段通过')
+import {melody,soundscape,colors} from '../src/score.ts'
+assert.equal(soundscape('tang','smoke'),'battle')
+assert.equal(soundscape('tang','rain'),'rain')
+assert.equal(soundscape('tang','market'),'market')
+assert.equal(soundscape('song',''),'river')
+for(const color of Object.keys(colors) as (keyof typeof colors)[]){
+ for(let beat=0;beat<64;beat++){
+  const {period,frequency}=melody('tang',color,beat)
+  assert(period>0&&frequency>=0&&frequency<1800)
+ }
+}
+console.log('环境音场景优先级及乐句范围通过')
+import {requestBody} from './mimo.ts'
+import {track,validVoice} from '../src/voices.ts'
+const body=requestBody('唐玄宗即位。','soda')
+assert.equal(body.model,'mimo-v2.5-tts')
+assert.equal(body.audio.voice,'苏打')
+assert.equal(body.messages[1].content,'唐玄宗即位。')
+assert.equal(body.messages[1].role,'assistant')
+assert(!validVoice('__proto__'))
+assert.notEqual(track('soda','abc'),track('birch','abc'))
+import {films as narratedFilms} from '../src/films.ts'
+const voiceCatalog=JSON.parse(readFileSync('src/voiceLines.json','utf8'))
+for(const id of [
+ ...archive.roster.map((r:Emperor)=>r.id),
+ ...view.events.filter((r:Entity)=>r.year!=null).map((r:Entity)=>r.id),
+ ...narratedFilms.flatMap(f=>f.chapters.map(([year])=>f.title+year))
+]){
+ const clip=voiceCatalog[id]
+ assert(clip?.text&&/^[a-f0-9]{16}$/.test(clip.file),id)
+ assert(clip.text.length>0,id)
+}
+console.log('帝王、事件及剧场讲解清单与 MiMo 请求格式通过')
+import {statSync as voiceStat} from 'node:fs'
+for(const line of Object.values(voiceCatalog) as {file:string}[]){
+ assert(voiceStat('public/'+track('soda',line.file)).size>512,line.file)
+}
+console.log('官方苏打音频文件覆盖全部讲解条目')
+import {dynastyProgress} from '../src/centuries.ts'
+const tangRange={year:618,endYear:907}
+assert.equal(dynastyProgress(618,tangRange),0)
+assert.equal(dynastyProgress(907,tangRange),1)
+assert.equal(dynastyProgress(755,tangRange),137/289)
+assert.equal(dynastyProgress(0,{year:-2,endYear:1}),.5)
+assert.equal(dynastyProgress(-220,{year:-246,endYear:-207}),0)
+assert.equal(dynastyProgress(706.5,{year:706,endYear:706}),.5)
+console.log('朝代进度映射、跨纪元及单年政权边界通过')

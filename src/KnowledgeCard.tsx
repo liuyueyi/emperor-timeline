@@ -88,7 +88,7 @@ function paint(qr:ReturnType<typeof encodePage>,canvas:HTMLCanvasElement,art:HTM
   c.fillStyle='#bf965b99'
   c.fillRect(92,h-222,896,2)
   print('帝王纪  ·  中国历代皇帝时间轴',92,h-136,32,accent,true)
-  print('扫码阅读长卷  →',92,h-82,27,ink)
+  print(category==='历史挑战'?'扫码挑战同一组题  →':'扫码阅读长卷  →',92,h-82,27,ink)
   if(qr){
    const n=qr.getModuleCount(),size=164
    const x=988-size,y=h-208
@@ -105,18 +105,18 @@ function paint(qr:ReturnType<typeof encodePage>,canvas:HTMLCanvasElement,art:HTM
  return false
 }
 
-export function KnowledgeCard({row,quote,close}:Draft&{close:()=>void}){
+export function KnowledgeCard({row,quote,challenge,close}:Draft&{close:()=>void}){
  const dialog=useRef<HTMLDialogElement>(null),canvas=useRef<HTMLCanvasElement>(null)
  const page=location.href
  const qr=useMemo(()=>encodePage(page),[page])
  const ruler=row&&'biographyIds' in row?row as Emperor:null
  const name=String(row&&'name' in row?row.name:'')
- const heading=ruler?[...new Set([rulerTitle(ruler),name])].join(' · '):row?.title||name||'长卷摘录'
- const category=quote?'长卷摘录':name?'人物志':row&&'personId' in row?'生平纪事':'历史档案'
- const date=row?.year?(row.approx?'约':'')+dateText(row.year)+(row.endYear&&row.endYear!==row.year?' — '+dateText(row.endYear):'')+' 年':row?.rawDate||'历代长卷'
+ const heading=challenge?'历史挑战 · '+challenge.score+' / 5':ruler?[...new Set([rulerTitle(ruler),name])].join(' · '):row?.title||name||'长卷摘录'
+ const category=challenge?'历史挑战':quote?'长卷摘录':name?'人物志':row&&'personId' in row?'生平纪事':'历史档案'
+ const date=challenge?challenge.date:row?.year?(row.approx?'约':'')+dateText(row.year)+(row.endYear&&row.endYear!==row.year?' — '+dateText(row.endYear):'')+' 年':row?.rawDate||'历代长卷'
  const source=[row?.raw.intro,row?.description,row?.raw.bio,row?.raw.summary].find(v=>typeof v==='string'&&v.trim())
  const [title,setTitle]=useState(excerpt(heading,20))
- const [body,setBody]=useState(quote??excerpt(String(source||''),110))
+ const [body,setBody]=useState(challenge?'我在帝王纪的每日历史挑战中答对了 '+challenge.score+' 道题。从人物到年代，五个历史问题，来试试你能答对几道？':quote??excerpt(String(source||''),110))
  const [theme,setTheme]=useState(0),[square,setSquare]=useState(false)
  const [art,setArt]=useState<HTMLImageElement|null>()
  const [fits,setFits]=useState(true),[message,report]=useState('')
@@ -135,13 +135,13 @@ export function KnowledgeCard({row,quote,close}:Draft&{close:()=>void}){
   setFits(paint(qr,canvas.current!,art??null,theme,square,title.trim(),body.trim(),date,category))
   report('')
  },[qr,art,theme,square,title,body,date,category])
- const caption='【'+title.trim()+'】'+date+'\n'+body.trim()+'\n#帝王纪 #历史知识\n阅读'+(row?'原档案':'原页面')+' '+page
+ const caption='【'+title.trim()+'】'+date+'\n'+body.trim()+'\n#帝王纪 #历史知识\n'+(challenge?'挑战同一组题':row?'阅读知识卡':'阅读原页面')+' '+page
  const ready=!!(title.trim()&&body.trim()&&qr&&fits&&art!==undefined)
  async function output(action:'copy'|'save'|'share'){
   try{
    if(action==='copy'){
     await navigator.clipboard.writeText(caption)
-    report(row?'已复制文案和原档案链接':'已复制文案和页面链接')
+    report(challenge?'已复制战绩和挑战链接':row?'已复制文案和知识卡链接':'已复制文案和页面链接')
     return
    }
    const blob=await new Promise<Blob|null>(resolve=>canvas.current!.toBlob(resolve))
@@ -166,13 +166,13 @@ export function KnowledgeCard({row,quote,close}:Draft&{close:()=>void}){
   <div className="card-grid">
    <div className="card-proof"><canvas width="1080" ref={canvas} aria-label="知识卡预览"/></div>
    <div className="card-edit">
-    <label>标题<input value={title} onChange={e=>setTitle(Array.from(e.target.value).slice(0,20).join(''))}/></label>
+    <label>标题<input readOnly={!!challenge} value={title} onChange={e=>setTitle(Array.from(e.target.value).slice(0,20).join(''))}/></label>
     <label>正文　{Array.from(body).length} 字<textarea rows={5} value={body} onChange={e=>setBody(e.target.value)}/></label>
     <div>{themes.map(([label,color],i)=><button key={label} aria-pressed={theme===i} onClick={()=>setTheme(i)}><i style={{background:color}}/>{label}</button>)}</div>
     <div><button aria-pressed={!square} onClick={()=>setSquare(false)}>竖版 3:4</button><button aria-pressed={square} onClick={()=>setSquare(true)}>方形 1:1</button></div>
     <div><button disabled={!ready} onClick={()=>output('copy')}><Copy/>复制文案</button><button disabled={!ready} onClick={()=>output('save')}><Download/>保存图片</button></div>
     <button className="card-share" disabled={!ready} onClick={()=>output('share')}><Share2/>分享知识卡</button>
-    <small role="status">{!qr?'当前网址过长，无法生成二维码':!fits?'文字过长，请精简正文':message||(!body.trim()||!title.trim()?'请填写标题和正文':art===null?'插画加载失败，已使用纯色背景':'高清 PNG · 1080 × '+(square?1080:1440)+' · 扫码打开当前网址')}</small>
+    <small role="status">{!qr?'当前网址过长，无法生成二维码':!fits?'文字过长，请精简正文':message||(!body.trim()||!title.trim()?'请填写标题和正文':art===null?'插画加载失败，已使用纯色背景':'高清 PNG · 1080 × '+(square?1080:1440)+(challenge?' · 扫码挑战同一组题':row?' · 扫码阅读原档案，编辑内容仅保留在图片和文案中':' · 扫码打开当前网址'))}</small>
     {message.startsWith('请手动')&&<textarea readOnly value={caption} onFocus={e=>e.target.select()}/>}
    </div>
   </div>

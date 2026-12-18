@@ -1,3 +1,4 @@
+import {dailyPick,dayKey,datedEvents,topics,chapters} from '../src/readings.ts'
 import {timelineURL} from '../src/timelineURL.ts'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
@@ -394,3 +395,124 @@ console.log('朝代进度映射、跨纪元及单年政权边界通过')
  assert.equal(new URL(timelineURL(base,744,false,undefined,reign)).searchParams.get('year'),'744')
  console.log('分享定位、跨年份搜索、在位年份及关闭档案后地址恢复通过')
 }
+
+{
+ const events=[...view.events,...datedEvents]
+ assert.equal(new Set(events.map(e=>e.id)).size,events.length)
+ for(const topic of topics)assert.equal(chapters(topic,events).length,topic.keys.length)
+ const day=dayKey(new Date(2026,11,18))
+ const pick=dailyPick(view.roster,events,day)
+ assert.equal(pick.event.rawDate,'1911-12-18')
+ assert(pick.today)
+ assert.notEqual(pick.ruler,dailyPick(view.roster,events,day+1).ruler)
+ assert.equal(dailyPick(view.roster,events,day+1).today,false)
+ assert.equal(dailyPick(view.roster,events,day+1).event.rawDate,'1911-01-30')
+ const share=timelineURL('https://example.org/',755,false,undefined,pick.event,true)
+ assert.equal(new URL(share).searchParams.get('card'),'1')
+ assert.equal(new URL(timelineURL(share,755,false)).searchParams.has('card'),false)
+ console.log('每日选读、跨年纪念日、专题档案与卡片独立链接通过')
+}
+import {questionBank,questions,quizDay,quizDate} from '../src/quiz.ts'
+{
+ const bank=questionBank(view.roster,view.events)
+ assert(bank.length>=30)
+ for(const q of bank){
+  assert(!q.event.approx&&q.event.description)
+  assert(q.ruler.year<=q.year&&q.ruler.endYear>=q.year)
+  assert.equal(q.ruler.scope,q.event.scope)
+ }
+ assert(!bank.some(q=>q.year===1449||q.year===626))
+ for(let day=20454;day<20819;day++){
+  const set=questions(bank,day)
+  assert.equal(quizDay('#quiz-'+quizDate(day),0),day)
+  assert.deepEqual(set,questions(bank,day))
+  assert.equal(new Set(set.map(q=>q.event.id)).size,5)
+  assert.equal(new Set(set.map(q=>q.event.scope)).size,3)
+  for(const q of set){
+   assert.equal(q.choices.length,4)
+   assert.equal(new Set(q.choices).size,4)
+   assert(q.choices.includes(q.answer))
+  }
+ }
+ assert.equal(quizDay('#quiz-2026-02-31',123),123)
+ console.log('历史挑战全年题组、选项唯一性、分享复现及无效日期回退通过')
+}
+import {dailyQuestions,practiceRows,type Pack} from '../src/question.ts'
+{
+ const pack:Pack=JSON.parse(readFileSync('public/quiz-v2.json','utf8'))
+ const {bank,schedule}=pack
+ const records:Entity[]=[...view.roster,...view.events,...view.biographies]
+ const sources=new Map(records.map(row=>[row.id,row]))
+ assert(bank.length>=2000)
+ assert.equal(new Set(bank.map(q=>q.id)).size,bank.length)
+ assert.equal(new Set(bank.map(q=>q.prompt)).size,bank.length)
+ assert(new Set(bank.map(q=>q.kind)).size>=10)
+ for(const q of bank){
+  const record=sources.get(q.source)
+  assert(record&&!record.approx&&record.origin,q.id)
+  assert(q.year!==0&&q.year>=-221&&q.year<=1912)
+  assert(q.related?.every(id=>sources.has(id))??true,q.id)
+  assert.equal(q.choices.length,4)
+  assert.equal(new Set(q.choices).size,4)
+  assert(q.choices.includes(q.answer)&&q.explanation.length>=5)
+  assert(!/undefined|null/.test(JSON.stringify(q)))
+  if(q.kind==='事件年份'||q.kind==='生平纪年')assert.equal(q.answer,dateText(record.year)+' 年')
+  if(q.kind==='朝代归属')assert.equal(q.answer,(record as Emperor).polityName)
+  assert(!q.prompt.includes(q.answer),q.id)
+  if(q.kind==='人物关系'||q.kind==='事件人物'){
+   const candidates=q.kind==='人物关系'?(record.raw.people as {name:string}[]).map(p=>p.name):record.raw.participants as string[]
+   assert.deepEqual(q.choices.filter(n=>candidates.includes(n)),[q.answer])
+  }
+  if(q.kind==='同时代人物'){
+   const living=(view.roster as Emperor[]).filter(r=>q.choices.includes(r.name)&&r.birthYear!<=q.year&&r.deathYear!>=q.year)
+   assert.deepEqual(living.map(r=>r.name),[q.answer])
+  }
+  if(q.kind==='在位君主'){
+   const active=globalRuns.filter(r=>r.scope===q.scope&&r.year<=q.year&&q.year<=r.endYear)
+   assert.equal(active.length,1)
+   assert(q.answer.endsWith(' · '+active[0].name))
+  }
+  if(q.kind==='继位顺序'){
+   const line=globalRuns.filter(r=>r.polityId===(record as Emperor).polityId)
+   const next=line[line.findIndex(r=>r.id===record.id)+1]
+   assert.equal(next.name,q.answer)
+   assert.equal(next.id,q.related![0])
+  }
+  if(q.kind==='时间排序'){
+   const earlier=q.related!.map(id=>sources.get(id)!).filter(r=>r.year!<q.year)
+   assert.deepEqual(earlier.map(r=>r.title),[q.answer])
+  }
+  if(q.kind==='在位比较'){
+   function length(id:string){return globalRuns.filter(r=>r.id===id).reduce((n,r)=>n+ordinal(r.endYear)-ordinal(r.year),0)}
+   const longer=q.related!.filter(id=>length(id)>length(q.source))
+   assert.equal(longer.length,1)
+   assert(q.answer.endsWith(' · '+(sources.get(longer[0]) as Emperor).name))
+  }
+  if(q.kind==='年号辨识'){
+   const era=q.id.slice('era:'.length)
+   const rulers=(view.roster as Emperor[]).filter(r=>(r.raw.eraName as string[]).includes(era))
+   assert.deepEqual(rulers.map(r=>r.name),[q.answer])
+   assert(q.year>=-141)
+  }
+ }
+ const last=new Map<string,number>(),seen=new Map<string,number>()
+ for(let day=0;day<schedule.length+90;day++){
+  const rows=dailyQuestions(pack,day)
+  assert.deepEqual(rows.map(q=>q.level),[1,2,3,4,5])
+  assert.equal(new Set(rows.map(q=>q.kind)).size,5)
+  assert.equal(new Set(rows.map(q=>q.source)).size,5)
+  assert(new Set(rows.map(q=>q.scope)).size>=3)
+  for(const q of rows){
+   assert(day-(last.get(q.group)??-Infinity)>=90,q.group)
+   if(day<schedule.length)assert(day-(seen.get(q.id)??-Infinity)>=365,q.id)
+   last.set(q.group,day);seen.set(q.id,day)
+  }
+ }
+ assert.equal(seen.size,bank.length)
+ const yearSet=Array.from({length:365},(_,i)=>dailyQuestions(pack,dayKey(new Date(2026,11,18))+i)).flat()
+ assert.equal(new Set(yearSet.map(q=>q.id)).size,1825)
+ const practice=practiceRows(bank,10)
+ assert.equal(new Set(practice.map(q=>q.group)).size,10)
+ console.log('新版题库 '+bank.length+' 道，'+last.size+' 组考点，'+schedule.length+' 天排期与跨周期 90 天去重通过')
+}
+import {dateText} from '../src/centuries.ts'

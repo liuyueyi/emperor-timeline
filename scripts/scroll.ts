@@ -4,7 +4,8 @@ import {addTangWorld} from './tangWorld.ts'
 import {applyLifeEvidence} from './lifeEvidence.ts'
 import {projectPolities} from './polities.ts'
 import {supplementTang} from '../src/tang.ts'
-import type {Emperor} from '../src/history.ts'
+import {generate,schedule} from './questionBank.ts'
+import type {Emperor,Biography} from '../src/history.ts'
 import {readFileSync,writeFileSync,copyFileSync} from 'node:fs'
 import type {Entity} from '../src/history.ts'
 const data:Record<string,unknown[]>={}
@@ -119,3 +120,5 @@ const outlines=readdirSync('data/normalized/boundaries').filter(f=>f.endsWith('.
  return {key:file.slice(0,-5),source:b.raw.meta.source,rings:b.features.map((f:{geometry:{coordinates:number[][][]}})=>f.geometry.coordinates[0])}
 })
 writeFileSync('public/outlines.json',JSON.stringify(outlines))
+const bank=generate({roster:data.roster as Emperor[],events:data.events as Entity[],biographies:data.biographies as Biography[]})
+writeFileSync('public/quiz-v2.json',JSON.stringify({bank,schedule:schedule(bank)}))

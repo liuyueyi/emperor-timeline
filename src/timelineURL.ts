@@ -1,6 +1,6 @@
 import type {Entity} from './history.ts'
 
-export function timelineURL(href:string,year:number,world:boolean,polity?:string,record?:Entity){
+export function timelineURL(href:string,year:number,world:boolean,polity?:string,record?:Entity,landing=false){
  const url=new URL(href)
  const start=record?.year
  const inPeriod=start&&year>=start&&year<=(record?.endYear??start)
@@ -13,5 +13,7 @@ export function timelineURL(href:string,year:number,world:boolean,polity?:string
  else url.searchParams.delete('polity')
  if(record)url.searchParams.set('record',record.id)
  else url.searchParams.delete('record')
+ if(record&&landing)url.searchParams.set('card','1')
+ else url.searchParams.delete('card')
  return url.href
 }

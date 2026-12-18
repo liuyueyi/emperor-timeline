@@ -1,0 +1,67 @@
+#challenge{scroll-margin:16px;margin:24px auto 0;padding:clamp(18px,3vw,44px);border:1px solid #d9b583;border-radius:14px;background:linear-gradient(110deg,#fffaf0,#faecd4);box-shadow:inset 0 0 0 5px #fffaef,inset 0 0 0 6px #e2c39180}
+.quiz-head,.quiz-actions,.quiz-head span,.quiz-options button,.quiz-roundup button{display:flex;align-items:center}
+.quiz-head{gap:16px;color:#83371c}
+.quiz-head b{letter-spacing:.12em}
+.quiz-head time,.quiz-note{font:14px/1.6 system-ui;color:#82583b}
+.quiz-head span{margin-left:auto;gap:12px}
+.quiz-head i{width:10px;height:10px;transform:rotate(45deg);background:#ebd3b3}
+.quiz-head i[data-state=active]{outline:1px solid #a6501a;outline-offset:2px}
+.quiz-head i[data-state=right]{background:#387054}
+.quiz-head i[data-state=wrong]{background:#ab4322}
+#challenge h2{font:700 clamp(21px,2vw,30px)/1.5 KaiTi,serif;margin:22px 0 18px;outline:none}
+#challenge h2 small{font:14px system-ui;display:block;color:#885434;margin-bottom:4px}
+.quiz-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.quiz-options button{border-radius:7px;background:#fffbf2;border:1px solid #d9ba94;min-height:60px;justify-content:start;padding:10px 14px;font-size:17px;gap:10px;text-align:left;opacity:1}
+.quiz-options button:not(:disabled):hover{border-color:#ae5627;background:#fcf0d6}
+.quiz-options button span{color:#90603d;border-right:1px solid #d1b286;padding-right:10px}
+.quiz-options [data-state=right]{background:#e7f1df;border-color:#66926b;color:#23593b}
+.quiz-options [data-state=wrong]{background:#f9e1d5;border-color:#b76c50;color:#922e18}
+.quiz-options svg,.quiz-roundup button svg:last-child{margin-left:auto}
+.quiz-reveal{margin-top:20px;border-top:1px solid #e4c9a5;padding-top:15px;font-size:16px;line-height:1.75}
+.quiz-reveal b{color:#803914}
+.quiz-actions{gap:22px;flex-wrap:wrap;color:#8b3f1d;margin-top:14px;font-size:15px}
+.quiz-actions button,.quiz-today{min-height:42px}
+.quiz-actions .quiz-primary{background:#883e22;color:#fff3da;margin-left:auto;border-radius:7px;padding:0 17px}
+.quiz-note{display:block;margin-top:14px;font-size:12px}
+.quiz-roundup button{width:100%;padding:11px 0;border-top:1px solid #e5cdac;gap:12px;justify-content:flex-start;text-align:left}
+.quiz-roundup svg[aria-label=正确]{color:#32694b}
+.quiz-roundup svg[aria-label=错误],.quiz-today{color:#9b391b}
+.quiz-roundup small{color:#755035;margin-left:auto}
+@media(max-width:1100px){.quiz-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+ .quiz-options{grid-template-columns:1fr;gap:8px}
+ .quiz-options button{min-height:44px;font-size:16px}
+ .quiz-head{flex-wrap:wrap;gap:8px}
+ .quiz-head time{font-size:12px}
+ .quiz-head i{width:7px;height:7px}
+ .quiz-head span{gap:8px}
+ .quiz-actions{gap:10px;font-size:14px}
+ .quiz-actions .quiz-primary{padding:0 10px}
+ .quiz-roundup button{display:grid;grid-template-columns:22px 1fr 22px;gap:4px}
+ .quiz-roundup small{grid-column:2;margin:0}
+ .quiz-roundup svg:last-child{grid-column:3;grid-row:1/3}
+}
+.quiz-tabs,.quiz-picker,.quiz-references{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.quiz-tabs{margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid #d6ac795e}
+.quiz-tabs button,.quiz-picker button,.quiz-picker select{padding:9px 14px;border-radius:6px;font:inherit;color:#78351c}
+.quiz-tabs [aria-pressed=true],.quiz-picker button{background:#883e22;color:#fff3da}
+.quiz-tabs small,.quiz-head small{margin-left:auto;color:#80512b}
+.quiz-picker select{border:1px solid #e2be90;background:#fffaf0;max-width:100%}
+.quiz-references{font-size:14px;margin:12px 0;color:#815639}
+.quiz-references button{color:#873815}
+.quiz-roundup small{flex-shrink:0;max-width:32%}
+.quiz-roundup button{overflow-wrap:anywhere}
+.quiz-roundup button svg:last-child{margin-left:8px}
+.quiz-head button{font-size:14px;margin-left:8px}
+.quiz-options button{overflow-wrap:anywhere}
+.quiz-options button span{flex-shrink:0}
+@media(max-width:700px){
+ .quiz-tabs{gap:4px;font-size:13px}
+ .quiz-tabs button{padding:9px 5px}
+ .quiz-tabs small{width:100%;margin-top:6px}
+ .quiz-head span{gap:8px}
+ .quiz-roundup small{max-width:100%}
+ .quiz-picker select{padding:9px}
+ .quiz-actions{flex-wrap:wrap}
+ .quiz-actions button{white-space:nowrap}
+}

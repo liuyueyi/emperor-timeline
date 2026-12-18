@@ -3,7 +3,7 @@ import {createPortal} from 'react-dom'
 import {Share2} from 'lucide-react'
 import type {Entity} from './history.ts'
 
-export type Draft={row?:Entity,quote?:string}
+export type Draft={row?:Entity,quote?:string,challenge?:{date:string,score:number,back:string}}
 type Anchor={x:number,y:number,text:string,element:Element}
 
 export function SelectionCard({open}:{open:(text:string,element:Element)=>void}){

@@ -1,3 +1,5 @@
+import {Readings,SharedReading} from './Readings.tsx'
+import {datedEvents} from './readings.ts'
 import {timelineURL} from './timelineURL.ts'
 import {KnowledgeCard} from './KnowledgeCard.tsx'
 import {SelectionCard,type Draft} from './SelectionCard.tsx'
@@ -137,8 +139,8 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const listScroll=useRef(0)
  const drawer=useRef<HTMLElement>(null)
  const [card,setCard]=useState<Draft>()
- function syncAddress(record?:Entity){
-  const href=timelineURL(location.href,year,world,activeDyn?.id,record)
+ function syncAddress(record?:Entity,landing=false){
+  const href=timelineURL(location.href,year,world,activeDyn?.id,record,landing)
   if(href!==location.href)history.replaceState(history.state,'',href)
  }
  useEffect(()=>{
@@ -151,9 +153,19 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   document.addEventListener('selectionchange',pauseSelection)
   return ()=>document.removeEventListener('selectionchange',pauseSelection)
  },[playing])
+ function invite(date:string,score:number,legacy=false){
+  play(false)
+  const back=location.href
+  history.replaceState(history.state,'',location.pathname+(legacy?'#quiz-':'#quiz-v2-')+date)
+  setCard({challenge:{date,score,back}})
+ }
+ function closeCard(){
+  if(card?.challenge)history.replaceState(history.state,'',card.challenge.back)
+  setCard(undefined)
+ }
  function makeCard(row?:Entity,quote?:string){
   play(false)
-  syncAddress(row??item)
+  syncAddress(row??item,!!row)
   setCard({row,quote})
  }
  const modal=!!(tab||item)
@@ -321,8 +333,13 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const atmosphere=eventMood(yearly.map(e=>e.title??''))
  return <main className={cinema?'cinema':''}>
  {cinema&&<Cinema atlas={()=>open(3)} {...{film,story,playing,rate,speed,chapter,leave,togglePlay,year}} date={dateText(year)} name={actor?label(actor)+' '+actor.name:dynName}/>}
- {card?createPortal(<KnowledgeCard {...card} close={()=>setCard(undefined)}/>,document.body):
-  <SelectionCard open={(text,element)=>makeCard(element.closest("article")?item:element.closest(".profile")?ruler:element.closest(".year-story")?highlight:undefined,text)}/>}
+ {card?createPortal(<KnowledgeCard {...card} close={closeCard}/>,document.body):
+  <SelectionCard open={(text,element)=>{
+   const id=element.closest<HTMLElement>('[data-reading]')?.dataset.reading
+   const source=id?d.events.find(e=>e.id===id)??d.roster.find(r=>r.id===id)??d.biographies.find(b=>b.id===id):
+    element.closest('article')?item:element.closest('.profile')?ruler:element.closest('.year-story')?highlight:undefined
+   makeCard(source,text)
+  }}/>}
  <header><button className="logo" onClick={()=>{seek(755,'',false);zoom(1)}}><img src={import.meta.env.BASE_URL+"seal.svg"} alt=""/>帝王纪</button>
  <div className="subtitle"><b>中国历代皇帝时间轴</b><small>{world?'秦至清 · 历代长卷':'唐朝 · 人物长卷'}</small></div>
  <nav aria-label="主导航">{tabs.slice(0,4).map((t,i)=>{const Icon=icons[i];return <button key={t} aria-current={tab===i?"page":undefined} className={tab===i?'on':''} onClick={()=>{open(i);if(i===0)window.scrollTo({top:0,behavior:'smooth'})}}><Icon/>{t}</button>})}</nav>
@@ -331,6 +348,9 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  <button aria-expanded={panel==='explore'} onClick={()=>{play(false);setPanel(panel==='explore'?undefined:'explore')}}><Compass/>探索<ChevronDown/></button>
  {panel==='explore'&&<div className="home-panel" onClick={e=>{if((e.target as Element).closest('button,a'))setPanel(undefined)}}>
  <strong>探索历史</strong>
+ <button onClick={()=>document.getElementById("readings")?.scrollIntoView()}>每日选读</button>
+ <button onClick={()=>document.querySelector('.topic-reader')?.scrollIntoView({block:'center'})}>历史专题</button>
+ <button onClick={()=>document.getElementById('challenge')?.scrollIntoView({block:'center'})}>历史挑战</button>
  <button onClick={surprise}><Shuffle/>随机穿越</button>
  <button onClick={()=>open(6)}>朝代谱系</button>
  <button onClick={()=>open(9)}>人物关系</button>
@@ -426,10 +446,11 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  <button className="evaluation" onClick={()=>open(1,ruler)}><h2>{ruler.raw.chronology?"年表说明":ruler.description?"历史评价":"人物简传"}</h2><i>“</i><p>{profile?'开元年间国势强盛，晚年由盛转衰。':ruler.description??String(ruler.raw.intro)}</p><small>—— 人物档案概述</small></button>
  </>:<div className="empty"><h2>公元{dateText(year)}年</h2>{dynName} · 本年暂无在位记录。<button onClick={()=>open(6,activeDyn)}>查看年表 →</button></div>}
  </section>
+ <Readings pause={()=>play(false)} invite={invite} biographies={d.biographies} roster={d.roster} events={d.events} read={row=>open("personId" in row?8:"name" in row?1:2,row)} share={makeCard} jump={(y,id)=>{go(y,id);window.scrollTo(0,0)}}/>
  <section className="next-reads" aria-label="继续探索">
  <h2>继续探索</h2>
  <button onClick={()=>open(11)}>此时天下<small>{dateText(year)} 年的人物与政权</small></button>
- <button onClick={()=>open(12)}>历史专题<small>沿着主题读历史</small></button>
+ <button onClick={()=>open(12)}>专题与收藏<small>回顾收藏与帝王之最</small></button>
  <button onClick={surprise}>随机穿越<small>前往另一个有纪事的年份</small></button>
  </section>
  {modal&&<div className="shade" onClick={()=>open(0)}><aside className="archive" ref={drawer} aria-label={tabs[tab]} role="dialog" aria-modal="true" onClick={e=>e.stopPropagation()}>
@@ -514,12 +535,15 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  </main>
 }
 if(typeof document!=='undefined')fetch(import.meta.env.BASE_URL+'scroll.json').then(r=>r.json()).then((data:Data)=>{
+ data.events=[...data.events,...datedEvents]
  const id=new URLSearchParams(location.search).get('record')
  const collections:[number,Entity[]][]=[[1,data.roster],[1,data.people],[2,data.events],[4,data.cases],[8,data.biographies],[6,data.polities],[3,data.routes],[3,data.markers],[6,data.dynasties]]
  const match=id?collections.find(([,rows])=>rows.some(row=>row.id===id)):undefined
  const year=Number(new URLSearchParams(location.search).get('year'))
  const linked=Number.isInteger(year)&&year!==0&&year>=-221&&year<=1912
+ const record=match?.[1].find(row=>row.id===id)
+ const shared=record&&new URLSearchParams(location.search).get('card')==='1'
  createRoot(document.getElementById('root')!).render(
-  <App data={data} initialTab={match?.[0]} initialRecord={match?.[1].find(row=>row.id===id)} wide={linked&&(year<618||year>907||new URLSearchParams(location.search).get('view')!=='tang')} initialYear={linked?year:undefined} autoPlay={false}/>
+  shared?<SharedReading row={record}/>:<App data={data} initialTab={match?.[0]} initialRecord={record} wide={linked&&(year<618||year>907||new URLSearchParams(location.search).get('view')!=='tang')} initialYear={linked?year:undefined} autoPlay={false}/>
  )
 })

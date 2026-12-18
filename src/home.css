@@ -104,3 +104,8 @@ main:not(.cinema) .tools .rail-toggle[aria-expanded=true]{background:#f4dfbd;col
 @media(max-width:360px){
  main:not(.cinema) .chapter .sound>.guide-toggle svg{width:17px;height:17px}
 }
+
+.home-panel .art-choice{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:4px;align-items:center;padding:5px 0;border-bottom:1px solid #ebd7bd}
+.art-choice span,.home-panel .art-note{padding-left:6px;font-size:13px;color:#805332}
+.home-panel .art-choice button[aria-pressed=true]{color:#fff8e9;background:#8f351a}
+.home-panel .art-note{grid-column:1/-1}

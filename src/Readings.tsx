@@ -1,16 +1,18 @@
+import {savedArtStyle,artworkPath} from './artwork.ts'
 import {Challenge} from './Challenge.tsx'
+import {backdropFor} from './Epoch.tsx'
 import {useEffect,useMemo,useState} from 'react'
 import {ArrowLeft,ArrowRight,BookOpen,Share2} from 'lucide-react'
 import type {Entity,Emperor} from './history.ts'
 import {dateText,rulerTitle} from './centuries.ts'
 import {PixelPortrait} from './PixelPortrait.tsx'
-import {chapters,dailyPick,dayKey,topics} from './readings.ts'
+import {chapters,dailyPick,dayKey,topics,periods,linkedTopic,topicURL} from './readings.ts'
 import {recordType} from './Archive.tsx'
 import {SelectionCard} from './SelectionCard.tsx'
 import {KnowledgeCard} from './KnowledgeCard.tsx'
 import './readings.css'
 
-type Props={pause:()=>void,invite:(date:string,score:number,legacy?:boolean)=>void,biographies:Entity[],roster:Emperor[],events:Entity[],read:(r:Entity)=>void,share:(r:Entity)=>void,jump:(year:number,id?:string)=>void}
+type Props={pause:()=>void,invite:(date:string,score:number,legacy?:boolean)=>void,biographies:Entity[],roster:Emperor[],events:Entity[],read:(r:Entity)=>void,share:(r:Entity,quote?:string)=>void,jump:(year:number,id?:string)=>void}
 export function Readings({roster,events,read,share,jump,pause,invite,biographies}:Props){
  const [day,setDay]=useState(()=>dayKey(new Date()))
  useEffect(()=>{
@@ -18,10 +20,38 @@ export function Readings({roster,events,read,share,jump,pause,invite,biographies
   return ()=>clearInterval(timer)
  },[])
  const {ruler,event,today}=useMemo(()=>dailyPick(roster,events,day),[roster,events,day])
- const [choice,choose]=useState(0),[step,turn]=useState(0)
- const topic=topics[choice]
- const rows=useMemo(()=>chapters(topic,events),[events,topic])
+ const [topic,choose]=useState(()=>linkedTopic(location.hash)?.topic??topics[0])
+ const [step,turn]=useState(()=>linkedTopic(location.hash)?.step??0)
+ const [status,report]=useState('')
+ useEffect(()=>{
+  function follow(){
+   const link=linkedTopic(location.hash)
+   if(!link)return
+   choose(link.topic);turn(link.step)
+   document.querySelector('.topic-reader')?.scrollIntoView({block:'start'})
+  }
+  follow()
+  window.addEventListener('hashchange',follow)
+  return ()=>window.removeEventListener('hashchange',follow)
+ },[])
+ useEffect(()=>{report('')},[topic,step])
+ async function shareTopic(){
+  const url=topicURL(location.href,topic,step)
+  const title='《'+topic.title+'》'
+  try{
+   if(navigator.share)return await navigator.share({title,text:title+' '+topic.intro,url})
+   await navigator.clipboard.writeText(url)
+   report('已复制第 '+(step+1)+' 章链接')
+  }catch(error){
+   if((error as Error).name!=='AbortError')window.prompt('复制专题链接',url)
+  }
+ }
+ function selectTopic(t:typeof topic){choose(t);turn(0)}
+ const rows=useMemo(()=>chapters(topic,events,biographies),[events,biographies,topic])
  const current=rows[step]
+ const note=topic.notes?.[step]
+ const cross=Boolean(topic.notes)
+ const groups=periods.filter(p=>topics.some(t=>t.period===p&&Boolean(t.notes)===cross))
  return <section className="readings" id="readings" aria-label="每日选读">
  <div className="daily-pair">
  <section>
@@ -38,15 +68,24 @@ export function Readings({roster,events,read,share,jump,pause,invite,biographies
  </section>}
  </div>
  {current&&<section className="topic-reader" aria-label="历史专题" style={{backgroundImage:'linear-gradient(90deg,#27180ff7,#3c291bd9 48%,#38271644),url('+import.meta.env.BASE_URL+topic.art+'.png)'}}>
- <div className="topic-choices">{topics.map((t,i)=><button key={t.scope} aria-pressed={i===choice} onClick={()=>{choose(i);turn(0)}}>{t.title}</button>)}</div>
+ <div className="topic-heading">
+ <strong>历史专题 <small>共 {topics.length} 篇</small></strong>
+ <button onClick={shareTopic}><Share2 size={16}/>分享专题</button>
+ </div>
+ <div className="topic-periods" role="group" aria-label="选择专题分类">
+ {['跨朝代','按时期'].map((label,i)=><button key={label} aria-pressed={cross===(i===0)} onClick={()=>{if(cross!==(i===0))selectTopic(topics.find(t=>!!t.notes===(i===0))!)}}>{label}</button>)}
+ {groups.map(p=><button key={p} aria-pressed={topic.period===p} onClick={()=>{if(topic.period!==p)selectTopic(topics.find(t=>t.period===p)!)}}>{p}</button>)}
+ </div>
+ {status&&<small role="status">{status}</small>}
+ <div className="topic-choices" role="group" aria-label={topic.period+'专题'}>{topics.filter(t=>t.period===topic.period).map(t=><button key={t.title} aria-pressed={t===topic} onClick={()=>selectTopic(t)}>{t.title}</button>)}</div>
  <p>{topic.intro}</p>
- <div className="topic-years">{rows.map((r,i)=><button key={r.id} title={r.title} aria-label={dateText(r.year)+'年 '+r.title} aria-current={i===step?'step':undefined} onClick={()=>turn(i)}>{dateText(r.year)}</button>)}</div>
- <div aria-live="polite" className="topic-body" data-reading={current.id}><small>第 {step+1} / {rows.length} 章　·　{dateText(current.year)} 年</small>
- <h2>{current.title}</h2><p>{current.description}</p></div>
+ <div className="topic-years">{rows.map((r,i)=><button key={r.id} title={topic.notes?.[i].title??r.title} aria-label={dateText(r.year)+'年 '+(topic.notes?.[i].title??r.title)} aria-current={i===step?'step':undefined} onClick={()=>turn(i)}>{dateText(r.year)}</button>)}</div>
+ <div aria-live="polite" className="topic-body" data-reading={current.id}><small>{topic.title}　·　第 {step+1} / {rows.length} 章　·　{dateText(current.year)} 年</small>
+ <h2>{note?.title??current.title}</h2><p key={current.id}>{note?.text??current.description}</p></div>
  <div className="topic-actions">
  <button onClick={()=>read(current)}><BookOpen/>读档案</button>
  <button onClick={()=>jump(current.year!)}>回到长卷</button>
- <button onClick={()=>share(current)}><Share2/>制卡</button>
+ <button onClick={()=>share(current,note?note.title+'。'+note.text:undefined)}><Share2/>制卡</button>
  <button aria-label="上一章" disabled={!step} onClick={()=>turn(step-1)}><ArrowLeft/></button>
  <button onClick={()=>turn((step+1)%rows.length)}>{step===rows.length-1?'重读':'下一章'}<ArrowRight/></button>
  </div>
@@ -62,13 +101,14 @@ export function SharedReading({row}:{row:Entity}){
  const timeline=new URL(archive)
  timeline.searchParams.delete('record')
  const ruler='biographyIds' in row?row as Emperor:undefined
+ const art=artworkPath(backdropFor(row.scope,row.year,ruler?.polityId),savedArtStyle())
  const title=ruler?rulerTitle(ruler)+' · '+ruler.name:row.title||String('name' in row?row.name:'长卷摘录')
  const intro=[row.raw.intro,row.description,row.raw.bio,row.raw.summary].find(v=>typeof v==='string'&&v.trim())
  useEffect(()=>{document.title=title+' · 帝王纪'},[title])
  return <div className="shared-reading">
  <a href={import.meta.env.BASE_URL}><img src={import.meta.env.BASE_URL+'seal.svg'} alt=""/>帝王纪</a>
  <article>
- <div className="shared-art" style={{backgroundImage:'url('+import.meta.env.BASE_URL+(row.scope==='ming'||row.scope==='qing'||row.scope==='qin'?'ranges/'+row.scope:'panorama')+'.png)'}}>
+ <div className="shared-art" style={{backgroundImage:'url('+import.meta.env.BASE_URL+art+')'}}>
  {ruler&&<PixelPortrait row={ruler}/>}</div>
  <div className="shared-copy">
  <small>知识卡 · {recordType(row)}　{row.rawDate??(row.year?dateText(row.year)+' 年':'')}</small>

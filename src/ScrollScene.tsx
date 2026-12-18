@@ -1,4 +1,5 @@
-import {Epoch,Fleet,Travelers,landscape,weather} from './Epoch.tsx'
+import {artPosition,artworkPath,type ArtStyle} from './artwork.ts'
+import {Epoch,Fleet,Travelers,landscape,weather,backdropFor} from './Epoch.tsx'
 import {Procession} from './PixelWalker.tsx'
 import type {ReactNode} from 'react'
 import {calendar} from './centuries.ts'
@@ -13,7 +14,7 @@ import {Walker} from './Walker.tsx'
 import {ArrowRight,MapPin} from 'lucide-react'
 import './scene.css'
 
-type Props={subtitles:ReactNode,measure:(steps:number)=>void,walkCycle:number,polity:string,progress:number,dragging:boolean,atmosphere:string,portrait?:import('./history.ts').Emperor,scope?:string,world:boolean,dynasty:string,events:Map<number,string>,width:number,seek:(year:number)=>void,startDrag:()=>void,endDrag:()=>void,time:number,cycles:number,stage:string,person?:string,caption:string,interval:string,
+type Props={artStyle:ArtStyle,subtitles:ReactNode,measure:(steps:number)=>void,walkCycle:number,polity:string,progress:number,dragging:boolean,atmosphere:string,portrait?:import('./history.ts').Emperor,scope?:string,world:boolean,dynasty:string,events:Map<number,string>,width:number,seek:(year:number)=>void,startDrag:()=>void,endDrag:()=>void,time:number,cycles:number,stage:string,person?:string,caption:string,interval:string,
   scenes:{row:Entity,place?:Place}[],allEvents:()=>void,inspect:()=>void,read:(row:Entity)=>void,reduced:boolean,weight:number}
 
 // The nameplate and feet share the year pointer, including narrow screens.
@@ -83,36 +84,57 @@ function Farewell({old}:{old:Props}){
  return <Plate {...old} retired walkCycle={old.walkCycle+elapsed*.83} cycles={old.cycles+elapsed*.83} weight={Math.min(1,old.weight+elapsed*5)}/>
 }
 
-function Plate({progress,walkCycle,retired=false,atmosphere,portrait,scope,world,dynasty,time,cycles,stage,person,caption,interval,scenes,allEvents,inspect,read,reduced,weight}:Props&{retired?:boolean}){
+function Plate({artStyle,polity,progress,walkCycle,retired=false,atmosphere,portrait,scope,world,dynasty,time,cycles,stage,person,caption,interval,scenes,allEvents,inspect,read,reduced,weight}:Props&{retired?:boolean}){
  const paperId=useId()
  const kind=landscape(scope??''),mood=weather(scope??'',calendar(time))||atmosphere
- const backdrop=kind&&kind!=='tang'?'ranges/'+kind:time<713?'early':time<836?'panorama':'late'
- const [visible,reveal]=useState(backdrop)
- const layers=visible===backdrop?[visible]:[visible,backdrop]
+ const backdrop=backdropFor(scope,time,polity)
+ const desired=artworkPath(backdrop,artStyle)
+ const pixel=artworkPath(backdrop,'pixel')
+ const family=artworkPath(backdropFor(kind,time),'pixel')
+ const [visible,reveal]=useState(desired)
+ const [failed,fail]=useState<string>()
+ const target=failed===desired?pixel:desired
+ useLayoutEffect(()=>{fail(undefined)},[desired])
+ const layers=visible===target?[visible]:[visible,target]
+ const illustrated=visible.startsWith('painted/')
  const travel=reduced?0:(time-755)*.82*23.652174
  const moment=scenes[0]?.row
  const tone=moment&&(moments[moment.sourceId!]??"gold")
  const position=anchor(progress)
  const stride=reduced?0:walkCycle
  const air=reduced?0:(time-618)
- return <div className={retired?'scene-layer outgoing':'scene-layer incoming'} inert={retired} aria-hidden={retired||undefined} data-kind={kind} data-mood={mood} data-tone={tone}>
+ return <div className={retired?'scene-layer outgoing':'scene-layer incoming'} inert={retired} aria-hidden={retired||undefined} data-kind={kind} data-mood={mood} data-tone={tone} data-illustrated={illustrated}>
 
  <div className="scroll-paper" style={{clipPath:'url(#'+paperId+')'}}>
  <div className="art">
  <Ribbon layer="mountain" distance={travel*.15}>
  {layers.map(bg=>
- <img key={bg} className="mountains" src={import.meta.env.BASE_URL+bg+'.png'} alt="" draggable={false} decoding="async"
+ <img key={bg} className="mountains" src={import.meta.env.BASE_URL+bg} alt="" draggable={false} decoding="async"
+ onError={e=>{
+  if(bg!==target)return
+  if(bg!==pixel){
+   fail(bg)
+   if(bg===visible)reveal(pixel)
+  }else if(pixel!==family&&!e.currentTarget.src.endsWith('/'+family)){
+   e.currentTarget.src=import.meta.env.BASE_URL+family
+  }
+ }}
  onLoad={e=>{
   if(bg===visible)return
   const image=e.currentTarget
   if(reduced){reveal(bg);return}
-  const fade=image.animate([{opacity:0},{opacity:1}],{duration:580,easing:'ease-out',fill:'forwards'})
-  fade.onfinish=()=>{if(image.isConnected)reveal(bg)}
- }} style={{opacity:bg===visible?1:0}}/> )}
+  image.decode().then(()=>{
+   if(!image.isConnected||image.style.opacity!=='0')return
+   const fade=image.animate([{opacity:0},{opacity:1}],{duration:400,easing:'ease-out',fill:'forwards'})
+   fade.onfinish=()=>{if(image.isConnected&&image.style.opacity==='0')reveal(bg)}
+  }).catch(()=>{if(image.isConnected)reveal(bg)})
+ }} style={{opacity:bg===visible?1:0,objectPosition:artPosition(bg)}}/> )}
  </Ribbon>
  <Ribbon layer="sky" distance={travel*.05}><div className="high-cloud"/></Ribbon>
+ {!illustrated&&<>
  <Ribbon layer="architecture" distance={travel*.35}><Epoch key={kind} kind={kind} mood={mood}/></Ribbon>
  <Ribbon layer="travelers" distance={travel*.6}><Travelers kind={kind} mood={mood}/></Ribbon>
+ </>}
  {kind==='ming'&&calendar(time)===1405&&<Fleet/>}
  <div className="wash"/>
  {mood==='dusk'&&<div className="memorial" aria-hidden="true">玄宗辞世</div>}
@@ -136,7 +158,7 @@ function Plate({progress,walkCycle,retired=false,atmosphere,portrait,scope,world
  })}
  </div>
  <div className="promenade" style={{backgroundPositionX:`${reduced?0:-cycles*23.652174}cqh`}}/>
- <Ribbon layer="close" distance={travel*1.3}><img className="pine" src={import.meta.env.BASE_URL+"foreground.png"} alt="" draggable={false}/></Ribbon>
+ {!illustrated&&<Ribbon layer="close" distance={travel*1.3}><img className="pine" src={import.meta.env.BASE_URL+"foreground.png"} alt="" draggable={false}/></Ribbon>}
  </div>
 
  <div className="plaque"><b>{world?dynasty:"唐朝"}</b>{world?"历代":<>618<br/>907</>}<i>{world?"纪":"唐"}</i></div>

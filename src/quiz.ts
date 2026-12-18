@@ -44,7 +44,7 @@ export function questions(bank:Bank,day:number){
   const answer=label(q)
   const others=[...new Set(bank.filter(v=>v.event.scope===q.event.scope).map(label))].filter(a=>a!==answer)
   const choices=shuffle([answer,...shuffle(others).slice(0,3)])
-  const prompt=who?dateText(q.year)+' 年，「'+q.event.title+'」发生时，谁在位？':'「'+q.event.title+'」发生在哪一年？'
+  const prompt=who?'「'+q.event.title+'」发生时，谁在位？':'年表把「'+q.event.title+'」标在哪一年？'
   return {...q,prompt,choices,answer}
  })
 }

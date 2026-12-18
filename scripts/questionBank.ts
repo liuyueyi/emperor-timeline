@@ -6,7 +6,13 @@ type Data={roster:Emperor[],events:Entity[],biographies:Biography[]}
 type Rule=Omit<Question,'choices'|'source'|'scope'|'year'>&{row:Entity,others:string[],year?:number}
 const date=(year:number)=>dateText(year)+' 年'
 const person=(r:Emperor)=>(rulerTitle(r)==='君主'?r.polityName+'君主':rulerTitle(r))+' · '+r.name
-const exact=(e:Entity)=>!!e.year&&e.year>=-221&&e.year<=1912&&!e.approx&&!!e.description&&!!e.title&&
+// A numeric index year can represent a period, a disputed date or a lunar year
+// crossing January. Keep these out of both questions and ordering choices.
+const ambiguous=/空印案|停止远洋|仁宣之治|弘治中兴|行省制度|国本之争|辽东战事|嘉靖修道|严嵩专权|魏忠贤专权|阉党与东林党|洪武大移民|平反冤案|重用贤臣|崇祯末年|明末农民起义|万历三大征|王莽代汉|代汉建新|绿林赤眉|王田私属|黄巢攻?入长安|受魏禅|禅位·魏亡|吴桥兵变·孔有德降清|杯酒释兵权|张骞凿空|张骞出使|军机处|东兴之战|宝历宫变|六下江南/
+const interrupted=new Set(['刘婴','图帖睦尔','武曌','司马衷','司马德宗','李晔','赵构','杨广'])
+// The roster omits some short reigns, e.g. 张耀灵 and 元宁宗.
+const successionGaps=new Set(['刘衎','张重华','慕容宝','萧绎','也孙铁木儿','元朗'])
+const exact=(e:Entity)=>!!e.year&&e.year>=-221&&e.year<=1912&&!e.approx&&!!e.description&&!!e.title&&!ambiguous.test(e.title)&&
  (e.rawDate===String(e.year)||/^\d{4}-\d\d-\d\d$/.test(e.rawDate??''))&&!/约|待考|存疑|一说|或为|不详/.test(e.title)
 const unique=(items:string[])=>[...new Set(items)]
 const count=(items:string[])=>{
@@ -48,7 +54,7 @@ export function generate({roster,events,biographies}:Data){
  const span=(r:Emperor)=>periods(r).map(v=>dateText(v.year)+'—'+date(v.endYear)).join('、')
  const names=count(roster.map(r=>r.name))
  const labels=count(roster.map(person))
- const eligible=first.filter(r=>names(r.name)===1&&labels(person(r))===1)
+ const eligible=first.filter(r=>!interrupted.has(r.name)&&names(r.name)===1&&labels(person(r))===1)
  const polityOptions=unique(first.map(r=>r.polityName!))
  const eras=(r:Emperor)=>Array.isArray(r.raw.eraName)?r.raw.eraName.filter((v):v is string=>typeof v==='string'&&/^\p{Script=Han}{2,6}$/u.test(v)&&!/(未改元|沿用|在位|不详|无年号)/.test(v)):[]
  const used=count(roster.flatMap(eras))
@@ -72,15 +78,16 @@ export function generate({roster,events,biographies}:Data){
    prompt:'「'+r.name+'」在本年表中是哪一政权的君主？',answer:polity,
    others:shuffle(polityOptions,r.id),explanation:person(r)+'在'+polity+'的在位记录为 '+span(r)+'。'})
   for(const era of eras(r)){
-   if(r.year< -141||used(era)!==1||era===r.name||!r.title||r.title.includes(era))continue
-   add({row:r,id:'era:'+era,group:'era:'+era,level:3,kind:'年号辨识',
-    prompt:'在「'+polity+'」的档案中，哪位君主使用过「'+era+'」这个年号？',answer:r.name,
+   if(r.year< -141||used(era)!==1||['神龙','宝应','光宅','垂拱','载初'].includes(era)||era===r.name||!r.title||r.title.includes(era))continue
+   const level=['ming','qing'].includes(r.scope)?1:3
+   add({row:r,id:'era:'+era,group:'era:'+era,level,kind:'年号辨识',
+    prompt:'「'+polity+'」年表把年号「'+era+'」列在哪位君主名下？',answer:r.name,
     others:peers.filter(v=>!eras(v).includes(era)).map(v=>v.name),
     explanation:person(r)+'的在位年份为 '+span(r)+'，档案收录的年号包括「'+era+'」。'})
   }
   const line=runs.filter(v=>v.polityId===r.polityId)
   const next=line[line.indexOf(r)+1]
-  if(next&&next.year>=r.endYear&&next.year<=r.endYear+1&&next.id!==r.id&&
+  if(next&&!successionGaps.has(r.name)&&!interrupted.has(next.name)&&next.year>=r.endYear&&next.year<=r.endYear+1&&next.id!==r.id&&
    line.filter(v=>v.year===next.year).length===1&&names(next.name)===1){
    add({row:r,id:'next:'+r.id,group:'accession:'+next.id,level:3,kind:'继位顺序',
     prompt:'按「'+polity+'」在位年表，'+r.name+(periods(r).length>1?'首次':'')+'在位结束后，下一位是谁？',answer:next.name,
@@ -88,7 +95,7 @@ export function generate({roster,events,biographies}:Data){
   }
   if(Array.isArray(r.raw.people))for(const c of r.raw.people){
    const name=c.name,note=c.note
-   if(!clueNames.includes(name)||!note||note.length<10||note.length>95||note.includes(name)||clueCount(note)!==1||/[？?]|存疑|相传|一说/.test(note))continue
+   if(!clueNames.includes(name)||!note||note.length<10||note.length>95||note.includes(name)||clueCount(note)!==1||/[？?]|存疑|相传|一说|据说|传说|第一|唯一|最|野史|传闻|有争议|之谜/.test(note))continue
    const excluded=r.raw.people.map(x=>x.name)
    add({row:r,id:'clue:'+r.id+':'+name,group:'clue:'+name,level:2,kind:'人物关系',
     prompt:r.name+'的关联人物中，哪位符合这条记载？「'+note+'」',answer:name,
@@ -111,7 +118,7 @@ export function generate({roster,events,biographies}:Data){
   const year=event.year!,title=event.title!,group=eventKey(event)
   const active=runs.filter(r=>r.scope===event.scope&&r.year<=year&&year<=r.endYear)
   const r=active[0]
-  if(active.length===1&&r.year<year&&r.endYear>year&&labels(person(r))===1&&!title.includes(r.name)&&!title.includes(r.title??'')&&!eras(r).some(v=>title.includes(v))){
+  if(active.length===1&&!interrupted.has(r.name)&&r.year<year&&r.endYear>year&&labels(person(r))===1&&!title.includes(r.name)&&!title.includes(r.title??'')&&!eras(r).some(v=>title.includes(v))){
    add({row:event,id:'who:'+event.id,group,level:1,kind:'在位君主',
     prompt:date(year)+'，发生「'+title+'」时，谁是「'+r.polityName+'」的在位君主？',answer:person(r),
     others:eligible.filter(x=>x.polityId===r.polityId&&x.id!==r.id).map(person),
@@ -130,7 +137,7 @@ export function generate({roster,events,biographies}:Data){
    prompt:'长卷把「'+title+'」标在哪一年？',answer:date(year),others:near.map(e=>date(e.year!)),
    explanation:'「'+title+'」的年表节点是 '+date(year)+'。'+event.description})
   const prior=near.filter(e=>e.year!<year).slice(0,10)
-  const later=near.filter(e=>e.year!>year).slice(0,15)
+  const later=near.filter((e,i)=>e.year!>year&&near[i-1]?.year!==e.year).slice(0,15)
   if(prior.length&&later.length>=3){
    const earlier=shuffle(prior,event.id)[0]
    const options=[earlier,...shuffle(later,event.id).slice(0,3)]
@@ -143,7 +150,9 @@ export function generate({roster,events,biographies}:Data){
  const bioCount=count(biographies.map(b=>b.personId+':'+b.title))
  for(const b of biographies.filter(exact)){
   const r=byId.get(b.personId)
-  if(!r||b.title!.includes('崩')||bioCount(b.personId+':'+b.title)!==1||b.title!.length<2||/出生|生于|卒于|病逝|驾崩|去世|生辰|\d{3,}/.test(b.title!))continue
+  if(!r||r.name==='刘婴'||(r.birthYear&&b.year!<r.birthYear)||(r.deathYear&&b.year!>r.deathYear))continue
+  if(/年间|后期|身后|被韦后毒死|被宦官毒死|长期不上朝|陈桥兵变关键谋划者|开始不上朝|六筦|摊丁入亩|改土归流|宰衡|新都侯|太子妃|修《氏族志》|即位·改元太和|迁都武昌·还建业|亲政尝试·被废|先入关中|还定三秦|甘英使大秦/.test(b.title!))continue
+  if(b.title!.includes('崩')||bioCount(b.personId+':'+b.title)!==1||b.title!.length<2||/出生|生于|卒于|病逝|驾崩|去世|生辰|\d{3,}/.test(b.title!))continue
   if(/即位|登基/.test(b.title!)&&r.year!==b.year)continue
   const link=events.find(e=>e.year===b.year&&(b.eventIds?.includes(e.id)||e.title===b.title))
   const group=link?eventKey(link):/即位|登基/.test(b.title!)?'accession:'+r.id:'bio:'+r.id+':'+b.year
@@ -174,13 +183,13 @@ export function schedule(bank:Question[],days=3650){
  const first=new Map<string,number>(),last=new Map<string,number>(),used=new Map<number,number>()
  const result:number[][]=[]
  for(let day=0;day<days;day++){
-  const scopes=new Set<string>(),sources=new Set<string>()
+  const scopes=new Set<string>(),sources=new Set<string>(),kinds=new Set<string>()
   const picks=queues.map((queue,i)=>{
    const offset=queue.findIndex(index=>{
     const q=bank[index]
     if(day-(used.get(index)??-Infinity)<365)return false
     if(day-(last.get(q.group)??-Infinity)<90||days-day+(first.get(q.group)??Infinity)<90)return false
-    if(sources.has(q.source)||scopes.size+4-i<3&&scopes.has(q.scope))return false
+    if(kinds.has(q.kind)||sources.has(q.source)||scopes.size+4-i<3&&scopes.has(q.scope))return false
     return true
    })
    if(offset<0)throw Error('无法排题 '+day+' / '+(i+1))
@@ -189,7 +198,7 @@ export function schedule(bank:Question[],days=3650){
    used.set(index,day)
    last.set(q.group,day)
    if(!first.has(q.group))first.set(q.group,day)
-   scopes.add(q.scope);sources.add(q.source)
+   scopes.add(q.scope);sources.add(q.source);kinds.add(q.kind)
    return index
   })
   result.push(picks)

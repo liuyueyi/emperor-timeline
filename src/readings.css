@@ -57,7 +57,25 @@
  .topic-years button{font-size:14px}
 }
 .daily-copy,.topic-body,.shared-copy p{user-select:text;-webkit-user-select:text}
-.topic-reader{scroll-margin-bottom:80px}
+.topic-reader{scroll-margin:80px 0}
+.topic-periods button:nth-child(-n+2){border-radius:5px}
+.topic-periods button:nth-child(-n+2)[aria-pressed=true]{background:#8b3524;color:#fff5dc}
+.topic-periods{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-bottom:12px;border-bottom:1px solid #ffdc9744;margin-bottom:10px}
+.topic-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.topic-heading button{display:inline-flex;align-items:center;gap:6px}
+.topic-heading strong{margin-right:12px;font: bold 21px KaiTi,serif}
+.topic-heading small{font:14px sans-serif;color:#efce98}
+.topic-periods button{padding:0 14px;border:1px solid transparent;border-radius:30px;background:#25160866}
+.topic-periods button[aria-pressed=true]{background:#ffe1aa;color:#43230e}
+.topic-choices{flex-wrap:wrap}
+@media(max-width:800px){
+ .topic-periods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+ .topic-periods button:nth-child(-n+2){grid-column:span 2}
+ .topic-periods button{font-size:clamp(12px,3.6vw,14px);padding:0}
+ .topic-choices{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+ .topic-choices button{font-size:14px}
+ .topic-years button{min-width:0;padding:0}
+}
 @media(max-width:700px){
  .topic-reader{background-color:#9b8e82}
  .topic-actions button{min-height:44px}

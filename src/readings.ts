@@ -1,4 +1,5 @@
 import type {Entity,Emperor} from './history.ts'
+import {collections,type Topic} from './collections.ts'
 
 const source={title:'辛亥革命博物院 · 辛亥革命年表',url:'https://720.1911museum.cn/list_30.html'}
 const entries=[
@@ -36,11 +37,58 @@ export function dailyPick(roster:Emperor[],events:Entity[],key:number){
  return {ruler:roster[((key%roster.length)+roster.length)%roster.length],event,today:!!event&&order(event)===mmdd}
 }
 
-export const topics=[
- {title:'大唐由盛转衰',intro:'从开元到两京陷落，长安经历了什么？',art:'panorama',scope:'tang',keys:['tanglong','kaiyuan','anshi-baofa','maweiyi','shoufu','anshi-pingding']},
- {title:'秦朝的建立与覆亡',intro:'统一之后，秦朝怎样走到巨鹿之战？',art:'ranges/qin',scope:'qin',keys:['junxian','shutongwen','shaqiu','julu','qinwang']},
- {title:'大明与北京',intro:'从迁都到守城，北京如何改变明朝的命运？',art:'ranges/ming',scope:'ming',keys:['jingnan','qian-du','tumu','beijing-fangwei','duomen']}
+function route(period:string,title:string,intro:string,art:string,ids:string){
+ return {period,title,intro,art:art==='tang'?'panorama':'ranges/'+art,keys:ids.split(' ').map(id=>'event:'+id)}
+}
+export const topics:Topic[]=[
+ ...collections,
+ route('秦汉','秦朝的建立与覆亡','从书同文到巨鹿之战，秦朝为何迅速走向终局？','qin',
+  'qin-event-junxian qin-event-shutongwen qin-event-shaqiu qin-event-dazexiang qin-event-julu qin-event-qinwang'),
+ route('秦汉','汉匈之间','从白登被围到呼韩邪单于入朝，汉匈关系经历了哪些转折？','han',
+  'xihan-event-baideng xihan-event-mayi xihan-event-henan xihan-event-mobei xihan-event-huhanye'),
+ route('秦汉','从新莽到东汉','王莽推行了哪些新政？昆阳之战后，刘秀如何走上帝位？','han',
+  'xin-event-wangtian xin-event-bizhi xin-event-liuguan xin-event-qibing donghan-event-kunyang donghan-event-chengdi'),
+ route('秦汉','汉末群雄','从黄巾起义到曹丕代汉，朝廷的权力如何落入地方强人手中？','donghan',
+  'donghan-event-huangjin donghan-event-dongzhuo donghan-event-guandu donghan-event-chibi donghan-event-shanwei'),
+ route('魏晋隋唐','大唐由盛转衰','从开元盛世到两京失而复得，安史之乱怎样改变了唐朝？','tang',
+  'tang-event-tanglong tang-event-kaiyuan tang-event-anshi-baofa tang-event-maweiyi tang-event-shoufu tang-event-anshi-pingding'),
+ route('魏晋隋唐','蜀汉的进退','失去荆州后，蜀汉为何先向东用兵，又转向北伐？','sanguo',
+  'sanguo-event-jingzhou sanguo-event-chengdu sanguo-event-yiling sanguo-event-chushibiao sanguo-event-wuzhangyuan sanguo-event-mieshu'),
+ route('魏晋隋唐','晋室南渡','从灭吴统一到立足江左，晋朝的政治中心为何南移？','jin',
+  'jin-event-miewu jin-event-jiashi jin-event-liuyuan jin-event-yongjia jin-event-changan jin-event-dujiang'),
+ route('魏晋隋唐','大隋兴亡','从统一南北到江都兵变，隋朝的局势如何一步步逆转？','sui',
+  'sui-ev-581 sui-ev-589 sui-ev-canal sui-event-wagang sui-ev-goguryeo sui-ev-jiangdu'),
+ route('五代宋元','五代更迭','从后梁到后周，谁在军事冲突中取得帝位？陈桥兵变又如何结束五代？','wudai',
+  'wudai-ev-907 wudai-event-houtang wudai-ev-yanyun wudai-event-houhan wudai-event-houzhou wudai-ev-chenqiao'),
+ route('五代宋元','北宋的内外之策','从北伐到议和，再到变法，北宋如何应对边防与财政压力？','song',
+  'song-event-yongxi song-event-chanyuan song-event-qingli song-event-wanganshi'),
+ route('五代宋元','南宋的战与和','靖康之变后，南宋为何在北伐与议和之间反复抉择？','song',
+  'song-event-jiakang song-event-nandu song-event-yuefei song-event-shaoxing-heyi song-event-longxing song-event-kaixi'),
+ route('五代宋元','从襄阳到崖山','襄阳、临安、崖山，三地如何串起宋元易代的最后十余年？','yuan',
+  'yuan-ev-1273 yuan-ev-1271 yuan-ev-1276 yuan-ev-1279 song-event-wentianxiang'),
+ route('明清','大明与北京','从燕王起兵到北京保卫战，北平如何成为明朝必须守住的京师？','ming',
+  'ming-event-jingnan ming-event-qian-du ming-event-tumu ming-event-beijing-fangwei ming-event-duomen'),
+ route('明清','海上大明','从郑和远航到月港开关，明朝如何处理海上贸易与沿海防务？','ming',
+  'ming-event-zhenghe-xixia ming-event-zhenggong ming-event-taizhou ming-event-longqing-kaiguan'),
+ route('明清','从后金到清','从赫图阿拉到北京，后金如何在辽东立足、改国号为清并进入关内？','qing',
+  'qing-ev-1616 qing-ev-1619 qing-event-shenyang qing-event-ningyuan qing-ev-1636 qing-ev-1644'),
+ route('明清','晚清变局','从虎门销烟到宣统退位，战争与变法如何交织？','qing',
+  'qing-ev-1839 qing-event-yapian qing-ev-1842 qing-ev-1895 qing-ev-1898 qing-ev-1912')
 ]
-export function chapters(topic:typeof topics[number],events:Entity[]){
- return topic.keys.map(k=>events.find(e=>e.id==='event:'+topic.scope+'-event-'+k)).filter((e):e is Entity=>!!e)
+export const periods=[...new Set(topics.map(t=>t.period))]
+export function chapters(topic:Topic,events:Entity[],bios:Entity[]=[]){
+ return topic.keys.map(id=>(id.startsWith('bio:')?bios:events).find(e=>e.id===id)).filter((e):e is Entity=>!!e)
+}
+export function topicURL(href:string,topic:Topic,step:number){
+ const url=new URL(href)
+ url.search=''
+ url.hash=new URLSearchParams({topic:topic.slug??topic.keys[0],chapter:String(step+1)}).toString()
+ return url.href
+}
+export function linkedTopic(hash:string){
+ const params=new URLSearchParams(hash.slice(1))
+ const topic=topics.find(t=>(t.slug??t.keys[0])===params.get('topic'))
+ if(!topic)return
+ const step=Number(params.get('chapter'))-1
+ return {topic,step:Number.isInteger(step)&&step>=0&&step<topic.keys.length?step:0}
 }

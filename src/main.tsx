@@ -1,3 +1,4 @@
+import {saveArtStyle,savedArtStyle,type ArtStyle} from './artwork.ts'
 import {Readings,SharedReading} from './Readings.tsx'
 import {datedEvents} from './readings.ts'
 import {timelineURL} from './timelineURL.ts'
@@ -87,6 +88,11 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   }
  },[panel])
  const [parallel,compareRuns]=useState(false)
+ const [artStyle,setArtStyle]=useState(savedArtStyle)
+ function chooseArt(style:ArtStyle){
+  setArtStyle(style)
+  saveArtStyle(style)
+ }
  const [pixelMode,setPixelMode]=useState(true)
  const [film,chooseFilm]=useState(films[0])
  const finish=tickOf(film.chapters.at(-1)![0])
@@ -374,10 +380,10 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
 
  {replay&&<div className="replay-note">生平回看 · {replay.name}　{dateText(year)} 年
  <button onClick={()=>review(undefined)}>返回当年在位者 ›</button></div>}
- <ScrollScene subtitles={<>
+ <ScrollScene artStyle={artStyle} subtitles={<>
    <Commentary guide={guide} playing={playing}/>
    {cinema&&caption&&<div className="film-caption" key={caption}>{caption}</div>}
-  </>} allEvents={()=>open(7)} polity={activeDyn?.id??'gap'} progress={progress} measure={measure} walkCycle={walkCycle} dragging={moving} atmosphere={atmosphere} portrait={pixelMode||replay?actor:undefined} scope={ruler?.scope} world={world} dynasty={dynName} events={eventLabels} weight={weight} width={width} seek={seek} startDrag={startDrag} endDrag={endDrag} time={time} cycles={cycles} stage={stage} person={actor?.name}
+  </>} allEvents={()=>open(7)} polity={activeDyn?.id??'gap'} progress={progress} measure={measure} walkCycle={walkCycle} dragging={moving} atmosphere={atmosphere} portrait={pixelMode||replay?actor:undefined} scope={ruler?.scope??activeDyn?.scope} world={world} dynasty={dynName} events={eventLabels} weight={weight} width={width} seek={seek} startDrag={startDrag} endDrag={endDrag} time={time} cycles={cycles} stage={stage} person={actor?.name}
   caption={replay?'生平 · '+replay.name:ruler?label(ruler)+' '+ruler.name:'暂无在位档案'} interval={replay?dateText(year)+' 年':ruler?ruler.rawDate+' 年':dateText(year)+' 年'}
   inspect={()=>cinema?play(false):actor?open(1,actor):open(7)} reduced={reduced} scenes={!cinema&&showEvents?scenes:[]} read={readRecord}/>
  <div className="tools" role="region" aria-label="时间轴播放控制">
@@ -386,9 +392,15 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  <div className="year"><button title="上一事件" onClick={()=>go(years.filter(v=>v<year).at(-1)??calendar(start))}><SkipBack/></button><button onClick={()=>open(7)}>{dateText(year)} 年<span> · 当年纪事</span></button><button title="下一事件" onClick={()=>go(years.find(v=>v>year)??end)}><SkipForward/></button></div>
  <button className="rail-toggle" aria-expanded={fullRail} onClick={()=>{if(fullRail)compareRuns(false);setExpanded(!fullRail)}}><Rows3/>{fullRail?'收起':'年表'}</button>
  <div className="home-menu">
- <button aria-label="播放设置" aria-expanded={panel==='settings'} onClick={()=>{play(false);setPanel(panel==='settings'?undefined:'settings')}}><SlidersHorizontal/><span>设置</span></button>
+ <button aria-label="播放设置" aria-expanded={panel==='settings'} onClick={()=>setPanel(panel==='settings'?undefined:'settings')}><SlidersHorizontal/><span>设置</span></button>
  {panel==='settings'&&<div className="home-panel">
  <strong>画卷设置</strong>
+ <div className="art-choice" role="group" aria-label="背景画风">
+ <span>背景画风</span>
+ <button aria-pressed={artStyle==="painted"} onClick={()=>chooseArt("painted")}>精绘</button>
+ <button aria-pressed={artStyle==="pixel"} onClick={()=>chooseArt("pixel")}>像素</button>
+ </div>
+ {artStyle==="pixel"&&activeDyn?.scope==="tang"&&<small className="art-note">唐朝沿用三幅分期原画</small>}
  <button aria-pressed={pixelMode} onClick={()=>setPixelMode(v=>!v)}>像素人物</button>
  <button aria-pressed={showEvents} onClick={()=>setShowEvents(v=>!v)}>事件提示</button>
  <button onClick={()=>{setExpanded(true);changeScale(-1)}} disabled={level>=scales.length-1}><Plus/>放大年表</button>

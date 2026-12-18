@@ -330,3 +330,9 @@ main.cinema .scene{--caption-height:clamp(48px,7dvh,76px)}
  main.cinema .scene{--caption-height:38px}
  .cinema .subtitle-track{font-size:13px}
 }
+
+.scene-layer[data-illustrated=true] .art{background:#f6e4c5}
+.scene-layer[data-illustrated=true] .wash{opacity:.42}
+.scene-layer[data-illustrated=true] .mist{opacity:.35}
+.scene-layer[data-illustrated=true] .promenade{opacity:.3}
+.scene-layer[data-illustrated=true] .leaves{display:none}

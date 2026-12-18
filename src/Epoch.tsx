@@ -7,6 +7,21 @@ export function landscape(scope:string){
  if(['houliang','houtang','houjin','houhan','houzhou'].includes(scope))return 'wudai'
  return scope
 }
+const paintedScopes=new Set([
+ 'qin','han','sanguo','jin','sui','wudai','song','yuan','ming','qing',
+ 'chu','hanwang','xihan','xin','gengshi','donghan',
+ 'liusong','nanqi','liang','chen','beiwei','dongwei','xiwei','beiqi','beizhou',
+ 'houliang','houtang','houjin','houhan','houzhou','liao','jurchen','xixia'
+])
+// Keep artwork independent of the shared architecture and sound families.
+export function backdropFor(scope='',time=755,polity?:string){
+ // Some Five Dynasties rulers retain the umbrella scope in the roster.
+ if(scope==='wudai'&&polity?.startsWith('polity:hou')&&paintedScopes.has(polity.slice(7)))return 'ranges/'+polity.slice(7)
+ if(scope==='tang')return time<713?'early':time<836?'panorama':'late'
+ if(scope==='nansong'||scope==='beisong')return 'ranges/song'
+ if(scope==='chuhan')return 'ranges/han'
+ return paintedScopes.has(scope)?'ranges/'+scope:'ranges/qin'
+}
 export function weather(scope:string,year:number){
  if(scope!=='tang')return ''
  if(year===712)return 'dawn'

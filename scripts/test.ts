@@ -1,4 +1,4 @@
-import {dailyPick,dayKey,datedEvents,topics,chapters} from '../src/readings.ts'
+import {dailyPick,dayKey,datedEvents,topics,chapters,topicURL,linkedTopic} from '../src/readings.ts'
 import {timelineURL} from '../src/timelineURL.ts'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
@@ -399,7 +399,46 @@ console.log('朝代进度映射、跨纪元及单年政权边界通过')
 {
  const events=[...view.events,...datedEvents]
  assert.equal(new Set(events.map(e=>e.id)).size,events.length)
- for(const topic of topics)assert.equal(chapters(topic,events).length,topic.keys.length)
+ assert(topics.length>=32)
+ assert(topics.filter(t=>t.notes).length>=16)
+ const chaptersById=new Map<string,Entity>()
+ assert.equal(linkedTopic('#quiz-v2-2026-12-18'),undefined)
+ assert.equal(new Set(topics.map(t=>t.title)).size,topics.length)
+ for(const topic of topics){
+  const rows=chapters(topic,events,view.biographies)
+  for(const row of rows)chaptersById.set(row.id,row)
+  if(topic.notes){
+   assert(new Set(rows.map(r=>r.scope)).size>=2,topic.title)
+   assert.equal(topic.notes.length,rows.length)
+   assert(topic.notes.every(n=>n.title&&n.text.length>=25))
+  }
+  rows.forEach((_,step)=>{
+   const url=new URL(topicURL('https://example.org/app/?year=618&card=1#quiz',topic,step))
+   assert.equal(url.search,'')
+   assert.equal(url.pathname,'/app/')
+   assert.deepEqual(linkedTopic(url.hash),{topic,step})
+  })
+  assert(rows.length>=4&&rows.length===topic.keys.length,topic.title)
+  assert.equal(new Set(topic.keys).size,rows.length,topic.title)
+  assert(rows.every((r,i)=>r.year&&(!i||rows[i-1].year!<=r.year)),topic.title)
+  assert(readFileSync('public/'+topic.art+'.png').length>0,topic.art)
+ }
+ const reviewed=(id:string)=>{
+  const row=chaptersById.get(id)
+  assert(row?.description,id)
+  return row
+ }
+ assert.equal(reviewed('event:xin-event-liuguan').year,10)
+ assert.match(reviewed('event:xihan-event-huhanye').description!,/前51.*前60/)
+ assert.match(reviewed('event:song-event-shaoxing-heyi').description!,/银二十五万两、绢二十五万匹/)
+ assert.match(reviewed('event:qing-ev-1636').description!,/1635.*满洲.*次年/)
+ assert.match(reviewed('event:ming-event-zhenghe-xixia').description!,/第七次.*明宣宗/)
+ assert.match(reviewed('bio:jin-emp-simayi:3').description!,/东海王.*次年.*海西公/)
+ assert.match(String(reviewed('event:yuan-ev-1276').raw.impact),/1279年.*覆亡/)
+ for(const [id,name] of [['event:qing-ev-1636','林丹汗'],['event:yuan-ev-1276','贾似道'],['event:xin-event-qibing','樊崇']]){
+  assert(!(reviewed(id).raw.participants as string[]).includes(name),id)
+ }
+ console.log('历史专题 '+topics.length+' 篇，'+topics.flatMap(t=>t.keys).length+' 章，'+chaptersById.size+' 份关联档案校验通过')
  const day=dayKey(new Date(2026,11,18))
  const pick=dailyPick(view.roster,events,day)
  assert.equal(pick.event.rawDate,'1911-12-18')
@@ -443,12 +482,23 @@ import {dailyQuestions,practiceRows,type Pack} from '../src/question.ts'
  const {bank,schedule}=pack
  const records:Entity[]=[...view.roster,...view.events,...view.biographies]
  const sources=new Map(records.map(row=>[row.id,row]))
+ for(const [id,year] of Object.entries({
+  'bio:song-emp-gaozong:4':1129,'bio:song-emp-xiaozong:2':1162,
+  'bio:ming-emperor-chengzu:8':1410,'bio:ming-emperor-chengzu:9':1411,
+  'event:ming-event-nuergan':1409,'person:qing-emp-shizu':1643
+ }))assert.equal(sources.get(id)?.year,year,id)
+ assert(!(sources.get('event:ming-event-lanyu-an')!.raw.participants as string[]).includes('朱标'))
+ const gaps=['张重华','慕容宝','萧绎','也孙铁木儿','图帖睦尔']
+ const uncertain=['event:qing-ev-1729','bio:qing-emp-shizong:5','event:tang-event-huangchao-changan','bio:tang-emp-xuizong:5','bio:song-emp-huizong:6']
  assert(bank.length>=2000)
  assert.equal(new Set(bank.map(q=>q.id)).size,bank.length)
  assert.equal(new Set(bank.map(q=>q.prompt)).size,bank.length)
  assert(new Set(bank.map(q=>q.kind)).size>=10)
  for(const q of bank){
   const record=sources.get(q.source)
+  assert(![q.source,...q.related??[]].some(id=>uncertain.includes(id)),q.id)
+  if(q.kind==='继位顺序')assert(!gaps.includes((record as Emperor).name),q.id)
+  if(q.kind==='时间排序')assert.equal(new Set(q.related!.map(id=>sources.get(id)!.year)).size,4,q.id)
   assert(record&&!record.approx&&record.origin,q.id)
   assert(q.year!==0&&q.year>=-221&&q.year<=1912)
   assert(q.related?.every(id=>sources.has(id))??true,q.id)

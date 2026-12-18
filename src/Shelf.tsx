@@ -1,6 +1,7 @@
 import {useState,useEffect} from 'react'
 import type {Entity} from './history.ts'
 import {dateText} from './centuries.ts'
+import {topics,periods} from './readings.ts'
 function load(key:string):string[]{
  try{
   const rows=JSON.parse(localStorage.getItem(key)??'[]')
@@ -22,14 +23,18 @@ export function useShelf(item?:Entity){
  function toggle(id:string){save(old=>old.includes(id)?old.filter(x=>x!==id):[id,...old])}
  return {saved,recent,local,toggle,clear:()=>record([])}
 }
-const topics:[string,RegExp][]=[['盛世与中兴',/盛世|之治|中兴|治世/],['战争与变局',/战|起义|之乱|事变|之变|征讨|北伐|南征|之役/],['改革与制度',/变法|改革|新政|改制|科举|税法|均田|摊丁|改土归流/]]
+const categories:[string,RegExp][]=[['盛世与中兴',/盛世|之治|中兴|治世/],['战争与变局',/战|起义|之乱|事变|之变|征讨|北伐|南征|之役/],['改革与制度',/变法|改革|新政|改制|科举|税法|均田|摊丁|改土归流/]]
 export function Shelf({rows,shelf,read}:{rows:Entity[],shelf:ReturnType<typeof useShelf>,read:(r:Entity)=>void}){
  const lookup=new Map(rows.map(r=>[r.id,r]))
- const links=(records:Entity[])=>records.map(r=><button className="entry" key={r.id} onClick={()=>read(r)}>{r.year?dateText(r.year)+' 年 · ':''}{r.title}{'name' in r&&r.title!==r.name?' '+r.name:''} ›</button>)
- const records=(ids:string[])=>links(ids.flatMap(id=>lookup.get(id)??[]))
+ const links=(records:Entity[],labels?:string[])=>records.map((r,i)=><button className="entry" key={r.id} onClick={()=>read(r)}>{r.year?dateText(r.year)+' 年 · ':''}{labels?.[i]??r.title}{'name' in r&&r.title!==r.name?' '+r.name:''} ›</button>)
+ const records=(ids:string[],labels?:string[])=>links(ids.flatMap(id=>lookup.get(id)??[]),labels)
  return <>
- <h3>历史专题</h3>
- {topics.map(([name,pattern])=>{
+ <h3>历史专题 · {topics.length} 篇</h3>
+ {periods.map(p=><details key={p}><summary>{p} · {topics.filter(t=>t.period===p).length} 篇</summary>
+ {topics.filter(t=>t.period===p).map(t=><details key={t.title}><summary>{t.title} · {t.keys.length} 章</summary><p>{t.intro}</p>{records(t.keys,t.notes?.map(n=>n.title))}</details>)}
+ </details>)}
+ <h3>跨朝代选读</h3>
+ {categories.map(([name,pattern])=>{
   const events=rows.filter(r=>r.id.startsWith('event:')&&pattern.test(r.title??'')).sort((a,b)=>(a.year??0)-(b.year??0))
   return <details key={name}><summary>{name} · {events.length}</summary>{links(events)}</details>
  })}

@@ -5,7 +5,8 @@ import {applyLifeEvidence} from './lifeEvidence.ts'
 import {projectPolities} from './polities.ts'
 import {supplementTang} from '../src/tang.ts'
 import {generate,schedule} from './questionBank.ts'
-import type {Emperor,Biography} from '../src/history.ts'
+import {reviewHistory} from './historyReview.ts'
+import type {Emperor,Biography,HistoricalEvent} from '../src/history.ts'
 import {readFileSync,writeFileSync,copyFileSync} from 'node:fs'
 import type {Entity} from '../src/history.ts'
 const data:Record<string,unknown[]>={}
@@ -109,6 +110,7 @@ for(const [name,[start,bio,...ids]] of Object.entries(reignNotes)){
   introNote:'据在位年表及关联事件整理，参见'+events.map(e=>'《'+e!.title+'》').join('、')+'。'})
 }
 applyAtlasReadings(data.roster as Emperor[])
+reviewHistory(data.roster as Emperor[],data.events as HistoricalEvent[],data.biographies as Biography[])
 data.biographies.sort((a,b)=>((a as Entity).year??9999)-((b as Entity).year??9999))
 for(const file of ['base','water'])copyFileSync('data/upstream/chinese-history-atlas/original/data/geo/'+file+'.json','public/'+file+'.json')
 writeFileSync('public/scroll.json',JSON.stringify(data))

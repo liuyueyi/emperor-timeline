@@ -1,10 +1,11 @@
+import {savedArtStyle,artworkPath} from './artwork.ts'
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react'
 import {Copy,Download,Share2,X} from 'lucide-react'
 import qrcode from 'qrcode-generator'
 import type {Draft} from './SelectionCard.tsx'
 import type {Emperor} from './history.ts'
 import {dateText,rulerTitle} from './centuries.ts'
-import {landscape} from './Epoch.tsx'
+import {backdropFor} from './Epoch.tsx'
 import './cards.css'
 
 const themes=[
@@ -126,10 +127,17 @@ export function KnowledgeCard({row,quote,challenge,close}:Draft&{close:()=>void}
   return ()=>el.close()
  },[])
  useEffect(()=>{
-  const img=new Image(),kind=landscape(row?.scope??'')
+  const img=new Image()
   img.onload=()=>setArt(img)
-  img.onerror=()=>setArt(null)
-  img.src=import.meta.env.BASE_URL+(['han','jin','ming','qin','qing','sanguo','song','sui','wudai','yuan'].includes(kind)?'ranges/'+kind:'panorama')+'.png'
+  const base=backdropFor(row?.scope??'tang',row?.year,ruler?.polityId)
+  const path=artworkPath(base,savedArtStyle())
+  img.onerror=()=>{
+   img.onerror=()=>setArt(null)
+   if(path.endsWith('.webp'))img.src=import.meta.env.BASE_URL+base+'.png'
+   else setArt(null)
+  }
+  img.src=import.meta.env.BASE_URL+path
+  return ()=>{img.onload=img.onerror=null}
  },[row])
  useLayoutEffect(()=>{
   setFits(paint(qr,canvas.current!,art??null,theme,square,title.trim(),body.trim(),date,category))

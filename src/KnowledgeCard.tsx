@@ -135,10 +135,7 @@ export function KnowledgeCard({row,quote,close}:Draft&{close:()=>void}){
   setFits(paint(qr,canvas.current!,art??null,theme,square,title.trim(),body.trim(),date,category))
   report('')
  },[qr,art,theme,square,title,body,date,category])
- const url=new URL(row?location.pathname:page,location.origin)
- if(row)url.searchParams.set('record',row.id)
- if(row?.year)url.searchParams.set('year',String(row.year))
- const caption='【'+title.trim()+'】'+date+'\n'+body.trim()+'\n#帝王纪 #历史知识\n阅读'+(row?'原档案':'原页面')+' '+url
+ const caption='【'+title.trim()+'】'+date+'\n'+body.trim()+'\n#帝王纪 #历史知识\n阅读'+(row?'原档案':'原页面')+' '+page
  const ready=!!(title.trim()&&body.trim()&&qr&&fits&&art!==undefined)
  async function output(action:'copy'|'save'|'share'){
   try{

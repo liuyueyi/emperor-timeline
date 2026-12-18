@@ -1,3 +1,4 @@
+import {timelineURL} from '../src/timelineURL.ts'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
 import {atYear,period,ordinal,type Emperor,type Biography,type Entity} from '../src/history.ts'
@@ -375,3 +376,21 @@ assert.equal(dynastyProgress(0,{year:-2,endYear:1}),.5)
 assert.equal(dynastyProgress(-220,{year:-246,endYear:-207}),0)
 assert.equal(dynastyProgress(706.5,{year:706,endYear:706}),.5)
 console.log('朝代进度映射、跨纪元及单年政权边界通过')
+
+{
+ const base='https://example.test/history/?from=share#scroll'
+ const record={id:'event:tang-event-anshi',year:755,scope:'tang',dynastyId:'dynasty:tang'} as Entity
+ const link=new URL(timelineURL(base,712,false,undefined,record))
+ assert.equal(link.searchParams.get('record'),record.id)
+ assert.equal(link.searchParams.get('year'),'755')
+ assert.equal(link.searchParams.get('view'),'tang')
+ assert.equal(link.searchParams.get('from'),'share')
+ assert.equal(link.hash,'#scroll')
+ const back=new URL(timelineURL(link.href,-221,true,'dynasty:qin'))
+ assert.equal(back.searchParams.get('year'),'-221')
+ assert.equal(back.searchParams.get('polity'),'dynasty:qin')
+ assert.equal(back.searchParams.has('record'),false)
+ const reign={...record,year:712,endYear:756}
+ assert.equal(new URL(timelineURL(base,744,false,undefined,reign)).searchParams.get('year'),'744')
+ console.log('分享定位、跨年份搜索、在位年份及关闭档案后地址恢复通过')
+}

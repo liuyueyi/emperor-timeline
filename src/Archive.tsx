@@ -37,15 +37,16 @@ export function RecordHeader({row}:{row:Entity}){
 type Props={rows:Entity[],dynasties:Entity[],query:string,search:(v:string)=>void,kind:string,filter:(k:string)=>void,read:(r:Entity)=>void}
 export function ArchiveIndex({rows,dynasties,query,search,kind,filter,read}:Props){
  const term=query.trim()
+ const exact=(r:Entity)=>Number(!!term&&[r.title,(r as Person).name,title(r)].includes(term))
  const results=rows.filter(r=>[title(r),r.title,era(r),(r as Person).role,r.raw.group,
   dynasties.find(d=>d.id===r.dynastyId)?.title,r.scope==='tang'?'唐朝':'',r.rawDate,periodLabel(r)].join(' ').includes(term))
-  .sort((a,b)=>(a.year??9999)-(b.year??9999))
+  .sort((a,b)=>exact(b)-exact(a)||(a.year??9999)-(b.year??9999))
  const kinds=[...new Set(rows.map(recordType))]
  const visible=results.filter(r=>!kind||recordType(r)===kind)
  return <>
  <label className="archive-search"><Search/><input type="search" placeholder="搜索名称或年份" value={query} onChange={e=>search(e.target.value)}/></label>
  {kinds.length>1&&<div className="archive-tabs">{['',...kinds].map(k=><button key={k} aria-pressed={k===kind} onClick={()=>filter(k)}>{k||'全部'} <small>{k?results.filter(r=>recordType(r)===k).length:results.length}</small></button>)}</div>}
- <div className="index-meta"><span>按年代排列</span><span>共 {visible.length} 条</span></div>
+ <div className="index-meta"><span>{term?'完全匹配优先':'按年代排列'}</span><span>共 {visible.length} 条</span></div>
  {!visible.length&&<p>{term||kind?'没有匹配的记录，请调整关键词或分类。':'暂无收录记录。'}</p>}
  <div className="record-list">{visible.map(r=>{
   const note=String(r.raw.intro??r.description??'')

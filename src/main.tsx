@@ -1,3 +1,4 @@
+import {timelineURL} from './timelineURL.ts'
 import {KnowledgeCard} from './KnowledgeCard.tsx'
 import {SelectionCard,type Draft} from './SelectionCard.tsx'
 import {createPortal} from 'react-dom'
@@ -40,6 +41,8 @@ import {Play,Pause,SkipBack,SkipForward,Minus,Plus,ChevronRight,Search,X,MapPin,
 import {atYear,type Emperor,type Entity,type Biography,type Place} from './history.ts'
 import './style.css'
 import './archive.css'
+import './home.css'
+import {Compass,ChevronDown,SlidersHorizontal,Film,Shuffle,Rows3} from 'lucide-react'
 
 const Reigns=memo(ReignBar)
 type Data={polities:Entity[],eras:Era[],eraSources:{url:string,title:string}[],dynasties:Entity[],roster:Emperor[],emperors:Emperor[],biographies:Biography[],events:Entity[],markers:Place[],people:Person[],routes:Entity[],cases:Entity[]}
@@ -67,14 +70,20 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const byYear=useMemo(()=>world?allYears:indexEvents(visibleEvents,[]).byYear,[world,allYears,visibleEvents])
  
  const [pathSteps,measure]=useState(0)
- const dock=useRef<HTMLDivElement>(null)
+ const [expanded,setExpanded]=useState(false)
+ const [panel,setPanel]=useState<'explore'|'settings'>()
  useEffect(()=>{
-  const bar=dock.current!
-  const resize=()=>bar.parentElement?.style.setProperty('--dock-height',bar.offsetHeight+'px')
-  const watch=new ResizeObserver(resize)
-  watch.observe(bar);resize()
-  return ()=>watch.disconnect()
- },[])
+  if(!panel)return
+  function outside(e:Event){
+   if(e.target instanceof Element&&!e.target.closest('.home-menu'))setPanel(undefined)
+  }
+  document.addEventListener('pointerdown',outside)
+  document.addEventListener('focusin',outside)
+  return ()=>{
+   document.removeEventListener('pointerdown',outside)
+   document.removeEventListener('focusin',outside)
+  }
+ },[panel])
  const [parallel,compareRuns]=useState(false)
  const [pixelMode,setPixelMode]=useState(true)
  const [film,chooseFilm]=useState(films[0])
@@ -97,7 +106,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
 
  const all=useMemo(()=>allReigns(d.roster),[d])
  const runs=useMemo(()=>world?all:tangReigns(d.emperors),[d,world,all])
- const [preferred,prefer]=useState('')
+ const [preferred,prefer]=useState(()=>typeof location==='undefined'?'':new URLSearchParams(location.search).get('polity')??'')
  const concurrent=useMemo(()=>atYear(d.polities,year),[d,year])
  const present=useMemo(()=>atYear(runs,year),[runs,year])
  const activeDyn=useMemo(()=>{
@@ -128,7 +137,25 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const listScroll=useRef(0)
  const drawer=useRef<HTMLElement>(null)
  const [card,setCard]=useState<Draft>()
- function makeCard(row?:Entity,quote?:string){play(false);setCard({row,quote})}
+ function syncAddress(record?:Entity){
+  const href=timelineURL(location.href,year,world,activeDyn?.id,record)
+  if(href!==location.href)history.replaceState(history.state,'',href)
+ }
+ useEffect(()=>{
+  // Commit the settled year without flooding browser history during fast playback.
+  if(!card&&!moving&&!playing)syncAddress(item)
+ },[year,world,activeDyn,item,moving,playing,card])
+ useEffect(()=>{
+  if(!playing)return
+  const pauseSelection=()=>{if(window.getSelection()?.toString().trim())play(false)}
+  document.addEventListener('selectionchange',pauseSelection)
+  return ()=>document.removeEventListener('selectionchange',pauseSelection)
+ },[playing])
+ function makeCard(row?:Entity,quote?:string){
+  play(false)
+  syncAddress(row??item)
+  setCard({row,quote})
+ }
  const modal=!!(tab||item)
  const yearly=useMemo(()=>(byYear.get(year)??[]).filter(e=>e.scope===ruler?.scope),[byYear,year,ruler?.scope])
  const guide=useGuide({ruler,events:yearly,year,film:story?film:undefined,playing:playing&&!modal})
@@ -220,6 +247,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  useEffect(()=>{
   const hide=()=>{if(document.hidden)play(false)}
   const key=(e:KeyboardEvent)=>{if(e.target instanceof Element&&e.target.closest(".card-maker"))return;
+   if(e.key==='Escape'&&panel){setPanel(undefined);return}
    if(e.key==='Escape'&&cinema&&!modal){leave();return}
    if(e.key==='Escape')open(0)
    if(modal||e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement||e.defaultPrevented)return
@@ -229,7 +257,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   document.addEventListener('visibilitychange',hide)
   window.addEventListener('keydown',key)
   return ()=>{document.removeEventListener('visibilitychange',hide);window.removeEventListener('keydown',key)}
- },[year,modal,world,playing,focus,time>=end,cinema,story])
+ },[year,modal,world,playing,focus,time>=end,cinema,story,panel])
 
 
  function readRecord(row:Entity){
@@ -282,26 +310,44 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  const progress=dynastyProgress(time,activeDyn)
  // Footfalls include both the motion of the road and travel across it.
  const walkCycle=cycles+progress*pathSteps
+ const highlight=yearly[0]??scenes.find(s=>s.row.scope===ruler?.scope)?.row??scenes[0]?.row
+ const nextYear=years.find(y=>y>year)
+ const nextEvent=nextYear?byYear.get(nextYear)?.[0]:undefined
+ const fullRail=expanded||(world&&parallel)
+ function surprise(){
+  const choices=years.filter(y=>y!==year)
+  if(choices.length)go(choices[Math.floor(Math.random()*choices.length)])
+ }
  const atmosphere=eventMood(yearly.map(e=>e.title??''))
  return <main className={cinema?'cinema':''}>
  {cinema&&<Cinema atlas={()=>open(3)} {...{film,story,playing,rate,speed,chapter,leave,togglePlay,year}} date={dateText(year)} name={actor?label(actor)+' '+actor.name:dynName}/>}
  {card?createPortal(<KnowledgeCard {...card} close={()=>setCard(undefined)}/>,document.body):
-  <SelectionCard open={(text,element)=>makeCard(element.closest("article")?item:element.closest(".profile")?ruler:undefined,text)}/>}
+  <SelectionCard open={(text,element)=>makeCard(element.closest("article")?item:element.closest(".profile")?ruler:element.closest(".year-story")?highlight:undefined,text)}/>}
  <header><button className="logo" onClick={()=>{seek(755,'',false);zoom(1)}}><img src={import.meta.env.BASE_URL+"seal.svg"} alt=""/>帝王纪</button>
  <div className="subtitle"><b>中国历代皇帝时间轴</b><small>{world?'秦至清 · 历代长卷':'唐朝 · 人物长卷'}</small></div>
- <nav aria-label="主导航">{tabs.slice(0,5).map((t,i)=>{const Icon=icons[i];return <button key={t} aria-current={tab===i?"page":undefined} className={tab===i?'on':''} onClick={()=>open(i)}><Icon/>{t}</button>})}</nav>
- <form className="search" onSubmit={e=>{e.preventDefault();open(5);search(String(new FormData(e.currentTarget).get('q')??''))}}><input name="q" placeholder="搜索皇帝、朝代或事件…" aria-label="搜索"/><button aria-label="搜索档案"><Search/></button></form><div className="site-links"><a href={import.meta.env.BASE_URL+"about.html"}>关于帝王纪</a><a className="project-link" href="https://github.com/liuyueyi/emperor-timeline" target="_blank" rel="noreferrer">项目地址</a></div></header>
- <div className="chapter">
- <button className="mode" aria-pressed={world} onClick={switchMode}>{world?'返回唐朝专卷':'历代长卷 · 秦至清'}</button>
- {ruler&&<button className="make-card" onClick={()=>makeCard(ruler)}><Share2/>知识卡</button>}
- <button className="parallel-toggle" aria-pressed={world&&parallel} onClick={()=>{if(!world)seek(time,'',true);compareRuns(!(world&&parallel))}}>{world&&parallel?'收起并览':'政权并览'}</button>
- <button className="cinema-entry" onClick={()=>{view(true);if(time<end)play(true)}}>纯享画卷</button>
- <button onClick={()=>chapter(712,true,films[0])}>历史剧场</button>
- <button className="world-trigger" onClick={()=>open(11)}>此时天下 · {dateText(year)}年</button>
+ <nav aria-label="主导航">{tabs.slice(0,4).map((t,i)=>{const Icon=icons[i];return <button key={t} aria-current={tab===i?"page":undefined} className={tab===i?'on':''} onClick={()=>{open(i);if(i===0)window.scrollTo({top:0,behavior:'smooth'})}}><Icon/>{t}</button>})}</nav>
+ <form className="search" onSubmit={e=>{e.preventDefault();open(5);search(String(new FormData(e.currentTarget).get('q')??''))}}><input name="q" placeholder="搜索皇帝、朝代或事件…" aria-label="搜索"/><button aria-label="搜索档案"><Search/></button></form>
+ <div className="home-menu explore-menu">
+ <button aria-expanded={panel==='explore'} onClick={()=>{play(false);setPanel(panel==='explore'?undefined:'explore')}}><Compass/>探索<ChevronDown/></button>
+ {panel==='explore'&&<div className="home-panel" onClick={e=>{if((e.target as Element).closest('button,a'))setPanel(undefined)}}>
+ <strong>探索历史</strong>
+ <button onClick={surprise}><Shuffle/>随机穿越</button>
  <button onClick={()=>open(6)}>朝代谱系</button>
  <button onClick={()=>open(9)}>人物关系</button>
  <button onClick={()=>open(10)}>帝王对比</button>
+ <button onClick={()=>open(4)}>历史疑案</button>
  <button onClick={()=>open(12)}>专题与收藏</button>
+ <strong>长卷模式</strong>
+ <button aria-pressed={world&&parallel} onClick={()=>{if(!world)seek(time,'',true);compareRuns(!(world&&parallel))}}>{world&&parallel?'收起并览':'政权并览'}</button>
+ <button onClick={()=>{view(true);if(time<end)play(true)}}>纯享画卷</button>
+ <button onClick={()=>chapter(712,true,films[0])}>历史剧场</button>
+ <div className="site-links"><a href={import.meta.env.BASE_URL+"about.html"}>关于帝王纪</a><a className="project-link" href="https://github.com/liuyueyi/emperor-timeline" target="_blank" rel="noreferrer">项目地址</a></div>
+ </div>}
+ </div></header>
+ <div className="chapter">
+ <button className="mode" aria-pressed={world} onClick={switchMode}>{world?'返回唐朝专卷':'历代长卷 · 秦至清'}</button>
+ <button className="world-trigger" onClick={()=>open(11)}>此时天下 · {dateText(year)}年</button>
+ <button className="theatre" onClick={()=>chapter(712,true,films[0])}><Film/>历史剧场</button>
  <Sound guide={guide} startGuide={()=>{if(!playing){review(undefined);play(true)}}} kind={landscape(ruler?.scope??'')} mood={weather(ruler?.scope??'',year)||atmosphere} person={actor?.id}
   step={Math.floor(walkCycle*2)} walking={!reduced&&!!actor&&weight>.25&&(playing||moving)} playing={playing} cinema={cinema} modal={modal}/>
  </div>
@@ -314,6 +360,24 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
   </>} allEvents={()=>open(7)} polity={activeDyn?.id??'gap'} progress={progress} measure={measure} walkCycle={walkCycle} dragging={moving} atmosphere={atmosphere} portrait={pixelMode||replay?actor:undefined} scope={ruler?.scope} world={world} dynasty={dynName} events={eventLabels} weight={weight} width={width} seek={seek} startDrag={startDrag} endDrag={endDrag} time={time} cycles={cycles} stage={stage} person={actor?.name}
   caption={replay?'生平 · '+replay.name:ruler?label(ruler)+' '+ruler.name:'暂无在位档案'} interval={replay?dateText(year)+' 年':ruler?ruler.rawDate+' 年':dateText(year)+' 年'}
   inspect={()=>cinema?play(false):actor?open(1,actor):open(7)} reduced={reduced} scenes={!cinema&&showEvents?scenes:[]} read={readRecord}/>
+ <div className="tools" role="region" aria-label="时间轴播放控制">
+ <button className="play" onClick={togglePlay}>{playing?<Pause/>:<Play/>}{playing?'暂停':'播放'}</button>
+ <button title="切换播放速度" onClick={()=>speed(rate===4?.5:rate*2)}>{rate}×</button>
+ <div className="year"><button title="上一事件" onClick={()=>go(years.filter(v=>v<year).at(-1)??calendar(start))}><SkipBack/></button><button onClick={()=>open(7)}>{dateText(year)} 年<span> · 当年纪事</span></button><button title="下一事件" onClick={()=>go(years.find(v=>v>year)??end)}><SkipForward/></button></div>
+ <button className="rail-toggle" aria-expanded={fullRail} onClick={()=>{if(fullRail)compareRuns(false);setExpanded(!fullRail)}}><Rows3/>{fullRail?'收起':'年表'}</button>
+ <div className="home-menu">
+ <button aria-label="播放设置" aria-expanded={panel==='settings'} onClick={()=>{play(false);setPanel(panel==='settings'?undefined:'settings')}}><SlidersHorizontal/><span>设置</span></button>
+ {panel==='settings'&&<div className="home-panel">
+ <strong>画卷设置</strong>
+ <button aria-pressed={pixelMode} onClick={()=>setPixelMode(v=>!v)}>像素人物</button>
+ <button aria-pressed={showEvents} onClick={()=>setShowEvents(v=>!v)}>事件提示</button>
+ <button onClick={()=>{setExpanded(true);changeScale(-1)}} disabled={level>=scales.length-1}><Plus/>放大年表</button>
+ <button onClick={()=>{setExpanded(true);changeScale(1)}} disabled={level===0}><Minus/>缩小年表</button>
+ <form onSubmit={e=>{e.preventDefault();if(+jump){go(+jump);setPanel(undefined)}}}><CalendarDays/>跳转<input aria-label="跳转年份" type="number" min={-221} max={1912} required title="公元前年份输入负数，无公元零年" value={jump} onChange={e=>{e.target.setCustomValidity(e.target.value==="0"?"无公元零年":"");edit(e.target.value)}}/><button aria-label="跳转"><ArrowRight/></button></form>
+ </div>}
+ </div>
+ </div>
+ {fullRail&&<>
  <DynastyRail time={time} scale={scales[level]} active={activeDyn?.id} rows={d.polities} runs={all} events={d.events}
   select={selectTick} pause={()=>play(false)} zoom={changeScale}/>
  {world&&parallel&&<Parallel year={year} rows={concurrent} runs={all} current={ruler} active={activeDyn?.id} go={(y,id)=>seek(tickOf(y),id,true)}/>}
@@ -328,9 +392,26 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  </section>}
  {!(world&&parallel)&&barRuns.length>0&&<Reigns runs={barRuns} current={ruler} go={go}/>}
  {(!world||ruler?.scope==="tang")&&<Eras eras={d.eras} year={year} runs={runs} go={go}/>}
- <section className="profile">
+ </>}
+ {showEvents&&highlight&&<section className="year-story">
+ <button className="story-text" onClick={()=>readRecord(highlight)}>
+ <span>{dateText(year)} 年 · {'personId' in highlight?'生平纪事':'历史事件'}</span>
+ <strong>{highlight.title}</strong>
+ <small>{highlight.description}</small>
+ <ChevronRight/>
+ </button>
+ <button className="story-share" onClick={()=>makeCard(highlight)}><Share2/>制作知识卡</button>
+ </section>}
+ {showEvents&&!highlight&&nextEvent&&nextYear&&<section className="year-story upcoming">
+ <button className="story-text" onClick={()=>go(nextYear)}>
+ <span>下一场历史事件 · {dateText(nextYear)} 年</span>
+ <strong>{nextEvent.title}</strong>
+ <small>沿时间轴前往这一年</small><ChevronRight/>
+ </button>
+ </section>}
+ <section className="profile" onPointerDown={()=>play(false)}>
   {ruler?<><button className="portrait" title="查看人物档案" onClick={()=>open(1,ruler)}><PixelPortrait row={ruler}/></button>
- <div className="identity"><div className="badges"><span>{Boolean(ruler.raw.chronology)?dynName+' · 年表':supplemental?dynName+' · 补录':stage==='武周'&&ruler.name==='武曌'?'武周':dynName}</span>{current.length>1&&current.map(r=><button key={r.id} onClick={()=>go(year,r.id)}>{r.name}</button>)}</div>
+ <div className="identity"><div className="badges"><button className="profile-share" aria-label="制作人物知识卡" onClick={()=>makeCard(ruler)}><Share2/>人物卡</button><span>{Boolean(ruler.raw.chronology)?dynName+' · 年表':supplemental?dynName+' · 补录':stage==='武周'&&ruler.name==='武曌'?'武周':dynName}</span>{current.length>1&&current.map(r=><button key={r.id} onClick={()=>go(year,r.id)}>{r.name}</button>)}</div>
  <h1><button onClick={()=>open(1,ruler)}>{label(ruler)} {ruler.name}</button><small>{ruler.year===ruler.endYear?'年内交替':'在位 '+(tickOf(ruler.endYear)-tickOf(ruler.year))+' 年'}</small></h1>
  <p>在位 {dateText(ruler.year)} — {dateText(ruler.endYear)} 年　{stage}</p><Lifespan person={ruler}/>
  <p className="summary">{profile?'开元盛世的缔造者，晚年经历安史之乱。':String(ruler.raw.intro??ruler.description??'')}</p>
@@ -345,16 +426,12 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  <button className="evaluation" onClick={()=>open(1,ruler)}><h2>{ruler.raw.chronology?"年表说明":ruler.description?"历史评价":"人物简传"}</h2><i>“</i><p>{profile?'开元年间国势强盛，晚年由盛转衰。':ruler.description??String(ruler.raw.intro)}</p><small>—— 人物档案概述</small></button>
  </>:<div className="empty"><h2>公元{dateText(year)}年</h2>{dynName} · 本年暂无在位记录。<button onClick={()=>open(6,activeDyn)}>查看年表 →</button></div>}
  </section>
- <div ref={dock} className="tools" role="region" aria-label="时间轴播放控制">
- <button className="play" onClick={togglePlay}>{playing?<Pause/>:<Play/>}{playing?'暂停播放':'自动播放'}</button>
- <button title="切换播放速度" onClick={()=>speed(rate===4?.5:rate*2)}>{rate}×</button>
- <button onClick={()=>changeScale(-1)} disabled={level>=scales.length-1}><Plus/>放大</button>
- <button onClick={()=>changeScale(1)} disabled={level===0}><Minus/>缩小</button>
- <button aria-pressed={pixelMode} onClick={()=>setPixelMode(v=>!v)}>像素人物</button>
- <button className="stop-setting" aria-pressed={showEvents} title="显示或隐藏卷内事件提示，播放持续进行" onClick={()=>setShowEvents(v=>!v)}>事件提示</button>
- <div className="year"><button title="上一事件" onClick={()=>go(years.filter(v=>v<year).at(-1)??calendar(start))}><SkipBack/></button><button onClick={()=>open(7)}>公元{dateText(year)}年 · 当年纪事</button><button title="下一事件" onClick={()=>go(years.find(v=>v>year)??end)}><SkipForward/></button></div>
- <form onSubmit={e=>{e.preventDefault();if(+jump)go(+jump)}}><CalendarDays/>跳转到年份<input aria-label="跳转年份" type="number" min={-221} max={1912} required title="公元前年份输入负数，无公元零年" value={jump} onChange={e=>{e.target.setCustomValidity(e.target.value==="0"?"无公元零年":"");edit(e.target.value)}}/><button aria-label="跳转"><ArrowRight/></button></form>
- </div>
+ <section className="next-reads" aria-label="继续探索">
+ <h2>继续探索</h2>
+ <button onClick={()=>open(11)}>此时天下<small>{dateText(year)} 年的人物与政权</small></button>
+ <button onClick={()=>open(12)}>历史专题<small>沿着主题读历史</small></button>
+ <button onClick={surprise}>随机穿越<small>前往另一个有纪事的年份</small></button>
+ </section>
  {modal&&<div className="shade" onClick={()=>open(0)}><aside className="archive" ref={drawer} aria-label={tabs[tab]} role="dialog" aria-modal="true" onClick={e=>e.stopPropagation()}>
  <div className="heading">{item?<button onClick={()=>show(tab===6&&person?d.polities.find(p=>p.id===person.polityId):undefined)}>‹　{tabs[tab]}</button>:<strong>{tabs[tab]}</strong>}<button aria-label="关闭" onClick={()=>open(0)}><X/></button></div>
  {!item&&[3,9,10].includes(tab)?<Explore tab={tab} year={mapDate??year} current={ruler} data={d} read={readRecord} go={(y,id)=>{
@@ -443,6 +520,6 @@ if(typeof document!=='undefined')fetch(import.meta.env.BASE_URL+'scroll.json').t
  const year=Number(new URLSearchParams(location.search).get('year'))
  const linked=Number.isInteger(year)&&year!==0&&year>=-221&&year<=1912
  createRoot(document.getElementById('root')!).render(
-  <App data={data} initialTab={match?.[0]} initialRecord={match?.[1].find(row=>row.id===id)} wide={linked} initialYear={linked?year:undefined} autoPlay={!linked}/>
+  <App data={data} initialTab={match?.[0]} initialRecord={match?.[1].find(row=>row.id===id)} wide={linked&&(year<618||year>907||new URLSearchParams(location.search).get('view')!=='tang')} initialYear={linked?year:undefined} autoPlay={false}/>
  )
 })

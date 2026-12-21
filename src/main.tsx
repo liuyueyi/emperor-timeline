@@ -58,7 +58,7 @@ const label=rulerTitle
 const tabs=['时间轴','人物志','历史事件','舆图路线','历史疑案','搜索','朝代谱系','当年纪事','生平纪事','人物关系','帝王对比','此时天下','专题与收藏','上古传说 · 三皇五帝']
 
 const groups=['','emperors','events','markers','cases'] as const
-export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecord,autoPlay=true}:{initialTab?:number,initialRecord?:Entity,data:Data,initialYear?:number,wide?:boolean,autoPlay?:boolean}){
+export function App({data:d,initialYear=624,wide=true,initialTab=0,initialRecord,autoPlay=true}:{initialTab?:number,initialRecord?:Entity,data:Data,initialYear?:number,wide?:boolean,autoPlay?:boolean}){
  const [mapDate,setMapDate]=useState<number>()
  const [world,expand]=useState(wide)
  useEffect(()=>{document.title=world?'帝王纪 · 历代长卷':'帝王纪 · 大唐长卷'},[world])
@@ -118,7 +118,7 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
 
  const all=useMemo(()=>allReigns(d.roster),[d])
  const runs=useMemo(()=>world?all:tangReigns(d.emperors),[d,world,all])
- const [preferred,prefer]=useState(()=>typeof location==='undefined'?'':new URLSearchParams(location.search).get('polity')??'')
+ const [preferred,prefer]=useState(()=>typeof location==='undefined'?'dynasty:tang':new URLSearchParams(location.search).get('polity')??(initialYear===624&&wide?'dynasty:tang':''))
  const concurrent=useMemo(()=>atYear(d.polities,year),[d,year])
  const present=useMemo(()=>atYear(runs,year),[runs,year])
  const activeDyn=useMemo(()=>{
@@ -602,7 +602,7 @@ if(typeof document!=='undefined'){
  const record=match?.[1].find(row=>row.id===id)
  const shared=record&&new URLSearchParams(location.search).get('card')==='1'
  createRoot(document.getElementById('root')!).render(
-  shared?<SharedReading row={record}/>:<App data={data} initialTab={match?.[0]} initialRecord={record} wide={linked&&(year<618||year>907||new URLSearchParams(location.search).get('view')!=='tang')} initialYear={linked?year:undefined} autoPlay={false}/>
+  shared?<SharedReading row={record}/>:<App data={data} initialTab={match?.[0]} initialRecord={record} wide={!linked||year<618||year>907||new URLSearchParams(location.search).get('view')!=='tang'} initialYear={linked?year:undefined} autoPlay={false}/>
  )
 })
 

@@ -10,11 +10,45 @@
 <link rel="icon" type="image/svg+xml" href="%BASE_URL%seal.svg">
 <link rel="apple-touch-icon" href="%BASE_URL%seal-192.png">
 <link rel="manifest" href="%BASE_URL%manifest.webmanifest">
-<link rel="preload" href="%BASE_URL%scroll.json" as="fetch" crossorigin>
-</head><body style="margin:0"><div id="root">
-<section style="padding:8vw;background:#fff4dd;color:#783921;min-height:80vh">
+<style>
+body{margin:0;background:#fff6ea}
+#boot{box-sizing:border-box;min-height:100svh;display:grid;place-content:center;text-align:center;padding:24px;color:#783921;font:16px/1.8 "Songti SC",SimSun,serif}
+#boot h1{display:block;font:700 clamp(22px,4vw,32px) KaiTi,serif}
+#boot a{color:#903920;text-underline-offset:4px;margin:0 5px}
+#boot [role=status]{display:none}
+.starting #boot{opacity:0;animation:boot-in .15s .45s forwards}
+.starting #boot .fallback{display:none}
+.starting #boot [role=status],#boot.failed [role=status]{display:block}
+@keyframes boot-in{to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.starting #boot{animation-duration:0s}}
+</style>
+<script>
+window.showBootError=()=>{
+ const boot=document.getElementById('boot')
+ if(!boot)return
+ document.documentElement.classList.remove('starting')
+ boot.classList.add('failed')
+ boot.querySelector('[role=status]').textContent='长卷加载失败，请检查网络并刷新。'
+}
+window.timelineData=fetch('%BASE_URL%scroll.json').then(response=>{
+ if(!response.ok)throw new Error('scroll.json HTTP '+response.status)
+ return response.json()
+})
+window.timelineData.catch(()=>{
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',window.showBootError,{once:true})
+ else window.showBootError()
+})
+document.documentElement.classList.add('starting')
+window.addEventListener('error',e=>{
+ if(e.target instanceof HTMLScriptElement&&e.target.type==='module')window.showBootError()
+},true)
+</script>
+</head><body><div id="root">
+<section id="boot">
+<img src="%BASE_URL%seal.svg" width="44" height="44" alt="" style="margin:auto">
+<div class="fallback">
 <h1>帝王纪 · 中国历代帝王时间轴</h1>
 <p>从夏至清，查阅帝王在位年表、历史事件与人物生平。</p>
 <a href="%BASE_URL%emperors.html">历代帝王名录</a> · <a href="%BASE_URL%about.html">关于帝王纪</a>
-<p role="status">正在展开长卷…</p></section></div>
+</div><p role="status">正在展开长卷…</p></section></div>
 <script type="module" src="/src/main.tsx"></script></body></html>

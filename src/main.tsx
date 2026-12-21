@@ -585,7 +585,13 @@ export function App({data:d,initialYear=755,wide=false,initialTab=0,initialRecor
  </aside></div>}
  </main>
 }
-if(typeof document!=='undefined')fetch(import.meta.env.BASE_URL+'scroll.json').then(r=>r.json()).then((data:Data)=>{
+declare global {
+ interface Window {timelineData?:Promise<Data>;showBootError?:()=>void}
+}
+if(typeof document!=='undefined'){
+ const timeline=window.timelineData??fetch(import.meta.env.BASE_URL+'scroll.json').then(r=>r.json())
+ delete window.timelineData
+ timeline.then((data:Data)=>{
  data.events=[...data.events,...datedEvents]
  const id=new URLSearchParams(location.search).get('record')
  const collections:[number,Entity[]][]=[[1,data.roster],[1,data.people],[2,data.events],[4,data.cases],[8,data.biographies],[6,data.polities],[3,data.routes],[3,data.markers],[6,data.dynasties]]
@@ -601,8 +607,8 @@ if(typeof document!=='undefined')fetch(import.meta.env.BASE_URL+'scroll.json').t
 
 .catch(error=>{
  console.error(error)
- const status=document.querySelector('#root [role=status]')
- if(status)status.textContent='长卷加载失败，请检查网络并刷新。'
+ window.showBootError?.()
 })
+}
 if(import.meta.env?.PROD && 'serviceWorker' in navigator)
  window.addEventListener('load',()=>navigator.serviceWorker.register(import.meta.env.BASE_URL+'sw.js').catch(console.warn))

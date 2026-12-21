@@ -1,7 +1,7 @@
 import {inkIndex} from '../src/inkIndex.ts'
 import {kinEvidence} from '../src/kinEvidence.ts'
 import {stateMap} from '../src/stateMapData.ts'
-import {dailyPick,dayKey,datedEvents,topics,chapters,topicURL,linkedTopic} from '../src/readings.ts'
+import {dailyPick,dayKey,datedEvents,calendarEvents,topics,chapters,topicURL,linkedTopic} from '../src/readings.ts'
 import {timelineURL} from '../src/timelineURL.ts'
 import assert from 'node:assert/strict'
 import {readFileSync} from 'node:fs'
@@ -499,7 +499,27 @@ console.log('朝代进度映射、跨纪元及单年政权边界通过')
  assert(pick.today)
  assert.notEqual(pick.ruler,dailyPick(view.roster,events,day+1).ruler)
  assert.equal(dailyPick(view.roster,events,day+1).today,false)
- assert.equal(dailyPick(view.roster,events,day+1).event.rawDate,'1911-01-30')
+ assert.equal(dailyPick(view.roster,events,day+1).event.rawDate,'1911-12-21')
+ assert.equal(dailyPick(view.roster,events,day+13).event.rawDate,'1911-01-30')
+ const calendar=calendarEvents(view.roster)
+ const expanded=[...events,...calendar]
+ assert.equal(new Set(expanded.map(e=>e.id)).size,expanded.length)
+ for(const e of calendar){
+  assert(e.title&&e.description&&Array.isArray(e.raw.references)&&e.raw.references[0]?.url,e.id)
+  const [y,m,d]=e.rawDate!.split('-').map(Number)
+  assert.equal(y,e.year)
+  assert(m>=1&&m<=12&&d>=1&&d<=[31,y%4===0?29:28,31,30,31,30,31,31,30,31,30,31][m-1],e.id)
+ }
+ const dates=new Set(dailyPick(view.roster,expanded,day).dated.map(e=>e.rawDate!.slice(5)))
+ assert.equal(dates.size,366)
+ for(let i=0;i<366;i++){
+  const key=dayKey(new Date(2024,0,1))+i
+  const result=dailyPick(view.roster,expanded,key)
+  const date=new Date(key*86400000).toISOString().slice(5,10)
+  assert(result.today,date)
+  assert.equal(result.event.rawDate!.slice(5),date)
+ }
+ console.log('纪念日覆盖',dates.size,'天')
  const share=timelineURL('https://example.org/',755,false,undefined,pick.event,true)
  assert.equal(new URL(share).searchParams.get('card'),'1')
  assert.equal(new URL(timelineURL(share,755,false)).searchParams.has('card'),false)

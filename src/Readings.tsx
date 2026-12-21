@@ -7,7 +7,7 @@ import {ArrowLeft,ArrowRight,BookOpen,Share2,ChevronLeft,ChevronRight,CalendarDa
 import type {Entity,Emperor} from './history.ts'
 import {allReigns,dateText,rulerTitle} from './centuries.ts'
 import {PixelPortrait} from './PixelPortrait.tsx'
-import {chapters,dailyPick,dayKey,topics,periods,linkedTopic,topicURL} from './readings.ts'
+import {chapters,dailyPick,dayKey,topics,periods,linkedTopic,topicURL,calendarEvents} from './readings.ts'
 import {recordType} from './Archive.tsx'
 import {SelectionCard} from './SelectionCard.tsx'
 import {KnowledgeCard} from './KnowledgeCard.tsx'
@@ -32,12 +32,19 @@ export function Readings({roster,events,read,share,jump,pause,invite,biographies
   const timer=setInterval(()=>setDay(dayKey(new Date())),60000)
   return ()=>clearInterval(timer)
  },[])
- const [chosen,selectDate]=useState("")
- const {ruler,dated}=useMemo(()=>dailyPick(roster,events,day),[roster,events,day])
+ const [chosen,setChosen]=useState("")
+ const [eventIndex,setEventIndex]=useState(0)
+ function selectDate(value:string){setChosen(value);setEventIndex(0)}
+ const {ruler,dated}=useMemo(()=>dailyPick(roster,[...events,...calendarEvents(roster)],day),[roster,events,day])
  const today=new Date(day*86400000).toISOString().slice(5,10)
  const date=chosen||today
- const dates=[...new Set(dated.map(e=>e.rawDate!.slice(5)))]
+ const dates=useMemo(()=>[...new Set(dated.map(e=>e.rawDate!.slice(5)))],[dated])
+ const month=date.slice(0,2)
+ const days=dates.filter(d=>d.startsWith(month))
  const next=dates.find(d=>d>=date)??dates[0]
+ const matches=dated.filter(e=>e.rawDate!.endsWith(next))
+ const position=eventIndex%Math.max(1,matches.length)
+ const event=matches[position]
  const monthDay=(d:string)=>Number(d.slice(0,2))+'月'+Number(d.slice(3))+'日'
  const reign=ruler.raw.attested?dateText(ruler.year)+' 年见载':allReigns([ruler]).map(r=>r.rawDate+' 年').join('、')
  const [topic,choose]=useState(()=>linkedTopic(location.hash)?.topic??topics[0])
@@ -83,22 +90,30 @@ export function Readings({roster,events,read,share,jump,pause,invite,biographies
  <div className="daily-actions"><button onClick={()=>read(ruler)}>查看人物档案 <ArrowRight/></button>
  <button onClick={()=>share(ruler)}><Share2/>制作人物卡</button></div>
  </section>
- {next&&<section className="daily-history">
+ {event&&<section className="daily-history">
  <div className="daily-caption"><h2><CalendarDays/>历史上的今天</h2>
  <div className="daily-dates">
  <button aria-label="上个纪念日" onClick={()=>selectDate(dates.filter(d=>d<date).at(-1)??dates.at(-1)!)}><ChevronLeft/></button>
- <select aria-label="浏览纪念日" value={chosen} onChange={e=>selectDate(e.target.value)}>
- <option value="">今天</option>{dates.map(d=><option key={d} value={d}>{monthDay(d)}</option>)}</select>
+ <select aria-label="纪念日月份" value={month} onChange={e=>{
+  const m=e.target.value
+  const target=m+date.slice(2)
+  selectDate(dates.includes(target)?target:dates.filter(d=>d.startsWith(m)).at(-1)!)
+ }}>
+ {Array.from({length:12},(_,i)=><option key={i} value={String(i+1).padStart(2,'0')}>{i+1}月</option>)}</select>
+ <select aria-label="浏览纪念日" value={date} onChange={e=>selectDate(e.target.value)}>
+ {days.map(d=><option key={d} value={d}>{Number(d.slice(3))}日</option>)}</select>
  <button aria-label="下个纪念日" onClick={()=>selectDate(dates.find(d=>d>date)??dates[0])}><ChevronRight/></button>
+ {chosen&&<button onClick={()=>selectDate('')}>今天</button>}
  </div></div>
  <div className="daily-events" aria-live="polite">
- {dated.filter(e=>e.rawDate!.endsWith(next)).map(event=><div key={event.id} className="daily-event">
+ <div key={event.id} className="daily-event">
  <button className="daily-copy" data-reading={event.id} onClick={()=>read(event)}>
  <span className="daily-calendar"><span>{Number(next.slice(0,2))} 月</span><strong>{next.slice(3)}</strong></span>
- <span className="daily-text"><b>{event.title}</b><time dateTime={event.rawDate}>{event.year} 年{date!==next?' · 今日暂无记录，预览下期':''}</time><small>{event.description}</small></span></button>
+ <span className="daily-text"><b>{event.title}</b><time dateTime={event.rawDate}>{event.year} 年{event.raw.calendar?' · '+String(event.raw.calendar):''}{date!==next?' · 今日暂无记录，预览下一纪念日':''}</time><small>{event.description}</small></span></button>
  <div className="daily-actions"><button onClick={()=>jump(event.year!,event.dynastyId)}><History/>回到 {event.year} 年</button>
+ {matches.length>1&&<button aria-label="切换同日事件" onClick={()=>setEventIndex((position+1)%matches.length)}>同日 {position+1}/{matches.length}<ChevronRight/></button>}
  <button onClick={()=>share(event)}><Share2/>制作事件卡</button></div>
- </div>)}
+ </div>
  </div>
  </section>}
  </div>

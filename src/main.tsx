@@ -4,7 +4,7 @@ import {earliestYear,earliestTick} from './range.ts'
 import {lazy,Suspense} from 'react'
 import {saveArtStyle,savedArtStyle,type ArtStyle} from './artwork.ts'
 import {Readings,SharedReading} from './Readings.tsx'
-import {datedEvents} from './readings.ts'
+import {datedEvents,calendarEvents} from './readings.ts'
 import {timelineURL} from './timelineURL.ts'
 import {KnowledgeCard} from './KnowledgeCard.tsx'
 import {SelectionCard,type Draft} from './SelectionCard.tsx'
@@ -595,6 +595,7 @@ if(typeof document!=='undefined'){
  data.events=[...data.events,...datedEvents]
  const id=new URLSearchParams(location.search).get('record')
  const collections:[number,Entity[]][]=[[1,data.roster],[1,data.people],[2,data.events],[4,data.cases],[8,data.biographies],[6,data.polities],[3,data.routes],[3,data.markers],[6,data.dynasties]]
+ if(id?.startsWith('event:reign-')||id?.startsWith('event:day-'))collections.push([2,calendarEvents(data.roster)])
  const match=id?collections.find(([,rows])=>rows.some(row=>row.id===id)):undefined
  const year=Number(new URLSearchParams(location.search).get('year'))
  const linked=Number.isInteger(year)&&year!==0&&year>=earliestYear&&year<=1912

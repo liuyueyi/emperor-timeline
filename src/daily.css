@@ -9,6 +9,7 @@
 .daily-caption time,.daily-dates{color:var(--accent);font-size:14px}
 .daily-dates{border:1px solid var(--rule);border-radius:9px;background:#ffffff66}
 .daily-dates button{width:34px;height:34px}
+.daily-dates button:last-child:not([aria-label]){width:44px;border-left:1px solid var(--rule)}
 .daily-dates select{font:inherit;color:inherit;border:0;background:transparent;cursor:pointer;text-align:center;height:34px}
 .daily-events,.daily-event{display:flex;flex-direction:column;flex:1}
 .daily-copy{flex:1;justify-content:flex-start;width:100%;text-align:left;gap:clamp(16px,1.7vw,30px);padding:18px 0 24px;user-select:text;-webkit-user-select:text}
@@ -29,6 +30,8 @@
 .daily-actions button{font-size:14px;min-height:44px;color:#73583e}
 .daily-actions button:first-child{font-weight:bold;color:var(--accent)}
 .daily-actions svg{width:16px}
+.daily-history .daily-actions{flex-wrap:wrap}
+@media(max-width:440px){.daily-history .daily-actions button{font-size:13px;gap:3px}.daily-history .daily-actions svg{width:13px}}
 @media(max-width:920px){.daily-pair{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){
  .daily-pair>section{padding:10px 14px 4px}

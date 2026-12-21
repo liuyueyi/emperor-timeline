@@ -7,7 +7,7 @@ const live=process.argv.includes('--live')
 const server=live?null:await preview({base,preview:{host:'127.0.0.1',port:4194}})
 try{
  const root=live?'https://liuyueyi.github.io'+base:server.resolvedUrls.local[0]
- const files=['','about.html','sitemap.xml','llms.txt','seal-512.png','knowledge.css','years.js',
+ const files=['','about.html','sitemap.xml','llms.txt','seal-512.png','knowledge.css','years.js','quiz-v2.json',
   'years.html','year-747.html','event-tang-event-xiaobolu.html','emperors.html','person-tang-emp-taizong.html','event-tang-event-xuanwu.html']
  const errors=[]
  for(const file of files){

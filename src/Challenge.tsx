@@ -39,6 +39,21 @@ function legacySet(roster:Emperor[],events:Entity[],day:number):Question[]{
  }))
 }
 
+async function fetchPack(lookup:Map<string,Entity>,signal:AbortSignal,refresh:boolean){
+ const url=import.meta.env.BASE_URL+'quiz-v2.json?v='+import.meta.env.QUIZ_VERSION
+ const response=await fetch(url,{signal,cache:refresh?'reload':'default'})
+ if(!response.ok)throw Error('题库请求失败：HTTP '+response.status)
+ const data:Pack=await response.json()
+ if(!Array.isArray(data.bank)||!data.bank.length||data.bank.some(q=>!q?.id||!q.prompt||!q.answer||!Array.isArray(q.choices)||!q.choices.includes(q.answer))||
+  !Array.isArray(data.schedule)||!data.schedule.length||
+  data.schedule.some(day=>!Array.isArray(day)||day.length!==5||day.some(i=>!Number.isInteger(i)||!data.bank[i])))
+  throw Error('题库或排期数据不完整')
+ const missing=data.bank.find(q=>!lookup.has(q.source))
+ // Retry a stale pack once. Questions contain their own answers and explanations.
+ if(missing&&!refresh)throw Error('题库引用的档案不存在：'+missing.source)
+ return data
+}
+
 export function Challenge({day,roster,events,biographies,...actions}:Actions&{day:number,roster:Emperor[],events:Entity[],biographies:Entity[]}){
  const [linked,setLinked]=useState(()=>typeof location==='undefined'?'':location.hash)
  const [pack,setPack]=useState<Pack>()
@@ -50,7 +65,8 @@ export function Challenge({day,roster,events,biographies,...actions}:Actions&{da
  const [local,available]=useState(true)
  const [axis,setAxis]=useState('朝代')
  const [value,select]=useState('')
- const legacy=/^#quiz-\d/.test(linked)
+ const backup=error&&!pack&&!linked.startsWith('#quiz-')
+ const legacy=backup||/^#quiz-\d/.test(linked)
  const seed=quizDay(linked.replace('#quiz-v2-','#quiz-'),day)
  const lookup=useMemo(()=>new Map([...roster,...events,...biographies].map(r=>[r.id,r])),[roster,events,biographies])
  const daily=useMemo(()=>legacy?legacySet(roster,events,seed):pack?dailyQuestions(pack,seed):[],[legacy,pack,seed,roster,events])
@@ -77,13 +93,22 @@ export function Challenge({day,roster,events,biographies,...actions}:Actions&{da
  useEffect(()=>{
   const ctrl=new AbortController()
   failed(false)
-  fetch(import.meta.env.BASE_URL+'quiz-v2.json',{signal:ctrl.signal}).then(r=>{
-   if(!r.ok)throw Error()
-   return r.json()
-  }).then((data:Pack)=>{
-   if(!data.bank?.length||!data.schedule?.length||data.bank.some(q=>!lookup.has(q.source)))throw Error()
-   setPack(data)
-  }).catch(()=>{if(!ctrl.signal.aborted)failed(true)})
+  async function loadPack(){
+   for(const refresh of attempt?[true]:[false,true]){
+    try{
+     const data=await fetchPack(lookup,ctrl.signal,refresh)
+     if(!ctrl.signal.aborted)setPack(data)
+     return
+    }catch(reason){
+     if(ctrl.signal.aborted)return
+     if(refresh){
+      console.warn('历史挑战',reason)
+      failed(true)
+     }
+    }
+   }
+  }
+  void loadPack()
   return ()=>ctrl.abort()
  },[attempt,lookup])
  useEffect(()=>{
@@ -115,7 +140,7 @@ export function Challenge({day,roster,events,biographies,...actions}:Actions&{da
  return <section id="challenge" aria-label="每日历史挑战" onPointerDown={actions.pause}>
  <div className="quiz-tabs">{modes.map(m=><button key={m} aria-pressed={mode===m} onClick={()=>{if(m!==mode)choose(m)}}>{m}{m==='错题本'&&pending.length?' '+pending.length:''}</button>)}
  {bank&&<small>{bank.length.toLocaleString('zh-CN')} 道题 · {kindCount} 类</small>}</div>
- {error&&!bank&&<button onClick={()=>retry(attempt+1)}>题库加载失败，点击重试</button>}
+ {error&&!bank&&<p role="status">{backup&&mode==='每日五题'?'完整题库暂不可用，先试试经典五题。':'完整题库暂不可用。'} <button onClick={()=>retry(attempt+1)}>重新加载题库</button></p>}
  {!bank&&!error&&!legacy&&<p role="status">正在载入题库…</p>}
  {bank&&mode==='专项练习'&&!custom&&<div className="quiz-picker">
  <select aria-label="练习分类" value={axis} onChange={e=>{setAxis(e.target.value);select('')}}>
@@ -175,7 +200,7 @@ function Quiz({rows,mode,storageKey,date,legacy,lookup,record,local,unavailable,
  {daily?<time>{date}</time>:<button onClick={()=>{if(infinite){advance(0);setRun(0);update({answers:[],index:0})}reset()}}>{infinite?'重新开始':'重新选择'}</button>}
  {infinite?<small>连对 {run} · 最高 {best}</small>:<span>{set.map((item,i)=><i key={item.id} data-state={!answers[i]?i===index?'active':'':answers[i]===item.answer?'right':'wrong'}/>)}</span>}
  </div>
- {q&&source?<><h2 ref={title} tabIndex={-1}><small>第 {infinite?round*rows.length+index+1:index+1+' / '+set.length} 题　{q.kind}{daily&&legacy?'':' · '+levels[q.level-1]}</small>{q.prompt}</h2>
+ {q?<><h2 ref={title} tabIndex={-1}><small>第 {infinite?round*rows.length+index+1:index+1+' / '+set.length} 题　{q.kind}{daily&&legacy?'':' · '+levels[q.level-1]}</small>{q.prompt}</h2>
  <div className="quiz-options">{q.choices.map((value,i)=><button key={q.id+value}
   disabled={!!selected} data-state={selected?value===q.answer?'right':selected===value?'wrong':'':''}
   onClick={()=>{
@@ -199,12 +224,12 @@ function Quiz({rows,mode,storageKey,date,legacy,lookup,record,local,unavailable,
   const row=lookup.get(id)
   return row&&<button key={id} onClick={()=>read(row)}>{name(row)} ›</button>
  })}</div>}
- <div className="quiz-actions"><button onClick={()=>read(source)}>查看档案</button>
- <button onClick={()=>jump(q.year,'personId' in source?String(source.personId):'name' in source?source.id:source.dynastyId)}>回到 {dateText(q.year)} 年</button>
+ <div className="quiz-actions">{source&&<button onClick={()=>read(source)}>查看档案</button>}
+ <button onClick={()=>jump(q.year,source&&('personId' in source?String(source.personId):'name' in source?source.id:source.dynastyId))}>回到 {dateText(q.year)} 年</button>
  <button className="quiz-primary" onClick={next}>{!infinite&&index===set.length-1?'查看成绩':'下一题'}<ArrowRight/></button></div>
  </div>}</>:<>
  <h2 ref={title} tabIndex={-1}>{practice?'复习完成':'挑战完成'} · 答对 {correct} / {set.length} 题</h2>
- <div className="quiz-roundup">{set.map((item,i)=><button key={item.id} onClick={()=>read(lookup.get(item.source)!)}>
+ <div className="quiz-roundup">{set.map((item,i)=><button key={item.id} disabled={!lookup.has(item.source)} onClick={()=>read(lookup.get(item.source)!)}>
  {answers[i]===item.answer?<Check aria-label="正确"/>:<X aria-label="错误"/>}
  {item.prompt}<small>{item.answer}</small><ArrowRight/></button>)}</div>
  <div className="quiz-actions">

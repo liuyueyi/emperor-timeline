@@ -1,6 +1,7 @@
 import {publish,sharing} from './scripts/publish.ts'
 import {defineConfig,type Connect} from 'vite'
-import {existsSync,cpSync} from 'node:fs'
+import {existsSync,cpSync,readFileSync} from 'node:fs'
+import {createHash} from 'node:crypto'
 import {resolve} from 'node:path'
 import {clip} from './scripts/mimo.ts'
 import {validVoice} from './src/voices.ts'
@@ -37,6 +38,10 @@ function install(server:{middlewares:Connect.Server}){
  })
 }
 export default defineConfig({
+ define:{
+  'import.meta.env.QUIZ_VERSION':JSON.stringify(existsSync('public/quiz-v2.json')
+   ?createHash('sha256').update(readFileSync('public/quiz-v2.json')).digest('hex').slice(0,16):'dev')
+ },
  build:{rollupOptions:{input:['index.html','about.html']}},
  plugins:[{
   name:'local-mimo-audio',

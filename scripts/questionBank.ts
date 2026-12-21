@@ -1,3 +1,5 @@
+import {earliestYear} from '../src/range.ts'
+import {readFileSync} from 'node:fs'
 import type {Biography,Emperor,Entity} from '../src/history.ts'
 import {allReigns,dateText,rulerTitle,tickOf} from '../src/centuries.ts'
 import type {Question} from '../src/question.ts'
@@ -12,7 +14,7 @@ const ambiguous=/空印案|停止远洋|仁宣之治|弘治中兴|行省制度|�
 const interrupted=new Set(['刘婴','图帖睦尔','武曌','司马衷','司马德宗','李晔','赵构','杨广'])
 // The roster omits some short reigns, e.g. 张耀灵 and 元宁宗.
 const successionGaps=new Set(['刘衎','张重华','慕容宝','萧绎','也孙铁木儿','元朗'])
-const exact=(e:Entity)=>!!e.year&&e.year>=-221&&e.year<=1912&&!e.approx&&!!e.description&&!!e.title&&!ambiguous.test(e.title)&&
+const exact=(e:Entity)=>!!e.year&&e.year>=earliestYear&&e.year<=1912&&!e.approx&&!e.raw.register&&!!e.description&&!!e.title&&!ambiguous.test(e.title)&&
  (e.rawDate===String(e.year)||/^\d{4}-\d\d-\d\d$/.test(e.rawDate??''))&&!/约|待考|存疑|一说|或为|不详/.test(e.title)
 const unique=(items:string[])=>[...new Set(items)]
 const count=(items:string[])=>{
@@ -40,15 +42,27 @@ export function generate({roster,events,biographies}:Data){
  const prompts=new Set<string>()
  const ids=new Set<string>()
  function add({row,others,year=row.year,...q}:Rule){
-  if(!year||year< -221||year>1912||/有争议|待考|一说|存疑|或作|另一说|异说|约在|不详|传说|推测/.test(q.explanation)||q.prompt.includes(q.answer)||!q.answer||!q.explanation||prompts.has(q.prompt)||ids.has(q.id))return
+  if(!year||year<earliestYear||year>1912||/有争议|待考|一说|存疑|或作|另一说|异说|约在|不详|传说|推测/.test(q.explanation)||q.prompt.includes(q.answer)||!q.answer||!q.explanation||prompts.has(q.prompt)||ids.has(q.id))return
   const distractors=unique(others).filter(a=>a&&a!==q.answer).slice(0,3)
   if(distractors.length!==3)return
   const choices=shuffle([q.answer,...distractors],'options:'+q.id)
   prompts.add(q.prompt);ids.add(q.id)
   bank.push({...q,source:row.id,scope:row.scope,choices,year})
  }
- const runs=allReigns(roster).filter(r=>!r.approx&&r.polityId&&r.polityName)
- const first=runs.filter((r,i)=>r.year>=-221&&runs.findIndex(v=>v.id===r.id)===i)
+ for(const scope of ['xia','shang','zhou']){
+  const {quiz}=JSON.parse(readFileSync('data/upstream/chinese-history-atlas/original/data/'+scope+'/quiz.json','utf8'))
+  for(const {emperor,items} of quiz){
+   const row=roster.find(r=>r.sourceId===emperor)!
+   for(const [i,item] of items.entries()){
+    const opts:{t:string,ok?:boolean}[]=item.options
+    const answer=opts.find(o=>o.ok)!.t
+    add({row,id:'atlas:'+emperor+':'+i,group:row.id,level:2,kind:'史料辨析',prompt:item.q,answer,others:opts.map(o=>o.t),explanation:item.why})
+   }
+  }
+ }
+ const complete=allReigns(roster)
+ const runs=complete.filter(r=>!r.approx&&!r.raw.register&&r.polityId&&r.polityName)
+ const first=runs.filter((r,i)=>r.year>=earliestYear&&runs.findIndex(v=>v.id===r.id)===i)
  const byId=new Map(roster.map(r=>[r.id,r]))
  const periods=(r:Emperor)=>runs.filter(x=>x.id===r.id)
  const span=(r:Emperor)=>periods(r).map(v=>dateText(v.year)+'—'+date(v.endYear)).join('、')
@@ -116,9 +130,9 @@ export function generate({roster,events,biographies}:Data){
  const dated=pool.filter(e=>eventCounts(e.title!)===1)
  for(const event of dated){
   const year=event.year!,title=event.title!,group=eventKey(event)
-  const active=runs.filter(r=>r.scope===event.scope&&r.year<=year&&year<=r.endYear)
+  const active=complete.filter(r=>r.scope===event.scope&&r.year<=year&&year<=r.endYear)
   const r=active[0]
-  if(active.length===1&&!interrupted.has(r.name)&&r.year<year&&r.endYear>year&&labels(person(r))===1&&!title.includes(r.name)&&!title.includes(r.title??'')&&!eras(r).some(v=>title.includes(v))){
+  if(active.length===1&&!r.approx&&!r.raw.register&&!interrupted.has(r.name)&&r.year<year&&r.endYear>year&&labels(person(r))===1&&!title.includes(r.name)&&!title.includes(r.title??'')&&!eras(r).some(v=>title.includes(v))){
    add({row:event,id:'who:'+event.id,group,level:1,kind:'在位君主',
     prompt:date(year)+'，发生「'+title+'」时，谁是「'+r.polityName+'」的在位君主？',answer:person(r),
     others:eligible.filter(x=>x.polityId===r.polityId&&x.id!==r.id).map(person),
@@ -157,7 +171,7 @@ export function generate({roster,events,biographies}:Data){
   const link=events.find(e=>e.year===b.year&&(b.eventIds?.includes(e.id)||e.title===b.title))
   const group=link?eventKey(link):/即位|登基/.test(b.title!)?'accession:'+r.id:'bio:'+r.id+':'+b.year
   const year=b.year!
-  const others=shuffle([-15,-10,-8,-5,-2,2,5,8,10,15],b.id).map(n=>year+n).filter(y=>y!==0&&y>=-221&&y<=1912&&(!r.birthYear||y>=r.birthYear)&&(!r.deathYear||y<=r.deathYear))
+  const others=shuffle([-15,-10,-8,-5,-2,2,5,8,10,15],b.id).map(n=>year+n).filter(y=>y!==0&&y>=earliestYear&&y<=1912&&(!r.birthYear||y>=r.birthYear)&&(!r.deathYear||y<=r.deathYear))
   add({row:b,id:'bio:'+b.id,group,level:4,kind:'生平纪年',
    prompt:person(r)+'的生平纪事「'+b.title+'」记在哪一年？',answer:date(year),others:others.map(date),
    explanation:date(year)+' · '+b.description,related:[r.id]})

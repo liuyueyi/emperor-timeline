@@ -1,3 +1,6 @@
+import {inkIndex} from '../src/inkIndex.ts'
+import {kinEvidence} from '../src/kinEvidence.ts'
+import {stateMap} from '../src/stateMapData.ts'
 import {dailyPick,dayKey,datedEvents,topics,chapters,topicURL,linkedTopic} from '../src/readings.ts'
 import {timelineURL} from '../src/timelineURL.ts'
 import assert from 'node:assert/strict'
@@ -85,6 +88,10 @@ console.log('各倍速跨事件持续前进和末年停止通过')
 import {onStage} from '../src/tang.ts'
 import {paintings} from '../src/xuanzongFrames.ts'
 const view=JSON.parse(readFileSync('public/scroll.json','utf8'))
+const summerCourts=view.roster.filter((r:Emperor)=>r.polityName==='夏')
+assert.equal(new Set(summerCourts.map(polityLabel)).size,2)
+assert.ok(summerCourts.some((r:Emperor)=>r.scope==='xia'&&r.approx))
+
 const segments=tangReigns(view.emperors)
 assert.equal(segments.length,24)
 for(let y=618;y<=907;y++){
@@ -149,7 +156,7 @@ for(const side of [-6,6]){
 }
 console.log('起步过渡与静止姿势检查通过')
 
-import {calendar,tickOf,allReigns} from '../src/centuries.ts'
+import {calendar,tickOf,allReigns,polityLabel} from '../src/centuries.ts'
 import {look} from '../src/looks.ts'
 assert.equal(calendar(0),-1)
 assert.equal(calendar(1),1)
@@ -167,7 +174,7 @@ for(const [y,names] of [[-185,'刘恭'],[-182,'刘弘'],[500,'元恪 萧宝卷']
  for(const n of names.split(' '))assert(present.some(r=>r.name===n),y+n)
 }
 const bands=view.polities as import('../src/history.ts').Entity[]
-for(let t=-220;t<=1912;t++)assert(atYear(bands,calendar(t)).length,'无时期 '+calendar(t))
+for(let t=-2079;t<=1912;t++)assert(atYear(bands,calendar(t)).length,'无时期 '+calendar(t))
 for(const p of bands){
  assert(!bands.some(q=>q!==p&&q.raw.lane===p.raw.lane&&q.year!<p.endYear!&&p.year!<q.endYear!),p.title)
 }
@@ -212,6 +219,15 @@ console.log('同年切换、时期导航与单政权缺档隔离通过')
 import {findPolities,queryYear} from '../src/politySearch.ts'
 const lookup=(q:string)=>findPolities(bands,globalRuns,q)
 assert.equal(queryYear('公元前205年'),-205)
+for(const [scope,count] of [['xia',17],['shang',30]] as const){
+ const order=bands.find(p=>p.id==='dynasty:'+scope)!.raw.lineage as string[]
+ assert.equal(new Set(order).size,count)
+ assert(order.every(id=>[...view.roster,...view.people].some((r:Entity)=>r.id===id)))
+}
+for(const state of ['战国秦','战国齐','战国楚','燕国','赵国','魏国','韩国','东周','卫国'])
+ assert(lookup('前260年').some(p=>p.row.title===state),state)
+assert.equal(lookup('前230年').flatMap(p=>p.matching).filter(r=>r.name==='嬴政').length,1)
+assert.equal(lookup('周武王')[0].row.title,'西周')
 assert.equal(lookup('0').length,0)
 assert.equal(lookup('南北朝').length,9)
 assert.equal(lookup('南朝').length,4)
@@ -290,7 +306,9 @@ for(const r of archive.roster as Emperor[]){
  assert(r.raw.intro&&!r.raw.chronology&&!String(r.raw.intro).includes('仅收录在位年表'),r.name)
  const spans=globalRuns.filter(x=>x.id===r.id)
  const nodes=lifeNodes(r,spans,archive.biographies)
- assert(nodes.some(n=>n.phase==='在位'),r.name)
+ if(r.raw.attested){
+  assert(nodes.length&&nodes.every(n=>n.phase==='见载'&&!n.events.some(e=>e==='即位'||e==='在位结束')),r.name)
+ }else assert(nodes.some(n=>n.phase==='在位'),r.name)
  assert(nodes.every((n,i)=>n.year!==0&&(!i||n.year>nodes[i-1].year)))
 }
 assert.equal(lifeOf('陈顼').year,568)
@@ -317,6 +335,42 @@ assert(crossing.some(b=>b.r.year<=1&&b.r.endYear>=1))
 for(const b of crossing)assert(b.x>=0&&b.width>0&&b.x+b.width<=100.001)
 console.log('并览交替年分行、复位与跨纪元范围通过')
 import {family,chain} from '../src/lineage.ts'
+for(const scope of ['xia','shang','zhou']){
+ const graph=family(scope)
+ for(const p of archive.roster.filter((r:Emperor)=>r.scope===scope&&['夏','商','西周','东周'].includes(r.polityName!))){
+  assert(graph.has(p.name),p.name)
+  assert.deepEqual(p.raw.eraName,[])
+ }
+}
+assert.equal(lookup('前476年').find(p=>p.row.title==='东周')!.matching[0].name,'姬匄')
+assert.equal(lookup('前475年').find(p=>p.row.title==='东周')!.matching[0].name,'姬仁')
+{
+ const states=globalRuns.filter(r=>r.raw.state)
+ for(let year=-403;year<=-230;year++){
+  const current=atYear(states,year)
+  for(const state of '秦楚燕赵魏韩'){
+   if(state==='燕'&&year===-313)continue
+   assert(current.some(r=>r.raw.state===state),state+year)
+  }
+  assert(current.some(r=>r.raw.state==='齐'),'齐'+year)
+ }
+ const lives=new Set<string>()
+ for(const r of states){
+  assert(typeof r.raw.life==='string'&&r.raw.life.length>10,r.id)
+  assert(!lives.has(r.raw.life),r.id)
+  lives.add(r.raw.life)
+  assert(r.biographyIds.every(id=>view.biographies.some((b:Entity&{personId:string})=>b.id===id&&b.personId===r.id)),r.id)
+  assert(r.eventIds.every(id=>view.events.some((e:Entity)=>e.id===id)),r.id)
+ }
+ const first=globalRuns.filter(r=>r.name==='嬴政')
+ assert.deepEqual(first.map(r=>[r.year,r.endYear]),[[-246,-222],[-221,-210]])
+ assert(first.every(r=>r.birthYear===-259&&r.deathYear===-210&&r.biographyIds.length))
+ assert.equal(chain(family('齐'),'姜贷','田和').length,0)
+ assert.equal(chain(family('赵'),'赵雍','赵丹').length,3)
+ assert.equal(chain(family('秦'),'嬴稷','嬴政').length,4)
+ assert.equal(chain(family('晋'),'重耳','姬夷吾')[1].role,'兄弟')
+ console.log('列国年表、两支齐国、诸侯世系、事件与嬴政档案通过')
+}
 for(const scope of ['tang','ming','qing']){
  const graph=family(scope)
  for(const p of archive.roster.filter((r:Emperor)=>r.scope===scope)){
@@ -364,17 +418,17 @@ for(const id of [
 }
 console.log('帝王、事件及剧场讲解清单与 MiMo 请求格式通过')
 import {statSync as voiceStat} from 'node:fs'
-for(const line of Object.values(voiceCatalog) as {file:string}[]){
- assert(voiceStat('public/'+track('soda',line.file)).size>512,line.file)
+for(const line of Object.values(voiceCatalog) as {file:string,speaker?:string}[]){
+ assert(voiceStat('public/'+(line.speaker==='huihui'?'huihui/'+line.file+'.mp3':track('soda',line.file))).size>512,line.file)
 }
-console.log('官方苏打音频文件覆盖全部讲解条目')
+console.log('苏打与慧慧音频文件覆盖全部讲解条目')
 import {dynastyProgress} from '../src/centuries.ts'
 const tangRange={year:618,endYear:907}
 assert.equal(dynastyProgress(618,tangRange),0)
 assert.equal(dynastyProgress(907,tangRange),1)
 assert.equal(dynastyProgress(755,tangRange),137/289)
 assert.equal(dynastyProgress(0,{year:-2,endYear:1}),.5)
-assert.equal(dynastyProgress(-220,{year:-246,endYear:-207}),0)
+assert.equal(dynastyProgress(-245,{year:-246,endYear:-207}),0)
 assert.equal(dynastyProgress(706.5,{year:706,endYear:706}),.5)
 console.log('朝代进度映射、跨纪元及单年政权边界通过')
 
@@ -480,6 +534,7 @@ import {dailyQuestions,practiceRows,type Pack} from '../src/question.ts'
 {
  const pack:Pack=JSON.parse(readFileSync('public/quiz-v2.json','utf8'))
  const {bank,schedule}=pack
+ assert.equal(bank.filter(q=>q.kind==="史料辨析").length,24)
  const records:Entity[]=[...view.roster,...view.events,...view.biographies]
  const sources=new Map(records.map(row=>[row.id,row]))
  for(const [id,year] of Object.entries({
@@ -499,8 +554,8 @@ import {dailyQuestions,practiceRows,type Pack} from '../src/question.ts'
   assert(![q.source,...q.related??[]].some(id=>uncertain.includes(id)),q.id)
   if(q.kind==='继位顺序')assert(!gaps.includes((record as Emperor).name),q.id)
   if(q.kind==='时间排序')assert.equal(new Set(q.related!.map(id=>sources.get(id)!.year)).size,4,q.id)
-  assert(record&&!record.approx&&record.origin,q.id)
-  assert(q.year!==0&&q.year>=-221&&q.year<=1912)
+  assert(record&&(!record.approx||q.kind==="史料辨析")&&record.origin,q.id)
+  assert(q.year!==0&&q.year>=-2080&&q.year<=1912)
   assert(q.related?.every(id=>sources.has(id))??true,q.id)
   assert.equal(q.choices.length,4)
   assert.equal(new Set(q.choices).size,4)
@@ -566,3 +621,44 @@ import {dailyQuestions,practiceRows,type Pack} from '../src/question.ts'
  console.log('新版题库 '+bank.length+' 道，'+last.size+' 组考点，'+schedule.length+' 天排期与跨周期 90 天去重通过')
 }
 import {dateText} from '../src/centuries.ts'
+
+for(let year=-770;year<=-222;year++){
+ const map=stateMap(year)!
+ assert.equal(map.year,year)
+ const shown=new Set([...map.regions.map(([name])=>name),...map.sites.map(s=>s.name)])
+ for(const [state,last] of Object.entries({吴:-473,宋:-286,郑:-375,韩:-230,魏:-225,楚:-223,赵:-222,燕:-222})){
+  if(year>last)assert(!shown.has(state),state+year)
+ }
+ assert(shown.has('秦')&&shown.has('齐'))
+ assert(map.changes.every(c=>c.year<year))
+}
+assert.equal(stateMap(-230)?.regions.some(([s])=>s==='韩'),true)
+assert.equal(stateMap(-229)?.changes.find(c=>c.place==='新郑')?.owner,'秦')
+console.log('春秋战国 549 个年份的疆域、易手城邑与末年检查通过')
+
+{
+ const roster=(archive.roster as Emperor[]).filter(r=>r.raw.state)
+ const slots=new Map<number,string>()
+ for(const r of roster){
+  const slot=inkIndex[r.name]
+  assert(Number.isInteger(slot)&&slot>=0&&slot<468,r.name)
+  assert.equal(slots.get(slot)??r.name,r.name)
+  slots.set(slot,r.name)
+  if(!r.raw.attested&&!r.raw.people)assert(kinEvidence(r.name),r.name)
+  if(r.raw.attested){
+   assert.equal(r.year,r.endYear)
+   assert(r.eventIds.length)
+   assert(stateMap(r.year!)?.sites.some(s=>s.name===r.raw.state))
+  }
+ }
+ for(let i=1;i<=13;i++)assert.equal(readFileSync('public/ink/'+i+'.webp').toString('ascii',8,12),'WEBP')
+ assert.equal(chain(family('滕'),'姬宏','姬虞毋').length,5)
+ assert.equal(chain(family('薛'),'任比','任定')[1].role,'父亲')
+ assert.equal(chain(family('卫'),'般师','姬恶')[1].role,'祖父')
+ assert.equal(chain(family('中山'),'中山桓公','中山王厝').length,3)
+ assert.equal(chain(family('燕'),'燕桓公','燕宣公').length,0)
+ for(const [place,y,owner] of [['临淄',-280,'燕'],['临淄',-278,'齐'],['邯郸',-352,'魏'],['邯郸',-350,'赵']] as const){
+  assert.equal(stateMap(y)?.changes.find(t=>t.place===place)?.owner,owner)
+ }
+ console.log(slots.size,'幅列国画像、失考说明、见载年与收复纪年检查通过')
+}

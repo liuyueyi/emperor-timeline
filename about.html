@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>帝王纪 · 从秦始皇到溥仪的中国历代皇帝时间轴</title>
+<title>关于帝王纪 · 数据来源与纪年说明</title>
+<link rel="canonical" href="https://liuyueyi.github.io/emperor-timeline/about.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"关于帝王纪","url":"https://liuyueyi.github.io/emperor-timeline/about.html","inLanguage":"zh-CN"}</script>
 <link rel="icon" href="seal.svg">
-<meta name="description" content="从公元前221年到1912年，在帝王纪逐年查看谁在位、发生了什么。并览魏蜀吴，追踪人物生平，听中文讲解，分享你感兴趣的历史年份。">
+<meta name="description" content="查阅帝王纪的历史数据来源、补录资料与纪年规则，了解约年、复位和同年交替的记录方式。">
 <style>
 *{box-sizing:border-box}
 body{margin:auto;max-width:1100px;padding:24px 5vw 70px;background:#fbf5ea;color:#432b1d;font:17px/1.9 "Songti SC",SimSun,serif}
@@ -37,15 +39,15 @@ summary{color:#863720;cursor:pointer;font-weight:bold}
 <main>
 <article>
 
-<small>帝王纪 · 中国历代皇帝时间轴</small>
-<h1>从秦始皇到溥仪</h1>
-<p>公元前 221 年，嬴政称皇帝。1912 年，溥仪退位。两千多年的中国帝王史，在一幅可以停下、回看、对照的长卷里逐年展开。</p>
+<small>帝王纪 · 中国历代帝王时间轴</small>
+<h1>从大禹到溥仪</h1>
+<p>从大禹治水的传说到溥仪退位，沿长卷探索四千年历史。夏商和西周早期的年份多为推定，供定位参考。</p>
 <p>拖到任意一年，看谁在位、天下有哪些政权、这一年发生了什么。点开一个名字，再沿着他的生平和足迹读下去。</p>
-<a href="./?year=-221">从秦始皇开始 →</a>
+<a href="./?year=-2070">从大禹开始 →</a>
 </article>
 <div class="stats" aria-label="当前收录规模">
-<span><b>344</b>帝王档案</span><span><b>263</b>历史事件</span>
-<span><b>57</b>舆图路线</span><span><b>52</b>历史疑案</span>
+<span><b>858</b>君主纪年记录</span><span><b>477</b>历史事件</span>
+<span><b>63</b>舆图路线</span><span><b>62</b>历史疑案</span>
 </div>
 <h2>第一次来，挑一个想看的年份</h2>
 <div class="paths">
@@ -57,16 +59,16 @@ summary{color:#863720;cursor:pointer;font-weight:bold}
 <h2>一条时间轴，三种读法</h2>
 <p><strong>复习朝代，横着看同一年。</strong>读三国时，魏、蜀、吴常常分开讲。停在 229 年，打开「政权并览」，曹叡、刘禅和孙权就出现在同一条时间线上。再往前或往后拖，看看哪一方先换了君主。</p>
 <p><strong>追一个人物，串起散落的事件。</strong>读到土木堡之变，点开明英宗朱祁镇的生平，再回到「当年纪事」看北京保卫战。备课或写作时，可以把人物和事件加入收藏，回头核对出处。</p>
-<p><strong>想听故事，让画卷自己走。</strong>点开「历史剧场」，从《秦朝兴亡》《贞观风云》《大唐盛衰》《洪武永乐》中选一部。开启中文讲解，跟随字幕和山水长卷看人物登场。遇到好奇的地方，随时暂停，切到舆图看故事发生在哪里。</p>
+<p><strong>想听故事，让画卷自己走。</strong>点开「历史剧场」，从《夏商周演义》《秦朝兴亡》《贞观风云》《大唐盛衰》《洪武永乐》中选一部。开启中文讲解，跟随字幕和山水长卷看人物登场。遇到好奇的地方，随时暂停，切到舆图看故事发生在哪里。</p>
 <div class="share">
 <strong>把你发现的那一年分享给朋友</strong>
 <p>上面的年份卡片都可以直接分享。复制卡片链接，对方打开就能停在同一年。也可以把整幅长卷推荐给喜欢中国历史的人。</p>
 <button id="copy">复制推荐语和网址</button> <span id="status" role="status"></span>
 </div>
 <script>
-const start = new URL('./?year=-221',location.href)
+const start = new URL('./?year=-2070',location.href)
 document.getElementById('copy').onclick=async()=>{
- const message='推荐你看看「帝王纪」。从秦始皇到溥仪，拖动时间轴就能查到当年谁在位、发生了什么，还能并排看魏蜀吴，听中文讲解。'+start.href
+ const message='推荐你看看「帝王纪」。从大禹到溥仪，拖动时间轴就能查到当年谁在位、发生了什么，还能并排看魏蜀吴，听中文讲解。'+start.href
  const status=document.getElementById('status')
  try{await navigator.clipboard.writeText(message);status.textContent='已复制，可以粘贴分享了。'}
  catch{status.textContent=message;status.style.overflowWrap='anywhere'}

@@ -1,3 +1,4 @@
+import {earliestYear} from '../src/range.ts'
 import {readFileSync} from 'node:fs'
 import type {Person} from '../src/history.ts'
 
@@ -27,7 +28,7 @@ export function addAuthors(people:Person[]){
    const dates=section==='shiwen'?b.meta.split('·')[0].trim().split('-'):[born?.year,died?.year]
    if(!dates[0]||!dates[1])continue
    const year=parseYear(dates[0]),endYear=parseYear(dates[1])
-   if(!year||!endYear||endYear< -221||endYear<year)continue
+   if(!year||!endYear||endYear< earliestYear||endYear<year)continue
    const scope=scopes[name]??(section==='lixue'?'song':b.era==='明清'&&year<1600?'ming':eras[b.era])
    if(!scope)continue
    const field=fields[b.category??'']??'格物'

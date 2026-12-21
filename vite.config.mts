@@ -1,3 +1,4 @@
+import {publish,sharing} from './scripts/publish.ts'
 import {defineConfig,type Connect} from 'vite'
 import {existsSync,cpSync} from 'node:fs'
 import {resolve} from 'node:path'
@@ -39,9 +40,17 @@ export default defineConfig({
  build:{rollupOptions:{input:['index.html','about.html']}},
  plugins:[{
   name:'local-mimo-audio',
+  transformIndexHtml(html,ctx){
+   const title=html.match(/<title>(.*?)<\/title>/)?.[1]
+   const description=html.match(/<meta name="description" content="([^"]+)"/)?.[1]
+   if(!title||!description)return html
+   return html.replace('</head>',sharing(ctx.path.endsWith('/about.html')?'about.html':'',title,description)+'\n</head>')
+  },
   configureServer:install,
   configurePreviewServer:install,
-  writeBundle(options){
+  writeBundle(options,bundle){
+   const home=bundle['index.html']
+   if(options.dir&&home?.type==='asset')publish(options.dir,Object.keys(bundle),String(home.source))
    if(options.dir&&existsSync('.mimo-cache/mimo'))cpSync('.mimo-cache/mimo',resolve(options.dir,'mimo'),{recursive:true,force:false,filter:p=>!p.endsWith('.tmp')})
   }
  }]

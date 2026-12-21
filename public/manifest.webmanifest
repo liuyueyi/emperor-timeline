@@ -1,0 +1,22 @@
+{
+  "name": "帝王纪 · 中国历代帝王时间轴",
+  "short_name": "帝王纪",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#9e3320",
+  "background_color": "#fff4dd",
+  "icons": [
+    {
+      "src": "seal-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "seal-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import {costume} from './stateDesign.ts'
 import {useLayoutEffect,useRef,useMemo,useState} from 'react'
 import {pixels} from './pixels.ts'
 import {cutFor} from './tangDesign.ts'
@@ -9,7 +10,7 @@ export function PixelWalker({row,year,cycle,weight,reduced,bow=0,entered=false}:
  const ref=useRef<HTMLCanvasElement>(null)
  const age=row.birthYear?tickOf(year)-tickOf(row.birthYear):undefined
  const child=age!==undefined&&age<18
- const head=useMemo(()=>pixels(row,age),[row.name,row.scope,age])
+ const head=useMemo(()=>pixels(row,age),[row,age])
  const [adjust,lift]=useState(0)
  useLayoutEffect(()=>{
   if(reduced||weight>0)return
@@ -51,7 +52,8 @@ export function PixelWalker({row,year,cycle,weight,reduced,bow=0,entered=false}:
   const sway=(lag:number)=>weight*Math.sin(phase-lag)
   const x=36+Math.round(1.6*sway(.1)), y=2+Math.round(hipRise(step)*weight*.65*gait.rise)
   const ink='211820',gold='efb552',dark=head[43*40+30],silk=head[43*40+12],light=head[43*40+2]
-  const {width,cuff,swing,ribbon,motif}=cutFor(row.name,row.scope)
+  const court=costume(String(row.raw.state),row.name)
+  const {width,cuff,swing,ribbon,motif}=court?{width:11+Math.floor(court.cuff/2)+court.trim,cuff:court.cuff,swing:8-court.cuff/2,ribbon:(court.hat===4?5:9)+court.tail,motif:['diamond','bars','pearl'][court.trim]}:cutFor(row.name,row.scope)
   const jewel=head[11*40+19]
   const reach=(6+swing)*gait.arms
   for(const side of [-1,1]){
@@ -127,6 +129,24 @@ export function PixelWalker({row,year,cycle,weight,reduced,bow=0,entered=false}:
    block(x+i,y+32+i,4,1,ink);block(x+i,y+32+i,2,1,'ffedbf')
   }
   sleeve(true)
+  // Props follow the wrist during the idle salute and stride.
+  const tilt=adjust*6+turn*3
+  if(row.name==='禹'){
+   for(let j=0;j<35;j++)block(x+12+(j-18)*(.15+tilt*.02),y+36+j,2,1,'6a4327')
+   block(x+11+tilt*.32,y+69,9,5,'547064')
+  }else if(row.scope==='zhou'&&[-1046,-632,-260].includes(year)){
+   for(let i=0;i<26;i++)block(x+11+i*.4,y+50-i-tilt,2,2,light)
+   block(x+8,y+48-tilt,9,2,gold)
+  }else if(row.scope==='shang'||row.scope==='zhou'&&[-651,-546].includes(year)){
+   block(x+10,y+40-tilt,5,15,'42695e')
+   block(x+11,y+40-tilt,3,12,'9ad5b9')
+   block(x+9,y+52-tilt,7,2,gold)
+  }else if(court){
+   const spear=court.hat===0||court.hat===4
+   for(let j=0;j<25;j++)block(x+chest+3+Math.round(j*(spear?.11:-.4)),y+43+j-tilt,2,1,j===5?gold:ink)
+   block(x+chest+1,y+47-tilt,7,2,gold)
+   if(spear)for(let j=0;j<6;j++)block(x+chest+2,y+37+j-tilt,1+Math.floor(j/2),1,light)
+  }
   // A single visible cheek, ear, eye and stepped nose. Only the crown
   // uses rows from the archive portrait, with the clasp moved forward.
   const hx=x+2+Math.round(adjust+bow*2),hy=y+1+Math.round(adjust+bow*3)
@@ -179,7 +199,7 @@ export function PixelWalker({row,year,cycle,weight,reduced,bow=0,entered=false}:
   if(['qin','donghan','xihan','sanguo','jin','xin','chu','hanwang','gengshi'].includes(row.scope)){
    for(let j=0;j<16;j++)mark(14+sway(j*.08),6+j,1,1,j%3?'e8b660':ink)
   }
- },[step,weight,head,row.name,row.scope,age,blink,adjust,bow])
+ },[step,weight,head,row.name,row.scope,year,age,blink,adjust,bow])
  return <canvas ref={ref} width="72" height="88" aria-hidden="true" className="pixel-walker" data-entered={entered} data-idle={!weight} data-adjusting={adjust>0} style={{height:child?'82%':'100%'}}/>
 }
 

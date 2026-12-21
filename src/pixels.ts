@@ -1,3 +1,4 @@
+import {costume} from './stateDesign.ts'
 import {tangDesign} from './tangDesign.ts'
 import type {Emperor} from './history.ts'
 
@@ -7,13 +8,14 @@ const silk=[
  ['411d36','823454','c76364'],['25203b','504877','8583aa'],
  ['50322a','9b6042','dba86a'],['311e22','422e35','72504b']
 ]
-const robes:Record<string,number>={萧道成:5,嬴政:7,刘邦:0,刘彻:2,李世民:1,武曌:0,李隆基:1,赵匡胤:1,朱元璋:0,朱棣:1,弘历:1,溥仪:1,忽必烈:6}
-export function pixels({name,scope,birthYear,endYear}:Pick<Emperor,'scope'|'name'|'birthYear'|'endYear'>,age?:number,role?:string){
+const robes:Record<string,number>={禹:3,启:1,少康:2,桀:4,成汤:6,盘庚:3,武丁:0,帝辛:7,姬发:0,姬诵:3,姬宜臼:2,姜小白:1,重耳:6,赵雍:2,萧道成:5,嬴政:7,刘邦:0,刘彻:2,李世民:1,武曌:0,李隆基:1,赵匡胤:1,朱元璋:0,朱棣:1,弘历:1,溥仪:1,忽必烈:6}
+export function pixels({name,scope,birthYear,endYear,raw}:Pick<Emperor,'scope'|'name'|'birthYear'|'endYear'>&Partial<Pick<Emperor,'raw'>>,age?:number,role?:string){
  const seed=Array.from(name).reduce((v,c)=>Math.imul(v^c.codePointAt(0)!,16777619)>>>0,2166136261)
  const pick=(bit:number,n:number)=>(seed>>>bit)%n
  const courtLady=role!==undefined&&/皇后|贵妃|选侍|太后|客氏|贾南风|李清照/.test(role+name)
  const queen=name==='武曌'||courtLady, child=age!==undefined?age<18:!!(birthYear&&endYear&&endYear-birthYear<18)||'溥仪 刘婴 刘隆 赵昺 郭宗训'.split(' ').includes(name)
- const [dark,cloth,shine]=silk[(scope==='tang'?tangDesign[name]?.[0]:undefined)??robes[name]??pick(2,8)]
+ const court=costume(String(raw?.state),name)
+ const [dark,cloth,shine]=court?[court.ink,court.silk,court.light]:silk[(scope==='tang'?tangDesign[name]?.[0]:undefined)??robes[name]??pick(2,8)]
  const ink='211820',hair='36252a',slate='50404a',gold='e69a35',lit='ffdf81',bronze='99512a'
  const jade=['53ccaf','ef4533','60adce','faf0bb'][pick(6,4)]
  const skin=['ffca8e','efad73','ffbc83'][pick(8,3)],shade='cc774c'
@@ -59,7 +61,7 @@ export function pixels({name,scope,birthYear,endYear}:Pick<Emperor,'scope'|'name
   for(let i=0;i<beard*2;i++)band(29+i,beard+1-Math.floor(i/2),1,b)
   box(18,29,1,beard,slate)
  }
- const early=['qin','chu','hanwang','gengshi','donghan','xihan','xin','sanguo','jin','liusong','nanqi','liang','chen'].includes(scope)
+ const early=['xia','shang','zhou','qin','chu','hanwang','gengshi','donghan','xihan','xin','sanguo','jin','liusong','nanqi','liang','chen'].includes(scope)
  const fur=['yuan','liao','jurchen','xixia'].includes(scope)
  const height=pick(10,3)
  band(6+height,8,7,ink);band(8,10,6,ink);box(12,8,4,4,slate)
@@ -86,7 +88,37 @@ export function pixels({name,scope,birthYear,endYear}:Pick<Emperor,'scope'|'name
    pair(4+i*4,5-i,3,8+i,gold);pair(3+i*4,4-i,5,3,lit);pair(4+i*4,5-i,3,2,jade)
   }
   pair(5,12,1,11,gold);pair(4,21,3,3,lit);band(16,1,2,'ca3625')
+ }else if(court){
+  const h=court.hat
+  for(let j=0;j<7;j++){
+   const radius=[7,4+j,8,5+j,3+j,6,8-Math.floor(j/2)][h]
+   band(j+2,radius,1,j===6?gold:ink)
+   pair(20-radius,j+2,1,1,j%2?cloth:shine)
+  }
+  if(h===0||h===5){band(2,13,2,ink);band(2,12,1,gold)}
+  if(h===1||h===4)for(let j=0;j<7;j++)pair(9+j,j+1,2,2,j%2?gold:cloth)
+  if(h===3)band(8,11,3,shine)
+  for(let i=0;i<7;i++)pair(6+i*2,37+i%3,1,2,pick(i+4,2)?jade:gold)
+  box(8,7+height,24,1,gold);band(5,2,3,jade)
+  if(court.crest===0)band(1,3,2,shine)
+  if(court.crest===1)for(let j=0;j<4;j++)band(j,1+j,1,j%2?gold:cloth)
+  if(court.crest===2)pair(14,1,2,5,bronze)
+  if(court.crest===3)pair(11,3,4,2,jade)
+  for(let i=0;i<court.pendants;i++)pair(9+2*i,9,1,2+i%2,i%2?shine:gold)
+  for(let i=0;i<4;i++)pair(5+i,39+((i+court.trim)%3),1,2,i%2?jade:lit)
+ }else if(scope==='xia'){
+  band(3+height,4,5,ink);band(4+height,3,2,hair)
+  box(10,6+height,20,1,'d2b681');box(27,5+height,3,3,jade)
+  band(10,10,2,'966038');band(11,9,1,'efd59e')
+ }else if(scope==='shang'){
+  for(let i=0;i<5;i++)pair(10+i*2,3+i%2*3,2,7,'35645a')
+  pair(10,2,2,2,lit);band(8,10,3,'ae6833')
+  for(let i=0;i<4;i++)pair(10+i*2,8,1,2,jade)
+ }else if(scope==='zhou'&&!name.startsWith('姬')&&name!=='嬴政'){
+  band(3+height,6,6,ink);pair(14,4+height,2,5,slate)
+  box(8,7,24,1,gold);pair(9,6,2,3,jade)
  }else if(early){
+  if(["xia","shang","zhou"].includes(scope)&&name!=="嬴政")for(let i=0;i<5;i++)pair(9+i*2,3+height,1,1,pick(10+i,2)?jade:gold)
   band(4+height,14,3,ink);band(5+height,14,1,gold)
   for(let x=6;x<=9;x+=3)for(let y=7+height;y<20;y+=2)pair(x,y,1,2,y%4<2?lit:bronze)
  }else if(scope==='qing'||fur){

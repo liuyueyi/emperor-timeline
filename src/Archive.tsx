@@ -6,7 +6,7 @@ import {dateText,rulerTitle,eraLabel} from './centuries.ts'
 
 
 export function recordType(r:Entity){
- if('biographyIds' in r)return r.raw.chronology?'在位年表':'帝王档案'
+ if('biographyIds' in r)return r.raw.attested?'列国见载':r.raw.chronology?'在位年表':'帝王档案'
  if('name' in r)return '人物志'
  if('personId' in r)return '生平纪事'
  if('coordinates' in r)return '历史路线'
@@ -21,7 +21,10 @@ function periodLabel(r:Entity){
  return (r.approx?'约':'')+dateText(r.year)+(r.endYear&&r.endYear!==r.year?' — '+dateText(r.endYear):'')+' 年'
 }
 function title(r:Entity){
- if('biographyIds' in r)return rulerTitle(r as Emperor)+' · '+(r as Emperor).name
+ if('biographyIds' in r){
+  const title=rulerTitle(r as Emperor),name=(r as Emperor).name
+  return title.endsWith(name)?title:title+' · '+name
+ }
  return r.title??(r as Person).name
 }
 function era(r:Entity){
@@ -31,7 +34,7 @@ export function RecordHeader({row}:{row:Entity}){
  return <div className="record-head">{'name' in row&&!String(row.name).includes('、')&&<PixelPortrait row={row as Person}/>}
   <div><b>{recordType(row)}</b>{String(era(row)||'')}{'name' in row&&' · '+depth(row)}</div>
   <h2>{title(row)}</h2>
-  <div>{'biographyIds' in row?'在位　':''}{'role' in row&&row.role?String(row.role)+'　·　':''}{periodLabel(row)}</div>
+  <div>{'biographyIds' in row?row.raw.attested?'见载年　':'在位　':''}{'role' in row&&row.role?String(row.role)+'　·　':''}{periodLabel(row)}</div>
  </div>
 }
 type Props={rows:Entity[],dynasties:Entity[],query:string,search:(v:string)=>void,kind:string,filter:(k:string)=>void,read:(r:Entity)=>void}
@@ -39,7 +42,7 @@ export function ArchiveIndex({rows,dynasties,query,search,kind,filter,read}:Prop
  const term=query.trim()
  const exact=(r:Entity)=>Number(!!term&&[r.title,(r as Person).name,title(r)].includes(term))
  const results=rows.filter(r=>[title(r),r.title,era(r),(r as Person).role,r.raw.group,
-  dynasties.find(d=>d.id===r.dynastyId)?.title,r.scope==='tang'?'唐朝':'',r.rawDate,periodLabel(r)].join(' ').includes(term))
+  dynasties.find(d=>d.id===r.dynastyId)?.title,eraLabel(r.scope)+'朝',r.scope==='xia'&&(r as Person).name==='禹'?'大禹':'',r.rawDate,periodLabel(r)].join(' ').includes(term))
   .sort((a,b)=>exact(b)-exact(a)||(a.year??9999)-(b.year??9999))
  const kinds=[...new Set(rows.map(recordType))]
  const visible=results.filter(r=>!kind||recordType(r)===kind)

@@ -87,10 +87,10 @@ function Farewell({old}:{old:Props}){
 function Plate({artStyle,polity,progress,walkCycle,retired=false,atmosphere,portrait,scope,world,dynasty,time,cycles,stage,person,caption,interval,scenes,allEvents,inspect,read,reduced,weight}:Props&{retired?:boolean}){
  const paperId=useId()
  const kind=landscape(scope??''),mood=weather(scope??'',calendar(time))||atmosphere
- const backdrop=backdropFor(scope,time,polity)
+ const backdrop=backdropFor(scope,calendar(time),polity)
  const desired=artworkPath(backdrop,artStyle)
  const pixel=artworkPath(backdrop,'pixel')
- const family=artworkPath(backdropFor(kind,time),'pixel')
+ const family=artworkPath(backdropFor(kind,calendar(time)),'pixel')
  const [visible,reveal]=useState(desired)
  const [failed,fail]=useState<string>()
  const target=failed===desired?pixel:desired
@@ -132,7 +132,7 @@ function Plate({artStyle,polity,progress,walkCycle,retired=false,atmosphere,port
  </Ribbon>
  <Ribbon layer="sky" distance={travel*.05}><div className="high-cloud"/></Ribbon>
  {!illustrated&&<>
- <Ribbon layer="architecture" distance={travel*.35}><Epoch key={kind} kind={kind} mood={mood}/></Ribbon>
+ <Ribbon layer="architecture" distance={travel*.35}><Epoch key={backdrop} kind={scope==='zhou'?backdrop.slice(7):kind} mood={mood}/></Ribbon>
  <Ribbon layer="travelers" distance={travel*.6}><Travelers kind={kind} mood={mood}/></Ribbon>
  </>}
  {kind==='ming'&&calendar(time)===1405&&<Fleet/>}
@@ -167,10 +167,10 @@ function Plate({artStyle,polity,progress,walkCycle,retired=false,atmosphere,port
 
  <button className={retired?"old-walker":"walker"} data-person={person} style={{left:position}} onClick={inspect}>
  {!retired&&<span key={'caption-'+person}>{caption}<small>{interval}</small></span>}
- {portrait?<Procession reduced={reduced} row={portrait} year={calendar(time)} cycle={stride} weight={reduced?0:weight}/>:painted(person)?<PaintedWalker key={person} person={person} cycle={stride} weight={reduced?0:weight}/>:person&&<Walker key={person} scope={scope} time={stride} weight={reduced?0:weight} empress={person==='武曌'} person={person}/>}</button>
+ {portrait?<Procession reduced={reduced} row={portrait} year={calendar(time)} cycle={stride} weight={reduced?0:weight}/>:painted(person)?<PaintedWalker key={person} person={person} cycle={stride} weight={reduced?0:weight}/>:person&&<Walker polity={polity} key={person} scope={scope} time={stride} weight={reduced?0:weight} empress={person==='武曌'} person={person}/>}</button>
 
  {!retired&&moment&&<div key={moment.id} className="moment" data-side={progress>.54?"left":"right"}>
- <span>{dateText(moment.year)} 年 · {scenes.length>1?scenes.length+' 条纪事':'personId' in moment?'生平纪事':'历史事件'}</span>
+ <span>{moment.year!< -841?"约":""}{dateText(moment.year)} 年 · {scenes.length>1?scenes.length+' 条纪事':'personId' in moment?'生平纪事':'历史事件'}</span>
  <button onClick={()=>read(moment)}>
 
  <strong>{moment.title}</strong>

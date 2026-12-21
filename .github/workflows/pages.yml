@@ -24,6 +24,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build -- --base=/emperor-timeline/
+      - name: Validate static pages, sitemap and sharing metadata
+        run: node scripts/check-geo.mjs
+      - name: Check GitHub Pages paths over HTTP
+        run: node scripts/check-pages.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -9,6 +9,7 @@ export function lifeNodes(ruler:Emperor,spans:Emperor[],records:Biography[]){
  }
  add(ruler.birthYear,ruler.raw.alternateBirth?'出生（一说）':'出生')
  for(const [i,r] of spans.entries()){
+  if(r.raw.attested)continue
   add(r.year,i?'复位':'即位')
   if(r.endYear!==ruler.deathYear)add(r.endYear,'在位结束')
  }
@@ -17,7 +18,7 @@ export function lifeNodes(ruler:Emperor,spans:Emperor[],records:Biography[]){
  return [...nodes].sort(([a],[b])=>a-b).map(([year,events])=>{
   const age=ruler.birthYear&&!ruler.raw.alternateBirth?tickOf(year)-tickOf(ruler.birthYear):undefined
   const reign=spans.some(r=>r.year!<=year&&r.endYear!>=year)
-  const phase=reign?'在位':year<spans[0].year!?'即位前':year>spans.at(-1)!.endYear!?'离位后':'两次在位之间'
+  const phase=ruler.raw.attested?'见载':reign?'在位':year<spans[0].year!?'即位前':year>spans.at(-1)!.endYear!?'离位后':'两次在位之间'
   return {year,phase,age,events:[...events]}
  })
 }

@@ -1,3 +1,4 @@
+import {earliestTick} from './range.ts'
 import {calendar,dateText} from './centuries.ts'
 import {useRef} from 'react'
 import type {CSSProperties,PointerEvent} from 'react'
@@ -17,7 +18,7 @@ type Props={
 // This is a close-up of the years surrounding the pointer, not a second clock.
 export function YearRuler({world,events,time,position,width,reduced,seek,startDrag,endDrag}:Props){
  const {gesture,spacing}=useScrollGesture({time,width,seek,startDrag,endDrag},true)
- const year=Math.floor(time),min=world?-220:618,max=world?1912:907
+ const year=Math.floor(time),min=world?earliestTick:618,max=world?1912:907
 
  const center=reduced?year:time
  const ticks=Array.from({length:65},(_,i)=>year+i-32).filter(y=>y>=min&&y<=max)

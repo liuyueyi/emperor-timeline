@@ -4,6 +4,8 @@ const key='scroll-background'
 // Horizontal object-position for narrow panels. Each artwork includes its
 // architecture and travelers, so the extra scenery layers stay off.
 const focalPoints:Record<string,number>={
+ muye:21,chengpu:30,changping:73,sqin:72,schu:37,sqi:20,syan:15,szhao:23,swei:68,shan:78,
+ xia:30,shang:36,xizhou:24,chunqiu:70,zhanguo:78,
  qin:45,chu:24,hanwang:73,xihan:17,xin:28,gengshi:24,donghan:62,han:33,
  sanguo:46,jin:24,liusong:70,nanqi:59,liang:21,chen:14,beiwei:86,
  dongwei:28,xiwei:70,beiqi:68,beizhou:30,sui:32,houliang:42,houtang:56,

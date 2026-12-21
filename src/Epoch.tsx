@@ -1,3 +1,4 @@
+import {courtFor} from './stateDesign.ts'
 import {memo} from 'react'
 
 export function landscape(scope:string){
@@ -15,6 +16,15 @@ const paintedScopes=new Set([
 ])
 // Keep artwork independent of the shared architecture and sound families.
 export function backdropFor(scope='',time=755,polity?:string){
+ if(scope==='zhou'&&(!polity||polity==='polity:西周'||polity==='polity:东周')){
+  if(time===-1046)return 'ranges/muye'
+  if(time===-632)return 'ranges/chengpu'
+  if(time===-260)return 'ranges/changping'
+ }
+ if(scope==='xia'||scope==='shang')return 'ranges/'+scope
+ const court=courtFor(polity)
+ if(scope==='zhou'&&court)return 'ranges/'+court.key
+ if(scope==='zhou')return 'ranges/'+(polity==='polity:西周'||time< -770?'xizhou':time< -475?'chunqiu':'zhanguo')
  // Some Five Dynasties rulers retain the umbrella scope in the roster.
  if(scope==='wudai'&&polity?.startsWith('polity:hou')&&paintedScopes.has(polity.slice(7)))return 'ranges/'+polity.slice(7)
  if(scope==='tang')return time<713?'early':time<836?'panorama':'late'
@@ -51,6 +61,23 @@ function crest(x:number){
 }
 const parapet='M'+ridge.map(([x,y])=>x+' '+y).join('L')
 export const Epoch=memo(function Epoch({kind,mood}:{kind:string,mood:string}){
+ if(['muye','chengpu','changping'].includes(kind))kind='zhanguo'
+ if(['sqin','schu','sqi','syan','szhao','swei','shan'].includes(kind))kind=kind==='sqi'||kind==='schu'?'chunqiu':'zhanguo'
+ if(['xia','shang','xizhou','chunqiu','zhanguo'].includes(kind)){
+  const thatch=kind==='xia'||kind==='shang'
+  const war=kind==='zhanguo'
+  return <svg className="epoch" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+   {war&&<path fill="#885437" d="M0 180L320 140L660 167L980 130L1200 161V220H0Z"/>}
+   {[156,314,812,1010].map((x,i)=><g key={x} transform={'translate('+x+' '+(war?142:177+i%2*15)+') scale('+(i%2?.68:1)+')'}>
+    <path fill="#a6794d" d="M-74 0h148l9 13h-166Z"/>
+    <path fill="#583129" d="M-54 -36H54V0H-54Z"/>
+    {[-54,-36,-18,0,18,36,54].map(k=><path key={k} d={'M'+k+' -36v36'} stroke={thatch?'#c1985b':'#ab4931'} strokeWidth="5"/>)}
+    <path fill={thatch?'#c08b47':'#394448'} stroke="#513531" strokeWidth="3" d="M-70 -32L-38 -65H38L70 -32Z"/>
+    {Array.from({length:21},(_,j)=><path key={j} stroke={thatch?'#edc583':'#85928a'} strokeWidth="2" d={'M'+(j-10)*3.6+' -62L'+(j-10)*6.3+' -34'}/>)}
+    {(war||kind==='chunqiu')&&<><path stroke="#503023" strokeWidth="3" d="M84 0V-101"/><path fill="#a93523" d="M85 -100l48 8 -14 10 16 12 -50 -5Z"/></>}
+   </g>)}
+  </svg>
+ }
  const wall=['qin','ming','wudai'].includes(kind),river=['sui','song','ming','sanguo'].includes(kind)
  return <svg className="epoch" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
  {river&&<><path fill="#70979a" d="M0 156Q200 129 460 156T910 148L1200 150V220H0Z"/>

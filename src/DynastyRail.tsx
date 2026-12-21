@@ -1,3 +1,4 @@
+import {earliestYear} from './range.ts'
 import {memo,useLayoutEffect,useMemo,useRef,useState} from 'react'
 import {ChevronLeft,ChevronRight} from 'lucide-react'
 import {calendar,dateText,tickOf} from './centuries.ts'
@@ -17,7 +18,7 @@ const Bands=memo(function Bands({scale,rows,active,runs,events,select}:Pick<Prop
  const bands=useMemo(()=>bandLayout(rows,scale),[rows,scale])
  return <>
  {bands.map(({row,start,end,left,width})=>{
-  const range=dateText(row.year)+' — '+dateText(row.endYear)
+  const range=(row.approx?"约":"")+dateText(row.year)+' — '+dateText(row.endYear)
   const name=row.title+' '+range+' 年'
   const first=runs.find(e=>e.polityId===row.id&&e.year!<=row.year!&&e.endYear!>=row.year!)
   const full=width>=125+row.title!.length*17
@@ -34,7 +35,7 @@ const Bands=memo(function Bands({scale,rows,active,runs,events,select}:Pick<Prop
   </div>
  })}
  {marks(scale).map(t=><span className="century-mark" key={t} style={{left:(t-firstTick)*scale}}>{dateText(calendar(t))}</span>)}
- {events.map(e=>e.year!=null&&e.year>=-221&&e.year<=1912&&<i key={e.id} className="event-gem"
+ {events.map(e=>e.year!=null&&e.year>=earliestYear&&e.year<=1912&&<i key={e.id} className="event-gem"
   title={dateText(e.year)+' 年 · '+e.title} data-tick={tickOf(e.year)} style={{left:(tickOf(e.year)-firstTick)*scale}}/>)}
  </>
 })
@@ -87,12 +88,16 @@ export function DynastyRail(props:Props){
  // Expand crowded clusters at the playhead. Outside the cluster its
  // overview uses the union of the actual dates, never a minimum width.
  const [folded,fold]=useState(false)
- const cluster=time>=301&&time<440?'十六国':time>=902&&time<980?'十国':''
+ const cluster=time>=-811&&time< -220?'列国':time>=301&&time<440?'十六国':time>=902&&time<980?'十国':''
  const sixteen=cluster==='十六国'&&!folded,ten=cluster==='十国'&&!folded
  const [hint,hintAt]=useState<{name:string,left:number}>()
  useLayoutEffect(()=>{hintAt(undefined)},[time,scale,folded])
  const display=useMemo(()=>{
   let rows=props.rows
+  if(cluster!=='列国'||folded){
+   rows=rows.filter(p=>!p.raw.state||Number(p.raw.lane)<=7||p.id===props.active).map(p=>
+    p.raw.state&&Number(p.raw.lane)>7?{...p,raw:{...p.raw,lane:8}}:p)
+  }
   for(const [scope,expanded,title] of [['jin',sixteen,'十六国'],['wudai',ten,'十国']] as const){
    if(expanded)continue
    const dense=rows.filter(r=>r.id.startsWith('regime:'+scope+':')&&Number(r.raw.lane)>=2)
@@ -101,7 +106,7 @@ export function DynastyRail(props:Props){
     year:Math.min(...dense.map(r=>r.year!)),endYear:Math.max(...dense.map(r=>r.endYear!)),raw:{lane:2}})
   }
   return rows
- },[props.rows,sixteen,ten])
+ },[props.rows,sixteen,ten,cluster,folded,props.active])
  const inset=size<=540?.17:size<=850?.12:.15
  const anchor=inset+.46*(time-firstTick)/extent
  const first=time-size*anchor/scale,last=time+size*(1-anchor)/scale

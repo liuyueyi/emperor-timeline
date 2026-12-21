@@ -336,3 +336,13 @@ main.cinema .scene{--caption-height:clamp(48px,7dvh,76px)}
 .scene-layer[data-illustrated=true] .mist{opacity:.35}
 .scene-layer[data-illustrated=true] .promenade{opacity:.3}
 .scene-layer[data-illustrated=true] .leaves{display:none}
+
+.early-gap{grid-column:1/-1}
+.early-gap .lineage-list{justify-content:center}
+.early-gap .pixel-portrait{width:36px;height:40px;margin:auto}
+.scene-layer[data-kind=zhou][data-mood=smoke] .art{filter:brightness(.94) saturate(1.1)}
+@media(max-width:540px){
+ .scene:is([data-kind=xia],[data-kind=shang],[data-kind=zhou]) .moment>span{font-size:10px;line-height:1.35;text-wrap:balance}
+ .scene:is([data-kind=xia],[data-kind=shang],[data-kind=zhou]) .moment .location{display:none}
+ .early-note>span{text-wrap:pretty}
+}

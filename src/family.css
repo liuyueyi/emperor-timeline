@@ -11,10 +11,10 @@
 .relatives button{border:1px solid #c9a573;background:#fff6e2;padding:7px 12px;border-radius:6px;min-width:96px}
 .relatives button:hover{background:#f8e5b8}
 .relatives button b{font-size:16px}
-.family-center{margin:auto;background:linear-gradient(115deg,#67321e,#9a522e);color:#ffeebe;border:3px double #f4d492;max-width:248px;border-radius:9px;padding:10px;gap:12px}
+.family-center{margin:auto;background:linear-gradient(115deg,#67321e,#9a522e);color:#ffeebe;border:3px double #f4d492;max-width:325px;border-radius:9px;padding:10px;gap:12px}
 .family-center .pixel-portrait{width:60px;height:66px}
 .family-center b{font-size:20px;letter-spacing:.1em}
-.family-center button{font-size:13px;border-bottom:1px solid #f9dcad}
+.family-center button{flex:none;white-space:nowrap;font-size:13px;border-bottom:1px solid #f9dcad}
 .family-route{border-block:1px solid #dec399;padding:12px 0;margin:17px 0 10px}
 .family-route select{margin-left:12px;border:1px solid #c49a66;padding:5px 10px;background:#fff5de;color:#713e24;border-radius:4px}
 .family-route button{margin:6px 4px 0 0;color:#853e22;font-weight:bold}
@@ -29,3 +29,7 @@
 .contacts button[aria-pressed=true]{background:#814427;color:#fff4dc}
 .family-route label{display:flex;align-items:center;white-space:nowrap}
 .family-route select{flex:1;width:auto}
+
+.kin-note{padding:12px 16px;line-height:1.85;background:#f6ecd8;border-left:3px solid #aa793d;font-size:14px}.kin-note a{color:#86351c}
+
+.family-center b{overflow-wrap:anywhere}.family-center canvas{flex-shrink:0}@media(max-width:420px){.family-center{gap:7px}.family-center b{font-size:16px;letter-spacing:0}}

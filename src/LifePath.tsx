@@ -1,3 +1,4 @@
+import {earliestYear} from './range.ts'
 import {useState} from 'react'
 import {lifeNodes} from './lifePath.ts'
 import {dateText,tickOf} from './centuries.ts'
@@ -19,7 +20,7 @@ export function LifePath({spans,records,year,jump}:{spans:Emperor[],records:Biog
  <PixelPortrait row={ruler} age={active.age}/>
  <div><small>{active.phase}　{active.age!==undefined&&active.age>=0?(active.age?'约 '+active.age+' 岁':'出生年'):'年龄待考'}</small>
  <strong>{dateText(active.year)} 年 · {active.events.join('、')}</strong>
- {active.year>=-221&&active.year<=1912?<button onClick={()=>jump(active.year)}>在画卷回看 ›</button>:<small>超出长卷年代范围</small>}</div></div>
+ {active.year>=earliestYear&&active.year<=1912?<button onClick={()=>jump(active.year)}>在画卷回看 ›</button>:<small>超出长卷年代范围</small>}</div></div>
  <div className="life-track" aria-hidden="true">
  {spans.map(r=><i key={r.year} style={{left:pct(r.year!)+'%',width:(pct(r.endYear!)-pct(r.year!))+'%'}}/>)}
  {nodes.map(n=><b key={n.year} data-active={n===active} style={{left:pct(n.year)+'%'}}/>)}

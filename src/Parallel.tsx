@@ -1,3 +1,4 @@
+import {earliestTick} from './range.ts'
 import {useState} from 'react'
 import type {Entity} from './history.ts'
 import {tickOf,calendar,dateText} from './centuries.ts'
@@ -15,7 +16,7 @@ export function Parallel({rows,runs,year,current,active,go}:Props){
  return <section className="parallel" aria-label="并行政权时间轴">
   <div className="parallel-head">
    <strong>政权并览</strong>
-   <button disabled={center<=-220} aria-label="上一年" onClick={()=>move(-1)}>‹</button>
+   <button disabled={center<=earliestTick} aria-label="上一年" onClick={()=>move(-1)}>‹</button>
    <b>{dateText(year)} 年</b>
    <button disabled={center>=1912} aria-label="下一年" onClick={()=>move(1)}>›</button>
    <select aria-label="查找并览任期" value="" onChange={e=>selectRun(options[Number(e.target.value)].r)}>

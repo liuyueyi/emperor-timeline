@@ -1,10 +1,11 @@
+import {earliestYear} from './range.ts'
 import {calendar,tickOf} from './centuries.ts'
 import type {Entity} from './history.ts'
 
-export const firstTick=tickOf(-221),lastTick=tickOf(1912),extent=lastTick-firstTick
+export const firstTick=tickOf(earliestYear),lastTick=tickOf(1912),extent=lastTick-firstTick
 export const scales=[1.75,2.5,3.5,5,8,12,20]
 export function bandLayout(rows:Entity[],scale:number){
- const sorted=rows.filter(r=>r.year!=null&&r.endYear!=null&&r.year>=-221&&r.endYear<=1912)
+ const sorted=rows.filter(r=>r.year!=null&&r.endYear!=null&&r.year>=earliestYear&&r.endYear<=1912)
   .sort((a,b)=>a.year!-b.year!)
  return sorted.map((row,i)=>{
   const start=tickOf(row.year!),end=tickOf(row.endYear!)

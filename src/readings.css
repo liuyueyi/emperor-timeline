@@ -80,3 +80,23 @@
  .topic-reader{background-color:#9b8e82}
  .topic-actions button{min-height:44px}
 }
+
+#lab{padding:20px 2%;margin-bottom:20px;border-bottom:1px solid #dbb58b;scroll-margin:20px}
+#lab h2{font:700 24px KaiTi,serif;color:#88361f;margin:0 0 12px}
+.anniversary{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.anniversary :is(button,select),#challenge:is(button){min-height:44px;padding:0 10px;border:1px solid #bd916866;border-radius:6px;background:#fff6dd;color:#783921;font:inherit}
+.anniversary button[aria-pressed=true]{color:#fff4d2;background:#923b24}
+#lab .lab-row{display:grid;grid-template-columns:1fr auto auto;gap:6px 18px;width:100%;text-align:left;padding:10px 0;align-items:center}
+.lab-row b{color:#923b24}
+.lab-row i{grid-column:1/-1;height:5px;background:linear-gradient(90deg,#a34126,#da9d48);border-radius:4px}
+#lab small{color:#765037;line-height:1.6}
+@media(max-width:700px){
+ .daily-pair{gap:16px;grid-template-columns:minmax(0,1fr)}
+ .daily-caption button,.topic-periods button,.topic-years button,.home-panel button{min-height:44px}
+ .anniversary{font-size:14px}
+ #lab .lab-row{grid-template-columns:1fr auto}
+ .lab-row small{grid-row:2}
+ .lab-row b{grid-column:2;grid-row:1/3}
+ .home-panel{max-height:75dvh;overflow:auto;overscroll-behavior:contain}
+ input[type=number]{font-size:16px}
+}

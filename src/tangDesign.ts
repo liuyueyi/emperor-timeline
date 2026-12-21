@@ -14,6 +14,9 @@ export const tangDesign:Record<string,Cut>={
  李晔:[7,13,5,5,21,'cloud'],李柷:[2,11,5,3,14,'pearl']
 }
 export function cutFor(name:string,scope:string){
+ if(scope==='xia')return {width:12,cuff:4,swing:6,ribbon:9,motif:'diamond'}
+ if(scope==='shang')return {width:15,cuff:6,swing:4,ribbon:13,motif:'bars'}
+ if(scope==='zhou')return {width:16,cuff:7,swing:3,ribbon:19,motif:'diamond'}
  const cut=scope==='tang'?tangDesign[name]:undefined
  if(!cut)return {width:12+name.codePointAt(0)!%4,cuff:5,swing:4,ribbon:0,motif:'bars'}
  const [,width,cuff,swing,ribbon,motif]=cut

@@ -12,6 +12,8 @@ export function soundscape(kind:string,mood:string):Color{
  if(mood==='dusk'||mood==='sunset')return 'dusk'
  if(mood==='light'||mood==='dawn')return 'woods'
  if(['sui','song','ming','sanguo'].includes(kind))return 'river'
+ if(kind==='xia')return 'river'
+ if(kind==='shang'||kind==='zhou')return 'court'
  if(kind==='yuan')return 'field'
  if(kind==='qing')return 'snow'
  if(['tang','qin','wudai'].includes(kind))return 'court'
@@ -24,7 +26,7 @@ const phrases=[
  [5,-1,6,7,8,-1,7,5,3,-1,5,3,2,-1,-1,-1],
  [3,2,0,-1,1,2,3,-1,5,-1,2,-1,0,-1,-1,-1]
 ]
-const keys:Record<string,number>={qin:0,han:2,sanguo:1,jin:5,sui:4,tang:7,wudai:3,song:9,yuan:2,ming:5,qing:4}
+const keys:Record<string,number>={xia:3,shang:6,zhou:8,qin:0,han:2,sanguo:1,jin:5,sui:4,tang:7,wudai:3,song:9,yuan:2,ming:5,qing:4}
 export function melody(kind:string,color:Color,beat:number){
  const dark=['battle','rain','dusk'].includes(color)
  const key=keys[kind]??0

@@ -1,3 +1,4 @@
+import {earliestYear} from './range.ts'
 import type {Emperor,Entity} from './history.ts'
 import {allReigns,dateText,rulerTitle,tickOf} from './centuries.ts'
 
@@ -6,13 +7,13 @@ export function Discover({roster,events,cases,read,jump,year}:Props){
  const reigns=allReigns(roster)
  const spans=new Map<string,number>()
  for(const r of reigns)spans.set(r.id,(spans.get(r.id)??0)+tickOf(r.endYear)-tickOf(r.year))
- const known=roster.filter(r=>r.birthYear&&!r.raw.alternateBirth&&r.year&&r.birthYear<=r.year)
+ const known=roster.filter(r=>!r.approx&&r.birthYear&&!r.raw.alternateBirth&&r.year&&r.birthYear<=r.year)
  const ranks:[string,Emperor[],(r:Emperor)=>number,number][]=[
-  ['在位年差最长',roster,r=>spans.get(r.id)??0,-1],
+  ['在位年差最长',roster.filter(r=>!r.approx&&!r.raw.attested),r=>spans.get(r.id)??0,-1],
   ['即位年差最小',known,r=>tickOf(r.year!)-tickOf(r.birthYear!),1],
   ['生卒年差最长',known.filter(r=>r.deathYear&&!r.raw.alternateDeath),r=>tickOf(r.deathYear!)-tickOf(r.birthYear!),-1]
  ]
- const choices=[...new Set(events.flatMap(e=>e.year&&e.year!==year&&e.year>=-221&&e.year<=1912?[e.year]:[]))]
+ const choices=[...new Set(events.flatMap(e=>e.year&&e.year!==year&&e.year>=earliestYear&&e.year<=1912?[e.year]:[]))]
  const groups=new Map<string,typeof reigns>()
  for(const r of reigns)if(r.polityId){
   const rows=groups.get(r.polityId)??[]

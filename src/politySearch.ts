@@ -24,7 +24,7 @@ export function findPolities(rows:Entity[],runs:Emperor[],query:string){
    continue
   }
   const matching=year===undefined?members.filter(r=>term&&[r.name,r.title,rulerTitle(r),r.polityName].some(v=>v?.includes(term))):atYear(members,year)
-  if(year===undefined&&!matching.length&&![row.title,String(row.raw.group??'')].some(v=>v?.includes(term)))continue
+  if(year===undefined&&!matching.length&&![row.title,row.raw.state?String(row.raw.state)+'国':'',row.title==='战国齐'?'田齐':row.title==='齐国'?'姜齐':'',String(row.raw.group??'')].some(v=>v?.includes(term)))continue
   results.push({row,matching,count:new Set(members.map(r=>r.id)).size})
  }
  return results.sort((a,b)=>a.row.year!-b.row.year!)

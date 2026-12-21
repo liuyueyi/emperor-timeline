@@ -16,7 +16,22 @@ const styles={
  qing:['889aac','fff2e4','708499','3c5265','dce4e6','f4aa91',145,215]
 }
 // Additional scopes use distinct terrain silhouettes and shorelines.
-for(const line of `beiwei 719ab4 ffe3b1 a66442 553c36 ca985d ffd377 176 207 mesa
+for(const line of `muye c5866f fff1a9 965436 644238 cd9657 ffee93 111 207 valley
+chengpu 9db9a7 ffe8b3 608480 254f32 90a857 ffb45d 132 167 valley
+changping 614b67 f5a768 75474a 302334 835533 ff7658 182 165 pass
+sqin 896749 fdc17f 574538 28242b b39a6a ffe9ac 177 157 pass
+schu bd4240 ffc575 9f3b35 512632 748d7a ffe768 118 180 lake
+sqi 679dcc f5f6dc 577f92 25435c 55b6bf ffb982 98 241 beach
+syan 748ca5 f4f4ff 707d98 2f384b dddde3 ffcc95 184 172 frost
+szhao 9a3d4a ffc990 72373b 4c252f b79351 ffe482 95 260 valley
+swei cea951 fff0b8 825733 613a23 b8974f fff3a1 100 214 levee
+shan 447b74 f9deaa 31544f 192a2d 807760 ffa660 156 164 gorge
+xia 70afb0 fff3cd 467d76 28483c b2ab72 fcc78a 173 148 gorge
+shang a45549 ffd990 834835 382e32 bc7941 ffcc66 98 270 mesa
+xizhou 77aab2 fff3cb 5f817c 304f50 b69864 ffebad 140 169 valley
+chunqiu 9bb4b5 fff3cf a16d42 7c3d21 6f9698 ffb34d 112 235 lake
+zhanguo 414e68 ffb678 55414a 302b39 996649 ff7637 182 132 pass
+beiwei 719ab4 ffe3b1 a66442 553c36 ca985d ffd377 176 207 mesa
 liusong 87b4bf fff7dc 58838b 254e59 71a6ac ffc28a 87 300 islands
 xixia 4386af ffe1a2 526988 314158 e5a350 ffe9ad 158 175 dunes
 nanqi 9ec6ae fff4bf 7a9966 385c44 87b498 ffce72 91 209 lake

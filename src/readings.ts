@@ -34,7 +34,7 @@ export function dailyPick(roster:Emperor[],events:Entity[],key:number){
  const order=(e:Entity)=>e.rawDate!.slice(5)
  dated.sort((a,b)=>order(a).localeCompare(order(b)))
  const event=dated.find(e=>order(e)>=mmdd)??dated[0]
- return {ruler:roster[((key%roster.length)+roster.length)%roster.length],event,today:!!event&&order(event)===mmdd}
+ return {dated,ruler:roster[((key%roster.length)+roster.length)%roster.length],event,today:!!event&&order(event)===mmdd}
 }
 
 function route(period:string,title:string,intro:string,art:string,ids:string){
@@ -42,6 +42,14 @@ function route(period:string,title:string,intro:string,art:string,ids:string){
 }
 export const topics:Topic[]=[
  ...collections,
+ route('先秦','从治水到商汤','从治水传说读到鸣条之战，了解传世文献中的夏代。年份均为推定。','xia',
+  'xia-event-zhishui xia-event-jiatianxia xia-event-taikang xia-event-shaokang xia-event-mingtiao'),
+ route('先秦','商王与殷都','迁都、征伐与王位传承如何改变商王朝？年份均为推定。','shang',
+  'shang-event-mingtiao shang-event-yiyinfang shang-event-pangengqianyin shang-event-wudingzhongxing shang-event-muye'),
+ route('先秦','从宗周到洛邑','西周从分封诸侯走到王室东迁，前841年以前的年份为推定。','xizhou',
+  'zhou-event-muye zhou-event-fengjian zhou-event-luoyi zhou-event-gonghe zhou-event-quanrong zhou-event-dongqian'),
+ route('先秦','诸侯争霸与变法','从春秋会盟到战国变法，追踪诸侯国之间的力量变化。','chunqiu',
+  'zhou-event-kuqiu zhou-event-chengpu zhou-event-mibing zhou-event-sanwei zhou-event-shangyang zhou-event-changping zhou-event-miezhou'),
  route('秦汉','秦朝的建立与覆亡','从书同文到巨鹿之战，秦朝为何迅速走向终局？','qin',
   'qin-event-junxian qin-event-shutongwen qin-event-shaqiu qin-event-dazexiang qin-event-julu qin-event-qinwang'),
  route('秦汉','汉匈之间','从白登被围到呼韩邪单于入朝，汉匈关系经历了哪些转折？','han',

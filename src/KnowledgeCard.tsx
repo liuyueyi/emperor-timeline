@@ -88,7 +88,7 @@ function paint(qr:ReturnType<typeof encodePage>,canvas:HTMLCanvasElement,art:HTM
   lines.forEach((s,i)=>print(s,92,top+27+step*(i+1),fs,ink))
   c.fillStyle='#bf965b99'
   c.fillRect(92,h-222,896,2)
-  print('帝王纪  ·  中国历代皇帝时间轴',92,h-136,32,accent,true)
+  print('帝王纪  ·  中国历代帝王时间轴',92,h-136,32,accent,true)
   print(category==='历史挑战'?'扫码挑战同一组题  →':'扫码阅读长卷  →',92,h-82,27,ink)
   if(qr){
    const n=qr.getModuleCount(),size=164

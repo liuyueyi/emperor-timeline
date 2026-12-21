@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+:root{--ink:#43291c;--red:#912e1d;--rule:#dfc8a8;--muted:#79593f}
+body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 50% 0,#fffdf6,transparent 700px),#faf2e4;font:17px/1.9 "Songti SC",SimSun,serif;border-top:4px solid var(--red);overflow-wrap:anywhere}
+header,body>nav,main,footer{width:min(92%,880px);margin:auto}
+header,header a,header nav,footer,form:not([hidden]),.overview{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:20px 0;border-bottom:3px double var(--rule)}
+header>a{font-size:26px;letter-spacing:.15em;font-weight:bold;color:var(--ink)}
+a{color:var(--red);text-decoration:none;text-underline-offset:5px}
+a:hover,[aria-current]{text-decoration:underline}
+header nav{gap:clamp(12px,3vw,32px)}
+body>nav,footer{font-size:15px;color:var(--muted);padding:16px 0}
+body>nav a{color:inherit}
+main{padding:12px 0 54px}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(28px,4vw,42px);margin:.5em 0;letter-spacing:.04em}
+h1+p{font-size:1.12em;color:#6b4026;border-left:3px solid var(--red);padding-left:16px}
+h2{font-size:1.38em;margin:1.5em 0 .6em}
+h3{font-size:1.08em;margin-bottom:0}
+p{max-width:44em;margin:.7em 0}
+article,footer,hr{border:0;border-top:1px solid var(--rule);margin-top:28px}
+article h2{margin-top:22px}
+main a{display:inline-block;padding:5px 14px 5px 0;max-width:100%}
+main nav,.overview,section:not(:empty){background:#f4e7d1;padding:16px 22px;margin:20px 0;border-block:1px solid var(--rule)}
+main nav a{margin-right:10px}
+.overview>div{flex:1;text-align:center}
+.overview>div+div{border-left:1px solid var(--rule)}
+dt,code{font-size:.88em;color:var(--muted)}
+dd{margin:0 0 14px}
+.overview dd{margin:0;font-size:1.15em;font-weight:bold}
+li::marker{color:var(--red)}
+ol{padding-left:1.6em}
+table{font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--rule);padding:6px}
+th{color:var(--muted)}
+form:not([hidden]){justify-content:flex-start;flex-wrap:wrap}
+label{display:grid;gap:4px;color:var(--muted)}
+select,input,button{font:inherit;color:var(--ink);background:#fffaf0;border:1px solid #b08b63;border-radius:5px;height:46px;padding:0 12px;width:112px}
+button{cursor:pointer;background:var(--red);color:white;align-self:flex-end;border:none}
+section h2{margin:0}
+footer{padding-bottom:36px}
+@media(max-width:600px){
+ body{font-size:16px}
+ header{flex-direction:column;padding:12px 0}
+ header nav{width:100%;gap:4px}
+ body>nav{padding:10px 0}
+ main{padding-top:0}
+ main nav,.overview,section:not(:empty){padding:12px}
+ .overview{gap:4px;font-size:14px}
+ .overview>div:first-child{flex:1.5}
+ select,input,button{width:26vw;padding:0 5px}
+ table{font-size:14px}
+ td,th{padding:4px}
+ td a{padding-right:0!important}
+}

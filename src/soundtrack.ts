@@ -42,6 +42,10 @@ export function soundtrack(ctx:AudioContext){
  function beatAt(t:number){
   const {frequency:f,root,period}=melody(kind,color,beat)
   if(f){
+   if(['xia','shang','zhou'].includes(kind)){
+    if(beat%4===0)bell(music,t,root*(kind==='shang'?1.5:2),.044)
+    if(beat%4===2)sound(music,t,f/2,.045,1.25,f*.505,.18)
+   }
    const bright=color==='market'||kind==='tang'
    sound(music,t,f,.17,1.9,f,bright?.008:.026)
    sound(music,t,f*2.003,.055,.78)

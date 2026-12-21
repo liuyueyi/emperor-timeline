@@ -1,3 +1,4 @@
+import {Lab} from './Lab.tsx'
 import {savedArtStyle,artworkPath} from './artwork.ts'
 import {Challenge} from './Challenge.tsx'
 import {backdropFor} from './Epoch.tsx'
@@ -14,12 +15,28 @@ import './readings.css'
 
 type Props={pause:()=>void,invite:(date:string,score:number,legacy?:boolean)=>void,biographies:Entity[],roster:Emperor[],events:Entity[],read:(r:Entity)=>void,share:(r:Entity,quote?:string)=>void,jump:(year:number,id?:string)=>void}
 export function Readings({roster,events,read,share,jump,pause,invite,biographies}:Props){
+ const [ready,enable]=useState(()=>location.hash.startsWith('#quiz')||!('IntersectionObserver' in window))
+ useEffect(()=>{
+  if(ready)return
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(e=>e.isIntersecting))enable(true)
+  },{rootMargin:'400px'})
+  observer.observe(document.getElementById('challenge')!)
+  const follow=()=>{if(location.hash.startsWith('#quiz'))enable(true)}
+  window.addEventListener('hashchange',follow)
+  return ()=>{observer.disconnect();window.removeEventListener('hashchange',follow)}
+ },[ready])
  const [day,setDay]=useState(()=>dayKey(new Date()))
  useEffect(()=>{
   const timer=setInterval(()=>setDay(dayKey(new Date())),60000)
   return ()=>clearInterval(timer)
  },[])
- const {ruler,event,today}=useMemo(()=>dailyPick(roster,events,day),[roster,events,day])
+ const [chosen,selectDate]=useState("")
+ const {ruler,dated}=useMemo(()=>dailyPick(roster,events,day),[roster,events,day])
+ const today=new Date(day*86400000).toISOString().slice(5,10)
+ const date=chosen||today
+ const dates=[...new Set(dated.map(e=>e.rawDate!.slice(5)))]
+ const next=dates.find(d=>d>=date)??dates[0]
  const [topic,choose]=useState(()=>linkedTopic(location.hash)?.topic??topics[0])
  const [step,turn]=useState(()=>linkedTopic(location.hash)?.step??0)
  const [status,report]=useState('')
@@ -60,14 +77,25 @@ export function Readings({roster,events,read,share,jump,pause,invite,biographies
  <PixelPortrait row={ruler}/><span><b>{rulerTitle(ruler)} · {ruler.name}</b>
  <small>{String(ruler.raw.intro??ruler.description??'')}</small></span><ArrowRight/></button>
  </section>
- {event&&<section>
- <div className="daily-caption">历史上的今天<button onClick={()=>share(event)}><Share2/>制作事件卡</button></div>
+ {next&&<section>
+ <div className="daily-caption">历史上的今天 · {date}</div>
+ <div className="anniversary">
+ <button onClick={()=>selectDate(dates.filter(d=>d<date).at(-1)??dates.at(-1)!)}>上个纪念日</button>
+ <select aria-label="浏览纪念日" value={chosen} onChange={e=>selectDate(e.target.value)}>
+ <option value="">今天</option>{dates.map(d=><option key={d}>{d}</option>)}</select>
+ <button onClick={()=>selectDate(dates.find(d=>d>date)??dates[0])}>下个纪念日</button>
+ </div>
+ {date!==next&&<small>当天暂无记录，下一个纪念日为 {next}</small>}
+ {dated.filter(e=>e.rawDate!.endsWith(next)).map(event=><div key={event.id}>
  <button className="daily-copy" data-reading={event.id} onClick={()=>read(event)}>
- <span><b>{event.title}</b><time>{!today&&'今日暂无同日记录 · 下一条纪念日 '}{event.rawDate}</time>
- <small>{event.description}</small></span><ArrowRight/></button>
+ <span><b>{event.title}</b><time>{event.rawDate}</time><small>{event.description}</small></span><ArrowRight/></button>
+ <div className="anniversary"><button onClick={()=>jump(event.year!,event.dynastyId)}>回到 {event.year} 年</button>
+ <button onClick={()=>share(event)}><Share2 size={16}/> 制作事件卡</button></div>
+ </div>)}
  </section>}
  </div>
- {current&&<section className="topic-reader" aria-label="历史专题" style={{backgroundImage:'linear-gradient(90deg,#27180ff7,#3c291bd9 48%,#38271644),url('+import.meta.env.BASE_URL+topic.art+'.png)'}}>
+ <Lab roster={roster} read={read}/>
+ {current&&<section className="topic-reader" aria-label="历史专题" style={{backgroundImage:'linear-gradient(90deg,#27180ff7,#3c291bd9 48%,#38271644),url('+import.meta.env.BASE_URL+artworkPath(topic.art,savedArtStyle())+')'}}>
  <div className="topic-heading">
  <strong>历史专题 <small>共 {topics.length} 篇</small></strong>
  <button onClick={shareTopic}><Share2 size={16}/>分享专题</button>
@@ -90,7 +118,7 @@ export function Readings({roster,events,read,share,jump,pause,invite,biographies
  <button onClick={()=>turn((step+1)%rows.length)}>{step===rows.length-1?'重读':'下一章'}<ArrowRight/></button>
  </div>
  </section>}
- <Challenge {...{day,roster,events,read,jump,pause,invite,biographies}}/>
+ {ready?<Challenge {...{day,roster,events,read,jump,pause,invite,biographies}}/>:<button id="challenge" onClick={()=>enable(true)}>进入历史挑战</button>}
  </section>
 }
 

@@ -1,3 +1,4 @@
+import {courtFor} from './stateDesign.ts'
 import {look} from './looks.ts'
 import {useId} from 'react'
 import {hipRise,leg} from './motion.ts'
@@ -19,14 +20,16 @@ export function Legs({time,purple=false,weight=1}:{time:number,weight?:number,pu
  })}
  </g>
 }
-export function Walker({time,weight=1,empress=false,person='',scope='tang'}:{scope?:string,weight?:number,time:number,empress?:boolean,person?:string}){
+export function Walker({polity,time,weight=1,empress=false,person='',scope='tang'}:{polity?:string,scope?:string,weight?:number,time:number,empress?:boolean,person?:string}){
  const id=useId()
  const phase=2*Math.PI*time, swing=weight*Math.cos(phase)
  const rise=weight*hipRise(time)
  const trail=Math.sin(phase-.7)*4*weight
- const {colors,cap,beard:style,ornament}=look(person)
+ const {colors:baseColors,cap,beard:style,ornament}=look(person)
+ const court=courtFor(polity)
+ const colors=court?['#'+court.ink,'#'+court.silk,'#'+court.light]:baseColors
  const beard=person==='溥仪'?0:style
- const early=['qin','chu','hanwang','gengshi','xihan','donghan','xin','sanguo','jin'].includes(scope)
+ const early=['zhou','qin','chu','hanwang','gengshi','xihan','donghan','xin','sanguo','jin'].includes(scope)
  const silk='url(#'+id+'s)'
  const weave='url(#'+id+'w)'
  return <svg viewBox="-18 0 140 184" aria-hidden="true">
@@ -46,7 +49,11 @@ export function Walker({time,weight=1,empress=false,person='',scope='tang'}:{sco
  <g transform={`rotate(${swing*1.7} 60 54)`}>
  <path fill="#f4bf8b" d="M46 22L79 25L79 34L84 41L80 43Q80 55 74 55L65 54L63 65L44 58Z"/>
  {empress?<g fill="#211b1c"><path d="M44 51Q8 38 35 20Q20 -1 51 6Q75 0 69 17Q82 18 81 29L63 24L53 39L50 55Z"/><path d="M29 16L70 21M33 12L69 18M57 34V50" stroke="#ecae3e" strokeWidth="3"/><circle cx="54" cy="19" r="5" fill="#d53a25"/></g>:<>
- {scope==='qing'?<>
+ {scope==='xia'||scope==='shang'?<>
+ <path fill="#2f2320" d="M37 43L34 21Q44 9 50 13Q42 1 57 3Q73 3 65 14L80 24L54 29L49 48Z"/>
+ <path stroke="#d6ae69" strokeWidth="4" d="M35 26L80 21M43 13H73"/>
+ {scope==='shang'&&<path fill="#427269" stroke="#dfb563" strokeWidth="2" d="M38 24L36 6L47 15L55 2L65 13L76 4V20Z"/>}
+ </>:scope==='qing'?<>
  <path d="M40 24Q40 10 58 8Q75 9 80 23L87 29H30Z" fill="#a62619"/>
  <path d="M30 25Q54 19 85 23L87 31Q61 28 30 34Z" fill="#1d2530"/>
  <path d="M45 21L58 9L71 19M57 12V18" fill="none" stroke="#e49a4d"/>

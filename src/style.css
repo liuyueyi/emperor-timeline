@@ -136,3 +136,9 @@ aside .heading{z-index:1}
 .identity .summary{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .tools{flex-wrap:wrap}
 .tools button[aria-pressed=true]{color:#93441b;background:#fbe6ca}
+
+canvas.pixel-portrait.ink-portrait{image-rendering:auto;object-fit:cover;object-position:50% 24%;border-radius:6px}
+.portrait:has(.ink-portrait){border-radius:12px;background:#ecd9b7;box-shadow:inset 0 0 0 1px #b48c59}
+.portrait canvas.ink-portrait{height:100%;border-radius:12px}
+.record-head canvas.ink-portrait{width:min(156px,39%);box-shadow:0 0 0 1px #bd955e,0 2px 9px #58280821}
+.record-head:has(.ink-portrait){display:flow-root}

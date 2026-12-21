@@ -7,7 +7,7 @@ import {personalAudio,type Profile} from './customSpeech.ts'
 import {validVoice,track,type Voice} from './voices.ts'
 import catalog from './voiceLines.json' with {type:'json'}
 
-const lines:Record<string,{text:string,file:string}>=catalog
+const lines:Record<string,{text:string,file:string,speaker?:string}>=catalog
 type Cue={id:string,heading:string}
 type Session={key:string,queue:Cue[],index:number,ruler?:string,year:number,loaded:boolean}
 type Props={ruler?:Emperor,events:Entity[],year:number,film?:Film,playing:boolean}
@@ -128,7 +128,7 @@ export function useGuide({ruler,events,year,film,playing}:Props){
       if(disposed||attempt!==n)return
       blob.current=URL.createObjectURL(data)
       player.src=blob.current
-     }else player.src=import.meta.env.BASE_URL+track(voice,line.file)
+     }else player.src=import.meta.env.BASE_URL+(line.speaker==='huihui'?'huihui/'+line.file+'.mp3':track(voice,line.file))
      current.loaded=true
     }
     player.volume=settings.current.volume/100
@@ -203,7 +203,7 @@ export function Commentary({guide:g,playing}:{guide:Guide,playing:boolean}){
  if(!g.enabled&&g.error)return <div className="spoken" role="alert">{g.error}<button onClick={g.clearError}>知道了</button></div>
  if(!g.enabled||(!g.line&&!g.error))return null
  return <div className="spoken" aria-live="polite">
-  <b>{g.loading?'正在准备旁白…':g.line?.heading??'讲解'}</b>{g.text?<Subtitles key={g.line?.id} guide={g}/>:<span>{g.error||g.text}</span>}
+  <b>{g.loading?'正在准备旁白…':g.line?.heading??'讲解'}{!g.profile&&g.line&&lines[g.line.id].speaker==='huihui'?' · 慧慧':''}</b>{g.text?<Subtitles key={g.line?.id} guide={g}/>:<span>{g.error||g.text}</span>}
   {playing&&g.line&&<button aria-label="跳过本段讲解" title="跳过本段讲解" onClick={g.skip}><SkipForward/></button>}
  </div>
 }

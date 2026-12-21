@@ -29,6 +29,7 @@ for(const url of urls){
  assert.equal(schema.url,url)
  if(file==='about.html')continue
  for(const [,href] of html.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)){
+  if(href==='llms.txt'){assert(read(href).startsWith('# 帝王纪'));continue}
   if(href.startsWith('#')){assert(html.includes('id="'+href.slice(1)+'"'),file);continue}
   if(href.startsWith('./')||/^https?:/.test(href))continue
   const target=new URL(href,url).href

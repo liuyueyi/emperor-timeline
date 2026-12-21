@@ -13,10 +13,6 @@
 <style>
 body{margin:0;background:#fff6ea}
 #boot{box-sizing:border-box;display:grid;place-content:center;text-align:center;padding:24px;color:#783921;font:16px/1.8 "Songti SC",SimSun,serif}
-#guide{max-width:1100px;margin:auto;padding:24px 5vw 100px;color:#51321d;font:16px/1.85 "Songti SC",SimSun,serif;border-top:1px solid #dbb58b}
-#guide a{display:inline-block;color:#903920;text-underline-offset:4px;margin-right:14px}
-#guide h2{margin:0 0 10px;font:700 24px KaiTi,serif}
-#guide p{margin:10px 0}
 #boot h1{display:block;font:700 clamp(22px,4vw,32px) KaiTi,serif}
 #boot a{color:#903920;text-underline-offset:4px;margin:0 5px}
 #boot [role=status]{display:none}
@@ -26,6 +22,7 @@ body{margin:0;background:#fff6ea}
 @keyframes boot-in{to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.starting #boot{animation-duration:0s}}
 </style>
+<link rel="stylesheet" href="/src/guide.css">
 <script>
 window.showBootError=()=>{
  const boot=document.getElementById('boot')

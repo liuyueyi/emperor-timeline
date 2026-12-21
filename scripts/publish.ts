@@ -210,16 +210,32 @@ export function publish(dir:string,files:string[],html:string){
   return {file,name:title,count:list.length,span}
  })
  const summary='按 '+links.length+' 个朝代与政权分组，收录 '+roster.length+' 条君主记录。'
- page('emperors.html','历代帝王名录',summary,'<p>'+summary+'</p><h2>历史专题</h2>'+topicNav+'<h2>朝代与政权</h2>'+links.map(l=>'<a href="'+l.file+'">'+escape(l.name)+'（'+l.count+'）</a>').join(' '),collection(links))
  const featured=yearPages.filter(p=>examples.includes(p.year))
- const guide='<h2>中国历代帝王与历史年份</h2><p>'+summary+'查阅君主生平、在位时间和历史事件。</p>'+
-  [ {file:'emperors.html',name:'历代帝王名录'},eventTopic,yearTopic,eraTopic,...links.filter(l=>['秦','唐','明','后金与清'].includes(l.name.replace('君主年表',''))) ]
-   .map(l=>'<a href="'+l.file+'">'+escape(l.name)+'</a>').join(' ')+
-  '<h3>唐代纪年选读</h3><p>公元747年，唐玄宗李隆基在位。'+escape(history.find(e=>e.id==='event:tang-event-xiaobolu')!.description!)+'</p>'+
-  '<a href="event-tang-event-xiaobolu.html">小勃律之役与史料出处</a>'+
-  '<ul>'+runs.filter(r=>r.scope==='tang'&&['李渊','李世民','李治','武曌','李隆基'].includes(r.name)).map(r=>
-   '<li>'+personLink(r)+escape(dates(r))+'在位</li>').join('')+'</ul><h3>重要年份</h3>'+
-  featured.map(p=>'<a href="'+p.file+'">'+p.name+'</a>').join(' ')
+ page('emperors.html','历代帝王名录',summary,'<p>'+summary+'约年为推定，见载年仅表示文献记录。</p>'+
+  '<a href="llms.txt">纯文本目录</a><h2>历史专题</h2>'+topicNav+'<h2>年份选读</h2>'+
+  featured.map(p=>'<a href="'+p.file+'">'+p.name+'</a>').join(' ')+
+  '<h2>朝代与政权</h2>'+table(['年表','政权纪年','君主记录'],links.map(l=>'<tr><td><a href="'+l.file+'">'+escape(l.name)+'</a></td><td>'+l.span+'</td><td>'+l.count+' 条</td></tr>')),collection(links))
+ const dynasties=['秦','唐','明','后金与清'].map(name=>links.find(l=>l.name===name+'君主年表')!)
+ const guide=`
+  <div class="guide-head">
+   <div><h2>中国历代帝王与历史年份</h2><p>${links.length} 个朝代与政权　·　${roster.length} 条君主记录</p></div>
+   <div class="guide-links"><a href="emperors.html">历代帝王名录</a><a href="events.html">历史事件表</a><a href="years.html">年份查询</a></div>
+  </div>
+  <div class="guide-spread">
+   <article>
+    <span>唐代纪年选读</span>
+    <h3><a href="year-747.html">天宝六载 <small>公元747年</small></a></h3>
+    <p>公元747年，唐玄宗李隆基在位。${escape(history.find(e=>e.id==='event:tang-event-xiaobolu')!.description!)}</p>
+    <a href="event-tang-event-xiaobolu.html">小勃律之役与史料出处　→</a>
+   </article>
+   <div class="guide-list">
+    <div><h3>唐与武周 · 君主选录</h3><a href="tang-eras.html">年号对照 →</a></div>
+    ${runs.filter(r=>r.scope==='tang'&&['李渊','李世民','李治','武曌','李隆基'].includes(r.name)).map(r=>
+     '<a href="'+profile(r)+'"><strong>'+escape(rulerTitle(r))+'</strong><span>'+escape(r.name)+'</span><time>'+escape(dates(r))+'在位</time></a>').join('')}
+   </div>
+  </div>
+  <div class="guide-years"><h3>重要年份</h3>${featured.map(p=>'<a href="'+p.file+'">'+dateText(p.year)+'年</a>').join('')}</div>
+  <div class="guide-courts"><h3>朝代年表</h3>${dynasties.map(l=>'<a href="'+l.file+'">'+escape(l.name)+'</a>').join('')}<a href="llms.txt">纯文本目录 ↗</a></div>`
  save('index.html',html.replace(/(<section id="guide"[^>]*>)(<\/section>)/,(_,open,close)=>open+guide+close))
  save('llms.txt','# 帝王纪\n\n> '+summary+'约年为推定，见载年仅表示文献记录。\n\n## 查阅入口\n- [名录]('+base+'emperors.html)\n- [资料说明]('+base+'about.html)\n\n## 专题与年份选读\n'+[...topics,...featured].map(l=>'- ['+l.name+']('+base+l.file+')').join('\n')+
   '\n\n## 朝代与政权\n'+links.map(l=>'- ['+l.name+']('+base+l.file+') — '+l.span+'，收录 '+l.count+' 条君主记录').join('\n'))

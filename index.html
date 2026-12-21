@@ -12,11 +12,15 @@
 <link rel="manifest" href="%BASE_URL%manifest.webmanifest">
 <style>
 body{margin:0;background:#fff6ea}
-#boot{box-sizing:border-box;min-height:100svh;display:grid;place-content:center;text-align:center;padding:24px;color:#783921;font:16px/1.8 "Songti SC",SimSun,serif}
+#boot{box-sizing:border-box;display:grid;place-content:center;text-align:center;padding:24px;color:#783921;font:16px/1.8 "Songti SC",SimSun,serif}
+#guide{max-width:1100px;margin:auto;padding:24px 5vw 100px;color:#51321d;font:16px/1.85 "Songti SC",SimSun,serif;border-top:1px solid #dbb58b}
+#guide a{display:inline-block;color:#903920;text-underline-offset:4px;margin-right:14px}
+#guide h2{margin:0 0 10px;font:700 24px KaiTi,serif}
+#guide p{margin:10px 0}
 #boot h1{display:block;font:700 clamp(22px,4vw,32px) KaiTi,serif}
 #boot a{color:#903920;text-underline-offset:4px;margin:0 5px}
 #boot [role=status]{display:none}
-.starting #boot{opacity:0;animation:boot-in .15s .45s forwards}
+.starting #boot{min-height:100svh;opacity:0;animation:boot-in .15s .45s forwards}
 .starting #boot .fallback{display:none}
 .starting #boot [role=status],#boot.failed [role=status]{display:block}
 @keyframes boot-in{to{opacity:1}}
@@ -50,5 +54,6 @@ window.addEventListener('error',e=>{
 <h1>帝王纪 · 中国历代帝王时间轴</h1>
 <p>从夏至清，查阅帝王在位年表、历史事件与人物生平。</p>
 <a href="%BASE_URL%emperors.html">历代帝王名录</a> · <a href="%BASE_URL%about.html">关于帝王纪</a>
-</div><p role="status">正在展开长卷…</p></section></div>
+</div><p role="status" aria-label="正在加载时间轴"></p></section></div>
+<section id="guide" aria-label="历代帝王与历史年份"></section>
 <script type="module" src="/src/main.tsx"></script></body></html>

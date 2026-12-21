@@ -155,6 +155,14 @@ for(const row of [...data.biographies,...data.events] as Entity[]){
  }
 }
 enrichStates(data)
+const tang747:HistoricalEvent={
+ id:'event:tang-event-xiaobolu',scope:'tang',dynastyId:'dynasty:tang',year:747,rawDate:'747',
+ title:'高仙芝远征小勃律',description:'唐玄宗天宝六载，高仙芝率唐军越过葱岭，攻取小勃律。同年十二月，唐玄宗任命高仙芝为安西四镇节度使。',
+ origin:'《资治通鉴》卷二百一十六 · 唐纪三十二 · 天宝六载',
+ raw:{participants:['高仙芝'],references:[{title:'《资治通鉴》卷二百一十六',url:'https://zh.wikisource.org/wiki/資治通鑑_(維基文庫點校本)/卷216'}]},
+ personIds:['person:tang-emp-xuanzong'],placeIds:[],routeIds:[],sourceIds:[]
+}
+data.events.push(tang747)
 data.biographies.sort((a,b)=>((a as Entity).year??9999)-((b as Entity).year??9999))
 for(const file of ['base','water'])copyFileSync('data/upstream/chinese-history-atlas/original/data/geo/'+file+'.json','public/'+file+'.json')
 writeFileSync('public/scroll.json',JSON.stringify(data))

@@ -27,12 +27,19 @@ for(const url of urls){
  assert(html.includes('rel="canonical" href="'+url+'"'),url)
  const schema=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])
  assert.equal(schema.url,url)
- if(!file||file==='about.html')continue
- for(const [,href] of html.matchAll(/<a href="([^"]+)"/g)){
+ if(file==='about.html')continue
+ for(const [,href] of html.matchAll(/<a\b[^>]*?\bhref="([^"]+)"/g)){
   if(href.startsWith('#')){assert(html.includes('id="'+href.slice(1)+'"'),file);continue}
   if(href.startsWith('./')||/^https?:/.test(href))continue
-  assert(listed.has(base+href),href)
-  linked.add(base+href)
+  const target=new URL(href,url).href
+  assert(listed.has(target),href)
+  linked.add(target)
+ }
+ if(!file)continue
+ if(file.startsWith('year-')){
+  assert.equal(schema.mainEntity['@type'],'Article')
+  assert(schema.mainEntity.about.length>0,file)
+  for(const item of schema.mainEntity.about)assert(listed.has(item.url),item.url)
  }
  if(schema.mainEntity['@type']==='Event'){
   events++
@@ -54,6 +61,14 @@ for(const url of urls){
  }
 }
 assert.equal(profiles,data.roster.length)
+const body=file=>read(file).split('<body')[1].replace(/<script[^>]*>.*?<\/script>/gs,'')
+for(const file of ['index.html','year-747.html']){
+ const content=body(file)
+ for(const text of ['天宝六载','李隆基','高仙芝','小勃律','person-tang-emp-xuanzong.html','event-tang-event-xiaobolu.html'])assert(content.includes(text),file+' '+text)
+}
+assert(body('index.html').includes('href="year-747.html"'))
+assert(read('llms.txt').includes(base+'year-747.html'))
+assert(body('year-747.html').includes('zh.wikisource.org'))
 assert.equal(events,data.events.length)
 assert.equal(relations,data.roster.filter(r=>r.raw.people?.length).length)
 assert(read('event-qin-event-mieliu.html').includes('前230—前221年'))

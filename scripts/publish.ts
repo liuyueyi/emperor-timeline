@@ -54,7 +54,7 @@ export function publish(dir:string,files:string[],html:string){
   if(pages.includes(file))throw new Error('Duplicate URL '+file)
   pages.push(file)
   const trail=[{name:'帝王纪时间轴',file:''},...(file==='emperors.html'?[]:[{name:'历代帝王名录',file:'emperors.html'}]),...(parent?[parent]:[]),{name:title,file}]
-  const schema={'@context':'https://schema.org','@type':parent===eventTopic?'WebPage':parent?'ProfilePage':'CollectionPage',name:title,url:base+file,inLanguage:'zh-CN',mainEntity:entity,
+  const schema={'@context':'https://schema.org','@type':parent===eventTopic||parent===yearTopic?'WebPage':parent?'ProfilePage':'CollectionPage',name:title,url:base+file,inLanguage:'zh-CN',mainEntity:entity,
    hasPart:faq?{'@type':'FAQPage',mainEntity:faq}:undefined,
    breadcrumb:{'@type':'BreadcrumbList',itemListElement:trail.map((t,i)=>({'@type':'ListItem',position:i+1,name:t.name,item:base+t.file}))}}
   save(file,'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
@@ -123,7 +123,7 @@ export function publish(dir:string,files:string[],html:string){
    (related.length?'<article><h2>关联君主档案</h2><p>含时代背景关联，不能据此认定本人参与。</p>'+related.map(personLink).join(' ')+'</article>':'')+
    '<article><h2>资料索引</h2>'+referenceLinks(e.raw.references)+'<p style="overflow-wrap:anywhere"><code>'+escape(e.origin)+'</code></p></article>'
   page(file,name,description,body,{'@type':'Event',name:e.title,url:base+file,description},eventTopic)
-  return {file,name,related,year:e.year!,end:e.endYear??e.year!,link:'<a href="'+file+'">'+escape(name)+'</a>'}
+  return {file,name,related,event:e,year:e.year!,end:e.endYear??e.year!,link:'<a href="'+file+'">'+escape(name)+'</a>'}
  })
  const eventIntro='按起始年份排列的 '+eventRows.length+' 条历史事件。标有“约”的年份为推定。'
  page(eventTopic.file,eventTopic.name,eventIntro,'<p>'+eventIntro+'</p>'+eventRows.map(e=>e.link).join(' '),collection(eventRows))
@@ -134,15 +134,38 @@ export function publish(dir:string,files:string[],html:string){
   eventRows.map(({file,name,year,end})=>({file,name,year,end}))
  ]
  const yearIntro='按公历年份查看在位君主、见载记录与历史事件。同年交替的君主会一并列出，约年仅供参考。'
- const examples=[-221,220,626,755,1127,1644]
+ const examples=[-221,220,626,747,755,1127,1644]
+ // Give documented years permanent addresses. Avoid generating empty pages for gaps.
+ const years=[...new Set([...examples,...eventRows.filter(e=>!e.event.approx).map(e=>e.year)])].sort((a,b)=>a-b)
+ const yearPages=years.map(y=>{
+  const file='year-'+(y<0?'bc'+(-y):y)+'.html'
+  const name=dateText(y)+'年'+(y===747?' · 唐玄宗天宝六载':'')
+  const people=reigns.filter(r=>r.year<=y&&y<=r.endYear&&(!r.raw.attested||r.year===y))
+  const events=eventRows.filter(e=>e.year<=y&&y<=e.end)
+  const era=eras.filter(e=>e.year<=y&&y<=e.endYear).map(e=>e.name)
+  const intro=y===747?'公元747年是唐玄宗李隆基在位的天宝六载。天宝元年为742年。':
+   dateText(y)+'年'+(era.length?'对应的唐代或武周年号为'+era.join('、')+'。':'的历史记录。')
+  const title=name+'的在位君主与历史事件'
+  const summary=intro+(events.find(e=>e.year===y)?.event.description||'')
+  const body='<p>'+escape(intro)+'</p><a href="./?year='+y+'&amp;view='+(y>=618&&y<=907?'tang':'world')+'">在时间轴查看这一年 →</a>'+
+   (events.length?'<h2>当年及跨年事件</h2>'+events.map(e=>'<article><h3>'+e.link+'</h3><p>'+escape(e.event.description||'')+'</p>'+referenceLinks(e.event.raw.references)+'</article>').join(''):'')+
+   (people.length?'<h2>在位君主与见载记录</h2><p>同年交替者一并列出。约年仅供参考，见载年不代表完整在位期。</p>'+
+    people.map(r=>'<article><h3>'+personLink(r)+'</h3><p>'+escape(polityLabel(r)+' · '+dates(r))+'</p></article>').join(''):'')
+  const entity={'@type':'Article',headline:title,description:summary,url:base+file,
+   about:[...people.map(r=>({'@type':'Person',name:r.name,url:base+profile(r)})),
+    ...events.map(e=>({'@type':'Event',name:e.event.title,url:base+e.file,description:e.event.description}))]}
+  page(file,title,summary,body,entity,yearTopic)
+  return {file,name,year:y}
+ })
+ const yearLinks=yearPages.map(p=>'<a data-year="'+p.year+'" href="'+p.file+'">'+p.name+'</a>').join(' ')
  const samples=examples.map(y=>'<article><h2>'+dateText(y)+'年</h2>'+yearData.map(rows=>rows.filter(x=>x.year<=y&&x.end>=y).map(x=>
   '<a href="'+x.file+'">'+escape(x.name)+'</a>').join(' ')).join('<br>')+'</article>').join('')
  page(yearTopic.file,yearTopic.name,yearIntro,'<p>'+yearIntro+'</p>'+
   '<form hidden><label>纪年<select name="era"><option value="1">公元</option><option value="-1">公元前</option></select></label>'+
   '<label>年份<input type="number" required min="1" max="1912" name="year" value="755"></label><button>查询</button></form>'+
-  '<section aria-live="polite"></section><h2>历史年份选读</h2>'+samples+
+  '<section aria-live="polite"></section><h2>按年份查阅</h2>'+yearLinks+'<h2>历史年份选读</h2>'+samples+
   '<script type="application/json" id="records">'+JSON.stringify(yearData).replaceAll('<','\\u003c')+'</script><script src="years.js"></script>',
-  collection([{name:eventTopic.name,file:eventTopic.file},{name:'历代帝王名录',file:'emperors.html'}]))
+  collection(yearPages))
  const groups:Record<string,Emperor[]>={}
  for(const r of roster)(groups[r.polityId||r.scope]??=[]).push(r)
  const links=Object.entries(groups).map(([id,rows])=>{
@@ -184,11 +207,22 @@ export function publish(dir:string,files:string[],html:string){
    return '<article><h2><a href="'+profile(r)+'">'+escape(name)+'</a></h2>'+escape(period)+timeline+'<p>'+escape(r.description||intro(r))+'</p></article>'
   })
   page(file,title,summary,'<p>'+escape(summary)+'</p>'+overview+(list.some(r=>r.approx)?'<p>标有“约”的年界为示意，部分世系缺录。</p>':'')+eventSection(groupEvents)+'<h2 id="roster">君主列表</h2>'+articles.join(''),collection(list.map(r=>({name:label(r),file:profile(r)}))))
-  return {file,name:title,count:list.length}
+  return {file,name:title,count:list.length,span}
  })
  const summary='按 '+links.length+' 个朝代与政权分组，收录 '+roster.length+' 条君主记录。'
  page('emperors.html','历代帝王名录',summary,'<p>'+summary+'</p><h2>历史专题</h2>'+topicNav+'<h2>朝代与政权</h2>'+links.map(l=>'<a href="'+l.file+'">'+escape(l.name)+'（'+l.count+'）</a>').join(' '),collection(links))
- save('llms.txt','# 帝王纪\n\n> '+summary+'约年为推定，见载年仅表示文献记录。\n\n## 查阅入口\n- [名录]('+base+'emperors.html)\n- [资料说明]('+base+'about.html)\n\n## 专题与年表\n'+[...topics,...links].map(l=>'- ['+l.name+']('+base+l.file+')').join('\n'))
+ const featured=yearPages.filter(p=>examples.includes(p.year))
+ const guide='<h2>中国历代帝王与历史年份</h2><p>'+summary+'查阅君主生平、在位时间和历史事件。</p>'+
+  [ {file:'emperors.html',name:'历代帝王名录'},eventTopic,yearTopic,eraTopic,...links.filter(l=>['秦','唐','明','后金与清'].includes(l.name.replace('君主年表',''))) ]
+   .map(l=>'<a href="'+l.file+'">'+escape(l.name)+'</a>').join(' ')+
+  '<h3>唐代纪年选读</h3><p>公元747年，唐玄宗李隆基在位。'+escape(history.find(e=>e.id==='event:tang-event-xiaobolu')!.description!)+'</p>'+
+  '<a href="event-tang-event-xiaobolu.html">小勃律之役与史料出处</a>'+
+  '<ul>'+runs.filter(r=>r.scope==='tang'&&['李渊','李世民','李治','武曌','李隆基'].includes(r.name)).map(r=>
+   '<li>'+personLink(r)+escape(dates(r))+'在位</li>').join('')+'</ul><h3>重要年份</h3>'+
+  featured.map(p=>'<a href="'+p.file+'">'+p.name+'</a>').join(' ')
+ save('index.html',html.replace(/(<section id="guide"[^>]*>)(<\/section>)/,(_,open,close)=>open+guide+close))
+ save('llms.txt','# 帝王纪\n\n> '+summary+'约年为推定，见载年仅表示文献记录。\n\n## 查阅入口\n- [名录]('+base+'emperors.html)\n- [资料说明]('+base+'about.html)\n\n## 专题与年份选读\n'+[...topics,...featured].map(l=>'- ['+l.name+']('+base+l.file+')').join('\n')+
+  '\n\n## 朝代与政权\n'+links.map(l=>'- ['+l.name+']('+base+l.file+') — '+l.span+'，收录 '+l.count+' 条君主记录').join('\n'))
  save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+pages.map(p=>'<url><loc>'+base+p+'</loc></url>').join('')+'</urlset>')
  const core=['./','scroll.json','manifest.webmanifest','seal.svg','seal-192.png','seal-512.png','emperors.html','knowledge.css','years.js','years.html',...files.filter(f=>f.startsWith("assets/")&&html.includes(f))]
  save('sw.js','const version="diji-'+Date.now()+'",core='+JSON.stringify(core)+'\n'+readFileSync('scripts/offline.js','utf8'))

@@ -13,6 +13,13 @@
   const heading=document.createElement('h2')
   heading.textContent=(y<0?'公元前':'公元')+Math.abs(y)+'年'
   results.append(heading)
+  const article=document.querySelector('a[data-year="'+y+'"]')
+  if(article){
+   const link=document.createElement('a')
+   link.href=article.href
+   link.textContent='查看本年独立年表与资料出处 →'
+   results.append(link)
+  }
   records.forEach((rows,i)=>{
    const matches=rows.filter(r=>r.year<=y&&y<=r.end)
    const title=document.createElement('h3')

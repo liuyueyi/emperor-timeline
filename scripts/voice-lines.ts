@@ -8,7 +8,7 @@ const lines:Record<string,{text:string,file:string,speaker?:string}>=JSON.parse(
 function add(id:string,text:string){
  text=text.replace(/\s+/g,'').replace(/·/g,'，').replace(/(\d+)—(\d+)年/g,'$1年至$2年')
  const file=createHash('sha256').update(text).digest('hex').slice(0,16)
- if(!lines[id]||lines[id].speaker==='huihui'||process.argv.includes('--refresh'))lines[id]={text,file,...(/^(夏商周|person:(xia-|shang-|zhou-|polity:[^a-z])|event:(xia-|shang-|zhou-))/.test(id)?{speaker:'huihui'}:{})}
+ if(!lines[id]||lines[id].speaker==='huihui'||process.argv.includes('--refresh'))lines[id]={text,file,...(/^(夏商周|person:(xia-|shang-|zhou-|polity:[^a-z])|event:(xia-|shang-|zhou-|tang-event-xiaobolu$))/.test(id)?{speaker:'huihui'}:{})}
 }
 function summary(text:string){
  const sentences:string[]=text.match(/[^。！？]+[。！？]?/g)??[]
